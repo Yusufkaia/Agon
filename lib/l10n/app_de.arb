@@ -229,5 +229,9 @@
   "analysisAt": "{s} s",
   "analysisNotMedical": "Dieser Bericht ist keine medizinische oder physiotherapeutische Beratung.",
   "analysisDelete": "Analyse löschen",
-  "analysisDeleteConfirm": "Diese Analyse und ihr Video endgültig löschen?"
+  "analysisDeleteConfirm": "Diese Analyse und ihr Video endgültig löschen?",
+  "analysisRejectNoPerson": "Im Video wurde keine Person erkannt; es wurde nicht gezählt. Filme erneut mit dem ganzen Körper im Bild.",
+  "analysisRejectCrowded": "Mehr als eine Person im Bild; es wurde nicht gezählt. Filme so, dass nur du zu sehen bist.",
+  "analysisSkeleton": "Skelett",
+  "analysisMeasuredBadge": "Aus deinem Video gemessen"
 }

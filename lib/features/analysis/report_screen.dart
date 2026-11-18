@@ -14,6 +14,7 @@ import '../../state/analysis_state.dart';
 import '../../state/entitlements.dart';
 import '../pro/paywall_sheet.dart';
 import 'analysis_ui.dart';
+import 'pose/pose_track.dart';
 import 'skill_screen.dart';
 
 /// The report. Free tier: score, hook, profile and the top fix; Pro: the
@@ -31,6 +32,8 @@ class ReportScreen extends ConsumerStatefulWidget {
 
 class _ReportScreenState extends ConsumerState<ReportScreen> {
   VideoPlayerController? _video;
+  PoseTrack? _pose;
+  bool _skeleton = true;
 
   @override
   void initState() {
@@ -42,6 +45,9 @@ class _ReportScreenState extends ConsumerState<ReportScreen> {
         ..initialize().then((_) {
           if (mounted) setState(() {});
         });
+      PoseTrack.load(path).then((t) {
+        if (mounted && t != null) setState(() => _pose = t);
+      });
     }
   }
 
@@ -75,10 +81,12 @@ class _ReportScreenState extends ConsumerState<ReportScreen> {
     if (!ok || !mounted) return;
     final path = r.videoPath;
     if (path != null) {
-      try {
-        await File(path).delete();
-      } on FileSystemException {
-        // already gone
+      for (final f in [path, PoseTrack.sidecarPath(path)]) {
+        try {
+          await File(f).delete();
+        } on FileSystemException {
+          // already gone
+        }
       }
     }
     ref.read(analysisProvider.notifier).delete(r.id);
@@ -139,7 +147,26 @@ class _ReportScreenState extends ConsumerState<ReportScreen> {
             ],
             if (_video != null) ...[
               const SizedBox(height: 12),
-              _VideoBox(controller: _video!, onChanged: () => setState(() {})),
+              _VideoBox(
+                controller: _video!,
+                pose: _skeleton ? _pose : null,
+                onChanged: () => setState(() {}),
+              ),
+              if (_pose != null)
+                Align(
+                  alignment: Alignment.centerRight,
+                  child: Padding(
+                    padding: const EdgeInsets.only(top: 8),
+                    child: GestureDetector(
+                      onTap: () => setState(() => _skeleton = !_skeleton),
+                      child: AnalysisChip(
+                        icon: _skeleton ? Icons.accessibility_new_rounded : Icons.visibility_off_outlined,
+                        text: l.analysisSkeleton,
+                        color: _skeleton ? AppColors.goldLight : AppColors.textSecondary,
+                      ),
+                    ),
+                  ),
+                ),
             ],
             const SizedBox(height: 16),
             // Score + level + confidence.
@@ -219,6 +246,14 @@ class _ReportScreenState extends ConsumerState<ReportScreen> {
                   ],
               if (skill != null && r.metrics.isNotEmpty) ...[
                 _title(l.analysisMetrics),
+                if (r.measured)
+                  Padding(
+                    padding: const EdgeInsets.only(bottom: 10),
+                    child: Align(
+                      alignment: Alignment.centerLeft,
+                      child: AnalysisChip(text: l.analysisMeasuredBadge, icon: Icons.straighten_rounded, color: AppColors.success),
+                    ),
+                  ),
                 Container(
                   padding: const EdgeInsets.all(16),
                   decoration: analysisCardDecoration(),
@@ -268,9 +303,12 @@ class _ReportScreenState extends ConsumerState<ReportScreen> {
 }
 
 class _VideoBox extends StatelessWidget {
-  const _VideoBox({required this.controller, required this.onChanged});
+  const _VideoBox({required this.controller, required this.onChanged, this.pose});
   final VideoPlayerController controller;
   final VoidCallback onChanged;
+
+  /// Skeleton drawn over the current frame (repaints only with the video).
+  final PoseTrack? pose;
 
   @override
   Widget build(BuildContext context) {
@@ -288,7 +326,30 @@ class _VideoBox extends StatelessWidget {
             fit: StackFit.expand,
             children: [
               const ColoredBox(color: Colors.black),
-              if (v.isInitialized) FittedBox(fit: BoxFit.contain, child: SizedBox(width: v.size.width, height: v.size.height, child: VideoPlayer(controller))),
+              if (v.isInitialized)
+                FittedBox(
+                  fit: BoxFit.contain,
+                  child: SizedBox(
+                    width: v.size.width,
+                    height: v.size.height,
+                    child: Stack(
+                      fit: StackFit.expand,
+                      children: [
+                        VideoPlayer(controller),
+                        if (pose != null && pose!.width > 0)
+                          ValueListenableBuilder<VideoPlayerValue>(
+                            valueListenable: controller,
+                            builder: (_, value, _) => CustomPaint(
+                              painter: SkeletonPainter(
+                                frame: pose!.at(value.position.inMilliseconds / 1000),
+                                scale: v.size.width / pose!.width,
+                              ),
+                            ),
+                          ),
+                      ],
+                    ),
+                  ),
+                ),
               if (!v.isPlaying)
                 const Center(child: Icon(Icons.play_circle_fill_rounded, size: 56, color: Colors.white70)),
             ],
@@ -443,4 +504,33 @@ class _LockedCard extends StatelessWidget {
       ),
     );
   }
+}
+
+/// Bones and joints of one pose frame, scaled from pose pixels to video pixels.
+class SkeletonPainter extends CustomPainter {
+  SkeletonPainter({required this.frame, required this.scale});
+  final PoseFrame? frame;
+  final double scale;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final f = frame;
+    if (f == null || !f.hasPerson) return;
+    final w = size.width / 120;
+    final bone = Paint()
+      ..color = AppColors.goldLight.withValues(alpha: 0.9)
+      ..strokeWidth = w
+      ..strokeCap = StrokeCap.round;
+    final dot = Paint()..color = Colors.white;
+    for (final b in J.bones) {
+      final a = f[b[0]], c = f[b[1]];
+      if (a != null && c != null) canvas.drawLine(a * scale, c * scale, bone);
+    }
+    for (final p in f.joints) {
+      if (p != null) canvas.drawCircle(p * scale, w * 1.1, dot);
+    }
+  }
+
+  @override
+  bool shouldRepaint(SkeletonPainter old) => old.frame != frame || old.scale != scale;
 }

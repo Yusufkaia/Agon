@@ -4,6 +4,7 @@ import 'dart:io';
 import 'package:agon/data/analysis_models.dart';
 import 'package:agon/data/models.dart';
 import 'package:agon/features/analysis/analysis_service.dart';
+import 'package:agon/features/analysis/pose/pose_metrics.dart';
 import 'package:agon/features/analysis/analysis_screen.dart';
 import 'package:agon/features/analysis/report_screen.dart';
 import 'package:agon/features/analysis/skill_screen.dart';
@@ -120,7 +121,8 @@ void main() {
           expect(f.t, isNotNull);
           expect(f.drill, isNotEmpty);
         }
-        expect(a.metrics.keys.toSet(), skill.metrics.map((m) => m.id).toSet());
+        expect(a.metrics, isEmpty, reason: 'without a pose track nothing is measured (never invented)');
+        expect(a.measured, isFalse);
       }
     });
 
@@ -207,7 +209,16 @@ void main() {
   group('Screens', () {
     Future<void> openReport(WidgetTester tester, {required bool pro}) async {
       AnalysisController.clock = () => DateTime(2026, 11, 18);
-      final report = SampleReports.build(_req('football.free_kick'), now: DateTime(2026, 11, 18));
+      final report = SampleReports.build(
+        _req('football.free_kick'),
+        now: DateTime(2026, 11, 18),
+        pose: const PoseAnalysis(
+          metrics: {'plant_knee': 128, 'trunk_lean': 12, 'approach_steps': 4},
+          phaseTimes: {'approach': 0.6, 'plant': 1.1, 'contact': 1.2, 'follow': 1.5},
+          detectedRatio: 0.9,
+          crowded: false,
+        ),
+      );
       final state = AnalysisState(reports: [report], month: '2026-11', usedThisMonth: 1, consented: true);
       SharedPreferences.setMockInitialValues({
         'settings.locale': 'tr',
@@ -239,6 +250,7 @@ void main() {
       expect(find.text('Aşama aşama'), findsOneWidget);
       await tester.scrollUntilVisible(find.text('Ölçümler'), 300, scrollable: _scroller(find.byType(ReportScreen)));
       expect(find.text('Ölçümler'), findsOneWidget);
+      expect(find.text('Videondan ölçüldü'), findsOneWidget);
       expect(find.text('Tam rapor Agon Pro\'da'), findsNothing);
     });
 

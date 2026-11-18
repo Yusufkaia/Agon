@@ -186,6 +186,7 @@ class AnalysisReport {
     required this.metrics,
     required this.confidence,
     required this.sample,
+    this.measured = false,
     this.videoPath,
     this.promptVersion = 'v1',
   });
@@ -209,6 +210,9 @@ class AnalysisReport {
   /// true = produced by the offline sample generator, not the real AI.
   final bool sample;
 
+  /// Metrics come from the on-device body pose of this video (A3).
+  final bool measured;
+
   /// Local copy of the video for replay (never uploaded with the report).
   final String? videoPath;
   final String promptVersion;
@@ -226,6 +230,7 @@ class AnalysisReport {
         'metrics': metrics,
         'confidence': confidence,
         'sample': sample,
+        'measured': measured,
         'video': videoPath,
         'prompt': promptVersion,
       };
@@ -245,6 +250,7 @@ class AnalysisReport {
         },
         confidence: (j['confidence'] as num?)?.toDouble() ?? 0,
         sample: j['sample'] as bool? ?? true,
+        measured: j['measured'] as bool? ?? false,
         videoPath: j['video'] as String?,
         promptVersion: j['prompt'] as String? ?? 'v1',
       );

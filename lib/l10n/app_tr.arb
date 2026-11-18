@@ -513,5 +513,9 @@
   },
   "analysisNotMedical": "Bu rapor tıbbi ya da fizyoterapi tavsiyesi değildir.",
   "analysisDelete": "Analizi sil",
-  "analysisDeleteConfirm": "Bu analiz ve video kalıcı olarak silinsin mi?"
+  "analysisDeleteConfirm": "Bu analiz ve video kalıcı olarak silinsin mi?",
+  "analysisRejectNoPerson": "Videoda bir sporcu algılanamadı; hakkın düşmedi. Tüm vücudun kadrajda olacak şekilde yeniden çek.",
+  "analysisRejectCrowded": "Kadrajda birden fazla kişi var; hakkın düşmedi. Yalnız sen görünecek şekilde çek.",
+  "analysisSkeleton": "İskelet",
+  "analysisMeasuredBadge": "Videondan ölçüldü"
 }

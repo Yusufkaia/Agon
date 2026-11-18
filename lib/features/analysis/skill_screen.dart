@@ -19,6 +19,7 @@ import '../../state/entitlements.dart';
 import '../pro/paywall_sheet.dart';
 import 'analysis_service.dart';
 import 'analysis_ui.dart';
+import 'pose/pose_track.dart';
 import 'report_screen.dart';
 
 /// One move: how to film it, what is scored, record / pick a video.
@@ -337,9 +338,22 @@ class _AnalyzingScreenState extends ConsumerState<AnalyzingScreen> {
       Haptics.medium();
       await Navigator.of(context).pushReplacement(IosUi.page(ReportScreen(reportId: report.id, fresh: true)));
     } catch (e) {
+      // Nothing is kept from a clip that couldn't be analysed.
+      for (final path in [widget.request.videoPath, PoseTrack.sidecarPath(widget.request.videoPath)]) {
+        try {
+          await File(path).delete();
+        } on FileSystemException {
+          // not there
+        }
+      }
       if (!mounted) return;
       final l = context.l10n;
-      AppToast.show(context, e is AnalysisRejected ? e.reason : l.analysisFailed, isError: true);
+      final msg = switch (e) {
+        AnalysisRejected(reason: RejectReason.noPerson) => l.analysisRejectNoPerson,
+        AnalysisRejected(reason: RejectReason.crowded) => l.analysisRejectCrowded,
+        _ => l.analysisFailed,
+      };
+      AppToast.show(context, msg, isError: true, duration: const Duration(seconds: 5));
       Navigator.of(context).pop();
     }
   }

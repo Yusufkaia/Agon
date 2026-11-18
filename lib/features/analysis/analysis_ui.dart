@@ -8,9 +8,11 @@ import '../../core/l10n.dart';
 import '../../core/theme/app_colors.dart';
 import '../../data/analysis_models.dart';
 import 'analysis_service.dart';
+import 'pose/pose_track.dart';
 
 /// Swapped for the Firebase + Gemini implementation in phase A4.
-final analysisServiceProvider = Provider<AnalysisService>((_) => const SampleAnalysisService());
+final analysisServiceProvider =
+    Provider<AnalysisService>((_) => const SampleAnalysisService(pose: VisionPoseSource()));
 
 BoxDecoration analysisCardDecoration({Color? border}) => BoxDecoration(
       color: AppColors.surface,

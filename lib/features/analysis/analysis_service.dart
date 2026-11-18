@@ -2,6 +2,8 @@ import 'dart:math' as math;
 
 import '../../data/analysis_models.dart';
 import '../../data/content.dart';
+import 'pose/pose_metrics.dart';
+import 'pose/pose_track.dart';
 
 enum AnalysisStep { upload, check, pose, coach }
 
@@ -22,9 +24,12 @@ class AnalysisRequest {
   final AnalysisReport? previous;
 }
 
+enum RejectReason { noPerson, crowded }
+
+/// The clip can't be analysed (never costs quota).
 class AnalysisRejected implements Exception {
   const AnalysisRejected(this.reason);
-  final String reason;
+  final RejectReason reason;
 }
 
 /// The app talks only to this interface. A4 adds the Firebase + Gemini
@@ -35,61 +40,97 @@ abstract class AnalysisService {
 }
 
 class SampleAnalysisService implements AnalysisService {
-  const SampleAnalysisService({this.stepDelay = const Duration(milliseconds: 900)});
+  const SampleAnalysisService({this.pose, this.stepDelay = const Duration(milliseconds: 700)});
+
+  /// On-device body pose (A3). null = no measurements (tests).
+  final PoseSource? pose;
   final Duration stepDelay;
 
   @override
   Future<AnalysisReport> analyze(AnalysisRequest req, void Function(AnalysisStep) onStep) async {
-    for (final s in AnalysisStep.values) {
-      onStep(s);
-      await Future<void>.delayed(stepDelay);
+    onStep(AnalysisStep.upload);
+    await Future<void>.delayed(stepDelay);
+    onStep(AnalysisStep.check);
+    await Future<void>.delayed(stepDelay);
+    onStep(AnalysisStep.pose);
+    PoseAnalysis? measured;
+    final track = await pose?.analyze(req.videoPath);
+    if (track != null) {
+      measured = PoseMetrics.analyze(req.skill, track);
+      if (measured.crowded) throw const AnalysisRejected(RejectReason.crowded);
+      if (!measured.usable) throw const AnalysisRejected(RejectReason.noPerson);
+      try {
+        await track.save(req.videoPath); // skeleton overlay in the report
+      } on Object {
+        // overlay is optional
+      }
     }
-    return SampleReports.build(req, now: DateTime.now());
+    onStep(AnalysisStep.coach);
+    await Future<void>.delayed(stepDelay);
+    return SampleReports.build(req, now: DateTime.now(), pose: measured);
   }
 }
 
 /// Deterministic sample reports: the same video (size + length) always gives
 /// the same report, written for the skill's own phases and metrics.
 abstract final class SampleReports {
-  static AnalysisReport build(AnalysisRequest req, {required DateTime now}) {
+  /// Which phase a metric is evidence for (first one the skill has).
+  static const _metricPhases = <String, List<String>>{
+    'plant_knee': ['plant'],
+    'trunk_lean': ['contact', 'release'],
+    'approach_steps': ['approach'],
+    'elbow': ['release', 'contact', 'trophy'],
+    'knee_bend': ['load', 'stance', 'prep', 'platform'],
+    'jump_height': ['jump'],
+    'contact_height': ['contact', 'toss'],
+    'release_time': ['release'],
+  };
+
+  static AnalysisReport build(AnalysisRequest req, {required DateTime now, PoseAnalysis? pose}) {
     final skill = req.skill;
     final rnd = math.Random(Object.hash(skill.id, req.videoBytes, (req.durationSeconds * 10).round()));
     final lang = Content.language == 'tr' ? 'tr' : 'en';
     final dur = req.durationSeconds.clamp(1.0, 60.0);
 
-    // Phase evidence times spread over the clip in order.
+    // Measured metrics decide their phase; the rest is sample text.
+    final metrics = <String, double>{...?pose?.metrics};
+    final measuredFor = <String, AnalysisMetricSpec>{};
+    for (final m in skill.metrics) {
+      if (!metrics.containsKey(m.id)) continue;
+      final phase = _metricPhases[m.id]?.firstWhere((id) => skill.phase(id) != null, orElse: () => '');
+      if (phase != null && phase.isNotEmpty) measuredFor.putIfAbsent(phase, () => m);
+    }
+
     final phases = <PhaseResult>[];
     for (var i = 0; i < skill.phases.length; i++) {
       final p = skill.phases[i];
-      final score = 45 + rnd.nextInt(48); // 45–92
+      var score = 45 + rnd.nextInt(48); // 45–92
+      final spec = measuredFor[p.id];
+      String? measuredText;
+      if (spec != null) {
+        final v = metrics[spec.id]!;
+        final inRange = v >= spec.lo && v <= spec.hi;
+        score = inRange ? math.max(score, 76) : math.min(score, 66 - (_deviation(spec, v) * 20).round().clamp(0, 20));
+        measuredText = _measured(spec, v, lang);
+      }
       final verdict = score >= 75
           ? PhaseVerdict.good
           : score >= 55
               ? PhaseVerdict.improve
               : PhaseVerdict.miss;
-      final t = double.parse((dur * (i + 1) / (skill.phases.length + 1)).toStringAsFixed(1));
+      final t = pose?.phaseTimes[p.id] ?? double.parse((dur * (i + 1) / (skill.phases.length + 1)).toStringAsFixed(1));
       final tpl = _phase[p.id] ?? _phase['contact']!;
+      final note = (verdict == PhaseVerdict.good ? tpl.good : tpl.improve)[lang]!;
       phases.add(PhaseResult(
         phaseId: p.id,
         verdict: verdict,
         score: score,
         t: t,
-        note: (verdict == PhaseVerdict.good ? tpl.good : tpl.improve)[lang]!,
+        note: measuredText == null ? note : '$note $measuredText',
       ));
     }
     final total = phases.fold<double>(0, (sum, r) => sum + r.score * skill.phase(r.phaseId)!.weight).round();
 
-    // Metrics: within the target range for strong phases, off for weak ones.
-    final metrics = <String, double>{};
-    final weak = phases.where((r) => r.verdict != PhaseVerdict.good).length;
-    for (final m in skill.metrics) {
-      final span = (m.hi - m.lo).abs();
-      final off = weak > 0 && rnd.nextBool();
-      final v = off
-          ? (rnd.nextBool() ? m.lo - span * (0.15 + rnd.nextDouble() * 0.35) : m.hi + span * (0.15 + rnd.nextDouble() * 0.35))
-          : m.lo + span * rnd.nextDouble();
-      metrics[m.id] = double.parse(v.toStringAsFixed(m.unit == 'sn' ? 2 : 0));
-    }
 
     // Fixes for the weakest phases first.
     final ranked = [...phases]..sort((a, b) => a.score.compareTo(b.score));
@@ -102,7 +143,16 @@ abstract final class SampleReports {
           t: r.t,
         ),
     ];
-    final worst = ranked.first;
+    // Hook: the measurement furthest from its target, else the weakest phase.
+    AnalysisMetricSpec? worstSpec;
+    for (final m in skill.metrics) {
+      final v = metrics[m.id];
+      if (v == null || (v >= m.lo && v <= m.hi)) continue;
+      if (worstSpec == null || _deviation(m, v) > _deviation(worstSpec, metrics[worstSpec.id]!)) worstSpec = m;
+    }
+    final worst = worstSpec != null
+        ? phases.firstWhere((p) => measuredFor[p.phaseId]?.id == worstSpec!.id, orElse: () => ranked.first)
+        : ranked.first;
     final hook = '${skill.phase(worst.phaseId)!.title} (${worst.t} ${lang == 'tr' ? 'sn' : 's'}): ${worst.note}';
 
     return AnalysisReport(
@@ -116,10 +166,36 @@ abstract final class SampleReports {
       phases: phases,
       fixes: fixes,
       metrics: metrics,
-      confidence: 0.6 + rnd.nextDouble() * 0.3,
+      confidence: pose == null ? 0.6 + rnd.nextDouble() * 0.2 : (0.55 + pose.detectedRatio * 0.4).clamp(0, 0.95),
       sample: true,
+      measured: pose != null && metrics.isNotEmpty,
       videoPath: req.videoPath,
     );
+  }
+
+  /// How far outside the target band, in band widths.
+  static double _deviation(AnalysisMetricSpec m, double v) {
+    final span = math.max((m.hi - m.lo).abs(), 1e-6);
+    if (v < m.lo) return (m.lo - v) / span;
+    if (v > m.hi) return (v - m.hi) / span;
+    return 0;
+  }
+
+  static String _unit(AnalysisMetricSpec m, String lang) => switch (m.unit) {
+        '°' || '%' => m.unit,
+        '' => '',
+        'sn' => lang == 'tr' ? ' sn' : ' s',
+        final u => ' $u',
+      };
+
+  static String _fmt(double v) => v == v.roundToDouble() ? v.toStringAsFixed(0) : v.toStringAsFixed(2);
+
+  static String _measured(AnalysisMetricSpec m, double v, String lang) {
+    final u = _unit(m, lang);
+    final est = m.id == 'jump_height' ? (lang == 'tr' ? ' (tahmini)' : ' (est.)') : '';
+    return lang == 'tr'
+        ? 'Ölçüm: ${m.title.toLowerCase()} ${_fmt(v)}$u$est, hedef ${_fmt(m.lo)}–${_fmt(m.hi)}$u.'
+        : 'Measured: ${m.title.toLowerCase()} ${_fmt(v)}$u$est, target ${_fmt(m.lo)}–${_fmt(m.hi)}$u.';
   }
 
   static const _phase = <String, _PhaseText>{

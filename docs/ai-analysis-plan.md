@@ -123,6 +123,24 @@ Kurallar (prompt + sunucu doğrulaması + cihaz ölçümüyle zorlanır):
 Puan formülü (şeffaf): aşama puanlarının ağırlıklı ortalaması (rubric'te her aşamanın ağırlığı) ± ölçüm sapma cezası.
 Rapor, puanın nereden geldiğini aşama aşama gösterir.
 
+## 3c. Cihazda ölçüm (A3) — nasıl çalışıyor
+
+- `ios/Runner/AppDelegate.swift` → `PoseExtractor`: video saniyede 15 kare örneklenir (en fazla 720 px), her karede
+  `VNDetectHumanBodyPoseRequest`; en büyük kişinin 19 eklemi + karedeki kişi sayısı döner. Video telefondan çıkmaz.
+- `lib/features/analysis/pose/pose_metrics.dart`: hareket türüne göre kilit an — şut/orta: vuran ayak bileğinin en hızlı anı
+  (temas), diğer bacak destek ayağı; atış/pas: bileğin en yüksek anı (bırakış); smaç/turnike/ribaund: bilek tepe noktası +
+  kalça yükselmesi; servis: vuran bileğin tepe noktası (temas) + diğer elin tepe noktası (top atma); forehand/backhand/manşet:
+  bileğin en hızlı anı. Aşama zaman damgaları bu anlardan türetilir.
+- Ölçümler: destek dizi açısı, gövde eğimi (boyun–kalça çizgisinin dikeyle açısı), yaklaşma adımı (ayakların birbirini geçme
+  sayısı), dirsek açısı (atışta: bilek omuz üstündeyken bırakış öncesi en bükük an), diz bükümü (en küçük diz açısı), bırakış süresi
+  (en derin çömelme → bırakış), sıçrayış yüksekliği, temas yüksekliği (% boy).
+- Sınırlar: 2B ölçüm → çekim **yandan** olmalı (rehber bunu söyler). Sıçrayış cm'si **175 cm boy varsayımıyla tahmini**
+  (raporda "tahmini" yazar); kullanıcı boyu profilden girilince düzelir. Kimse algılanmazsa ya da karelerin çoğunda 2+ kişi varsa
+  analiz reddedilir, hak düşmez, video silinir.
+- Rapor: ölçüm hedef dışındaysa ilgili aşama "iyi" olamaz ve notuna "Ölçüm: … hedef …" eklenir; kanca cümlesi hedeften en uzak
+  ölçümü seçer. Ölçülemeyen değer **asla uydurulmaz** (ölçüm yoksa Ölçümler bölümü boş kalır). Video üstünde iskelet katmanı
+  (`<video>.pose.json`), rapor silinince o da silinir.
+
 ## 4. Güvenlik, gizlilik, App Store
 
 | Konu | Kural |
@@ -174,7 +192,7 @@ Alt barın üçüncü sekmesi `AiAnalysisScreen` olur (Swift tarafındaki Liquid
 | **A0** | Bu planın onayı; F1 kararı; kota sayıları | Kararlar § 0'a işlendi | — |
 | **A1** ✅ | Trivia'yı tamamla + Tahmin'i Trivia'ya taşı; alt bar: AI Analiz sekmesi | 2026-11-18: Gizemli Sporcu kartı, çalışan quiz araması, sekme değişti | — |
 | **A2** ✅ | AI Analiz arayüzü **örnek raporla**: 16 hareketlik katalog, çekim rehberi, video çek/seç, süre kontrolü, izin ekranı, aylık kota (ücretsiz/Pro), rapor ekranı, geçmiş, silme | 2026-11-18: uçtan uca çalışır; örnek raporlar cihazda, deterministik, TR/EN (DE şimdilik EN) | — |
-| **A3** | Cihazda ölçüm: Apple Vision vücut iskeleti (Swift kanalı) → açılar; 2 hareket için (frikik, serbest atış) | Aynı videoda ölçüm tekrarlanabilir | 1 hafta |
+| **A3** ✅ | Cihazda ölçüm: Apple Vision vücut iskeleti (Swift kanalı `agon/pose`) → açılar ve kilit anlar; **16 hareketin hepsi** | 2026-11-18: sentetik iskelet testleri geçiyor; gerçek videoda cihaz testi kullanıcıda | — |
 | **A4** | Sunucu + Gemini: yükleme, ön eleme, analiz, şema doğrulama, kota, silme | Gerçek rapor; değerlendirme setinde tutarlılık ölçütleri | 1–1,5 hafta |
 | **A5** | Kalite turu: hareket başına değerlendirme seti, prompt v2; diğer hareketlerin eklenmesi | § 6 ölçütleri tüm ilk sürüm hareketlerinde | 1 hafta |
 | **A6** | Rıza ekranı, gizlilik metni, App Privacy, Pro kotaları, maliyet izleme | App Review kontrol listesi tamam | 3–4 gün |

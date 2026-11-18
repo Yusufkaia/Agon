@@ -229,5 +229,9 @@
   "analysisAt": "{s} s",
   "analysisNotMedical": "This report is not medical or physiotherapy advice.",
   "analysisDelete": "Delete analysis",
-  "analysisDeleteConfirm": "Delete this analysis and its video permanently?"
+  "analysisDeleteConfirm": "Delete this analysis and its video permanently?",
+  "analysisRejectNoPerson": "No athlete was detected in the video; it didn't count. Film again with your whole body in frame.",
+  "analysisRejectCrowded": "There's more than one person in frame; it didn't count. Film so only you are visible.",
+  "analysisSkeleton": "Skeleton",
+  "analysisMeasuredBadge": "Measured from your video"
 }
