@@ -141,6 +141,17 @@ Rapor, puanın nereden geldiğini aşama aşama gösterir.
   ölçümü seçer. Ölçülemeyen değer **asla uydurulmaz** (ölçüm yoksa Ölçümler bölümü boş kalır). Video üstünde iskelet katmanı
   (`<video>.pose.json`), rapor silinince o da silinir.
 
+## 3d. Sunucu (A4) — nasıl çalışıyor
+
+- Uygulama: telefonda ölç (A3) → videoyu `uploads/<uid>/` altına yükle → `analyze_video` çağır (App Check zorunlu).
+- Sunucu (`server/agon_analysis/service.py`): yol sahipliği + süre (≤ 20 sn) kontrolü → **kota dolu ise modeli hiç çağırmaz** →
+  Gemini (Vertex AI, video Cloud Storage adresinden, JSON şeması zorunlu, sıcaklık 0,4) → `validate.check`: her aşama tam bir
+  kez, zaman damgaları video içinde, notlar ≥ 35 karakter ve kalıp söz yok, düzeltmede somut alıştırma, kanca cümlesi özgül;
+  sorun varsa **bir kez** sorunlar listesiyle yeniden sorar → **puanı sunucu hesaplar** (aşama ağırlıkları; hedef dışı ölçüm
+  o aşamayı ≤ 66'ya sınırlar) → kota +1 yalnız başarıda → video her durumda silinir.
+- Ret nedenleri: `no_person`, `several_people`, `not_this_move`, `unsafe`, `unclear` → uygulamada kendi mesajları; hak düşmez.
+- Ücretsiz analizler Flash, Pro analizler Pro modeliyle (parametre). Prompt sürümü raporda saklanır (`prompt`).
+
 ## 4. Güvenlik, gizlilik, App Store
 
 | Konu | Kural |
@@ -193,7 +204,7 @@ Alt barın üçüncü sekmesi `AiAnalysisScreen` olur (Swift tarafındaki Liquid
 | **A1** ✅ | Trivia'yı tamamla + Tahmin'i Trivia'ya taşı; alt bar: AI Analiz sekmesi | 2026-11-18: Gizemli Sporcu kartı, çalışan quiz araması, sekme değişti | — |
 | **A2** ✅ | AI Analiz arayüzü **örnek raporla**: 16 hareketlik katalog, çekim rehberi, video çek/seç, süre kontrolü, izin ekranı, aylık kota (ücretsiz/Pro), rapor ekranı, geçmiş, silme | 2026-11-18: uçtan uca çalışır; örnek raporlar cihazda, deterministik, TR/EN (DE şimdilik EN) | — |
 | **A3** ✅ | Cihazda ölçüm: Apple Vision vücut iskeleti (Swift kanalı `agon/pose`) → açılar ve kilit anlar; **16 hareketin hepsi** | 2026-11-18: sentetik iskelet testleri geçiyor; gerçek videoda cihaz testi kullanıcıda | — |
-| **A4** | Sunucu + Gemini: yükleme, ön eleme, analiz, şema doğrulama, kota, silme | Gerçek rapor; değerlendirme setinde tutarlılık ölçütleri | 1–1,5 hafta |
+| **A4** 🟡 | Sunucu + Gemini: yükleme, ön eleme, analiz, şema doğrulama, kota, silme | 2026-11-18: **kod hazır ve testli** (`server/`, 12 sunucu testi; istemci `FirebaseAnalysisService`). Kalan: kullanıcının Firebase projesini kurması ([firebase-setup.md](firebase-setup.md)) ve gerçek videoyla deneme | — |
 | **A5** | Kalite turu: hareket başına değerlendirme seti, prompt v2; diğer hareketlerin eklenmesi | § 6 ölçütleri tüm ilk sürüm hareketlerinde | 1 hafta |
 | **A6** | Rıza ekranı, gizlilik metni, App Privacy, Pro kotaları, maliyet izleme | App Review kontrol listesi tamam | 3–4 gün |
 

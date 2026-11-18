@@ -7,6 +7,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'core/ios_ui.dart';
 import 'core/theme/app_theme.dart';
+import 'core/firebase_bootstrap.dart';
 import 'data/analysis_models.dart';
 import 'data/content.dart';
 import 'data/image_credits.dart';
@@ -22,6 +23,7 @@ Future<void> main() async {
   await ImageCredits.load();
   await Content.load();
   await AnalysisCatalog.load();
+  await FirebaseBootstrap.init();
   runApp(ProviderScope(
     overrides: [sharedPrefsProvider.overrideWithValue(prefs)],
     child: const AgonApp(),

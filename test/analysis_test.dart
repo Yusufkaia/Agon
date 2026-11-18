@@ -4,6 +4,7 @@ import 'dart:io';
 import 'package:agon/data/analysis_models.dart';
 import 'package:agon/data/models.dart';
 import 'package:agon/features/analysis/analysis_service.dart';
+import 'package:agon/features/analysis/firebase_analysis_service.dart';
 import 'package:agon/features/analysis/pose/pose_metrics.dart';
 import 'package:agon/features/analysis/analysis_screen.dart';
 import 'package:agon/features/analysis/report_screen.dart';
@@ -290,6 +291,74 @@ void main() {
       await tester.tap(find.text('Kamerayla çek'));
       await tester.pumpAndSettle();
       expect(find.text('Bu ayın analiz hakkı doldu'), findsOneWidget);
+    });
+  });
+
+  group('Server contract (A4)', () {
+    test('request body carries the measurements and the previous attempt', () {
+      final prev = SampleReports.build(_req('football.free_kick'), now: DateTime(2026, 11, 1));
+      final req = AnalysisRequest(
+        skill: AnalysisCatalog.byId('football.free_kick')!,
+        videoPath: '/v/a.mov',
+        videoBytes: 1,
+        durationSeconds: 6.4,
+        previous: prev,
+      );
+      final body = FirebaseAnalysisService.requestBody(req, 'uploads/u1/1.mov', {'plant_knee': 128}, {'contact': 2.1});
+      expect(body['skill'], 'football.free_kick');
+      expect(body['path'], 'uploads/u1/1.mov');
+      expect(body['duration'], 6.4);
+      expect(body['lang'], 'tr');
+      expect(body['metrics'], {'plant_knee': 128});
+      expect((body['previous']! as Map)['score'], prev.score);
+    });
+
+    test('server report (server/agon_analysis/validate.py shape) becomes an app report', () {
+      final r = FirebaseAnalysisService.reportFromServer({
+        'skill': 'football.free_kick',
+        'score': 71,
+        'level': 'intermediate',
+        'hook': 'At 2.1 s your head lifts before contact.',
+        'profile': 'curler',
+        'phases': [
+          {'phase': 'contact', 'score': 62, 't': 2.1, 'note': 'Head comes up at 2.1 s.', 'verdict': 'improve'},
+        ],
+        'fixes': [
+          {'title': 'Head down', 'why': 'Your head lifts at 2.1 s.', 'drill': '10 slow strikes.', 't': 2.1},
+        ],
+        'observations': [
+          {'t': 1.2, 'text': 'Your free arm stays glued to your side.'},
+        ],
+        'metrics': {'plant_knee': 128.0},
+        'confidence': 0.82,
+        'sample': false,
+        'measured': true,
+        'prompt': 'v1',
+      }, now: DateTime(2026, 11, 18), videoPath: '/v/a.mov');
+      expect(r.sample, isFalse);
+      expect(r.measured, isTrue);
+      expect(r.score, 71);
+      expect(r.phases.single.verdict, PhaseVerdict.improve);
+      expect(r.observations.single.t, 1.2);
+      expect(r.videoPath, '/v/a.mov');
+      expect(r.promptVersion, 'v1');
+    });
+
+    test('server errors map to quota / rejection', () {
+      expect(FirebaseAnalysisService.mapError('resource-exhausted', null), isA<AnalysisQuotaExceeded>());
+      final e = FirebaseAnalysisService.mapError('failed-precondition', {'reason': 'several_people'});
+      expect(e, isA<AnalysisRejected>().having((x) => x.reason, 'reason', RejectReason.crowded));
+      expect(
+        FirebaseAnalysisService.mapError('failed-precondition', {'reason': 'not_this_move'}),
+        isA<AnalysisRejected>().having((x) => x.reason, 'reason', RejectReason.notThisMove),
+      );
+      expect(FirebaseAnalysisService.mapError('internal', null), isNot(isA<AnalysisRejected>()));
+    });
+
+    test('progress steps are reported in screen order', () async {
+      final steps = <AnalysisStep>[];
+      await const SampleAnalysisService(stepDelay: Duration.zero).analyze(_req('tennis.serve'), steps.add);
+      expect(steps, AnalysisStep.values);
     });
   });
 }

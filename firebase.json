@@ -1,0 +1,16 @@
+{
+  "functions": [
+    {
+      "source": "server",
+      "codebase": "agon",
+      "runtime": "python313",
+      "ignore": ["venv", ".git", "tests", "__pycache__", "*.local", ".pytest_cache"]
+    }
+  ],
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "storage": {
+    "rules": "storage.rules"
+  }
+}

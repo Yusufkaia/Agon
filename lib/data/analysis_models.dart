@@ -171,6 +171,17 @@ class AnalysisFix {
       );
 }
 
+/// A small, specific thing the coach noticed (gaze, free arm, rhythm…), with its moment.
+class AnalysisObservation {
+  const AnalysisObservation({required this.t, required this.text});
+  final double t;
+  final String text;
+
+  Map<String, dynamic> toJson() => {'t': t, 'text': text};
+  static AnalysisObservation fromJson(Map<String, dynamic> j) =>
+      AnalysisObservation(t: (j['t'] as num?)?.toDouble() ?? 0, text: j['text'] as String? ?? '');
+}
+
 /// A finished analysis. Text arrives already in the user's language.
 class AnalysisReport {
   const AnalysisReport({
@@ -187,6 +198,7 @@ class AnalysisReport {
     required this.confidence,
     required this.sample,
     this.measured = false,
+    this.observations = const [],
     this.videoPath,
     this.promptVersion = 'v1',
   });
@@ -213,6 +225,9 @@ class AnalysisReport {
   /// Metrics come from the on-device body pose of this video (A3).
   final bool measured;
 
+  /// "What we noticed" — micro details from the AI coach (plan § 3b-9).
+  final List<AnalysisObservation> observations;
+
   /// Local copy of the video for replay (never uploaded with the report).
   final String? videoPath;
   final String promptVersion;
@@ -231,6 +246,7 @@ class AnalysisReport {
         'confidence': confidence,
         'sample': sample,
         'measured': measured,
+        'observations': [for (final o in observations) o.toJson()],
         'video': videoPath,
         'prompt': promptVersion,
       };
@@ -251,6 +267,10 @@ class AnalysisReport {
         confidence: (j['confidence'] as num?)?.toDouble() ?? 0,
         sample: j['sample'] as bool? ?? true,
         measured: j['measured'] as bool? ?? false,
+        observations: [
+          for (final o in (j['observations'] as List? ?? const []))
+            if (o is Map) AnalysisObservation.fromJson(o.cast()),
+        ],
         videoPath: j['video'] as String?,
         promptVersion: j['prompt'] as String? ?? 'v1',
       );

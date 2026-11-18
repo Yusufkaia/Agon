@@ -5,7 +5,9 @@ import '../../data/content.dart';
 import 'pose/pose_metrics.dart';
 import 'pose/pose_track.dart';
 
-enum AnalysisStep { upload, check, pose, coach }
+/// Order shown on the progress screen: measure on the phone, upload, server
+/// check, AI coach.
+enum AnalysisStep { pose, upload, check, coach }
 
 class AnalysisRequest {
   const AnalysisRequest({
@@ -24,19 +26,48 @@ class AnalysisRequest {
   final AnalysisReport? previous;
 }
 
-enum RejectReason { noPerson, crowded }
+enum RejectReason { noPerson, crowded, notThisMove, unsafe, unclear }
 
 /// The clip can't be analysed (never costs quota).
 class AnalysisRejected implements Exception {
   const AnalysisRejected(this.reason);
   final RejectReason reason;
+
+  /// Server reasons (server/agon_analysis/prompt.py REJECT_REASONS).
+  static RejectReason fromServer(String? r) => switch (r) {
+        'no_person' => RejectReason.noPerson,
+        'several_people' => RejectReason.crowded,
+        'not_this_move' => RejectReason.notThisMove,
+        'unsafe' => RejectReason.unsafe,
+        _ => RejectReason.unclear,
+      };
 }
 
-/// The app talks only to this interface. A4 adds the Firebase + Gemini
-/// implementation; until then [SampleAnalysisService] produces clearly
-/// labelled sample reports on the device (nothing is uploaded).
+/// The server's monthly counter is full (it is the source of truth).
+class AnalysisQuotaExceeded implements Exception {
+  const AnalysisQuotaExceeded();
+}
+
+/// The app talks only to this interface: [SampleAnalysisService] (offline,
+/// labelled sample text) or FirebaseAnalysisService (Gemini, A4).
 abstract class AnalysisService {
   Future<AnalysisReport> analyze(AnalysisRequest req, void Function(AnalysisStep) onStep);
+}
+
+/// On-device body pose shared by both services. Rejects empty/crowded clips and
+/// saves the skeleton next to the video for the report overlay.
+Future<PoseAnalysis?> measureOnDevice(AnalysisRequest req, PoseSource? pose) async {
+  final track = await pose?.analyze(req.videoPath);
+  if (track == null) return null;
+  final measured = PoseMetrics.analyze(req.skill, track);
+  if (measured.crowded) throw const AnalysisRejected(RejectReason.crowded);
+  if (!measured.usable) throw const AnalysisRejected(RejectReason.noPerson);
+  try {
+    await track.save(req.videoPath);
+  } on Object {
+    // overlay is optional
+  }
+  return measured;
 }
 
 class SampleAnalysisService implements AnalysisService {
@@ -48,23 +79,12 @@ class SampleAnalysisService implements AnalysisService {
 
   @override
   Future<AnalysisReport> analyze(AnalysisRequest req, void Function(AnalysisStep) onStep) async {
+    onStep(AnalysisStep.pose);
+    final measured = await measureOnDevice(req, pose);
     onStep(AnalysisStep.upload);
     await Future<void>.delayed(stepDelay);
     onStep(AnalysisStep.check);
     await Future<void>.delayed(stepDelay);
-    onStep(AnalysisStep.pose);
-    PoseAnalysis? measured;
-    final track = await pose?.analyze(req.videoPath);
-    if (track != null) {
-      measured = PoseMetrics.analyze(req.skill, track);
-      if (measured.crowded) throw const AnalysisRejected(RejectReason.crowded);
-      if (!measured.usable) throw const AnalysisRejected(RejectReason.noPerson);
-      try {
-        await track.save(req.videoPath); // skeleton overlay in the report
-      } on Object {
-        // overlay is optional
-      }
-    }
     onStep(AnalysisStep.coach);
     await Future<void>.delayed(stepDelay);
     return SampleReports.build(req, now: DateTime.now(), pose: measured);

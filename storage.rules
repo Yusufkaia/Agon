@@ -1,0 +1,19 @@
+rules_version = '2';
+
+// AI Analiz uploads: a signed-in user may create a video in their own folder only.
+// Nobody can read, list or overwrite uploads; the function deletes each clip after
+// analysis and a 1-day lifecycle rule removes anything left (server/storage-lifecycle.json).
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /uploads/{uid}/{file} {
+      allow create: if request.auth != null
+        && request.auth.uid == uid
+        && request.resource.size < 60 * 1024 * 1024
+        && request.resource.contentType.matches('video/.*');
+      allow read, update, delete: if false;
+    }
+    match /{all=**} {
+      allow read, write: if false;
+    }
+  }
+}

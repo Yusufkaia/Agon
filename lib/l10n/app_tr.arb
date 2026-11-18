@@ -517,5 +517,16 @@
   "analysisRejectNoPerson": "Videoda bir sporcu algılanamadı; hakkın düşmedi. Tüm vücudun kadrajda olacak şekilde yeniden çek.",
   "analysisRejectCrowded": "Kadrajda birden fazla kişi var; hakkın düşmedi. Yalnız sen görünecek şekilde çek.",
   "analysisSkeleton": "İskelet",
-  "analysisMeasuredBadge": "Videondan ölçüldü"
+  "analysisMeasuredBadge": "Videondan ölçüldü",
+  "analysisRejectNotThisMove": "Videodaki hareket {move} gibi görünmüyor; hakkın düşmedi.",
+  "@analysisRejectNotThisMove": {
+    "placeholders": {
+      "move": {
+        "type": "String"
+      }
+    }
+  },
+  "analysisRejectUnsafe": "Bu video analiz edilemez; hakkın düşmedi.",
+  "analysisRejectUnclear": "Görüntü değerlendirmek için fazla karanlık ya da bulanık; hakkın düşmedi. Daha aydınlık bir yerde çek.",
+  "analysisNoticed": "Fark ettiklerimiz"
 }

@@ -236,6 +236,26 @@ class _ReportScreenState extends ConsumerState<ReportScreen> {
               _FixCard(index: i + 1, fix: fixes[i], onSeek: _seek),
               const SizedBox(height: 10),
             ],
+            if (full && r.observations.isNotEmpty) ...[
+              _title(l.analysisNoticed),
+              for (final o in r.observations) ...[
+                Container(
+                  padding: const EdgeInsets.all(14),
+                  decoration: analysisCardDecoration(),
+                  child: Row(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      const Icon(Icons.visibility_outlined, color: AppColors.goldLight, size: 20),
+                      const SizedBox(width: 10),
+                      Expanded(child: Text(o.text, style: AppText.body)),
+                      const SizedBox(width: 8),
+                      _TimeChip(t: o.t, onSeek: _seek),
+                    ],
+                  ),
+                ),
+                const SizedBox(height: 10),
+              ],
+            ],
             if (full) ...[
               _title(l.analysisPhases),
               if (skill != null)

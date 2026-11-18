@@ -351,6 +351,10 @@ class _AnalyzingScreenState extends ConsumerState<AnalyzingScreen> {
       final msg = switch (e) {
         AnalysisRejected(reason: RejectReason.noPerson) => l.analysisRejectNoPerson,
         AnalysisRejected(reason: RejectReason.crowded) => l.analysisRejectCrowded,
+        AnalysisRejected(reason: RejectReason.notThisMove) => l.analysisRejectNotThisMove(widget.request.skill.title),
+        AnalysisRejected(reason: RejectReason.unsafe) => l.analysisRejectUnsafe,
+        AnalysisRejected(reason: RejectReason.unclear) => l.analysisRejectUnclear,
+        AnalysisQuotaExceeded() => l.analysisQuotaTitle,
         _ => l.analysisFailed,
       };
       AppToast.show(context, msg, isError: true, duration: const Duration(seconds: 5));

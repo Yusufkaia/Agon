@@ -7,12 +7,17 @@ import '../../core/fx/fx.dart';
 import '../../core/l10n.dart';
 import '../../core/theme/app_colors.dart';
 import '../../data/analysis_models.dart';
+import '../../core/firebase_bootstrap.dart';
 import 'analysis_service.dart';
+import 'firebase_analysis_service.dart';
 import 'pose/pose_track.dart';
 
 /// Swapped for the Firebase + Gemini implementation in phase A4.
-final analysisServiceProvider =
-    Provider<AnalysisService>((_) => const SampleAnalysisService(pose: VisionPoseSource()));
+/// Gemini through Firebase once the project is configured (docs/firebase-setup.md);
+/// until then labelled on-device sample reports.
+final analysisServiceProvider = Provider<AnalysisService>((_) => FirebaseBootstrap.ready
+    ? const FirebaseAnalysisService(pose: VisionPoseSource())
+    : const SampleAnalysisService(pose: VisionPoseSource()));
 
 BoxDecoration analysisCardDecoration({Color? border}) => BoxDecoration(
       color: AppColors.surface,
