@@ -196,7 +196,9 @@ CHAPTERS_JSON = ROOT / "assets" / "content" / "chapters.json"
 
 BAD_WORDS = ("via", "vista", "aerial", "skysat", "street", "road", "villino", "logo", "signature", "stamp", "caricature", "statue", "mural", "jersey", "shirt",
              "card", "flag", "map", "plan", "poster", "ticket", "coin", "banknote", "autograph",
-             "drawing", "painting", "cartoon", "lego", "figure", "doll", "grave", "tomb")
+             "drawing", "painting", "cartoon", "lego", "figure", "doll", "grave", "tomb",
+             "graffiti", "socks", "museum", "musee", "museo", "torcedores", "fans", "supporters", "car", "helmet",
+             "wax", "tussauds", "sculpture", "bust", "plaque")
 STOP = {"the", "of", "de", "la", "stadium", "stadyumu", "arena", "circuit", "park", "center", "centre",
         "court", "2008", "2016", "2019", "2023", "2024", "2021", "1950", "pole", "coach", "mercedes",
         "ferrari", "liverpool", "bulls", "cavaliers", "wimbledon", "real", "madrid", "atletico",
@@ -214,6 +216,20 @@ def _tokens(q: str) -> list[str]:
     return [t for t in re.split(r"[^a-z0-9]+", _fold(q)) if t and t not in STOP and not t.isdigit()]
 
 
+def _name_tokens(w: dict) -> list[str]:
+    """Tokens of the person's name (the query minus club/sport words), for athletes."""
+    return [t for t in _tokens(w["query"]) if t not in ("fc", "nba", "f1", "olympics", "atletico")] or _tokens(w["query"])
+
+
+def _same_subject(article: str, query: str) -> bool:
+    """Wikipedia article is about exactly this subject: "Michael Jordan" ≠ "Michael B. Jordan",
+    "Diego Maradona" ≠ "Stadio Diego Armando Maradona"."""
+    a = _fold(re.sub(r"\s*\(.*?\)", "", article))
+    a_words = [x for x in re.split(r"[^a-z0-9]+", a) if x]
+    q_words = [x for x in re.split(r"[^a-z0-9]+", _fold(query)) if x]
+    return a_words == q_words or a_words == [x for x in q_words if x not in STOP]
+
+
 def _score(w: dict, title: str, meta: dict) -> float:
     """Higher is better; negative = reject."""
     name = _fold(title.removeprefix("File:"))
@@ -225,8 +241,12 @@ def _score(w: dict, title: str, meta: dict) -> float:
     if width < 1000 or meta.get("mime") not in ("image/jpeg",):
         return -1
     toks = _tokens(w["query"])
-    hit = sum(1 for t in toks if t in name)
+    # whole-word match only: "regla" must not match "Reglas generales…", "spectrum" not "ZXSpectrum"
+    words = set(re.split(r"[^a-z0-9]+", name))
+    hit = sum(1 for t in toks if t in words)
     need = 1 if len(toks) <= 1 else min(2, len(toks))
+    if w["kind"] == "athlete":
+        need = len(_name_tokens(w))  # every part of the person's name must be in the file name
     if hit < need:
         return -1
     score = hit * 10 + min(width, 4000) / 400
@@ -298,13 +318,10 @@ def _lead_candidate(w: dict) -> tuple[float, str, dict] | None:
     time.sleep(0.4)
     hits = _wiki_get({"action": "query", "list": "search", "srsearch": w["query"], "srlimit": 3}) \
         .get("query", {}).get("search", [])
-    toks = _tokens(w["query"])
     for h in hits:
         title = h["title"]
-        name = _fold(title)
-        need = 1 if len(toks) <= 1 else min(2, len(toks))
-        if sum(1 for t in toks if t in name) < need:
-            continue
+        if not _same_subject(title, w["query"]):
+            continue  # a different article that merely shares words → never trust its photo
         time.sleep(0.3)
         pages = _wiki_get({"action": "query", "prop": "pageimages", "piprop": "name",
                            "titles": title, "redirects": 1}).get("query", {}).get("pages", {})
@@ -386,11 +403,11 @@ def cmd_auto(story: str | None, dry: bool) -> None:
     if dry:
         print("\n(dry run — nothing downloaded)")
         return
-    # attach to stories: venue/moment first (cover), then athletes
+    # attach to stories in priority order: athlete (cover) → moment → venue → landscape
     chapters = json.loads(CHAPTERS_JSON.read_text())
     stages = {st["id"]: st for c in chapters for st in c["stages"]}
     have_now = {s["id"] for s in _load_sources()}
-    for kind_order in (("venue", "moment"), ("athlete",)):
+    for kind_order in (("athlete",), ("moment",), ("venue",), ("landscape",)):
         for w in wanted:
             if w["kind"] in kind_order and w["id"] in have_now and w["story"] in stages:
                 ids = stages[w["story"]].setdefault("image_ids", [])

@@ -32,7 +32,10 @@ class ArenaSegmentLayout {
       final n = branchCounts[s];
       final r = size / 2 + 40;
       final spread = n >= 4 ? 2.3 : 1.8; // radians; keeps neighbours ≥ 15 px apart
-      final dir = mirror ? math.pi - _branchDir[s] : _branchDir[s];
+      // A wide 4-question fan on the last stage would reach up into the Final
+      // label; tilt it downward, away from the Final.
+      final base = _branchDir[s] + (s == _stagePos.length - 1 && n >= 4 ? 0.3 : 0.0);
+      final dir = mirror ? math.pi - base : base;
       branches.add([
         for (var q = 0; q < n; q++)
           center + Offset.fromDirection(n <= 1 ? dir : dir - spread / 2 + spread * q / (n - 1), r),

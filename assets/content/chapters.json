@@ -442,7 +442,7 @@
     "number": 5,
     "season": 1,
     "title": {
-      "tr": "Filenin Sultanları"
+      "tr": "Filenin Doğuşu"
     },
     "sports": [
       "volleyball"
@@ -456,20 +456,26 @@
         },
         "year": "1895",
         "summary": {
-          "tr": "1895, Holyoke (Massachusetts): William G. Morgan \"Mintonette\" adlı oyunu icat eder; adı sonra voleybol olur."
+          "tr": "1895'te Holyoke YMCA'sında William G. Morgan, basketbolu fazla sert bulan üyeler için \"Mintonette\"i icat ediyor; 1896'daki gösteride oyunun adı voleybol oluyor."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+            "[[time:1895 yazı]], [[name:Holyoke]] (Massachusetts). 25 yaşındaki [[name:William G. Morgan]] şehrin YMCA'sında beden eğitimi direktörü oluyor. Springfield'daki okulda basketbolun mucidi [[name:James Naismith]] ile tanışmış; ama salona gelen orta yaşlı iş adamları için basketbol fazla yorucu ve sert.",
+            "Morgan tenis, hentbol ve badmintondan parçalar alıyor: salonun ortasına [[record:1,98 metre|İlk kurallardaki file yüksekliği (6 ft 6 in)]] yüksekliğinde bir file geriyor. Basketbol topu fazla ağır, iç lastiği fazla hafif; topu [[name:A.G. Spalding & Bros.]]'a özel ürettiriyor. Badmintondan esinlenip oyuna \"Mintonette\" adını veriyor.",
+            "İlk kurallarda oyuncu sayısı sınırsız; maç [[score:9 devre]] sürüyor ve her takım her devrede üç servis atıyor. [[time:1896]]'daki Springfield gösterisinde [[name:Alfred Halstead]], topun sürekli havada \"vole\" edildiğini görüp yeni bir ad öneriyor: volleyball. 1917'de bir oyunu kazanmak için gereken sayı [[score:21]]'den [[score:15]]'e iniyor. Morgan'ın oyunu 1964 Tokyo'da olimpiyat sporu oluyor."
           ]
         },
         "image_ids": [],
         "branch_question_ids": [
-          "vb-fifth-set",
-          "vb-best-of",
-          "vb-net-men"
+          "ch5-s1-q1",
+          "ch5-s1-q2",
+          "ch5-s1-q3",
+          "ch5-s1-q4"
         ],
-        "draft": true
+        "sources": [
+          "https://en.wikipedia.org/wiki/William_G._Morgan",
+          "https://en.wikipedia.org/wiki/Volleyball"
+        ]
       },
       {
         "id": "ch5-s2",
@@ -479,20 +485,27 @@
         },
         "year": "1964",
         "summary": {
-          "tr": "Tokyo 1964: voleybol ilk kez olimpiyatta; Japon kadınları Sovyetler'i yenip altın alır, \"Doğu'nun Cadıları\"."
+          "tr": "Voleybolun olimpiyattaki ilk sahnesi Tokyo 1964: Hirofumi Daimatsu'nun \"Doğu'nun Cadıları\" finalde Sovyetler Birliği'ni 3-0 yeniyor; Japonya'nın %80'inden fazlası ekran başında."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+            "[[time:23 Ekim 1964]], Tokyo. Voleybol ilk kez olimpiyat programında ve kadınlar turnuvasının son maçı iki yenilmez takımı karşılaştırıyor: ev sahibi Japonya ve Sovyetler Birliği. Altı takımlı turnuva tek devreli lig usulüyle, [[name:Komazawa]] ve Yokohama salonlarında oynanıyor; altını en çok maç kazanan alıyor.",
+            "Japon takımının çekirdeği, Osaka'daki Nichibo Kaizuka dokuma fabrikasının işçi takımı. 1953'te takımın başına geçen antrenör [[name:Hirofumi Daimatsu]] sert antrenmanları yüzünden \"Şeytan Daimatsu\" diye anılıyor; takım [[record:175 maç|Daimatsu döneminde art arda galibiyet]] üst üste kazanmış, 1962 dünya şampiyonu olmuş. Avrupa basını onlara \"Doğu'nun Cadıları\" diyor.",
+            "Kaptan [[name:Masae Kasai]] ve [[name:Sata Isobe]]'li Japonya finali [[score:15-11, 15-8, 15-13]] ile 3-0 kazanıyor ve turnuvayı 5'te 5 yaparak bitiriyor. NHK'ya göre maçı Japonya nüfusunun [[record:%80'inden fazlası|NHK verisi]] izliyor; tribünde Prenses Michiko var. Olimpiyat voleybolunun ilk kadın şampiyonu Japonya."
           ]
         },
         "image_ids": [],
         "branch_question_ids": [
-          "vb-best-of",
-          "vb-net-men",
-          "vb-touches"
+          "ch5-s2-q1",
+          "ch5-s2-q2",
+          "ch5-s2-q3",
+          "ch5-s2-q4"
         ],
-        "draft": true
+        "sources": [
+          "https://en.wikipedia.org/wiki/Volleyball_at_the_1964_Summer_Olympics_%E2%80%93_Women%27s_tournament",
+          "https://en.wikipedia.org/wiki/Hirofumi_Daimatsu",
+          "https://en.wikipedia.org/wiki/Volleyball_at_the_1964_Summer_Olympics"
+        ]
       },
       {
         "id": "ch5-s3",
@@ -502,20 +515,29 @@
         },
         "year": "1984",
         "summary": {
-          "tr": "1984 olimpiyatları: ABD erkekleri Karch Kiraly'li kadrosuyla Brezilya'yı yenip altın alır; Çin kadınları da altın kazanır."
+          "tr": "Los Angeles 1984, Long Beach Arena: ABD erkekleri grupta yenildikleri Brezilya'yı finalde 3-0 geçip ilk altınlarını alıyor; \"Demir Çekiç\" Lang Ping'li Çin de kadınlarda şampiyon."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+            "1984 olimpiyatlarının voleybol maçları 12 bin kişilik [[name:Long Beach Arena]]'da oynanıyor. Sovyetler Birliği, Doğu Almanya ve Küba boykot yüzünden yok. Erkeklerde ev sahibi ABD, [[time:6 Ağustos]]'taki grup maçında Brezilya'ya [[score:3-0]] yeniliyor.",
+            "Antrenör [[name:Doug Beal]]'in yeni iki kişilik servis karşılama sistemi, kadronun en genci [[name:Karch Kiraly]] ile Aldis Berzins'e dayanıyor. [[time:11 Ağustos]] finalinde ABD aynı Brezilya'yı [[score:15-6, 15-6, 15-7]] ile geçip tarihindeki ilk olimpiyat altınını alıyor; turnuvanın en değerli oyuncusu [[name:Steve Timmons]].",
+            "Kadınlarda da ev sahibi finalde: kaptan Sue Woodstra ve Flo Hyman'lı ABD. Grupta ABD'ye 3-1 yenilen Çin, [[time:7 Ağustos]]'ta rövanşı [[score:16-14, 15-3, 15-9]] ile alıyor. \"Demir Çekiç\" lakaplı [[name:Lang Ping]] turnuvanın en değerli oyuncusu; Çin 1981 Dünya Kupası ve 1982 Dünya Şampiyonası'ndan sonra [[record:üst üste üçüncü büyük kupa|1981, 1982, 1984]]'yı kazanıyor."
           ]
         },
         "image_ids": [],
         "branch_question_ids": [
-          "vb-net-men",
-          "vb-touches",
-          "v1"
+          "ch5-s3-q1",
+          "ch5-s3-q2",
+          "ch5-s3-q3",
+          "ch5-s3-q4"
         ],
-        "draft": true
+        "sources": [
+          "https://en.wikipedia.org/wiki/Volleyball_at_the_1984_Summer_Olympics",
+          "https://en.wikipedia.org/wiki/Volleyball_at_the_1984_Summer_Olympics_%E2%80%93_Men%27s_tournament",
+          "https://en.wikipedia.org/wiki/Volleyball_at_the_1984_Summer_Olympics_%E2%80%93_Women%27s_tournament",
+          "https://en.wikipedia.org/wiki/Karch_Kiraly",
+          "https://en.wikipedia.org/wiki/Lang_Ping"
+        ]
       }
     ],
     "bonus_question_ids": [
@@ -530,7 +552,9 @@
       "v1",
       "v2",
       "v3",
-      "vb-inventor"
+      "vb-inventor",
+      "ch5-s2-q2",
+      "ch5-s3-q2"
     ]
   },
   {

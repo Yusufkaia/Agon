@@ -2306,5 +2306,209 @@
       "tr": "Blok dokunuşu sayılmaz."
     },
     "difficulty": "rookie"
+  },
+  {
+    "id": "ch5-s1-q1",
+    "sport": "volleyball",
+    "question": {
+      "tr": "Voleybolun ilk adı neydi?"
+    },
+    "options": {
+      "tr": [
+        "Volley-tenis",
+        "Mintonette",
+        "Netball",
+        "Paddleball"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/William_G._Morgan"
+  },
+  {
+    "id": "ch5-s1-q2",
+    "sport": "volleyball",
+    "question": {
+      "tr": "William G. Morgan voleybolu hangi şehirde icat etti?"
+    },
+    "options": {
+      "tr": [
+        "Springfield",
+        "Boston",
+        "Holyoke",
+        "Lockport"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/William_G._Morgan"
+  },
+  {
+    "id": "ch5-s1-q3",
+    "sport": "volleyball",
+    "question": {
+      "tr": "\"Volleyball\" adını kim önerdi?"
+    },
+    "options": {
+      "tr": [
+        "Alfred Halstead",
+        "James Naismith",
+        "Luther Gulick",
+        "A.G. Spalding"
+      ]
+    },
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Volleyball"
+  },
+  {
+    "id": "ch5-s1-q4",
+    "sport": "volleyball",
+    "question": {
+      "tr": "Morgan'ın ilk kurallarında bir maç kaç devre sürüyordu?"
+    },
+    "options": {
+      "tr": [
+        "5",
+        "7",
+        "11",
+        "9"
+      ]
+    },
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Volleyball"
+  },
+  {
+    "id": "ch5-s2-q1",
+    "sport": "volleyball",
+    "question": {
+      "tr": "Tokyo 1964 finalinde Japonya, Sovyetler Birliği'ni kaç kaç yendi?"
+    },
+    "options": {
+      "tr": [
+        "3-1",
+        "3-0",
+        "3-2",
+        "2-0"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Volleyball_at_the_1964_Summer_Olympics_%E2%80%93_Women%27s_tournament"
+  },
+  {
+    "id": "ch5-s2-q2",
+    "sport": "volleyball",
+    "question": {
+      "tr": "\"Doğu'nun Cadıları\"nın antrenörü kimdi?"
+    },
+    "options": {
+      "tr": [
+        "Hirofumi Daimatsu",
+        "Yuan Weimin",
+        "Oleg Çekov",
+        "Doug Beal"
+      ]
+    },
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Hirofumi_Daimatsu"
+  },
+  {
+    "id": "ch5-s2-q3",
+    "sport": "volleyball",
+    "question": {
+      "tr": "NHK'ya göre 1964 finalini Japonya nüfusunun ne kadarı izledi?"
+    },
+    "options": {
+      "tr": [
+        "%50'den fazlası",
+        "%65'ten fazlası",
+        "%95'ten fazlası",
+        "%80'den fazlası"
+      ]
+    },
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Volleyball_at_the_1964_Summer_Olympics_%E2%80%93_Women%27s_tournament"
+  },
+  {
+    "id": "ch5-s2-q4",
+    "sport": "volleyball",
+    "question": {
+      "tr": "1964'te altın alan Japon takımının kaptanı kimdi?"
+    },
+    "options": {
+      "tr": [
+        "Yuriko Handa",
+        "Emiko Miyamoto",
+        "Masae Kasai",
+        "Sata Isobe"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Volleyball_at_the_1964_Summer_Olympics_%E2%80%93_Women%27s_tournament"
+  },
+  {
+    "id": "ch5-s3-q1",
+    "sport": "volleyball",
+    "question": {
+      "tr": "1984'te ABD erkek takımı olimpiyat finalinde hangi takımı yendi?"
+    },
+    "options": {
+      "tr": [
+        "Brezilya",
+        "İtalya",
+        "Kanada",
+        "Sovyetler Birliği"
+      ]
+    },
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Volleyball_at_the_1984_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  },
+  {
+    "id": "ch5-s3-q2",
+    "sport": "volleyball",
+    "question": {
+      "tr": "Lang Ping'in lakabı neydi?"
+    },
+    "options": {
+      "tr": [
+        "Sarı Ok",
+        "Çelik Kanat",
+        "Demir Çekiç",
+        "Yıldırım"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Lang_Ping"
+  },
+  {
+    "id": "ch5-s3-q3",
+    "sport": "volleyball",
+    "question": {
+      "tr": "1984 olimpiyat voleybol maçları hangi salonda oynandı?"
+    },
+    "options": {
+      "tr": [
+        "Pauley Pavilion",
+        "Long Beach Arena",
+        "The Forum",
+        "Rose Bowl"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Volleyball_at_the_1984_Summer_Olympics"
+  },
+  {
+    "id": "ch5-s3-q4",
+    "sport": "volleyball",
+    "question": {
+      "tr": "1984 erkekler turnuvasının en değerli oyuncusu kimdi?"
+    },
+    "options": {
+      "tr": [
+        "Karch Kiraly",
+        "Dusty Dvorak",
+        "Renan Dal Zotto",
+        "Steve Timmons"
+      ]
+    },
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Volleyball_at_the_1984_Summer_Olympics_%E2%80%93_Men%27s_tournament"
   }
 ]

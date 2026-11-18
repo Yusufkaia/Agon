@@ -7,6 +7,8 @@
             stories/questions can be compared against the source:
               python3 tool/wiki.py extract "1998_NBA_Finals" "Giba"
             With no titles: every title referenced by a *published* story or question.
+  raw       Same, but raw wikitext (.wiki) — keeps result tables and scores.
+  Titles may also come from a file: @path (one title per line).
 
 tool/cache/ is git-ignored.
 """
@@ -108,8 +110,41 @@ def cmd_extract(titles: list[str]) -> None:
         time.sleep(0.5)
 
 
+def cmd_raw(titles: list[str]) -> None:
+    """Raw wikitext (keeps result tables / scores that plain extracts drop)."""
+    out = CACHE / "wiki"
+    out.mkdir(parents=True, exist_ok=True)
+    for t in titles:
+        t = t.replace("_", " ")
+        target = out / (re.sub(r"[^A-Za-z0-9]+", "_", t)[:80] + ".wiki")
+        if target.exists():
+            continue
+        data = _get({"action": "query", "prop": "revisions", "rvprop": "content",
+                     "rvslots": "main", "titles": t})
+        for p in data.get("query", {}).get("pages", {}).values():
+            revs = p.get("revisions") or []
+            text = revs[0]["slots"]["main"]["*"] if revs else ""
+            name = re.sub(r"[^A-Za-z0-9]+", "_", p.get("title", t))[:80]
+            (out / f"{name}.wiki").write_text(text)
+            print(f"  saved {name}.wiki ({len(text)} chars)")
+        time.sleep(0.5)
+
+
 if __name__ == "__main__":
-    if len(sys.argv) < 2 or sys.argv[1] not in ("check", "extract"):
+    if len(sys.argv) < 2 or sys.argv[1] not in ("check", "extract", "raw"):
         print(__doc__)
         sys.exit(1)
-    cmd_check() if sys.argv[1] == "check" else cmd_extract(sys.argv[2:])
+    args = sys.argv[2:]
+    # @file: one title per line (titles with non-ASCII characters / dashes)
+    expanded: list[str] = []
+    for a in args:
+        if a.startswith("@"):
+            expanded += [l.strip() for l in Path(a[1:]).read_text().splitlines() if l.strip()]
+        else:
+            expanded.append(a)
+    if sys.argv[1] == "check":
+        cmd_check()
+    elif sys.argv[1] == "raw":
+        cmd_raw(expanded)
+    else:
+        cmd_extract(expanded)
