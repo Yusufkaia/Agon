@@ -7,6 +7,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'helpers.dart';
+
 Future<void> _pumpApp(WidgetTester tester, {Map<String, Object> prefs = const {}}) async {
   SharedPreferences.setMockInitialValues({'settings.locale': 'tr', ...prefs});
   final p = await SharedPreferences.getInstance();
@@ -21,6 +23,7 @@ Future<void> _pumpApp(WidgetTester tester, {Map<String, Object> prefs = const {}
 }
 
 void main() {
+  setUpAll(loadBundledContent);
   testWidgets('Arena settings opens from the tune button', (tester) async {
     await _pumpApp(tester);
     await tester.tap(find.bySemanticsLabel('Arena Ayarları'));

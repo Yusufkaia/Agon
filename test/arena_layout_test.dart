@@ -1,9 +1,11 @@
 // Spacing guard for the Arena map: no two elements of a chapter segment may
 // touch (tooltip, banner, stages, branch questions, bonus, final + label).
-import 'package:agon/data/mock_content.dart';
+import 'package:agon/data/content.dart';
 import 'package:agon/features/arena/arena_segment_layout.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
+
+import 'helpers.dart';
 
 /// Minimum free space between any two elements, in logical pixels.
 const minGap = 10.0;
@@ -11,11 +13,12 @@ const minGap = 10.0;
 double _gap(Shape a, Shape b) => ArenaSegmentLayout.gapBetween(a, b);
 
 void main() {
+  setUpAll(loadBundledContent);
   const widths = [340.0, 360.0, 375.0, 393.0, 402.0, 430.0, 440.0];
 
   test('no two Arena elements touch — every chapter, width and progress state', () {
     final failures = <String>[];
-    for (final chapter in MockContent.chapters) {
+    for (final chapter in Content.chapters) {
       for (final w in widths) {
         for (final current in [-1, 0, 1, 2]) {
           final lay = ArenaSegmentLayout(
@@ -43,7 +46,7 @@ void main() {
   });
 
   test('everything stays inside the segment (no clipping at screen edges)', () {
-    for (final chapter in MockContent.chapters) {
+    for (final chapter in Content.chapters) {
       for (final w in widths) {
         for (final current in [-1, 0, 1, 2]) {
           final lay = ArenaSegmentLayout(

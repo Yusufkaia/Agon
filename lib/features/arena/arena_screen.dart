@@ -15,7 +15,7 @@ import '../../core/widgets/layout.dart';
 import '../../core/widgets/liquid_glass.dart';
 import '../../core/widgets/shimmer_effect.dart';
 import '../../core/widgets/spring_button.dart';
-import '../../data/mock_content.dart';
+import '../../data/content.dart';
 import '../../data/models.dart';
 import '../../state/player_state.dart';
 import '../../state/settings_state.dart';
@@ -212,7 +212,7 @@ class _ArenaScreenState extends ConsumerState<ArenaScreen> {
     final pad = Chrome.contentPadding(context, h: 0);
     _listBottom = pad.bottom - 24;
 
-    final visible = MockContent.chapters
+    final visible = Content.chapters
         .where((c) => c.sports.any(settings.arenaSports.contains))
         .toList();
     final currentIdx = visible.indexWhere((c) => !player.completedChapters.contains(c.id));
@@ -298,7 +298,7 @@ class _ArenaScreenState extends ConsumerState<ArenaScreen> {
       });
     }
 
-    final season = currentIdx >= 0 ? visible[currentIdx].season : MockContent.seasonCount;
+    final season = currentIdx >= 0 ? visible[currentIdx].season : Content.seasonCount;
     final inSeason = visible.where((c) => c.season == season);
     final doneCount = inSeason.where((c) => player.completedChapters.contains(c.id)).length;
 

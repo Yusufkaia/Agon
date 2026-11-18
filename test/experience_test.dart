@@ -1,11 +1,9 @@
 // Tests for the experience phases D1–D5 (docs/experience-plan.md).
-import 'dart:io';
 
 import 'package:agon/core/fx/fx.dart';
 import 'package:agon/core/scene/scene_background.dart';
 import 'package:agon/core/widgets/celebration.dart';
-import 'package:agon/data/image_credits.dart';
-import 'package:agon/data/mock_content.dart';
+import 'package:agon/data/content.dart';
 import 'package:agon/data/models.dart';
 import 'package:agon/data/story_markup.dart';
 import 'package:agon/features/arena/arena_screen.dart';
@@ -16,6 +14,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+
+import 'helpers.dart';
 
 Future<ProviderContainer> _pumpApp(WidgetTester tester, {bool reduceMotion = false}) async {
   SharedPreferences.setMockInitialValues({'settings.locale': 'tr'});
@@ -37,7 +37,7 @@ Future<ProviderContainer> _pumpApp(WidgetTester tester, {bool reduceMotion = fal
 }
 
 void main() {
-  setUpAll(() => ImageCredits.loadJson(File(ImageCredits.manifestPath).readAsStringSync()));
+  setUpAll(loadBundledContent);
 
   group('D1 · story markup', () {
     test('parses highlights with and without notes', () {
@@ -57,7 +57,7 @@ void main() {
     });
 
     test('chapter 1 stories have summaries, highlights and 3–4 branch questions', () {
-      for (final st in MockContent.chapters.first.stages) {
+      for (final st in Content.chapters.first.stages) {
         expect(st.summary, isNotEmpty);
         expect(st.paragraphs.any((p) => parseStoryMarkup(p).any((x) => x is HighlightSegment)), isTrue);
         expect(st.branchQuestions.length, inInclusiveRange(3, 4), reason: st.id);
@@ -71,9 +71,10 @@ void main() {
   group('D1 · key economy', () {
     late ProviderContainer c;
     late PlayerController p;
-    final stage = MockContent.chapters.first.stages.first;
+    late StoryStage stage;
 
     setUp(() {
+      stage = Content.chapters.first.stages.first;
       SharedPreferences.setMockInitialValues({});
       c = ProviderContainer();
       p = c.read(playerProvider.notifier);

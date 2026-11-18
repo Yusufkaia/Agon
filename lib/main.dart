@@ -7,6 +7,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'core/ios_ui.dart';
 import 'core/theme/app_theme.dart';
+import 'data/content.dart';
 import 'data/image_credits.dart';
 import 'features/shell/main_shell.dart';
 import 'l10n/app_localizations.dart';
@@ -18,6 +19,7 @@ Future<void> main() async {
   SystemChrome.setSystemUIOverlayStyle(SystemUiOverlayStyle.light);
   final prefs = await SharedPreferences.getInstance();
   await ImageCredits.load();
+  await Content.load();
   runApp(ProviderScope(
     overrides: [sharedPrefsProvider.overrideWithValue(prefs)],
     child: const AgonApp(),
@@ -30,6 +32,8 @@ class AgonApp extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final locale = ref.watch(settingsProvider.select((s) => s.locale));
+    // Game content follows the app language (falls back to Turkish).
+    Content.setLanguage(locale.languageCode);
     return MaterialApp(
       title: 'Agon',
       debugShowCheckedModeBanner: false,

@@ -1,0 +1,139 @@
+{
+  "heroes": [
+    {
+      "id": "ucl-nights",
+      "title": {
+        "tr": "Şampiyonlar Ligi Geceleri"
+      },
+      "sport": "football",
+      "difficulty": "pro",
+      "stars": 20,
+      "colors": [
+        "#FF0A1A6B",
+        "#FF3B1E8C",
+        "#FF0C0C2A"
+      ],
+      "icon": "trophy",
+      "question_ids": [
+        "ucl1",
+        "ucl2",
+        "ucl3"
+      ],
+      "trending": true
+    },
+    {
+      "id": "f1-classics",
+      "title": {
+        "tr": "F1: Unutulmaz Yarışlar"
+      },
+      "sport": "formula1",
+      "difficulty": "legend",
+      "stars": 25,
+      "colors": [
+        "#FF7A0B0B",
+        "#FF2B0606",
+        "#FF0D0D0D"
+      ],
+      "icon": "formula1",
+      "question_ids": [
+        "f11",
+        "f12",
+        "f13"
+      ]
+    }
+  ],
+  "for_you": [
+    {
+      "id": "pl-giants",
+      "title": {
+        "tr": "Premier Lig Devleri"
+      },
+      "sport": "football",
+      "difficulty": "pro",
+      "stars": 15,
+      "colors": [
+        "#FF1F5E2C",
+        "#FF0E2B16"
+      ],
+      "icon": "football",
+      "question_ids": [
+        "pl1",
+        "pl2"
+      ]
+    },
+    {
+      "id": "nba-legends",
+      "title": {
+        "tr": "NBA Efsaneleri"
+      },
+      "sport": "basketball",
+      "difficulty": "legend",
+      "stars": 25,
+      "colors": [
+        "#FF7A3A10",
+        "#FF2A1406"
+      ],
+      "icon": "basketball",
+      "question_ids": [
+        "nba1",
+        "nba2",
+        "bb1"
+      ]
+    },
+    {
+      "id": "laliga-history",
+      "title": {
+        "tr": "La Liga Tarihi"
+      },
+      "sport": "football",
+      "difficulty": "rookie",
+      "stars": 10,
+      "colors": [
+        "#FF5A1030",
+        "#FF1E0610"
+      ],
+      "icon": "history",
+      "question_ids": [
+        "ll1"
+      ]
+    },
+    {
+      "id": "grand-slam",
+      "title": {
+        "tr": "Grand Slam Şampiyonları"
+      },
+      "sport": "tennis",
+      "difficulty": "rookie",
+      "stars": 10,
+      "colors": [
+        "#FF3F5A12",
+        "#FF151E06"
+      ],
+      "icon": "tennis",
+      "question_ids": [
+        "t1",
+        "t2",
+        "t3"
+      ]
+    },
+    {
+      "id": "file-sultans",
+      "title": {
+        "tr": "Filenin Sultanları"
+      },
+      "sport": "volleyball",
+      "difficulty": "pro",
+      "stars": 15,
+      "colors": [
+        "#FF14406E",
+        "#FF071628"
+      ],
+      "icon": "volleyball",
+      "question_ids": [
+        "v1",
+        "v2",
+        "v3"
+      ]
+    }
+  ]
+}

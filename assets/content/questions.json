@@ -1,0 +1,519 @@
+[
+  {
+    "id": "ucl1",
+    "sport": "football",
+    "question": {
+      "tr": "Şampiyonlar Ligi'ni en çok kazanan kulüp hangisidir?"
+    },
+    "options": {
+      "tr": [
+        "AC Milan",
+        "Real Madrid",
+        "Bayern Münih",
+        "Liverpool"
+      ]
+    },
+    "answer": 1,
+    "explanation": {
+      "tr": "Real Madrid, turnuvanın açık ara en başarılı kulübü."
+    },
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals"
+  },
+  {
+    "id": "ucl2",
+    "sport": "football",
+    "question": {
+      "tr": "2005 İstanbul finalinde kupayı hangi takım kaldırdı?"
+    },
+    "options": {
+      "tr": [
+        "AC Milan",
+        "Liverpool",
+        "Chelsea",
+        "Barcelona"
+      ]
+    },
+    "answer": 1,
+    "explanation": {
+      "tr": "0-3 geriden gelip penaltılarla kazanılan efsane gece."
+    },
+    "source": "https://en.wikipedia.org/wiki/2005_UEFA_Champions_League_final"
+  },
+  {
+    "id": "ucl3",
+    "sport": "football",
+    "question": {
+      "tr": "Kupa Avrupa'nın adı hangi sezon Şampiyonlar Ligi oldu?"
+    },
+    "options": {
+      "tr": [
+        "1988-89",
+        "1992-93",
+        "1995-96",
+        "1999-00"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/UEFA_Champions_League"
+  },
+  {
+    "id": "pl1",
+    "sport": "football",
+    "question": {
+      "tr": "Premier Lig hangi yıl kuruldu?"
+    },
+    "options": {
+      "tr": [
+        "1988",
+        "1990",
+        "1992",
+        "1995"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Premier_League"
+  },
+  {
+    "id": "pl2",
+    "sport": "football",
+    "question": {
+      "tr": "Bir sezonu yenilgisiz tamamlayan \"Invincibles\" hangi takım?"
+    },
+    "options": {
+      "tr": [
+        "Manchester United",
+        "Chelsea",
+        "Arsenal",
+        "Liverpool"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/The_Invincibles_(football)"
+  },
+  {
+    "id": "ll1",
+    "sport": "football",
+    "question": {
+      "tr": "El Clásico hangi iki takım arasında oynanır?"
+    },
+    "options": {
+      "tr": [
+        "Real Madrid – Atletico",
+        "Barcelona – Espanyol",
+        "Real Madrid – Barcelona",
+        "Sevilla – Betis"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/El_Cl%C3%A1sico"
+  },
+  {
+    "id": "nba1",
+    "sport": "basketball",
+    "question": {
+      "tr": "NBA'de tek maçta 100 sayı atan oyuncu kimdir?"
+    },
+    "options": {
+      "tr": [
+        "Kobe Bryant",
+        "Wilt Chamberlain",
+        "Michael Jordan",
+        "Elgin Baylor"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Wilt_Chamberlain%27s_100-point_game"
+  },
+  {
+    "id": "nba2",
+    "sport": "basketball",
+    "question": {
+      "tr": "NBA'de 3 sayı çizgisi hangi sezon getirildi?"
+    },
+    "options": {
+      "tr": [
+        "1969-70",
+        "1979-80",
+        "1985-86",
+        "1991-92"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Three-point_field_goal"
+  },
+  {
+    "id": "bb1",
+    "sport": "basketball",
+    "question": {
+      "tr": "FIBA kurallarında bir periyot kaç dakikadır?"
+    },
+    "options": {
+      "tr": [
+        "8",
+        "10",
+        "12",
+        "15"
+      ]
+    },
+    "answer": 1,
+    "explanation": {
+      "tr": "FIBA'da 10, NBA'de 12 dakika."
+    },
+    "source": "https://en.wikipedia.org/wiki/Rules_of_basketball"
+  },
+  {
+    "id": "f11",
+    "sport": "formula1",
+    "question": {
+      "tr": "F1 Dünya Şampiyonası ilk kez hangi yıl düzenlendi?"
+    },
+    "options": {
+      "tr": [
+        "1946",
+        "1950",
+        "1955",
+        "1961"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/1950_Formula_One_season"
+  },
+  {
+    "id": "f12",
+    "sport": "formula1",
+    "question": {
+      "tr": "Monaco Grand Prix'si nasıl bir pistte yapılır?"
+    },
+    "options": {
+      "tr": [
+        "Oval pist",
+        "Sokak pisti",
+        "Kalıcı yarış pisti",
+        "Toprak pist"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Circuit_de_Monaco"
+  },
+  {
+    "id": "f13",
+    "sport": "formula1",
+    "question": {
+      "tr": "Yarışın bittiğini hangi bayrak gösterir?"
+    },
+    "options": {
+      "tr": [
+        "Kırmızı",
+        "Sarı",
+        "Damalı",
+        "Mavi"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Racing_flags"
+  },
+  {
+    "id": "t1",
+    "sport": "tennis",
+    "question": {
+      "tr": "Wimbledon hangi zeminde oynanır?"
+    },
+    "options": {
+      "tr": [
+        "Toprak",
+        "Çim",
+        "Sert kort",
+        "Halı"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/The_Championships,_Wimbledon"
+  },
+  {
+    "id": "t2",
+    "sport": "tennis",
+    "question": {
+      "tr": "Hangi Grand Slam turnuvası toprak kortta oynanır?"
+    },
+    "options": {
+      "tr": [
+        "Wimbledon",
+        "ABD Açık",
+        "Roland Garros",
+        "Avustralya Açık"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/French_Open"
+  },
+  {
+    "id": "t3",
+    "sport": "tennis",
+    "question": {
+      "tr": "Tenis'te 40-40 eşitliğine ne denir?"
+    },
+    "options": {
+      "tr": [
+        "Advantage",
+        "Deuce",
+        "Love",
+        "Let"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Tennis_scoring_system"
+  },
+  {
+    "id": "v1",
+    "sport": "volleyball",
+    "question": {
+      "tr": "Voleybolda bir takım sahada kaç oyuncuyla oynar?"
+    },
+    "options": {
+      "tr": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Volleyball"
+  },
+  {
+    "id": "v2",
+    "sport": "volleyball",
+    "question": {
+      "tr": "Yalnızca savunma yapan özel formalı oyuncuya ne denir?"
+    },
+    "options": {
+      "tr": [
+        "Pasör",
+        "Libero",
+        "Smaçör",
+        "Orta oyuncu"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Libero_(volleyball)"
+  },
+  {
+    "id": "v3",
+    "sport": "volleyball",
+    "question": {
+      "tr": "Voleybolda ilk dört set kaç sayıda biter?"
+    },
+    "options": {
+      "tr": [
+        "15",
+        "21",
+        "25",
+        "30"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Volleyball"
+  },
+  {
+    "id": "ch1-s1-q1",
+    "sport": "football",
+    "question": {
+      "tr": "İlk yarı sonunda Milan kaç farkla öndeydi?"
+    },
+    "options": {
+      "tr": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "answer": 2,
+    "explanation": {
+      "tr": "Devre 3-0 Milan üstünlüğüyle kapandı."
+    },
+    "source": "https://en.wikipedia.org/wiki/2005_UEFA_Champions_League_final"
+  },
+  {
+    "id": "ch1-s1-q2",
+    "sport": "football",
+    "question": {
+      "tr": "Liverpool üç golünü kaç dakika içinde attı?"
+    },
+    "options": {
+      "tr": [
+        "6",
+        "10",
+        "15",
+        "20"
+      ]
+    },
+    "answer": 0,
+    "explanation": {
+      "tr": "Goller 54., 56. ve 60. dakikalarda geldi."
+    },
+    "source": "https://en.wikipedia.org/wiki/2005_UEFA_Champions_League_final"
+  },
+  {
+    "id": "ch1-s1-q3",
+    "sport": "football",
+    "question": {
+      "tr": "2005 finali İstanbul'da hangi stadyumda oynandı?"
+    },
+    "options": {
+      "tr": [
+        "Şükrü Saracoğlu",
+        "Atatürk Olimpiyat",
+        "Ali Sami Yen",
+        "İnönü"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/2005_UEFA_Champions_League_final"
+  },
+  {
+    "id": "ch1-s1-q4",
+    "sport": "football",
+    "question": {
+      "tr": "Kupa nasıl kazanıldı?"
+    },
+    "options": {
+      "tr": [
+        "Normal sürede",
+        "Uzatmada golle",
+        "Penaltılarla",
+        "Tekrar maçıyla"
+      ]
+    },
+    "answer": 2,
+    "explanation": {
+      "tr": "Penaltı serisi 3-2 bitti."
+    },
+    "source": "https://en.wikipedia.org/wiki/2005_UEFA_Champions_League_final"
+  },
+  {
+    "id": "ch1-s2-q1",
+    "sport": "football",
+    "question": {
+      "tr": "1999 finali hangi stadyumda oynandı?"
+    },
+    "options": {
+      "tr": [
+        "Wembley",
+        "Camp Nou",
+        "San Siro",
+        "Bernabéu"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/1999_UEFA_Champions_League_final"
+  },
+  {
+    "id": "ch1-s2-q2",
+    "sport": "football",
+    "question": {
+      "tr": "Geri dönüşü getiren iki gol ne zaman geldi?"
+    },
+    "options": {
+      "tr": [
+        "İlk yarıda",
+        "İkinci yarının başında",
+        "Uzatma dakikalarında (90+)",
+        "Uzatma devrelerinde"
+      ]
+    },
+    "answer": 2,
+    "explanation": {
+      "tr": "Goller 90+1 ve 90+3. dakikalarda geldi."
+    },
+    "source": "https://en.wikipedia.org/wiki/1999_UEFA_Champions_League_final"
+  },
+  {
+    "id": "ch1-s2-q3",
+    "sport": "football",
+    "question": {
+      "tr": "Maçın ilk golü nasıl geldi?"
+    },
+    "options": {
+      "tr": [
+        "Penaltı",
+        "Serbest vuruş",
+        "Korner",
+        "Kendi kalesine"
+      ]
+    },
+    "answer": 1,
+    "explanation": {
+      "tr": "6. dakikada serbest vuruştan."
+    },
+    "source": "https://en.wikipedia.org/wiki/1999_UEFA_Champions_League_final"
+  },
+  {
+    "id": "ch1-s3-q1",
+    "sport": "football",
+    "question": {
+      "tr": "\"La Décima\" neyi ifade eder?"
+    },
+    "options": {
+      "tr": [
+        "10. Avrupa kupası",
+        "10. lig şampiyonluğu",
+        "10 gollük maç",
+        "10 maçlık seri"
+      ]
+    },
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final"
+  },
+  {
+    "id": "ch1-s3-q2",
+    "sport": "football",
+    "question": {
+      "tr": "2014 finali hangi şehirde oynandı?"
+    },
+    "options": {
+      "tr": [
+        "Madrid",
+        "Porto",
+        "Lizbon",
+        "Milano"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final"
+  },
+  {
+    "id": "ch1-s3-q3",
+    "sport": "football",
+    "question": {
+      "tr": "Eşitlik golü hangi dakikada geldi?"
+    },
+    "options": {
+      "tr": [
+        "85",
+        "88",
+        "90+3",
+        "120"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final"
+  },
+  {
+    "id": "ch1-s3-q4",
+    "sport": "football",
+    "question": {
+      "tr": "Final kaç kaç bitti?"
+    },
+    "options": {
+      "tr": [
+        "2-1",
+        "3-1",
+        "4-1",
+        "1-1 (pen.)"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final"
+  }
+]

@@ -8,7 +8,7 @@ import '../../core/theme/app_colors.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/widgets/app_toast.dart';
 import '../../core/widgets/layout.dart';
-import '../../data/mock_content.dart';
+import '../../data/content.dart';
 import '../../data/models.dart';
 import '../../state/history_state.dart';
 import '../../state/mistakes_state.dart';
@@ -67,7 +67,7 @@ class _TriviaScreenState extends ConsumerState<TriviaScreen> {
     final mistakes = ref.watch(mistakesProvider).length;
     final played = ref.watch(quizHistoryProvider).length;
     final pad = Chrome.contentPadding(context);
-    final forYou = MockContent.forYou
+    final forYou = Content.forYou
         .where((q) => _sportFilter == null || q.sport == _sportFilter)
         .toList();
 
@@ -101,11 +101,11 @@ class _TriviaScreenState extends ConsumerState<TriviaScreen> {
             height: 172,
             child: PageView.builder(
               controller: _heroCtrl,
-              itemCount: MockContent.heroes.length,
+              itemCount: Content.heroes.length,
               onPageChanged: (i) => setState(() => _heroPage = i),
               itemBuilder: (_, i) => Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 4),
-                child: _HeroCard(quiz: MockContent.heroes[i], onPlay: _play),
+                child: _HeroCard(quiz: Content.heroes[i], onPlay: _play),
               ),
             ),
           ),
@@ -113,7 +113,7 @@ class _TriviaScreenState extends ConsumerState<TriviaScreen> {
           Row(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              for (var i = 0; i < MockContent.heroes.length; i++)
+              for (var i = 0; i < Content.heroes.length; i++)
                 Container(
                   width: 7,
                   height: 7,

@@ -1,0 +1,1366 @@
+[
+  {
+    "id": "ch1",
+    "number": 1,
+    "season": 1,
+    "title": {
+      "tr": "Efsane Geceler"
+    },
+    "sports": [
+      "football"
+    ],
+    "stages": [
+      {
+        "id": "ch1-s1",
+        "number": 1,
+        "title": {
+          "tr": "İstanbul Mucizesi"
+        },
+        "year": "2005",
+        "summary": {
+          "tr": "Devre arası 0-3 geride olan bir takım, altı dakikada maçı dengeliyor ve kupayı penaltılarla kaldırıyor. Futbolun en büyük geri dönüşlerinden biri İstanbul'da yazıldı."
+        },
+        "paragraphs": {
+          "tr": [
+            "[[name:Atatürk Olimpiyat Stadı|İstanbul, 2005 Şampiyonlar Ligi finali]], [[time:25 Mayıs 2005]]. Devre arasında skor [[score:0-3|Milan ilk yarıyı 3 golle kapattı]]. Tribünlerde sessizlik, soyunma odasında ise tek bir cümle: \"Bir gol atarsak, her şey değişir.\"",
+            "İkinci yarıda [[time:6 dakika|54. ile 60. dakikalar arası]] içinde gelen üç gol, futbol tarihinin [[record:en büyük geri dönüşlerinden]] birini başlattı. Skor tabelası [[score:3-3]] gösterdiğinde stadyum yerinden oynuyordu.",
+            "Uzatmalarda yapılan [[record:çifte kurtarış|117. dakikada art arda iki kurtarış]] ve ardından gelen [[score:penaltılar|Seri 3-2 bitti]]... O gece, \"imkânsız\" kelimesi futbol sözlüğünden silindi."
+          ]
+        },
+        "image_ids": [
+          "istanbul-ataturk-olympic-stadium"
+        ],
+        "branch_question_ids": [
+          "ch1-s1-q1",
+          "ch1-s1-q2",
+          "ch1-s1-q3",
+          "ch1-s1-q4"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/2005_UEFA_Champions_League_final"
+        ]
+      },
+      {
+        "id": "ch1-s2",
+        "number": 2,
+        "title": {
+          "tr": "Uzatmalarda Gelen Kupa"
+        },
+        "year": "1999",
+        "summary": {
+          "tr": "90 dakika bittiğinde kupanın kurdeleleri rakibin renklerine bağlanmıştı. Uzatma dakikalarındaki iki korner, finali baştan yazdı."
+        },
+        "paragraphs": {
+          "tr": [
+            "[[name:Camp Nou|Barselona, 1999 Şampiyonlar Ligi finali]], [[time:26 Mayıs 1999]]. Maçın [[time:6. dakikasında|Serbest vuruştan gelen gol]] gelen golle skor tabelası 90 dakika boyunca [[score:0-1]] gösterdi.",
+            "Normal sürenin [[time:uzatma dakikalarında|90+1 ve 90+3]] iki kornerden iki gol çıktı. Üç dakikada yazılan [[score:2-1]] senaryosu, \"maç bitmeden bitmez\" sözünün [[record:en ünlü kanıtı]] oldu."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "ch1-s2-q1",
+          "ch1-s2-q2",
+          "ch1-s2-q3"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1999_UEFA_Champions_League_final"
+        ]
+      },
+      {
+        "id": "ch1-s3",
+        "number": 3,
+        "title": {
+          "tr": "Kafa Vuruşu ve Tarih"
+        },
+        "year": "2014",
+        "summary": {
+          "tr": "Lizbon'da uzatma dakikası 93. Bir kafa vuruşu, on iki yıllık bekleyişi ve \"La Décima\" hayalini yeniden canlandırdı."
+        },
+        "paragraphs": {
+          "tr": [
+            "[[name:Estádio da Luz|Lizbon, 2014 Şampiyonlar Ligi finali]], [[time:24 Mayıs 2014]]. Madrid derbisi olarak oynanan finalde skor uzun süre [[score:0-1]] kaldı.",
+            "Uzatma dakikası [[time:90+3]]. Bir korner, bir kafa vuruşu ve skor [[score:1-1]]. Uzatma devrelerinde gelen goller maçı [[score:4-1]] bitirdi; kulüp [[record:10. Avrupa kupasını|\"La Décima\"]] kazandı."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "ch1-s3-q1",
+          "ch1-s3-q2",
+          "ch1-s3-q3",
+          "ch1-s3-q4"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final"
+        ]
+      }
+    ],
+    "bonus_question_ids": [
+      "ucl3",
+      "pl1"
+    ],
+    "final_question_ids": [
+      "ucl1",
+      "ucl2",
+      "ucl3"
+    ]
+  },
+  {
+    "id": "ch2",
+    "number": 2,
+    "season": 1,
+    "title": {
+      "tr": "Son Saniye"
+    },
+    "sports": [
+      "basketball"
+    ],
+    "stages": [
+      {
+        "id": "ch2-s1",
+        "number": 1,
+        "title": {
+          "tr": "Son Saniye Basketi"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "nba1",
+          "nba2",
+          "bb1"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch2-s2",
+        "number": 2,
+        "title": {
+          "tr": "100 Sayılık Gece"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "nba2",
+          "bb1"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch2-s3",
+        "number": 3,
+        "title": {
+          "tr": "3-1'den Dönüş"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "bb1"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "nba1",
+      "nba2"
+    ],
+    "final_question_ids": [
+      "nba1",
+      "nba2",
+      "bb1"
+    ]
+  },
+  {
+    "id": "ch3",
+    "number": 3,
+    "season": 1,
+    "title": {
+      "tr": "Pistin Efsaneleri"
+    },
+    "sports": [
+      "formula1"
+    ],
+    "stages": [
+      {
+        "id": "ch3-s1",
+        "number": 1,
+        "title": {
+          "tr": "İlk Şampiyona"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "f11",
+          "f12",
+          "f13"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch3-s2",
+        "number": 2,
+        "title": {
+          "tr": "Yağmurda Zafer"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "f12",
+          "f13"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch3-s3",
+        "number": 3,
+        "title": {
+          "tr": "Son Turda Şampiyon"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "f13"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "f11",
+      "f12"
+    ],
+    "final_question_ids": [
+      "f11",
+      "f12",
+      "f13"
+    ]
+  },
+  {
+    "id": "ch4",
+    "number": 4,
+    "season": 1,
+    "title": {
+      "tr": "Uzun Maçlar"
+    },
+    "sports": [
+      "tennis"
+    ],
+    "stages": [
+      {
+        "id": "ch4-s1",
+        "number": 1,
+        "title": {
+          "tr": "Karanlıkta Final"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "t1",
+          "t2",
+          "t3"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch4-s2",
+        "number": 2,
+        "title": {
+          "tr": "11 Saatlik Maç"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "t2",
+          "t3"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch4-s3",
+        "number": 3,
+        "title": {
+          "tr": "Maç Puanından Dönüş"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "t3"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "t1",
+      "t2"
+    ],
+    "final_question_ids": [
+      "t1",
+      "t2",
+      "t3"
+    ]
+  },
+  {
+    "id": "ch5",
+    "number": 5,
+    "season": 1,
+    "title": {
+      "tr": "Filenin Sultanları"
+    },
+    "sports": [
+      "volleyball"
+    ],
+    "stages": [
+      {
+        "id": "ch5-s1",
+        "number": 1,
+        "title": {
+          "tr": "Avrupa Zirvesi"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "v1",
+          "v2",
+          "v3"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch5-s2",
+        "number": 2,
+        "title": {
+          "tr": "Olimpiyat Yolu"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "v2",
+          "v3"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch5-s3",
+        "number": 3,
+        "title": {
+          "tr": "Rekor Seri"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "v3"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "v1",
+      "v2"
+    ],
+    "final_question_ids": [
+      "v1",
+      "v2",
+      "v3"
+    ]
+  },
+  {
+    "id": "ch6",
+    "number": 6,
+    "season": 2,
+    "title": {
+      "tr": "Türk Futbolunun Zirveleri"
+    },
+    "sports": [
+      "football"
+    ],
+    "stages": [
+      {
+        "id": "ch6-s1",
+        "number": 1,
+        "title": {
+          "tr": "Kopenhag Gecesi"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "ucl1",
+          "ucl2",
+          "ucl3"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch6-s2",
+        "number": 2,
+        "title": {
+          "tr": "Dünya Üçüncüsü"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "ucl2",
+          "ucl3",
+          "pl1"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch6-s3",
+        "number": 3,
+        "title": {
+          "tr": "EURO 2008 Geri Dönüşleri"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "ucl3",
+          "pl1",
+          "pl2"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "ucl1",
+      "ucl2"
+    ],
+    "final_question_ids": [
+      "ucl1",
+      "ucl2",
+      "ucl3",
+      "pl1",
+      "pl2",
+      "ll1"
+    ]
+  },
+  {
+    "id": "ch7",
+    "number": 7,
+    "season": 2,
+    "title": {
+      "tr": "12 Dev Adam"
+    },
+    "sports": [
+      "basketball"
+    ],
+    "stages": [
+      {
+        "id": "ch7-s1",
+        "number": 1,
+        "title": {
+          "tr": "EuroBasket 2001"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "nba1",
+          "nba2",
+          "bb1"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch7-s2",
+        "number": 2,
+        "title": {
+          "tr": "Ev Sahibi Finalde"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "nba2",
+          "bb1"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch7-s3",
+        "number": 3,
+        "title": {
+          "tr": "Avrupa Kupaları"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "bb1"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "nba1",
+      "nba2"
+    ],
+    "final_question_ids": [
+      "nba1",
+      "nba2",
+      "bb1"
+    ]
+  },
+  {
+    "id": "ch8",
+    "number": 8,
+    "season": 2,
+    "title": {
+      "tr": "Büyük Rekabetler"
+    },
+    "sports": [
+      "formula1"
+    ],
+    "stages": [
+      {
+        "id": "ch8-s1",
+        "number": 1,
+        "title": {
+          "tr": "Takım Arkadaşı Düellosu"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "f11",
+          "f12",
+          "f13"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch8-s2",
+        "number": 2,
+        "title": {
+          "tr": "Tek Puanla Şampiyon"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "f12",
+          "f13"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch8-s3",
+        "number": 3,
+        "title": {
+          "tr": "İstanbul Park"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "f13"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "f11",
+      "f12"
+    ],
+    "final_question_ids": [
+      "f11",
+      "f12",
+      "f13"
+    ]
+  },
+  {
+    "id": "ch9",
+    "number": 9,
+    "season": 2,
+    "title": {
+      "tr": "Grand Slam Rekorları"
+    },
+    "sports": [
+      "tennis"
+    ],
+    "stages": [
+      {
+        "id": "ch9-s1",
+        "number": 1,
+        "title": {
+          "tr": "Takvim Yılı Grand Slam"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "t1",
+          "t2",
+          "t3"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch9-s2",
+        "number": 2,
+        "title": {
+          "tr": "Toprağın Kralı"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "t2",
+          "t3"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch9-s3",
+        "number": 3,
+        "title": {
+          "tr": "En Genç Şampiyon"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "t3"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "t1",
+      "t2"
+    ],
+    "final_question_ids": [
+      "t1",
+      "t2",
+      "t3"
+    ]
+  },
+  {
+    "id": "ch10",
+    "number": 10,
+    "season": 2,
+    "title": {
+      "tr": "Dünya Kupası Anları"
+    },
+    "sports": [
+      "football"
+    ],
+    "stages": [
+      {
+        "id": "ch10-s1",
+        "number": 1,
+        "title": {
+          "tr": "İlk Dünya Kupası"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "ucl1",
+          "ucl2",
+          "ucl3"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch10-s2",
+        "number": 2,
+        "title": {
+          "tr": "1970 Finali"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "ucl2",
+          "ucl3",
+          "pl1"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch10-s3",
+        "number": 3,
+        "title": {
+          "tr": "Uzatma Golleri"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "ucl3",
+          "pl1",
+          "pl2"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "ucl1",
+      "ucl2"
+    ],
+    "final_question_ids": [
+      "ucl1",
+      "ucl2",
+      "ucl3",
+      "pl1",
+      "pl2",
+      "ll1"
+    ]
+  },
+  {
+    "id": "ch11",
+    "number": 11,
+    "season": 3,
+    "title": {
+      "tr": "Hanedanlar"
+    },
+    "sports": [
+      "basketball"
+    ],
+    "stages": [
+      {
+        "id": "ch11-s1",
+        "number": 1,
+        "title": {
+          "tr": "Sekiz Üst Üste"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "nba1",
+          "nba2",
+          "bb1"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch11-s2",
+        "number": 2,
+        "title": {
+          "tr": "Üçlük Devrimi"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "nba2",
+          "bb1"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch11-s3",
+        "number": 3,
+        "title": {
+          "tr": "73 Galibiyet"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "bb1"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "nba1",
+      "nba2"
+    ],
+    "final_question_ids": [
+      "nba1",
+      "nba2",
+      "bb1"
+    ]
+  },
+  {
+    "id": "ch12",
+    "number": 12,
+    "season": 3,
+    "title": {
+      "tr": "Altın Nesil"
+    },
+    "sports": [
+      "volleyball"
+    ],
+    "stages": [
+      {
+        "id": "ch12-s1",
+        "number": 1,
+        "title": {
+          "tr": "İlk Büyük Madalya"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "v1",
+          "v2",
+          "v3"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch12-s2",
+        "number": 2,
+        "title": {
+          "tr": "Milletler Ligi"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "v2",
+          "v3"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch12-s3",
+        "number": 3,
+        "title": {
+          "tr": "Kulüp Zirvesi"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "v3"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "v1",
+      "v2"
+    ],
+    "final_question_ids": [
+      "v1",
+      "v2",
+      "v3"
+    ]
+  },
+  {
+    "id": "ch13",
+    "number": 13,
+    "season": 3,
+    "title": {
+      "tr": "Rekorlar"
+    },
+    "sports": [
+      "formula1"
+    ],
+    "stages": [
+      {
+        "id": "ch13-s1",
+        "number": 1,
+        "title": {
+          "tr": "En Çok Galibiyet"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "f11",
+          "f12",
+          "f13"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch13-s2",
+        "number": 2,
+        "title": {
+          "tr": "En Genç Kazanan"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "f12",
+          "f13"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch13-s3",
+        "number": 3,
+        "title": {
+          "tr": "Pole Rekorları"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "f13"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "f11",
+      "f12"
+    ],
+    "final_question_ids": [
+      "f11",
+      "f12",
+      "f13"
+    ]
+  },
+  {
+    "id": "ch14",
+    "number": 14,
+    "season": 3,
+    "title": {
+      "tr": "Yenilmezler"
+    },
+    "sports": [
+      "football"
+    ],
+    "stages": [
+      {
+        "id": "ch14-s1",
+        "number": 1,
+        "title": {
+          "tr": "Yenilgisiz Sezon"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "ucl1",
+          "ucl2",
+          "ucl3"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch14-s2",
+        "number": 2,
+        "title": {
+          "tr": "Üç Kupalı Sezon"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "ucl2",
+          "ucl3",
+          "pl1"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch14-s3",
+        "number": 3,
+        "title": {
+          "tr": "Bitmeyen Seri"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "ucl3",
+          "pl1",
+          "pl2"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "ucl1",
+      "ucl2"
+    ],
+    "final_question_ids": [
+      "ucl1",
+      "ucl2",
+      "ucl3",
+      "pl1",
+      "pl2",
+      "ll1"
+    ]
+  },
+  {
+    "id": "ch15",
+    "number": 15,
+    "season": 3,
+    "title": {
+      "tr": "Olimpiyat Anları"
+    },
+    "sports": [
+      "football",
+      "basketball",
+      "tennis",
+      "volleyball"
+    ],
+    "stages": [
+      {
+        "id": "ch15-s1",
+        "number": 1,
+        "title": {
+          "tr": "Olimpiyat Altını"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "ucl1",
+          "ucl2",
+          "ucl3"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch15-s2",
+        "number": 2,
+        "title": {
+          "tr": "Rüya Takım"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "ucl2",
+          "ucl3",
+          "pl1"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch15-s3",
+        "number": 3,
+        "title": {
+          "tr": "Altın Smaç"
+        },
+        "year": "—",
+        "summary": {
+          "tr": "Bu hikayenin özeti içerik üretiminde (Faz 1) yazılacak."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "ucl3",
+          "pl1",
+          "pl2"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "ucl1",
+      "ucl2"
+    ],
+    "final_question_ids": [
+      "ucl1",
+      "ucl2",
+      "ucl3",
+      "pl1",
+      "pl2",
+      "ll1"
+    ]
+  }
+]
