@@ -208,7 +208,7 @@ avatar/formalar, rozet ikonları, App Store ekran görüntüleri (sporcu fotoğr
 
 ## 9. İçerik formatı ve üretim hattı
 
-**Depolama:** `assets/content/` altında JSON — `chapters.json`, `stories/<id>.json`,
+**Depolama (uygulandı, Faz 0):** `assets/content/` altında JSON — şu an `chapters.json`, `questions.json`, `quizzes.json`, `images.json`; yükleyici `lib/data/content.dart`. Planlanan ek dosyalar: `chapters.json`, `stories/<id>.json`,
 `questions/<sport>.json`, `quizzes.json`, `trending.json`, `athletes_index.json`, `images.json`,
 `badges.json`, `daily_tasks.json`. Guess dosyaları uygulamaya gömülmez (yalnız sunucu).
 
@@ -228,6 +228,8 @@ avatar/formalar, rozet ikonları, App Store ekran görüntüleri (sporcu fotoğr
   "valid_until": null
 }
 ```
+
+**Kontrol:** her içerik değişikliğinden sonra `dart run tool/validate_content.dart` (hata varsa çıkış kodu 1; uyarılar Faz 1 hedeflerini gösterir: kelime sayısı, fotoğraf, final soru sayısı).
 
 **Adımlar:** taslak → 2 kaynakla doğrulama → editör → görsel eşleme (lisanslı) → EN/DE çeviri →
 JSON + `tool/validate_content.dart` → uygulama içi gözden geçirme.

@@ -32,16 +32,16 @@ Ayrıntı: [experience-plan.md](experience-plan.md)
 - [x] D4 · Görsel teslim hattı (3 boyut, WebP, ThumbHash, önbellek)
 - [x] D5 · Performans (bulanıklık temizliği, testler) — [ ] cihazda 120 Hz ölçümü (kullanıcı)
 
-### Faz 0 — Temel (≈ 1 hafta)
+### Faz 0 — Temel (**tamamlandı 2026-11-18**)
 - [x] İçerik planı, Pro/ücretsiz farkları, görsel planı kararları
 - [x] Ayarlar altyapısı ve kalıcı kayıt (dil, branş tercihleri)
 - [x] Dil altyapısı (TR/EN/DE) + dil seçimi
-- [ ] Git deposu + `.gitignore` + ilk commit
-- [ ] Tüm ekran metinlerini ARB dosyalarına taşı (şu an kabuk, ayarlar ve sekme adları çevrili)
-- [ ] İçerik şemaları + `assets/content/` JSON yükleyici (`MockContent` yerine depo katmanı)
-- [ ] `tool/validate_content.dart` (şema, uzunluk, tekrar, kaynak, görsel lisansı)
+- [x] Git deposu + `.gitignore` + ilk commit (`main`)
+- [x] Tüm ekran metinleri ARB'de (TR/EN/DE anahtar eşliği testli); Rookie/Pro/Legend ve PRO ürün terimi olarak her dilde aynı
+- [x] İçerik `assets/content/{chapters,questions,quizzes}.json` + `Content` yükleyici (dil başına metin, TR'ye geri düşme)
+- [x] `dart run tool/validate_content.dart` (şema, referans, uzunluk, 4 şık, tekrar, kaynak, vurgu, lisans, çeviri kapsamı)
 - [x] `tool/images.py` (Commons arama + lisans süzgeci + varyant + manifest)
-- [ ] Oyun ilerlemesinin kalıcı kaydı (seri, yıldız, XP, anahtarlar, hatalar, geçmiş, envanter)
+- [x] Oyun ilerlemesi, hatalar ve quiz geçmişi kalıcı + gün dönümü (günlük görev sıfırlama, seri, Seri Dondurma)
 
 ### Faz 1 — İçerik üretimi (≈ 6 hafta, Faz 2 ile paralel)
 Haftalık hedef: 150 soru · 10 hikaye · 15 Guess dosyası · 35 görsel; çeviri bir hafta arkadan.

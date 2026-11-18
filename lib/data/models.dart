@@ -21,6 +21,7 @@ enum SportType {
   }
 }
 
+/// Labels are product terms and stay the same in every language.
 enum Difficulty {
   rookie('Rookie', Color(0xFF34C759)),
   pro('Pro', Color(0xFFFF9F0A)),

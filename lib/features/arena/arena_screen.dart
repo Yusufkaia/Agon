@@ -960,7 +960,7 @@ class _FinalNode extends StatelessWidget {
                 size: 18,
                 color: done ? AppColors.goldLight : AppColors.textSecondary,
               ),
-              Text('FINAL',
+              Text(context.l10n.finalBadge,
                   style: TextStyle(
                       fontSize: seasonFinale ? 24 : 21,
                       fontWeight: FontWeight.w900,

@@ -11,16 +11,18 @@ Oyunlaştırılmış spor bilgi yarışması — iOS için Flutter. Kullanıcıy
 - [docs/guess-backend.md](docs/guess-backend.md) — AI muhabir sunucu sözleşmesi, 4 koruma katmanı, tek soru kuralı
 
 ## Nerede kaldık (2026-11-18)
-- Deneyim fazları **D1–D5 tamamlandı** ([docs/experience-plan.md](docs/experience-plan.md) § Uygulama notları). Görsel/UI testlerini kullanıcı yapar; bitiş raporundan sonra sıradaki fazı kullanıcı başlatır.
-- İçerik hâlâ sahte (`lib/data/mock_content.dart`): Bölüm 1 gerçek metin + vurgu + dallanan sorular; Bölüm 2–15 taslak. 9 sahte Tahmin sporcusu.
+- **D1–D5 ve Faz 0 tamamlandı.** Git deposu `main` dalında; her adım ayrı commit.
+- İçerik `assets/content/*.json` (Bölüm 1 gerçek + kaynaklı; 2–15 taslak). Doğrulayıcı: 0 hata, 19 uyarı (Faz 1 hedefleri). Çeviri kapsamı EN/DE %0.
 - Şu an **Pro sürüm** inşa ediliyor: `Entitlements.devUnlockAll = true`. Yanlış tahmin sonrası bekleme yok.
-- Sıradaki iş: Faz 0'ın kalanı — git, içerik JSON şeması + yükleyici, doğrulama betiği, oyun ilerlemesinin kalıcı kaydı. Ağ açıkken Bölüm 1 için ek fotoğraflar (`tool/images.py`).
+- Görsel/UI testlerini kullanıcı yapar; bitiş raporundan sonra sıradaki fazı kullanıcı başlatır.
+- Sıradaki: **Faz 1 (içerik üretimi)** ve paralelinde Faz 2. Ağ açıkken Bölüm 1 için ek fotoğraflar (`tool/images.py`).
 
 ## Proje bilgisi
 - Flutter 3.50 (Homebrew), yalnızca iOS. Material importu `package:material_ui/material_ui.dart` (`flutter/material.dart` değil).
 - **Yerelleştirme:** ARB dosyaları `lib/l10n/app_{tr,en,de}.arb` (kaynak: TR). `flutter gen-l10n` ile üretilir. `main.dart` içinde delegeler **elle** verilir (material_ui + cupertino_ui); üretilen `localizationsDelegates` listesini kullanma — bottom sheet ve TextField'ları bozar.
 - Yeni metin = 3 ARB dosyasına birden ekle. Ekranlarda `context.l10n` (`lib/core/l10n.dart`).
-- Durum: Riverpod (`lib/state/`). Ayarlar kalıcı (`settings_state.dart`, shared_preferences). Oyun ilerlemesi henüz bellekte.
+- Durum: Riverpod (`lib/state/`). Hepsi kalıcı (shared_preferences): ayarlar, oyuncu (`player.v1`), hatalar (`mistakes.v1`), geçmiş (`history.v1`). Şema değişirse `fromJson` toleranslı kalmalı; kırıcı değişiklikte anahtar sürümünü artır. Gün dönümü `PlayerController.rollover()` (testte `PlayerController.clock`).
+- İçerik: `lib/data/content.dart` (`Content.chapters/heroes/forYou/question(id)`), JSON'u düzenledikten sonra `dart run tool/validate_content.dart`. Testlerde `loadBundledContent()` (`test/helpers.dart`).
 - Branşlar: `SportType` enum (`lib/data/models.dart`). Arena ve Guess filtreleri bunun üzerine kurulu.
 - Alt bar: Swift platform görünümü (`ios/Runner/AppDelegate.swift`, `UIGlassEffect`) ↔ `lib/core/widgets/liquid_glass.dart`.
 - Fotoğraflar: `python3 tool/images.py search|fetch|build` → `assets/images/photos/` (WebP varyantları) + `assets/content/images.json` (main'de `ImageCredits.load()`). Ekranda `AgonImage` / `CreditedPhoto`; asla `Image.asset` ile ham fotoğraf. Kaynaklar `assets_src/images/` (pakete girmez). Commons'a erişim sandbox'ta engellenebilir.
@@ -28,7 +30,8 @@ Oyunlaştırılmış spor bilgi yarışması — iOS için Flutter. Kullanıcıy
 - Efektler: `lib/core/fx/` (`FxBurst`, `FxFly` + `FxTargets`, `TrophyOverlay` sıralı, `ProWave`, `StampIn`, `ShakeX`, `RollingNumber`, `IgniteOnIncrease`). Her efekt `Fx.reduced(context)`'e uyar.
 - iOS UI: `IosUi.confirm/alert/page/zoom` (`lib/core/ios_ui.dart`); `MaterialPageRoute` ve SnackBar kullanma.
 - Guess istemci filtresi ve tek soru kuralı: `lib/features/guess/moderation/message_guard.dart`.
-- Komutlar: `flutter analyze` · `flutter test` · `flutter build ios --simulator --debug`
+- Komutlar: `flutter analyze` · `flutter test` · `dart run tool/validate_content.dart` · `flutter build ios --simulator --debug`
+- Git: `main`; üretilen `lib/l10n/app_localizations*.dart` repoda yok (derlemede otomatik üretilir).
 - Simülatörde açılıştan sonra ilk dokunuşlar bazen açılış animasyonuna gider; tekrar dokun.
 
 ## Kurallar
