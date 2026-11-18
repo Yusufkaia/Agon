@@ -101,7 +101,11 @@ def cmd_extract(titles: list[str]) -> None:
         target = out / (re.sub(r"[^A-Za-z0-9]+", "_", t)[:80] + ".txt")
         if target.exists():
             continue
-        data = _get({"action": "query", "prop": "extracts", "explaintext": 1, "exsectionformat": "plain", "titles": t})
+        try:
+            data = _get({"action": "query", "prop": "extracts", "explaintext": 1, "exsectionformat": "plain", "titles": t})
+        except RuntimeError:
+            print(f"  ! skipped {t} (network) — run again later")
+            continue
         for p in data.get("query", {}).get("pages", {}).values():
             text = p.get("extract") or ""
             name = re.sub(r"[^A-Za-z0-9]+", "_", p.get("title", t))[:80]
@@ -119,8 +123,12 @@ def cmd_raw(titles: list[str]) -> None:
         target = out / (re.sub(r"[^A-Za-z0-9]+", "_", t)[:80] + ".wiki")
         if target.exists():
             continue
-        data = _get({"action": "query", "prop": "revisions", "rvprop": "content",
-                     "rvslots": "main", "titles": t})
+        try:
+            data = _get({"action": "query", "prop": "revisions", "rvprop": "content",
+                         "rvslots": "main", "titles": t})
+        except RuntimeError:
+            print(f"  ! skipped {t} (network) — run again later")
+            continue
         for p in data.get("query", {}).get("pages", {}).values():
             revs = p.get("revisions") or []
             text = revs[0]["slots"]["main"]["*"] if revs else ""

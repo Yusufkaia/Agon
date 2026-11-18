@@ -12,11 +12,11 @@ Oyunlaştırılmış spor bilgi yarışması — iOS için Flutter. Kullanıcıy
 
 ## Nerede kaldık (2026-11-18)
 - D1–D5 ve Faz 0 tamam. **Karar (2026-11-18): her branştan 30 hikaye = 150** (en ünlü/unutulmaz anlar), 50 bölüm × 3 hikaye, 10 sezon; liste `docs/story-roster.md`. Fotoğraf önceliği: **sporcu > an > mekân > manzara**.
-- Yazılı: Bölüm 1–5 = Sezon 1 (15 hikaye). Taslak iskelet: kalan 135 hikaye (özet/plan var, metin yok). 133 soru, 10 paket, 9 Tahmin kartı. `tool/images/wanted.json` ~420 fotoğraf.
+- Yazılı: Sezon 1–2 = Bölüm 1–10 (30 hikaye). Taslak iskelet: kalan 120 hikaye (özet/plan var, metin yok). 193 soru, 10 paket, 9 Tahmin kartı. `tool/images/wanted.json` ~420 fotoğraf.
 - Fotoğraf: ağ yalnız kullanıcının terminalinde çalışır (sandbox Wikimedia'yı engelliyor); `run_in_terminal` ile `python3 tool/images.py auto`. Seçimleri `tool/images/review.md`'den kullanıcı kontrol eder. 253 foto bağlı (150 hikayenin 145'i, 139'unda kapak sporcu); otomatik seçimi her zaman göz kontrolünden geçir, yanlışları `tool/images/rejected.json`'a ekle. Paket ~53 MB → yayından önce CDN/istek üzerine indirme kararı gerekir.
 - Doğrulama: `python3 tool/wiki.py check|extract` (terminalde); hikaye yazmadan önce kaynak metnini indir, olguları karşılaştır. Hakan Şükür içerikte yer almaz (kullanıcı kararı).
 - Şu an **Pro sürüm** inşa ediliyor: `Entitlements.devUnlockAll = true`. Görsel/UI testlerini kullanıcı yapar.
-- Sıradaki: Sezon 2 (Bölüm 6–10) hikayeleri; bulunamayan 74 fotoğraf için elle arama.
+- Sıradaki: Sezon 3 (Bölüm 11–15). Hikaye akışı: `content_src/stories/sN_chX.json` yaz → `python3 tool/apply_stories.py <dosya>`; kaynaklar `tool/wiki.py extract|raw @liste` (raw = skor tabloları). Fotoğraf: `images.py auto --story a,b,c` → göz kontrolü → `images.py review`. Karar: fotoğraflar Faz 4'te On-Demand Resources'a taşınacak.
 
 ## Proje bilgisi
 - Flutter 3.50 (Homebrew), yalnızca iOS. Material importu `package:material_ui/material_ui.dart` (`flutter/material.dart` değil).

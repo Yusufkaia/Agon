@@ -2652,5 +2652,113 @@
     "id": "sata-isobe-1964",
     "kind": "moment",
     "query": "Sata Isobe 1964"
+  },
+  {
+    "story": "ch6-s1",
+    "id": "jamaal-wilkes",
+    "kind": "athlete",
+    "query": "Jamaal Wilkes"
+  },
+  {
+    "story": "ch6-s3",
+    "id": "karl-malone",
+    "kind": "athlete",
+    "query": "Karl Malone"
+  },
+  {
+    "story": "ch7-s1",
+    "id": "mario-andretti",
+    "kind": "athlete",
+    "query": "Mario Andretti"
+  },
+  {
+    "story": "ch7-s3",
+    "id": "alessandro-nannini",
+    "kind": "athlete",
+    "query": "Alessandro Nannini"
+  },
+  {
+    "story": "ch8-s3",
+    "id": "seoul-olympic-park-tennis-center",
+    "kind": "venue",
+    "query": "Seoul Olympic Park Tennis Center",
+    "article": "Seoul Olympic Park Tennis Center"
+  },
+  {
+    "story": "ch9-s1",
+    "id": "marcelo-negrao",
+    "kind": "athlete",
+    "query": "Marcelo Negrão"
+  },
+  {
+    "story": "ch9-s1",
+    "id": "palau-sant-jordi",
+    "kind": "venue",
+    "query": "Palau Sant Jordi",
+    "article": "Palau Sant Jordi"
+  },
+  {
+    "story": "ch9-s2",
+    "id": "sydney-entertainment-centre",
+    "kind": "venue",
+    "query": "Sydney Entertainment Centre",
+    "article": "Sydney Entertainment Centre"
+  },
+  {
+    "story": "ch9-s3",
+    "id": "bas-van-de-goor",
+    "kind": "athlete",
+    "query": "Bas van de Goor"
+  },
+  {
+    "story": "ch9-s3",
+    "id": "omni-coliseum",
+    "kind": "venue",
+    "query": "Omni Coliseum",
+    "article": "Omni Coliseum"
+  },
+  {
+    "story": "ch10-s1",
+    "id": "gary-lineker",
+    "kind": "athlete",
+    "query": "Gary Lineker"
+  },
+  {
+    "story": "ch10-s2",
+    "id": "jorge-valdano",
+    "kind": "athlete",
+    "query": "Jorge Valdano"
+  },
+  {
+    "story": "ch10-s2",
+    "id": "lothar-matthaus",
+    "kind": "athlete",
+    "query": "Lothar Matthäus"
+  },
+  {
+    "story": "ch10-s3",
+    "id": "nils-liedholm",
+    "kind": "athlete",
+    "query": "Nils Liedholm"
+  },
+  {
+    "story": "ch10-s3",
+    "id": "mario-zagallo",
+    "kind": "athlete",
+    "query": "Mário Zagallo"
+  },
+  {
+    "story": "ch9-s1",
+    "id": "ze-roberto",
+    "kind": "athlete",
+    "query": "Zé Roberto",
+    "article": "Zé Roberto (volleyball)"
+  },
+  {
+    "story": "ch9-s1",
+    "id": "mauricio-lima",
+    "kind": "athlete",
+    "query": "Maurício Lima",
+    "article": "Maurício Lima"
   }
 ]

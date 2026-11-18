@@ -1,0 +1,59 @@
+{
+  "stories": {
+    "ch10-s1": {
+      "title": "Tanrı'nın Eli, Azteca",
+      "summary": "22 Haziran 1986, Estadio Azteca: Diego Maradona 51. dakikada elle, dört dakika sonra beş İngiliz'i geçerek gol atıyor. Arjantin İngiltere'yi 2-1 yeniyor; ikinci gol \"Yüzyılın Golü\" seçiliyor.",
+      "paragraphs": [
+        "[[time:22 Haziran 1986]], Mexico City'deki [[name:Estadio Azteca]], 114.580 seyirci. Dünya Kupası çeyrek finali: Arjantin–İngiltere. Falkland Savaşı'nın üzerinden dört yıl geçmiş ve maç duygusal olarak çok gergin. İlk yarıda İngiltere kalecisi [[name:Peter Shilton]], kaptan [[name:Diego Maradona]]'nın yarattığı birkaç fırsatı kurtarıyor.",
+        "[[time:51. dakika]]da Steve Hodge'un ceza alanına doğru geri çeldiği topa Shilton çıkıyor. Ondan 18 santim kısa Maradona havaya yükselip topu eliyle ağlara gönderiyor. Hakemler eli görmüyor ve gol geçerli sayılıyor. Maradona maçtan sonra golün \"biraz Maradona'nın kafasıyla, biraz da Tanrı'nın eliyle\" atıldığını söylüyor.",
+        "[[time:Dört dakika sonra]] Maradona topu kendi yarı sahasında alıyor. 60 yardlık (yaklaşık 55 metre), 10 saniyelik koşusunda Peter Beardsley, Peter Reid, Terry Butcher (iki kez) ve Terry Fenwick'i geçiyor, Shilton'ı da çalımla yere oturtup topu boş kaleye yolluyor: [[score:2-0]]. Gary Lineker'in 81. dakikadaki golü yetmiyor ve maç [[score:2-1]] bitiyor. Bu ikinci gol 2002'de FIFA'nın oylamasında [[record:Yüzyılın Golü|FIFA.com oylaması, 2002]] seçiliyor."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Argentina_v_England_(1986_FIFA_World_Cup)"
+      ],
+      "questions": [
+        ["Maradona \"Tanrı'nın Eli\" golünü kaçıncı dakikada attı?", ["44.", "51.", "55.", "62."], 1, "https://en.wikipedia.org/wiki/Argentina_v_England_(1986_FIFA_World_Cup)"],
+        ["1986 Arjantin–İngiltere maçında İngiltere'nin kalecisi kimdi?", ["Gordon Banks", "Ray Clemence", "David Seaman", "Peter Shilton"], 3, "https://en.wikipedia.org/wiki/Argentina_v_England_(1986_FIFA_World_Cup)"],
+        ["İngiltere'nin 1986'da Arjantin'e attığı golün sahibi kimdi?", ["Gary Lineker", "Peter Beardsley", "John Barnes", "Glenn Hoddle"], 0, "https://en.wikipedia.org/wiki/Argentina_v_England_(1986_FIFA_World_Cup)"],
+        ["Maradona'nın ikinci golü 2002'de hangi unvanı aldı?", ["Altın Top", "Puskás Ödülü", "Yüzyılın Golü", "Turnuvanın Golü"], 2, "https://en.wikipedia.org/wiki/Argentina_v_England_(1986_FIFA_World_Cup)"]
+      ]
+    },
+    "ch10-s2": {
+      "summary": "29 Haziran 1986, Azteca finali: Arjantin 2-0 öndeyken Batı Almanya 74. ve 81. dakikalarda eşitliyor. Üç dakika sonra Maradona'nın pasıyla Jorge Burruchaga galibiyet golünü atıyor: 3-2.",
+      "paragraphs": [
+        "[[time:29 Haziran 1986]], yine [[name:Estadio Azteca]], 114.600 seyirci. Dünya Kupası finali: Arjantin–Batı Almanya. Hakem Brezilyalı Romualdo Arppi Filho. Arjantin finale İngiltere ve Belçika'yı yenerek gelmiş, Batı Almanya ise Fransa'yı.",
+        "22. dakikada Lothar Matthäus Maradona'yı düşürüp sarı kart görüyor. Burruchaga'nın kullandığı serbest vuruşta [[name:José Luis Brown]] kafayla ilk golü atıyor. 56. dakikada Héctor Enrique'nin pasıyla Jorge Valdano skoru 2-0 yapıyor. Sonra Almanlar geri dönüyor: Andreas Brehme'nin kornerlerinden önce [[time:74. dakika]]da Karl-Heinz Rummenigge, sonra 81. dakikada Rudi Völler'in kafası. Skor 2-2.",
+        "Eşitlikten üç dakika sonra, normal sürenin bitimine altı dakika kala, Maradona sağ kanada [[name:Jorge Burruchaga]]'ya pasını veriyor. Burruchaga kaleci Toni Schumacher'i geçen şutuyla topu uzak köşeye gönderiyor. Arjantin finali [[score:3-2]] kazanıyor ve 1978'den sonra ikinci Dünya Kupası'nı alıyor. Maradona turnuvanın en iyi oyuncusu seçilip Altın Top'u alıyor."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_final",
+        "https://en.wikipedia.org/wiki/Jorge_Burruchaga",
+        "https://en.wikipedia.org/wiki/Argentina_v_England_(1986_FIFA_World_Cup)"
+      ],
+      "questions": [
+        ["1986 Dünya Kupası finalinde Arjantin'in galibiyet golünü kim attı?", ["Jorge Valdano", "Diego Maradona", "José Luis Brown", "Jorge Burruchaga"], 3, "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_final"],
+        ["1986 Dünya Kupası finali hangi skorla bitti?", ["3-2", "2-1", "3-1", "1-0"], 0, "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_final"],
+        ["1986 finalinde Arjantin'in rakibi kimdi?", ["Fransa", "Batı Almanya", "Belçika", "İtalya"], 1, "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_final"],
+        ["1986 finalinde Arjantin'in ilk golünü kim attı?", ["Jorge Valdano", "Jorge Burruchaga", "José Luis Brown", "Héctor Enrique"], 2, "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_final"]
+      ]
+    },
+    "ch10-s3": {
+      "summary": "29 Haziran 1958, Råsunda: 17 yaşındaki Pelé finalde iki gol atıyor ve Brezilya ev sahibi İsveç'i 5-2 yeniyor. Brezilya ilk Dünya Kupası'nı kazanıyor; Pelé finalde gol atan en genç futbolcu.",
+      "paragraphs": [
+        "[[time:29 Haziran 1958]], Stockholm yakınlarındaki Solna'da [[name:Råsunda Stadyumu]], 49.737 seyirci. Dünya Kupası finali: ev sahibi İsveç–Brezilya. Turnuvaya diz sakatlığıyla gelen 17 yaşındaki [[name:Pelé]] ilk iki maçı kaçırmış. Antrenör Vicente Feola onu yine de oynatmış; Pelé çeyrek finalde Galler'e golünü atmış, yarı finalde Fransa'ya ikinci yarıda hat-trick yapmış.",
+        "İsveç [[time:4. dakika]]da kaptan [[name:Nils Liedholm]]'ün golüyle öne geçiyor. Vavá 9. ve 32. dakikalarda iki gol atıp devreyi 2-1 Brezilya lehine kapatıyor. 55. dakikada Pelé topu ceza alanında kontrol ediyor, savunmacının üzerinden aşırıp vole vuruşla ağlara gönderiyor. Bu gol Dünya Kupası tarihinin en güzel gollerinden biri sayılıyor. Zagallo 68. dakikada farkı 4-1'e çıkarıyor.",
+        "Simonsson'un 80. dakikadaki golünden sonra uzatmada Pelé kafayla son golü atıyor. Brezilya [[score:5-2]] kazanıp ilk Dünya Kupası'nı alıyor. Maç bitince Pelé sahada bayılıyor; Garrincha onu ayıltıyor, Pelé ağlıyor. [[record:17 yaş 249 gün|Dünya Kupası finalinde gol atan en genç oyuncu]] ile tarihe geçiyor ve turnuvanın en iyi genç oyuncusu seçiliyor."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_final",
+        "https://en.wikipedia.org/wiki/Pel%C3%A9"
+      ],
+      "questions": [
+        ["Pelé 1958 Dünya Kupası finalinde kaç gol attı?", ["Bir", "İki", "Üç", "Hiç"], 1, "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_final"],
+        ["1958 Dünya Kupası finali hangi stadyumda oynandı?", ["Råsunda", "Ullevi", "Wembley", "Maracanã"], 0, "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_final"],
+        ["1958 finalinde Brezilya için iki gol atan diğer oyuncu kimdi?", ["Garrincha", "Didi", "Zagallo", "Vavá"], 3, "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_final"],
+        ["1958 Dünya Kupası finali hangi skorla bitti?", ["4-1", "3-2", "5-2", "2-1"], 2, "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_final"]
+      ]
+    }
+  }
+}

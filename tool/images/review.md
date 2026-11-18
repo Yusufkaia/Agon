@@ -1,6 +1,6 @@
 # Fotoğraf seçimleri
 
-Kontrol: yanlış kişi/mekân görürsen satırı bana yaz (ya da dosya adını `tool/images/rejected.json`'a ekle).
+Kontrol: yanlış kişi/mekân görürsen satırı bildir (ya da dosya adını `tool/images/rejected.json`'a ekle).
 
 | Hikaye | Tür | id | Dosya | Lisans | Yazar |
 |---|---|---|---|---|---|
@@ -24,6 +24,7 @@ Kontrol: yanlış kişi/mekân görürsen satırı bana yaz (ya da dosya adını
 | ch3-s1 | venue | silverstone-circuit | [Silverstone Racing Circuit.jpg](https://commons.wikimedia.org/wiki/File%3ASilverstone_Racing_Circuit.jpg) | CC BY-SA 4.0 | Harvey Milligan |
 | ch3-s1 | athlete | giuseppe-farina | [Giuseppe Farina - El Gráfico 1750.jpg](https://commons.wikimedia.org/wiki/File%3AGiuseppe_Farina_-_El_Gr%C3%A1fico_1750.jpg) | Public domain | El Gráfico |
 | ch3-s2 | venue | donington-park | [Donington Park hill 2014.JPG](https://commons.wikimedia.org/wiki/File%3ADonington_Park_hill_2014.JPG) | CC BY-SA 4.0 | Officially_Mr_X (talk) (Uploads) |
+| ch3-s2 | athlete | ayrton-senna | [Ayrton Senna during the race in Spa-Francorchamps on 25 August 1991.jpg](https://commons.wikimedia.org/wiki/File%3AAyrton_Senna_during_the_race_in_Spa-Francorchamps_on_25_August_1991.jpg) | CC BY-SA 4.0 | George Voudouris |
 | ch3-s3 | venue | aut-dromo-jose-carlos-pace | [Autodromo Jose Carlos Pace Arquibancadas.jpg](https://commons.wikimedia.org/wiki/File%3AAutodromo_Jose_Carlos_Pace_Arquibancadas.jpg) | CC BY-SA 3.0 | Morio |
 | ch3-s3 | athlete | lewis-hamilton-2008 | [Lewis Hamilton 2008.jpg](https://commons.wikimedia.org/wiki/File%3ALewis_Hamilton_2008.jpg) | CC BY-SA 2.0 | Mark McArdle from Canada |
 | ch3-s3 | athlete | felipe-massa | [Felipe Massa (4675433211).jpg](https://commons.wikimedia.org/wiki/File%3AFelipe_Massa_%284675433211%29.jpg) | CC BY-SA 2.0 | Ernesto Sierra from Madrid, España |
@@ -57,6 +58,7 @@ Kontrol: yanlış kişi/mekân görürsen satırı bana yaz (ya da dosya adını
 | ch7-s2 | athlete | arturo-merzario | [Arturo Merzario - LGHA 2018.jpg](https://commons.wikimedia.org/wiki/File%3AArturo_Merzario_-_LGHA_2018.jpg) | CC BY-SA 4.0 | Y.Leclercq |
 | ch7-s2 | venue | nurburgring-nordschleife | [Nordschleife Brünnchen 201204061.JPG](https://commons.wikimedia.org/wiki/File%3ANordschleife_Br%C3%BCnnchen_201204061.JPG) | CC BY-SA 3.0 | BedaNo1 |
 | ch7-s3 | athlete | alain-prost | [Festival automobile international 2015 - Photocall - 065 (cropped3).jpg](https://commons.wikimedia.org/wiki/File%3AFestival_automobile_international_2015_-_Photocall_-_065_%28cropped3%29.jpg) | CC BY-SA 4.0 | Thesupermat |
+| ch7-s3 | athlete | ayrton-senna | [Ayrton Senna during the race in Spa-Francorchamps on 25 August 1991.jpg](https://commons.wikimedia.org/wiki/File%3AAyrton_Senna_during_the_race_in_Spa-Francorchamps_on_25_August_1991.jpg) | CC BY-SA 4.0 | George Voudouris |
 | ch7-s3 | venue | suzuka-international-racing-course | [Suzuka Circuit 2006.jpg](https://commons.wikimedia.org/wiki/File%3ASuzuka_Circuit_2006.jpg) | CC BY 2.0 | shiraga from Osaka, JAPAN |
 | ch8-s1 | athlete | bjorn-borg | [Patricia & Björn Borg 2015-08-24 001.jpg](https://commons.wikimedia.org/wiki/File%3APatricia_%26_Bj%C3%B6rn_Borg_2015-08-24_001.jpg) | CC BY 3.0 | Katriina Mäkinen |
 | ch8-s1 | athlete | john-mcenroe | [John McEnroe WTT.jpg](https://commons.wikimedia.org/wiki/File%3AJohn_McEnroe_WTT.jpg) | CC BY-SA 2.5 | Nrbelex |
@@ -75,10 +77,13 @@ Kontrol: yanlış kişi/mekân görürsen satırı bana yaz (ya da dosya adını
 | ch10-s2 | venue | estadio-azteca | [Cancha del estadio Azteca Ciudad de México durante la inauguración del Mundial 2026.jpg](https://commons.wikimedia.org/wiki/File%3ACancha_del_estadio_Azteca_Ciudad_de_M%C3%A9xico_durante_la_inauguraci%C3%B3n_del_Mundial_2026.jpg) | CC BY-SA 4.0 | Omar David Sandoval Sida |
 | ch10-s3 | athlete | pele | [Pelé 2011 (2).jpg](https://commons.wikimedia.org/wiki/File%3APel%C3%A9_2011_%282%29.jpg) | CC BY 2.0 | tu Foto con el Presidente |
 | ch10-s3 | venue | rasunda-stadium | [Råsunda February 2013 01.jpg](https://commons.wikimedia.org/wiki/File%3AR%C3%A5sunda_February_2013_01.jpg) | CC BY-SA 3.0 | Arild Vågen |
+| ch11-s1 | athlete | ayrton-senna | [Ayrton Senna during the race in Spa-Francorchamps on 25 August 1991.jpg](https://commons.wikimedia.org/wiki/File%3AAyrton_Senna_during_the_race_in_Spa-Francorchamps_on_25_August_1991.jpg) | CC BY-SA 4.0 | George Voudouris |
 | ch11-s1 | athlete | riccardo-patrese | [RiccardoPatrese.jpg](https://commons.wikimedia.org/wiki/File%3ARiccardoPatrese.jpg) | CC BY 2.0 | Stuart Seeger |
 | ch11-s1 | venue | interlagos-circuit | [Grande Prêmio São Paulo de Fórmula 1 (52497080967).jpg](https://commons.wikimedia.org/wiki/File%3AGrande_Pr%C3%AAmio_S%C3%A3o_Paulo_de_F%C3%B3rmula_1_%2852497080967%29.jpg) | CC BY 2.0 | Governo do Estado de São Paulo |
+| ch11-s2 | athlete | ayrton-senna | [Ayrton Senna during the race in Spa-Francorchamps on 25 August 1991.jpg](https://commons.wikimedia.org/wiki/File%3AAyrton_Senna_during_the_race_in_Spa-Francorchamps_on_25_August_1991.jpg) | CC BY-SA 4.0 | George Voudouris |
 | ch11-s2 | athlete | nigel-mansell | [Nigel Mansell - Mexican Grand Prix 01 (cropped).jpeg](https://commons.wikimedia.org/wiki/File%3ANigel_Mansell_-_Mexican_Grand_Prix_01_%28cropped%29.jpeg) | CC BY-SA 4.0 | ProtoplasmaKid |
 | ch11-s2 | venue | circuit-de-monaco | [La Rascasse Monaco IMG 1158.jpg](https://commons.wikimedia.org/wiki/File%3ALa_Rascasse_Monaco_IMG_1158.jpg) | CC BY-SA 4.0 | Alexander Migl |
+| ch11-s3 | athlete | ayrton-senna | [Ayrton Senna during the race in Spa-Francorchamps on 25 August 1991.jpg](https://commons.wikimedia.org/wiki/File%3AAyrton_Senna_during_the_race_in_Spa-Francorchamps_on_25_August_1991.jpg) | CC BY-SA 4.0 | George Voudouris |
 | ch11-s3 | venue | autodromo-enzo-e-dino-ferrari | [Autodromo Dino e Enzo Ferrari -.jpg](https://commons.wikimedia.org/wiki/File%3AAutodromo_Dino_e_Enzo_Ferrari_-.jpg) | CC BY-SA 4.0 | DiLeoTommasoFabio |
 | ch12-s1 | athlete | boris-becker | [Boris Becker - 240422 174721 (cropped).jpg](https://commons.wikimedia.org/wiki/File%3ABoris_Becker_-_240422_174721_%28cropped%29.jpg) | CC BY-SA 4.0 | Barcex |
 | ch12-s1 | athlete | kevin-curren | [Kevin Curren (1982).jpg](https://commons.wikimedia.org/wiki/File%3AKevin_Curren_%281982%29.jpg) | CC BY-SA 3.0 | Marcel Antonisse / Anefo |
@@ -323,6 +328,7 @@ derivative |
 | ch45-s2 | athlete | michael-schumacher | [Michael Schumacher, September 2005.jpg](https://commons.wikimedia.org/wiki/File%3AMichael_Schumacher%2C_September_2005.jpg) | CC BY 2.0 | Original:  Aécio Neves – Wellington Pedr |
 | ch45-s2 | athlete | rubens-barrichello | [Adrian Sutil & Rubens Barrichello (6148490686).jpg](https://commons.wikimedia.org/wiki/File%3AAdrian_Sutil_%26_Rubens_Barrichello_%286148490686%29.jpg) | CC BY-SA 2.0 | Nic Redhead from Birmingham, UK |
 | ch45-s2 | venue | hockenheimring | [Kimi Raikkonen - Turn 1 of the Hockenheimring - 2014 German Grand Prix.jpg](https://commons.wikimedia.org/wiki/File%3AKimi_Raikkonen_-_Turn_1_of_the_Hockenheimring_-_2014_German_Grand_Prix.jpg) | CC BY 2.0 | Justin LaBerge |
+| ch45-s3 | athlete | ayrton-senna | [Ayrton Senna during the race in Spa-Francorchamps on 25 August 1991.jpg](https://commons.wikimedia.org/wiki/File%3AAyrton_Senna_during_the_race_in_Spa-Francorchamps_on_25_August_1991.jpg) | CC BY-SA 4.0 | George Voudouris |
 | ch45-s3 | athlete | alain-prost | [Festival automobile international 2015 - Photocall - 065 (cropped3).jpg](https://commons.wikimedia.org/wiki/File%3AFestival_automobile_international_2015_-_Photocall_-_065_%28cropped3%29.jpg) | CC BY-SA 4.0 | Thesupermat |
 | ch45-s3 | venue | circuit-de-monaco | [La Rascasse Monaco IMG 1158.jpg](https://commons.wikimedia.org/wiki/File%3ALa_Rascasse_Monaco_IMG_1158.jpg) | CC BY-SA 4.0 | Alexander Migl |
 | ch46-s1 | athlete | bernardinho | [Bernardinho 2018.jpg](https://commons.wikimedia.org/wiki/File%3ABernardinho_2018.jpg) | CC0 | Nadine Oliverr |
@@ -356,27 +362,33 @@ derivative |
 | ch50-s3 | athlete | rafael-nadal | [Rafael Nadal en 2024 (cropped).jpg](https://commons.wikimedia.org/wiki/File%3ARafael_Nadal_en_2024_%28cropped%29.jpg) | CC BY-SA 4.0 | Barcex |
 | ch5-s3 | venue | long-beach-arena | [LBCE 2014 - Long Beach Convention Center (14129682877).jpg](https://commons.wikimedia.org/wiki/File%3ALBCE_2014_-_Long_Beach_Convention_Center_%2814129682877%29.jpg) | CC BY-SA 2.0 | Tehsigo Eternamente (J Mondragon) from U |
 | ch5-s2 | moment | sata-isobe-1964 | [Sata Isobe 1964.jpg](https://commons.wikimedia.org/wiki/File%3ASata_Isobe_1964.jpg) | Public domain | Unknown (Asahi Shinbun) |
+| ch6-s3 | athlete | karl-malone | [NBA HOF’er Karl Malone visits Barksdale (9) (cropped).jpg](https://commons.wikimedia.org/wiki/File%3ANBA_HOF%E2%80%99er_Karl_Malone_visits_Barksdale_%289%29_%28cropped%29.jpg) | Public domain | Airman 1st Class Jacob B. Wrightsman |
+| ch7-s1 | athlete | mario-andretti | [Mario Andretti Goodwood Festival of Speed 2021 (cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMario_Andretti_Goodwood_Festival_of_Speed_2021_%28cropped%29.jpg) | CC BY-SA 2.0 | United Autosports |
+| ch7-s3 | athlete | alessandro-nannini | [Alessandro Nannini - Alfa Corse - Alfa Romeo 155 V6 TI 94 (46745279511).jpg](https://commons.wikimedia.org/wiki/File%3AAlessandro_Nannini_-_Alfa_Corse_-_Alfa_Romeo_155_V6_TI_94_%2846745279511%29.jpg) | CC BY-SA 2.0 | Martin Lee from London, UK |
+| ch9-s1 | venue | palau-sant-jordi | [Interior del Palau San Jordi antes de la final.jpg](https://commons.wikimedia.org/wiki/File%3AInterior_del_Palau_San_Jordi_antes_de_la_final.jpg) | CC BY-SA 4.0 | Vanbasten 23 |
+| ch9-s2 | venue | sydney-entertainment-centre | [Haymarket NSW 2000, Australia - panoramio (14).jpg](https://commons.wikimedia.org/wiki/File%3AHaymarket_NSW_2000%2C_Australia_-_panoramio_%2814%29.jpg) | CC BY-SA 3.0 | Maksym Kozlenko |
+| ch9-s3 | athlete | bas-van-de-goor | [Bas van de Goor.jpg](https://commons.wikimedia.org/wiki/File%3ABas_van_de_Goor.jpg) | CC BY 3.0 | Guus Herbschleb |
+| ch9-s3 | venue | omni-coliseum | [Omni Coliseum 1979.jpg](https://commons.wikimedia.org/wiki/File%3AOmni_Coliseum_1979.jpg) | CC BY-SA 4.0 | Acroterion |
+| ch10-s2 | athlete | jorge-valdano | [Jorge Valdano .jpg](https://commons.wikimedia.org/wiki/File%3AJorge_Valdano_.jpg) | CC BY-SA 4.0 | Xabier Cañas |
+| ch10-s2 | athlete | lothar-matthaus | [2019 Lothar Matthäus.jpg](https://commons.wikimedia.org/wiki/File%3A2019_Lothar_Matth%C3%A4us.jpg) | CC BY-SA 4.0 | Steffen Prößdorf |
+| ch10-s3 | athlete | nils-liedholm | [Nils Liedholm - AS Roma - ca. 1975.jpg](https://commons.wikimedia.org/wiki/File%3ANils_Liedholm_-_AS_Roma_-_ca._1975.jpg) | Public domain | Unknown authorUnknown author |
+| ch9-s1 | athlete | ze-roberto | [2022-09-17 Deutschland gegen Brasilien (Volleyball-Freundschaftsspiel der Frauen) by Sandro Halank–078.jpg](https://commons.wikimedia.org/wiki/File%3A2022-09-17_Deutschland_gegen_Brasilien_%28Volleyball-Freundschaftsspiel_der_Frauen%29_by_Sandro_Halank%E2%80%93078.jpg) | CC BY-SA 4.0 | Sandro Halank, Wikimedia Commons |
 
 ## Bulunamayanlar (74)
 
 - ch1-s3 · athlete · Sergio Ramos
 - ch1-s3 · athlete · Diego Godín Atlético
-- ch3-s2 · athlete · Ayrton Senna
 - ch4-s2 · moment · Isner Mahut scoreboard
 - ch5-s2 · athlete · Kinuko Tanida
 - ch5-s2 · athlete · Masae Kasai
 - ch6-s2 · athlete · Craig Ehlo
 - ch6-s2 · venue · Richfield Coliseum
-- ch7-s3 · athlete · Ayrton Senna
 - ch9-s1 · athlete · Tande Ribas
 - ch9-s1 · athlete · Giovane Gávio
 - ch9-s2 · athlete · Regla Torres
 - ch10-s1 · athlete · Peter Shilton
 - ch10-s2 · athlete · Jorge Burruchaga
 - ch10-s3 · athlete · Garrincha
-- ch11-s1 · athlete · Ayrton Senna
-- ch11-s2 · athlete · Ayrton Senna
-- ch11-s3 · athlete · Ayrton Senna
 - ch11-s3 · athlete · Roland Ratzenberger
 - ch12-s2 · venue · Court Philippe-Chatrier
 - ch12-s3 · venue · Court Philippe-Chatrier
@@ -420,7 +432,6 @@ derivative |
 - ch43-s3 · athlete · Ottavio Bianchi
 - ch44-s3 · athlete · Bill Russell
 - ch44-s3 · venue · The Forum
-- ch45-s3 · athlete · Ayrton Senna
 - ch46-s1 · athlete · Gustavo Endres
 - ch46-s2 · athlete · Takako Shirai
 - ch46-s2 · athlete · Mariko Okamoto
@@ -433,3 +444,9 @@ derivative |
 - ch49-s3 · athlete · Jim Clark
 - ch49-s3 · athlete · Colin Chapman
 - ch50-s3 · venue · The O2 Arena
+- ch6-s1 · athlete · Jamaal Wilkes
+- ch8-s3 · venue · Seoul Olympic Park Tennis Center
+- ch9-s1 · athlete · Marcelo Negrão
+- ch10-s1 · athlete · Gary Lineker
+- ch10-s3 · athlete · Mário Zagallo
+- ch9-s1 · athlete · Maurício Lima

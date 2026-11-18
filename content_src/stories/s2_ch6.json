@@ -1,0 +1,59 @@
+{
+  "chapter_title": {"ch6": "Jordan'ın Çağı"},
+  "stories": {
+    "ch6-s1": {
+      "summary": "1980 NBA Finalleri 6. maç, Philadelphia: sakat Kareem Abdul-Jabbar'ın yokluğunda 20 yaşındaki çaylak Magic Johnson pivot oynuyor; 42 sayı, 15 ribaundla Lakers'ı şampiyon yapıyor.",
+      "paragraphs": [
+        "[[time:16 Mayıs 1980]], Philadelphia. Lakers, 76ers karşısında seride 3-2 önde. Ama ligin en değerli oyuncusu [[name:Kareem Abdul-Jabbar]], 5. maçta ayak bileğini kötü burkmuş. O sakat ayağıyla dördüncü çeyrekte 14 sayı atıp maçı kazandırmış, ama doktorlar onu 6. maç için uçağa bile bindirmiyor.",
+        "Antrenör [[name:Paul Westhead]] cesur bir karar veriyor: 2,06 boyundaki oyun kurucu, 20 yaşındaki çaylak [[name:Magic Johnson]] maça pivot olarak başlayacak. Magic açılış hava atışını Caldwell Jones'a kaybediyor, ama maç boyunca beş pozisyonun hepsinde oynuyor. İlk yarı [[score:60-60]] bitiyor. Üçüncü çeyreği Lakers 14-0'lık seriyle açıyor; çeyrekte 16 sayı atan [[name:Jamaal Wilkes]] maçı 37 sayıyla bitiriyor.",
+        "76ers son beş dakikaya girerken farkı 103-101'e indiriyor. Magic son bölümde dokuz sayı daha atıyor ve Lakers [[score:123-107]] kazanıyor. Magic'in maçı: [[record:42 sayı|14/14 serbest atış]], 15 ribaund, 7 asist. Serinin en değerli oyuncusu seçiliyor. Julius Erving'in sözü: \"İnanılmaz, sadece inanılmaz.\" Bu, Lakers'ın dokuz yılda kazanacağı beş şampiyonluğun ilki."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1980_NBA_Finals"
+      ],
+      "questions": [
+        ["Magic Johnson 1980 Finalleri 6. maçta kaç sayı attı?", ["35", "38", "42", "51"], 2, "https://en.wikipedia.org/wiki/1980_NBA_Finals"],
+        ["1980 Finalleri 6. maçında Magic hangi sakat yıldızın yerine pivot oynadı?", ["Kareem Abdul-Jabbar", "Jamaal Wilkes", "Norm Nixon", "Jim Chones"], 0, "https://en.wikipedia.org/wiki/1980_NBA_Finals"],
+        ["1980 Finalleri 6. maçı hangi skorla bitti?", ["110-104", "123-107", "118-112", "109-102"], 1, "https://en.wikipedia.org/wiki/1980_NBA_Finals"],
+        ["1980'de Magic'i pivot oynatma kararını veren Lakers antrenörü kimdi?", ["Pat Riley", "Jack McKinney", "Bill Sharman", "Paul Westhead"], 3, "https://en.wikipedia.org/wiki/1980_NBA_Finals"]
+      ]
+    },
+    "ch6-s2": {
+      "summary": "7 Mayıs 1989, Richfield: Bulls–Cavaliers serisinin belirleyici 5. maçı. Michael Jordan son saniyede Craig Ehlo'nun üzerinden attığı şutla Bulls'a 101-100'lük galibiyeti ve tur atlamayı getiriyor: \"The Shot\".",
+      "paragraphs": [
+        "[[time:7 Mayıs 1989]], Ohio'daki [[name:Richfield Coliseum]], 20.273 seyirci. Doğu Konferansı ilk turunda seri 2-2. Üçüncü sıradaki Cleveland Cavaliers, altıncı sıradaki Chicago Bulls karşısında favori. 4. maçta [[name:Michael Jordan]] 50 sayı atmış, ama Bulls uzatmada kaybetmiş.",
+        "5. maç başa baş gidiyor: Bulls ilk yarıyı 46-48, üçüncü çeyreği 69-75 geride kapatıyor, ama son çeyreği 32-25 alıyor. Cavaliers'ın en skoreri 24 sayıyla Craig Ehlo. Son saniyelerde Cavaliers önde. Bulls son hücumunda topu Jordan'a veriyor; onu savunan oyuncu [[name:Craig Ehlo]].",
+        "Jordan, Ehlo'nun üzerinden son saniye şutunu atıyor ve top içeri giriyor: Bulls [[score:101-100]] kazanıyor ve seriyi [[score:3-2]] alıyor. Jordan maçı 44 sayıyla bitiriyor ve havaya sıçrayıp yumruklarını sallayarak sevinçle kutluyor. Bu an basketbol tarihine \"The Shot\" adıyla geçiyor. Bulls o yıl Konferans finaline yükseliyor ama Detroit'e takılıyor."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1989_NBA_playoffs",
+        "https://en.wikipedia.org/wiki/Craig_Ehlo",
+        "https://en.wikipedia.org/wiki/Michael_Jordan"
+      ],
+      "questions": [
+        ["\"The Shot\" maçı hangi skorla bitti?", ["99-98", "101-100", "103-101", "100-97"], 1, "https://en.wikipedia.org/wiki/1989_NBA_playoffs"],
+        ["Jordan \"The Shot\"u hangi oyuncunun üzerinden attı?", ["Mark Price", "Larry Nance", "Brad Daugherty", "Craig Ehlo"], 3, "https://en.wikipedia.org/wiki/Craig_Ehlo"],
+        ["Jordan \"The Shot\" maçında kaç sayı attı?", ["44", "50", "38", "32"], 0, "https://en.wikipedia.org/wiki/1989_NBA_playoffs"],
+        ["\"The Shot\" hangi salonda atıldı?", ["Chicago Stadium", "Boston Garden", "Richfield Coliseum", "The Palace"], 2, "https://en.wikipedia.org/wiki/1989_NBA_playoffs"]
+      ]
+    },
+    "ch6-s3": {
+      "summary": "1997 Finalleri 5. maç, Salt Lake City: gece mide rahatsızlığıyla yataktan kalkamayan Michael Jordan 38 sayı atıyor; Bulls 90-88 kazanıyor ve Jordan maç sonunda Scottie Pippen'in kollarına yığılıyor.",
+      "paragraphs": [
+        "1997 NBA Finalleri, Chicago Bulls–Utah Jazz, seri 2-2. Jazz, play-off'larda evinde 10'da 10 yapmış. 5. maçtan önceki gece saat 02.30'da [[name:Michael Jordan]] kusma ve ishalle uyanıyor. Antrenörleri oynayamayacağını söylüyor. Muhtemel sebep, bir gece önce söylenen pizza.",
+        "Jordan maçtan bir saat önce yataktan kalkıp [[name:Delta Center]]'a gidiyor ve ısınmaya çıkamıyor. Jazz, [[name:Karl Malone]] ve John Stockton'la ikinci çeyrekte 36-20 öne geçiyor. Halsiz Jordan o çeyrekte 17 sayı atıyor, devre 53-49 bitiyor. Dördüncü çeyrekte 15 sayı daha atıyor.",
+        "Bulls 85-84 gerideyken [[time:46,4 saniye]] kala Jordan serbest atışın birini sokuyor. Ardından Pippen'in pasıyla, [[time:25 saniye]] kala üçlüğü atıp Bulls'u 88-85 öne geçiriyor. Bulls maçı [[score:90-88]] kazanıyor. Jordan 44 dakikada 38 sayı atıyor. Maç sonunda bitkin halde [[name:Scottie Pippen]]'in kollarına yığılıyor; bu kare \"Grip Maçı\"nın simgesi oluyor. Bulls seriyi 6. maçta alıyor."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1997_NBA_Finals",
+        "https://en.wikipedia.org/wiki/Michael_Jordan"
+      ],
+      "questions": [
+        ["\"Grip Maçı\"nda Jordan kaç sayı attı?", ["31", "38", "44", "29"], 1, "https://en.wikipedia.org/wiki/1997_NBA_Finals"],
+        ["1997 Finalleri 5. maçı hangi skorla bitti?", ["90-88", "84-82", "97-93", "88-85"], 0, "https://en.wikipedia.org/wiki/1997_NBA_Finals"],
+        ["Jordan maç sonunda hangi takım arkadaşının kollarına yığıldı?", ["Dennis Rodman", "Steve Kerr", "Toni Kukoč", "Scottie Pippen"], 3, "https://en.wikipedia.org/wiki/1997_NBA_Finals"],
+        ["1997 Finalleri'nde Bulls'un rakibi kimdi?", ["Utah Jazz", "Seattle SuperSonics", "Phoenix Suns", "Houston Rockets"], 0, "https://en.wikipedia.org/wiki/1997_NBA_Finals"]
+      ]
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "stories": {
+    "ch9-s1": {
+      "summary": "Barselona 1992: Zé Roberto'nun Brezilya'sı sekiz maçın sekizini kazanıyor, finalde Hollanda'yı Palau Sant Jordi'de 3-0 yenip ülkenin ilk olimpiyat voleybol altınını alıyor; en değerli oyuncu Marcelo Negrão.",
+      "paragraphs": [
+        "Barselona olimpiyatlarının erkek voleybol turnuvası 26 Temmuz'da başlıyor; maçlar üç salonda oynanıyor. Antrenör [[name:Zé Roberto]]'nun Brezilya'sı grubu kayıpsız geçiyor: Güney Kore, Birleşik Takım, Hollanda, Küba ve Cezayir'i yeniyor. Kadroda Giovane, Tande, Paulão ve Carlão gibi isimler var. Grup maçında Hollanda'yı [[score:15-11, 15-9, 15-4]] ile geçmiş olmaları finalin habercisi.",
+        "Çeyrek finalde Japonya'yı 3-0, yarı finalde ABD'yi 3-1 yenen Brezilya, [[time:9 Ağustos 1992]]'de [[name:Palau Sant Jordi]]'de yeniden Hollanda'nın karşısında. Arie Selinger'in çalıştırdığı Hollanda'nın kadrosunda turnuvanın en iyi servisçisi seçilecek [[name:Ron Zwerver]] ve Peter Blangé var.",
+        "Final tek taraflı: Brezilya [[score:15-12, 15-8, 15-5]] ile kazanıp turnuvayı [[record:8'de 8|Barselona 1992'de tüm maçlar]] ile bitiriyor. Bu, Brezilya erkeklerinin ilk olimpiyat altını. Turnuvanın en değerli oyuncusu ve en iyi smaççısı [[name:Marcelo Negrão]], en iyi pasörü Maurício. Brezilya erkekleri ikinci olimpiyat altınını 2004 Atina'da alacak."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Volleyball_at_the_1992_Summer_Olympics_%E2%80%93_Men%27s_tournament",
+        "https://en.wikipedia.org/wiki/Brazil_men%27s_national_volleyball_team"
+      ],
+      "questions": [
+        ["Barselona 1992 erkek voleybol finalinde Brezilya kimi yendi?", ["İtalya", "ABD", "Hollanda", "Küba"], 2, "https://en.wikipedia.org/wiki/Volleyball_at_the_1992_Summer_Olympics_%E2%80%93_Men%27s_tournament"],
+        ["Barselona 1992 erkek voleybolunun en değerli oyuncusu kimdi?", ["Marcelo Negrão", "Maurício", "Ron Zwerver", "Giovane"], 0, "https://en.wikipedia.org/wiki/Volleyball_at_the_1992_Summer_Olympics_%E2%80%93_Men%27s_tournament"],
+        ["1992'de Brezilya'nın antrenörü kimdi?", ["Bernardinho", "Bebeto de Freitas", "Renan Dal Zotto", "Zé Roberto"], 3, "https://en.wikipedia.org/wiki/Volleyball_at_the_1992_Summer_Olympics_%E2%80%93_Men%27s_tournament"],
+        ["Brezilya Barselona 1992'de kaç maç kaybetti?", ["Hiç", "Bir", "İki", "Üç"], 0, "https://en.wikipedia.org/wiki/Volleyball_at_the_1992_Summer_Olympics_%E2%80%93_Men%27s_tournament"]
+      ]
+    },
+    "ch9-s2": {
+      "summary": "Kaptan Mireya Luis'in Küba'sı 1992, 1996 ve 2000'de üst üste üç olimpiyat altını kazanıyor. Sidney finalinde Rusya karşısında 0-2 geriden dönüyor.",
+      "paragraphs": [
+        "1,75 boyunda ama 339 santimetreye smaç vuran [[name:Mireya Luis]], 10 yaşında voleybola başlamış, 16 yaşında milli takımla 1983 Pan Amerikan Oyunları altınını kazanmış. 1989 Dünya Kupası'nın en değerli oyuncusu seçilmiş ve 1980'lerin sonundan beri Küba'nın kaptanı. Takımı [[name:Eugenio George]] çalıştırıyor. Olimpiyat altınlarının ilki [[time:1992]]'de Barselona'da geliyor.",
+        "Atlanta 1996 finali, [[time:3 Ağustos 1996]]: Küba, Çin'i [[score:3-1]] yeniyor. İlk seti 14-16 kaybediyor, sonra 15-12, 17-16 ve 15-6 ile maçı çeviriyor. Kadroda Luis'in yanında Regla Torres, Regla Bell ve Mirka Francia var.",
+        "Sidney 2000 finali, [[time:30 Eylül 2000]], Sydney Entertainment Centre: Rusya ilk iki seti 27-25 ve [[score:34-32]] alıyor. Küba geri dönüp sonraki üç seti 25-19, 25-18 ve 15-7 ile kazanıyor; maç 3-2 bitiyor. Turnuvanın en değerli oyuncusu [[name:Regla Torres]]. Luis üçüncü olimpiyat altınını alıyor; 2004'te Uluslararası Voleybol Onur Listesi'ne giriyor."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mireya_Luis",
+        "https://en.wikipedia.org/wiki/Cuba_women%27s_national_volleyball_team",
+        "https://en.wikipedia.org/wiki/Volleyball_at_the_1996_Summer_Olympics_%E2%80%93_Women%27s_tournament",
+        "https://en.wikipedia.org/wiki/Volleyball_at_the_2000_Summer_Olympics_%E2%80%93_Women%27s_tournament"
+      ],
+      "questions": [
+        ["Küba kadın voleybol takımı hangi üç olimpiyatta üst üste altın aldı?", ["1988, 1992, 1996", "1992, 1996, 2000", "1996, 2000, 2004", "1984, 1988, 1992"], 1, "https://en.wikipedia.org/wiki/Mireya_Luis"],
+        ["Sidney 2000 finalinde Küba'nın rakibi kimdi?", ["Çin", "Brezilya", "ABD", "Rusya"], 3, "https://en.wikipedia.org/wiki/Volleyball_at_the_2000_Summer_Olympics_%E2%80%93_Women%27s_tournament"],
+        ["Sidney 2000 finalinin ikinci seti kaç kaç bitti?", ["34-32", "27-25", "30-28", "25-19"], 0, "https://en.wikipedia.org/wiki/Volleyball_at_the_2000_Summer_Olympics_%E2%80%93_Women%27s_tournament"],
+        ["Sidney 2000 kadın voleybolunun en değerli oyuncusu kimdi?", ["Mireya Luis", "Regla Bell", "Regla Torres", "Mirka Francia"], 2, "https://en.wikipedia.org/wiki/Volleyball_at_the_2000_Summer_Olympics_%E2%80%93_Women%27s_tournament"]
+      ]
+    },
+    "ch9-s3": {
+      "summary": "Atlanta 1996 finali: Hollanda, Julio Velasco'nun İtalya'sını beş sette yeniyor; son set 17-15. Hollanda'nın tek olimpiyat altını, en değerli oyuncu Bas van de Goor.",
+      "paragraphs": [
+        "[[time:4 Ağustos 1996]], Atlanta. Erkek voleybol finalinde dört yıl önce Barselona'da gümüşle yetinen Hollanda, dönemin güçlü İtalya'sıyla karşılaşıyor. [[name:Joop Alberda]]'nın Hollanda'sında Barselona'dan kalan [[name:Peter Blangé]] ve Ron Zwerver'e Bas van de Goor eşlik ediyor. İtalya'yı Julio Velasco çalıştırıyor; kadroda Lorenzo Bernardi, Andrea Giani ve Andrea Zorzi var.",
+        "Setler el değiştiriyor: Hollanda [[score:15-12]], İtalya 15-9, Hollanda 16-14, İtalya 15-9. Beşinci sette iki puan fark gerekiyor ve seri 15'i geçiyor.",
+        "Hollanda son seti [[score:17-15]] alıp maçı [[score:3-2]] kazanıyor. Bu, Hollanda erkek voleybol takımının tarihindeki tek olimpiyat altını. Turnuvanın en değerli oyuncusu [[name:Bas van de Goor]]; Atlanta'da kadınlar turnuvasının en değerli oyuncusu da bir Hollandalı, Cintha Boersma. Turnuvanın maçları Omni Coliseum ile Stegeman Coliseum'da oynanmıştı. Hollanda aynı yıl Rotterdam'daki Dünya Ligi finallerinde de altın kazanıyor."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Volleyball_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament",
+        "https://en.wikipedia.org/wiki/Netherlands_men%27s_national_volleyball_team"
+      ],
+      "questions": [
+        ["Atlanta 1996 erkek voleybol finalinin son seti kaç kaç bitti?", ["15-13", "16-14", "17-15", "15-10"], 2, "https://en.wikipedia.org/wiki/Volleyball_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"],
+        ["1996 finalinde Hollanda'nın rakibi kimdi?", ["İtalya", "Brezilya", "Yugoslavya", "Rusya"], 0, "https://en.wikipedia.org/wiki/Volleyball_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"],
+        ["1996 erkek voleybolunun en değerli oyuncusu kimdi?", ["Peter Blangé", "Lorenzo Bernardi", "Ron Zwerver", "Bas van de Goor"], 3, "https://en.wikipedia.org/wiki/Volleyball_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"],
+        ["1996'da İtalya'nın antrenörü kimdi?", ["Zé Roberto", "Julio Velasco", "Joop Alberda", "Arie Selinger"], 1, "https://en.wikipedia.org/wiki/Volleyball_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"]
+      ]
+    }
+  }
+}

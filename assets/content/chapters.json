@@ -301,6 +301,7 @@
           ]
         },
         "image_ids": [
+          "ayrton-senna",
           "donington-park"
         ],
         "branch_question_ids": [
@@ -538,8 +539,8 @@
           ]
         },
         "image_ids": [
-          "komazawa-gymnasium",
-          "sata-isobe-1964"
+          "sata-isobe-1964",
+          "komazawa-gymnasium"
         ],
         "branch_question_ids": [
           "ch5-s2-q1",
@@ -626,11 +627,13 @@
         },
         "year": "1980",
         "summary": {
-          "tr": "1980 Finalleri 6. maç, Philadelphia: Magic Johnson sakat Kareem Abdul-Jabbar'ın yerine pivot oynar, 42 sayıyla Lakers'ı şampiyon yapar."
+          "tr": "1980 NBA Finalleri 6. maç, Philadelphia: sakat Kareem Abdul-Jabbar'ın yokluğunda 20 yaşındaki çaylak Magic Johnson pivot oynuyor; 42 sayı, 15 ribaundla Lakers'ı şampiyon yapıyor."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+            "[[time:16 Mayıs 1980]], Philadelphia. Lakers, 76ers karşısında seride 3-2 önde. Ama ligin en değerli oyuncusu [[name:Kareem Abdul-Jabbar]], 5. maçta ayak bileğini kötü burkmuş. O sakat ayağıyla dördüncü çeyrekte 14 sayı atıp maçı kazandırmış, ama doktorlar onu 6. maç için uçağa bile bindirmiyor.",
+            "Antrenör [[name:Paul Westhead]] cesur bir karar veriyor: 2,06 boyundaki oyun kurucu, 20 yaşındaki çaylak [[name:Magic Johnson]] maça pivot olarak başlayacak. Magic açılış hava atışını Caldwell Jones'a kaybediyor, ama maç boyunca beş pozisyonun hepsinde oynuyor. İlk yarı [[score:60-60]] bitiyor. Üçüncü çeyreği Lakers 14-0'lık seriyle açıyor; çeyrekte 16 sayı atan [[name:Jamaal Wilkes]] maçı 37 sayıyla bitiriyor.",
+            "76ers son beş dakikaya girerken farkı 103-101'e indiriyor. Magic son bölümde dokuz sayı daha atıyor ve Lakers [[score:123-107]] kazanıyor. Magic'in maçı: [[record:42 sayı|14/14 serbest atış]], 15 ribaund, 7 asist. Serinin en değerli oyuncusu seçiliyor. Julius Erving'in sözü: \"İnanılmaz, sadece inanılmaz.\" Bu, Lakers'ın dokuz yılda kazanacağı beş şampiyonluğun ilki."
           ]
         },
         "image_ids": [
@@ -639,11 +642,14 @@
           "the-spectrum"
         ],
         "branch_question_ids": [
-          "nba1",
-          "nba2",
-          "bb1"
+          "ch6-s1-q1",
+          "ch6-s1-q2",
+          "ch6-s1-q3",
+          "ch6-s1-q4"
         ],
-        "draft": true
+        "sources": [
+          "https://en.wikipedia.org/wiki/1980_NBA_Finals"
+        ]
       },
       {
         "id": "ch6-s2",
@@ -653,22 +659,29 @@
         },
         "year": "1989",
         "summary": {
-          "tr": "1989 ilk tur, Cleveland: Michael Jordan Craig Ehlo'nun üzerinden son saniye şutuyla Bulls'u 101-100 kazandırır."
+          "tr": "7 Mayıs 1989, Richfield: Bulls–Cavaliers serisinin belirleyici 5. maçı. Michael Jordan son saniyede Craig Ehlo'nun üzerinden attığı şutla Bulls'a 101-100'lük galibiyeti ve tur atlamayı getiriyor: \"The Shot\"."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+            "[[time:7 Mayıs 1989]], Ohio'daki [[name:Richfield Coliseum]], 20.273 seyirci. Doğu Konferansı ilk turunda seri 2-2. Üçüncü sıradaki Cleveland Cavaliers, altıncı sıradaki Chicago Bulls karşısında favori. 4. maçta [[name:Michael Jordan]] 50 sayı atmış, ama Bulls uzatmada kaybetmiş.",
+            "5. maç başa baş gidiyor: Bulls ilk yarıyı 46-48, üçüncü çeyreği 69-75 geride kapatıyor, ama son çeyreği 32-25 alıyor. Cavaliers'ın en skoreri 24 sayıyla Craig Ehlo. Son saniyelerde Cavaliers önde. Bulls son hücumunda topu Jordan'a veriyor; onu savunan oyuncu [[name:Craig Ehlo]].",
+            "Jordan, Ehlo'nun üzerinden son saniye şutunu atıyor ve top içeri giriyor: Bulls [[score:101-100]] kazanıyor ve seriyi [[score:3-2]] alıyor. Jordan maçı 44 sayıyla bitiriyor ve havaya sıçrayıp yumruklarını sallayarak sevinçle kutluyor. Bu an basketbol tarihine \"The Shot\" adıyla geçiyor. Bulls o yıl Konferans finaline yükseliyor ama Detroit'e takılıyor."
           ]
         },
         "image_ids": [
           "michael-jordan"
         ],
         "branch_question_ids": [
-          "nba2",
-          "bb1",
-          "bb-jordan-titles"
+          "ch6-s2-q1",
+          "ch6-s2-q2",
+          "ch6-s2-q3",
+          "ch6-s2-q4"
         ],
-        "draft": true
+        "sources": [
+          "https://en.wikipedia.org/wiki/1989_NBA_playoffs",
+          "https://en.wikipedia.org/wiki/Craig_Ehlo",
+          "https://en.wikipedia.org/wiki/Michael_Jordan"
+        ]
       },
       {
         "id": "ch6-s3",
@@ -678,24 +691,31 @@
         },
         "year": "1997",
         "summary": {
-          "tr": "1997 Finalleri 5. maç, Salt Lake City: grip hastası Michael Jordan 38 sayı atar; Scottie Pippen'in omzunda kalır."
+          "tr": "1997 Finalleri 5. maç, Salt Lake City: gece mide rahatsızlığıyla yataktan kalkamayan Michael Jordan 38 sayı atıyor; Bulls 90-88 kazanıyor ve Jordan maç sonunda Scottie Pippen'in kollarına yığılıyor."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+            "1997 NBA Finalleri, Chicago Bulls–Utah Jazz, seri 2-2. Jazz, play-off'larda evinde 10'da 10 yapmış. 5. maçtan önceki gece saat 02.30'da [[name:Michael Jordan]] kusma ve ishalle uyanıyor. Antrenörleri oynayamayacağını söylüyor. Muhtemel sebep, bir gece önce söylenen pizza.",
+            "Jordan maçtan bir saat önce yataktan kalkıp [[name:Delta Center]]'a gidiyor ve ısınmaya çıkamıyor. Jazz, [[name:Karl Malone]] ve John Stockton'la ikinci çeyrekte 36-20 öne geçiyor. Halsiz Jordan o çeyrekte 17 sayı atıyor, devre 53-49 bitiyor. Dördüncü çeyrekte 15 sayı daha atıyor.",
+            "Bulls 85-84 gerideyken [[time:46,4 saniye]] kala Jordan serbest atışın birini sokuyor. Ardından Pippen'in pasıyla, [[time:25 saniye]] kala üçlüğü atıp Bulls'u 88-85 öne geçiriyor. Bulls maçı [[score:90-88]] kazanıyor. Jordan 44 dakikada 38 sayı atıyor. Maç sonunda bitkin halde [[name:Scottie Pippen]]'in kollarına yığılıyor; bu kare \"Grip Maçı\"nın simgesi oluyor. Bulls seriyi 6. maçta alıyor."
           ]
         },
         "image_ids": [
           "michael-jordan",
           "scottie-pippen",
+          "karl-malone",
           "delta-center"
         ],
         "branch_question_ids": [
-          "bb1",
-          "bb-jordan-titles",
-          "bb-kareem-mvp"
+          "ch6-s3-q1",
+          "ch6-s3-q2",
+          "ch6-s3-q3",
+          "ch6-s3-q4"
         ],
-        "draft": true
+        "sources": [
+          "https://en.wikipedia.org/wiki/1997_NBA_Finals",
+          "https://en.wikipedia.org/wiki/Michael_Jordan"
+        ]
       }
     ],
     "bonus_question_ids": [
@@ -730,24 +750,32 @@
         },
         "year": "1976",
         "summary": {
-          "tr": "1976 sezonu: James Hunt, Niki Lauda'yı son yarışta (Fuji, yağmur) bir puanla geçip şampiyon olur."
+          "tr": "1976 sezonunun son yarışı Fuji'de sağanak altında: Niki Lauda iki turda pite girip çekiliyor, James Hunt lastik sorununa rağmen üçüncü bitirip şampiyonluğu bir puan farkla alıyor."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+            "[[time:24 Ekim 1976]], [[name:Fuji Speedway]], Japonya. Sezonun 16. ve son yarışı. Ferrari'nin [[name:Niki Lauda]]'sı, McLaren'in [[name:James Hunt]]'ından [[score:3 puan]] önde. Lauda'nın bu noktaya gelmesi bile mucize: Ağustos'ta Nürburgring'de yanan arabasından ölümün kıyısından dönmüştü.",
+            "Pole pozisyonu Lotus'la [[name:Mario Andretti]]'nin; Hunt ikinci, Lauda üçüncü sırada. Yarış gününe sağanak yağmur damgasını vuruyor. Hunt başlangıçta öne geçiyor. Lauda ikinci turun sonunda pite girip yarışı bırakıyor: \"Hayatım bir şampiyonluktan daha değerli.\" Larry Perkins, Carlos Pace ve Emerson Fittipaldi de aynı kararı veriyor.",
+            "Pist kurudukça Hunt'ın lastikleri dağılıyor; pite girip beşinciliğe düşüyor. Şampiyonluk için en az dördüncü olması gerek. [[time:71. tur]]da Alan Jones ile Clay Regazzoni'yi geçip üçüncülüğe çıkıyor. Yarışı Andretti kazanıyor. Hunt'ın aldığı 4 puan, şampiyonluğu Lauda'nın elinden [[record:1 puan|Sekiz yılın en yakın şampiyonluk farkı]] farkla alıyor. Ferrari ise Lauda'nın çekilmesine rağmen takımlar şampiyonluğunu kazanıyor."
           ]
         },
         "image_ids": [
           "james-hunt",
           "niki-lauda",
+          "mario-andretti",
           "fuji-speedway"
         ],
         "branch_question_ids": [
-          "f1-fangio",
-          "f1-istanbul-park",
-          "f1-verstappen-young"
+          "ch7-s1-q1",
+          "ch7-s1-q2",
+          "ch7-s1-q3",
+          "ch7-s1-q4"
         ],
-        "draft": true
+        "sources": [
+          "https://en.wikipedia.org/wiki/1976_Japanese_Grand_Prix",
+          "https://en.wikipedia.org/wiki/Niki_Lauda",
+          "https://en.wikipedia.org/wiki/James_Hunt"
+        ]
       },
       {
         "id": "ch7-s2",
@@ -757,11 +785,13 @@
         },
         "year": "1976",
         "summary": {
-          "tr": "1976 Almanya GP, Nürburgring: Niki Lauda Ferrari'siyle kaza yapıp yanar; altı hafta sonra Monza'da yarışa döner."
+          "tr": "1 Ağustos 1976, Nürburgring: Niki Lauda'nın Ferrari'si Bergwerk öncesinde alev alıyor; Arturo Merzario onu araçtan çekip çıkarıyor. Lauda yalnız iki yarış kaçırıp altı hafta sonra Monza'da dördüncü oluyor."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+            "[[time:1 Ağustos 1976]], Almanya Grand Prix'si. 22,8 kilometrelik [[name:Nürburgring Nordschleife]], \"Yeşil Cehennem\". Dünya şampiyonu [[name:Niki Lauda]] pistte yeterli itfaiye ve sağlık ekibi olmadığını söyleyip boykot öneriyor. Pilotlar oylamada boykotu [[score:1 oy]] farkla reddediyor ve yarış başlıyor.",
+            "[[time:İkinci tur]]da, Bergwerk virajından önceki hızlı sol kıvrımda Lauda'nın Ferrari 312T2'si sağa kayıp toprak sete çarpıyor ve alevler içinde piste geri dönüyor. Brett Lunger yanan Ferrari'ye, Harald Ertl de Lunger'ın arabasına çarpıyor. Arabasını durduran [[name:Arturo Merzario]] alevlerin arasına girip Lauda'nın emniyet kemerini açıyor ve onu dışarı çekiyor.",
+            "Lauda'nın başı ve elleri yanıyor, ciğerleri zehirli gazdan zarar görüyor. Hastanede komaya giriyor ve ona son dua okunuyor. Ama yalnızca iki yarış kaçırıyor. Kazadan altı hafta sonra Monza'daki İtalya Grand Prix'sine sargılı yanıklarıyla çıkıp [[score:4.]] oluyor. Nürburgring'deki yarışı [[name:James Hunt]] kazanmıştı. 1976, eski Nordschleife'de koşulan son Formula 1 yarışı oluyor."
           ]
         },
         "image_ids": [
@@ -770,11 +800,15 @@
           "nurburgring-nordschleife"
         ],
         "branch_question_ids": [
-          "f1-istanbul-park",
-          "f1-verstappen-young",
-          "f1-alonso"
+          "ch7-s2-q1",
+          "ch7-s2-q2",
+          "ch7-s2-q3",
+          "ch7-s2-q4"
         ],
-        "draft": true
+        "sources": [
+          "https://en.wikipedia.org/wiki/1976_German_Grand_Prix",
+          "https://en.wikipedia.org/wiki/Niki_Lauda"
+        ]
       },
       {
         "id": "ch7-s3",
@@ -784,23 +818,30 @@
         },
         "year": "1989",
         "summary": {
-          "tr": "1989 Japonya GP, Suzuka: McLaren takım arkadaşları Prost ve Senna şikanda çarpışır; şampiyonluk Prost'a gider."
+          "tr": "Suzuka 1989: McLaren'in iki yıldızı Prost ve Senna 47. turda şikanda çarpışıyor. Senna yarışı ilk bitiriyor ama diskalifiye ediliyor; şampiyonluk Prost'un."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+            "[[time:22 Ekim 1989]], [[name:Suzuka]] pisti, Japonya Grand Prix'si. McLaren'in iki pilotu iki yıldır birbirinin rakibi. [[name:Alain Prost]] şampiyonlukta [[score:76-60]] önde. Senna'nın şansını koruması için son iki yarışı da kazanması gerekiyor. Prost yarıştan önce takım patronu Ron Dennis'e, bu kez Senna'ya kapıyı açık bırakmayacağını söylüyor.",
+            "Senna sıralamada Prost'tan bir buçuk saniye hızlı, ama startta Prost öne geçiyor. Senna 40. turda Prost'a yetişiyor. [[time:53 turun 47.]]sinde 130R'den sonraki şikanda içeriden saldırıyor. Prost virajı dönerken iki araç birbirine çarpıyor ve kaçış yolunun ağzında yan yana duruyor.",
+            "Prost arabasından iniyor. [[name:Ayrton Senna]] ise görevlilere kendisini ittiriyor, motoru yeniden çalıştırıyor ve şikanı atlayarak piste dönüyor. Pitte burnunu değiştirip [[name:Alessandro Nannini]]'yi geçiyor ve yarışı ilk bitiriyor. Yarıştan sonra şikanı atladığı için diskalifiye ediliyor. Galibiyet Nannini'ye, kariyerinin tek zaferi olarak, şampiyonluk da Prost'a gidiyor."
           ]
         },
         "image_ids": [
           "alain-prost",
+          "ayrton-senna",
+          "alessandro-nannini",
           "suzuka-international-racing-course"
         ],
         "branch_question_ids": [
-          "f1-verstappen-young",
-          "f1-alonso",
-          "f1-lauda-half"
+          "ch7-s3-q1",
+          "ch7-s3-q2",
+          "ch7-s3-q3",
+          "ch7-s3-q4"
         ],
-        "draft": true
+        "sources": [
+          "https://en.wikipedia.org/wiki/1989_Japanese_Grand_Prix"
+        ]
       }
     ],
     "bonus_question_ids": [
@@ -835,11 +876,13 @@
         },
         "year": "1980",
         "summary": {
-          "tr": "Wimbledon 1980 finali: Björn Borg John McEnroe'yu 1-6, 7-5, 6-3, 6-7, 8-6 yener; dördüncü setteki 18-16'lık tie-break."
+          "tr": "Wimbledon 1980 finali: \"Buz Adam\" Björn Borg ile \"Yaramaz Çocuk\" John McEnroe karşı karşıya. McEnroe 20 dakikalık tie-break'i 18-16 alıyor, ama Borg beşinci seti 8-6 kazanıp üst üste beşinci Wimbledon'ını alıyor."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+            "Wimbledon 1980 finali, [[name:Centre Court]]. Turnuvanın bir ve iki numaralı seribaşları karşı karşıya ve iki zıt kişilik: dört yıldır Wimbledon'u kaybetmeyen \"Buz Adam\" [[name:Björn Borg]] ile servis-vole ustası \"Yaramaz Çocuk\" [[name:John McEnroe]]. Borg Açık Dönem rekoru olacak üst üste beşinci şampiyonluğunun peşinde. McEnroe, yarı finalde Jimmy Connors maçında hakemlerle tartıştığı için korta girerken yuhalanıyor.",
+            "McEnroe ilk seti [[score:6-1]] alıyor, Borg sonraki iki seti kazanıyor. Dördüncü set tie-break'e gidiyor. [[time:20 dakika]] süren bu tie-break'te McEnroe beş şampiyonluk puanını kurtarıp [[score:18-16]] kazanıyor. Bir muhabir bu tie-break'i sporun en sürükleyici anı diye anlatıyor.",
+            "Beşinci sette McEnroe, Borg'un servisini bir kez bile kıramıyor. Borg seti [[score:8-6]] alıyor ve maçı [[score:1-6, 7-5, 6-3, 6-7, 8-6]] kazanıyor. [[time:3 saat 53 dakika]] süren final, McEnroe'nun toplam yedi şampiyonluk puanını kurtardığı, o güne kadarki en büyük tenis maçı sayılıyor. Aynı yaz McEnroe, ABD Açık finalinde Borg'u beş sette yenerek rövanşı alıyor."
           ]
         },
         "image_ids": [
@@ -848,11 +891,15 @@
           "centre-court"
         ],
         "branch_question_ids": [
-          "tn-usopen",
-          "tn-ao",
-          "tn-love"
+          "ch8-s1-q1",
+          "ch8-s1-q2",
+          "ch8-s1-q3",
+          "ch8-s1-q4"
         ],
-        "draft": true
+        "sources": [
+          "https://en.wikipedia.org/wiki/1980_Wimbledon_Championships_%E2%80%93_Men%27s_singles_final",
+          "https://en.wikipedia.org/wiki/Borg%E2%80%93McEnroe_rivalry"
+        ]
       },
       {
         "id": "ch8-s2",
@@ -862,11 +909,13 @@
         },
         "year": "2017",
         "summary": {
-          "tr": "2017 Avustralya Açık finali: 35 yaşındaki Roger Federer beşinci sette geriden gelip Rafael Nadal'ı 6-3'le yener."
+          "tr": "Avustralya Açık 2017 finali: altı ay sakatlıktan dönen 35 yaşındaki Roger Federer, beşinci sette 1-3 gerideyken üst üste beş oyun alıp Rafael Nadal'ı yeniyor ve 18. Grand Slam'ine ulaşıyor."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+            "Avustralya Açık 2017 finali, Melbourne'deki [[name:Rod Laver Arena]]. İki eski rakip sakatlık dolu bir yılın ardından dönüyor. 35 yaşındaki [[name:Roger Federer]], dizi yüzünden altı ay korttan uzak kalmış ve dünya 17 numarasına düşmüş. 30 yaşındaki [[name:Rafael Nadal]] dokuzuncu sırada ve ikili arasındaki Grand Slam maçlarında altı maçtır kazanan hep o.",
+            "Setler el değiştiriyor: Federer [[score:6-4]], Nadal 6-3, Federer 6-1, Nadal 6-3. Beşinci setin başında Federer sağlık molası alıyor. Nadal ilk oyunda Federer'in servisini kırıp [[score:3-1]] öne geçiyor. Sonra Federer üst üste beş oyun alıyor. Bu seride 26 vuruşluk bir ralli, seyircileri neredeyse bir dakika ayakta alkışlatıyor.",
+            "Federer 5-3'te maç için servis atıyor ve 15-40 geriden gelip şampiyonluk puanına ulaşıyor. İkinci şampiyonluk puanında forehand'i çizgiye düşüyor. Nadal Hawk-Eye'a başvuruyor, karar değişmiyor. Federer [[time:3 saat 38 dakika]] sonra [[score:6-4, 3-6, 6-1, 3-6, 6-3]] kazanıyor. Bu, onun 18. Grand Slam'i ve 2007 Wimbledon'dan beri Nadal'a karşı ilk Grand Slam galibiyeti."
           ]
         },
         "image_ids": [
@@ -875,11 +924,14 @@
           "rod-laver-arena"
         ],
         "branch_question_ids": [
-          "tn-ao",
-          "tn-love",
-          "tn-federer-wim"
+          "ch8-s2-q1",
+          "ch8-s2-q2",
+          "ch8-s2-q3",
+          "ch8-s2-q4"
         ],
-        "draft": true
+        "sources": [
+          "https://en.wikipedia.org/wiki/2017_Australian_Open_%E2%80%93_Men%27s_singles_final"
+        ]
       },
       {
         "id": "ch8-s3",
@@ -889,11 +941,13 @@
         },
         "year": "1988",
         "summary": {
-          "tr": "1988: Steffi Graf dört Grand Slam'i ve Seul olimpiyat altınını aynı yıl kazanır."
+          "tr": "1988: Steffi Graf dört Grand Slam'i ve Seul olimpiyat altınını aynı yıl kazanıyor; tarihin ilk \"Altın Slam\"i. Roland Garros finali 32 dakika süren 6-0, 6-0."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+            "[[time:1988]]. 18 yaşındaki [[name:Steffi Graf]] bir yıl önce Navratilova ile Evert'in hâkimiyetini bitirip dünya bir numarası olmuş. Yıla Avustralya Açık'ta Chris Evert'i [[score:6-1, 7-6]] yenerek başlıyor; turnuvada tek set vermiyor.",
+            "Roland Garros finalinde Natasha Zvereva'yı [[score:6-0, 6-0]] yeniyor. Maç kâğıtta 34 dakika sürüyor ama yağmur arası yüzünden kortta geçen süre yalnız 32 dakika. Zvereva tüm maçta 13 puan alabiliyor. Bu, Açık Dönem'in Grand Slam finallerindeki ilk 6-0, 6-0'ı. Wimbledon'da altı yıldır şampiyon olan Martina Navratilova'ya karşı 7-5, 2-0 gerideyken dönüp 5-7, 6-2, 6-1 kazanıyor.",
+            "ABD Açık finalinde [[name:Gabriela Sabatini]]'yi 6-3, 3-6, 6-1 yenip Grand Slam'i tamamlıyor; bunu kendisinden önce yalnız iki kadın başarmış. Ardından [[name:Seul]] olimpiyatlarının altın madalya maçında yine Sabatini'yi 6-3, 6-3 geçiyor. Basının \"Altın Slam\" dediği bu başarıya ulaşan ilk tenisçi Graf. Üç farklı zeminde tamamlanmış tek Grand Slam de onunki."
           ]
         },
         "image_ids": [
@@ -901,11 +955,14 @@
           "gabriela-sabatini"
         ],
         "branch_question_ids": [
-          "tn-love",
-          "tn-federer-wim",
-          "tn-slams"
+          "ch8-s3-q1",
+          "ch8-s3-q2",
+          "ch8-s3-q3",
+          "ch8-s3-q4"
         ],
-        "draft": true
+        "sources": [
+          "https://en.wikipedia.org/wiki/Steffi_Graf"
+        ]
       }
     ],
     "bonus_question_ids": [
@@ -940,20 +997,29 @@
         },
         "year": "1992",
         "summary": {
-          "tr": "1992 olimpiyat finali: Brezilya erkekleri Hollanda'yı yener; \"Altın Nesil\"in başlangıcı."
+          "tr": "Barselona 1992: Zé Roberto'nun Brezilya'sı sekiz maçın sekizini kazanıyor, finalde Hollanda'yı Palau Sant Jordi'de 3-0 yenip ülkenin ilk olimpiyat voleybol altınını alıyor; en değerli oyuncu Marcelo Negrão."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+            "Barselona olimpiyatlarının erkek voleybol turnuvası 26 Temmuz'da başlıyor; maçlar üç salonda oynanıyor. Antrenör [[name:Zé Roberto]]'nun Brezilya'sı grubu kayıpsız geçiyor: Güney Kore, Birleşik Takım, Hollanda, Küba ve Cezayir'i yeniyor. Kadroda Giovane, Tande, Paulão ve Carlão gibi isimler var. Grup maçında Hollanda'yı [[score:15-11, 15-9, 15-4]] ile geçmiş olmaları finalin habercisi.",
+            "Çeyrek finalde Japonya'yı 3-0, yarı finalde ABD'yi 3-1 yenen Brezilya, [[time:9 Ağustos 1992]]'de [[name:Palau Sant Jordi]]'de yeniden Hollanda'nın karşısında. Arie Selinger'in çalıştırdığı Hollanda'nın kadrosunda turnuvanın en iyi servisçisi seçilecek [[name:Ron Zwerver]] ve Peter Blangé var.",
+            "Final tek taraflı: Brezilya [[score:15-12, 15-8, 15-5]] ile kazanıp turnuvayı [[record:8'de 8|Barselona 1992'de tüm maçlar]] ile bitiriyor. Bu, Brezilya erkeklerinin ilk olimpiyat altını. Turnuvanın en değerli oyuncusu ve en iyi smaççısı [[name:Marcelo Negrão]], en iyi pasörü Maurício. Brezilya erkekleri ikinci olimpiyat altınını 2004 Atina'da alacak."
           ]
         },
-        "image_ids": [],
-        "branch_question_ids": [
-          "v1",
-          "v2",
-          "v3"
+        "image_ids": [
+          "ze-roberto",
+          "palau-sant-jordi"
         ],
-        "draft": true
+        "branch_question_ids": [
+          "ch9-s1-q1",
+          "ch9-s1-q2",
+          "ch9-s1-q3",
+          "ch9-s1-q4"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Volleyball_at_the_1992_Summer_Olympics_%E2%80%93_Men%27s_tournament",
+          "https://en.wikipedia.org/wiki/Brazil_men%27s_national_volleyball_team"
+        ]
       },
       {
         "id": "ch9-s2",
@@ -963,22 +1029,31 @@
         },
         "year": "1992",
         "summary": {
-          "tr": "Küba kadınları Mireya Luis önderliğinde 1992, 1996 ve 2000'de üst üste üç olimpiyat altını kazanır."
+          "tr": "Kaptan Mireya Luis'in Küba'sı 1992, 1996 ve 2000'de üst üste üç olimpiyat altını kazanıyor. Sidney finalinde Rusya karşısında 0-2 geriden dönüyor."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+            "1,75 boyunda ama 339 santimetreye smaç vuran [[name:Mireya Luis]], 10 yaşında voleybola başlamış, 16 yaşında milli takımla 1983 Pan Amerikan Oyunları altınını kazanmış. 1989 Dünya Kupası'nın en değerli oyuncusu seçilmiş ve 1980'lerin sonundan beri Küba'nın kaptanı. Takımı [[name:Eugenio George]] çalıştırıyor. Olimpiyat altınlarının ilki [[time:1992]]'de Barselona'da geliyor.",
+            "Atlanta 1996 finali, [[time:3 Ağustos 1996]]: Küba, Çin'i [[score:3-1]] yeniyor. İlk seti 14-16 kaybediyor, sonra 15-12, 17-16 ve 15-6 ile maçı çeviriyor. Kadroda Luis'in yanında Regla Torres, Regla Bell ve Mirka Francia var.",
+            "Sidney 2000 finali, [[time:30 Eylül 2000]], Sydney Entertainment Centre: Rusya ilk iki seti 27-25 ve [[score:34-32]] alıyor. Küba geri dönüp sonraki üç seti 25-19, 25-18 ve 15-7 ile kazanıyor; maç 3-2 bitiyor. Turnuvanın en değerli oyuncusu [[name:Regla Torres]]. Luis üçüncü olimpiyat altınını alıyor; 2004'te Uluslararası Voleybol Onur Listesi'ne giriyor."
           ]
         },
         "image_ids": [
-          "mireya-luis"
+          "mireya-luis",
+          "sydney-entertainment-centre"
         ],
         "branch_question_ids": [
-          "v2",
-          "v3",
-          "vb-inventor"
+          "ch9-s2-q1",
+          "ch9-s2-q2",
+          "ch9-s2-q3",
+          "ch9-s2-q4"
         ],
-        "draft": true
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mireya_Luis",
+          "https://en.wikipedia.org/wiki/Cuba_women%27s_national_volleyball_team",
+          "https://en.wikipedia.org/wiki/Volleyball_at_the_1996_Summer_Olympics_%E2%80%93_Women%27s_tournament",
+          "https://en.wikipedia.org/wiki/Volleyball_at_the_2000_Summer_Olympics_%E2%80%93_Women%27s_tournament"
+        ]
       },
       {
         "id": "ch9-s3",
@@ -988,23 +1063,31 @@
         },
         "year": "1996",
         "summary": {
-          "tr": "1996 olimpiyat finali: Hollanda erkekleri İtalya'yı beş sette yener; Peter Blangé, Ron Zwerver."
+          "tr": "Atlanta 1996 finali: Hollanda, Julio Velasco'nun İtalya'sını beş sette yeniyor; son set 17-15. Hollanda'nın tek olimpiyat altını, en değerli oyuncu Bas van de Goor."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+            "[[time:4 Ağustos 1996]], Atlanta. Erkek voleybol finalinde dört yıl önce Barselona'da gümüşle yetinen Hollanda, dönemin güçlü İtalya'sıyla karşılaşıyor. [[name:Joop Alberda]]'nın Hollanda'sında Barselona'dan kalan [[name:Peter Blangé]] ve Ron Zwerver'e Bas van de Goor eşlik ediyor. İtalya'yı Julio Velasco çalıştırıyor; kadroda Lorenzo Bernardi, Andrea Giani ve Andrea Zorzi var.",
+            "Setler el değiştiriyor: Hollanda [[score:15-12]], İtalya 15-9, Hollanda 16-14, İtalya 15-9. Beşinci sette iki puan fark gerekiyor ve seri 15'i geçiyor.",
+            "Hollanda son seti [[score:17-15]] alıp maçı [[score:3-2]] kazanıyor. Bu, Hollanda erkek voleybol takımının tarihindeki tek olimpiyat altını. Turnuvanın en değerli oyuncusu [[name:Bas van de Goor]]; Atlanta'da kadınlar turnuvasının en değerli oyuncusu da bir Hollandalı, Cintha Boersma. Turnuvanın maçları Omni Coliseum ile Stegeman Coliseum'da oynanmıştı. Hollanda aynı yıl Rotterdam'daki Dünya Ligi finallerinde de altın kazanıyor."
           ]
         },
         "image_ids": [
           "ron-zwerver",
-          "peter-blange"
+          "peter-blange",
+          "bas-van-de-goor",
+          "omni-coliseum"
         ],
         "branch_question_ids": [
-          "v3",
-          "vb-inventor",
-          "vb-fifth-set"
+          "ch9-s3-q1",
+          "ch9-s3-q2",
+          "ch9-s3-q3",
+          "ch9-s3-q4"
         ],
-        "draft": true
+        "sources": [
+          "https://en.wikipedia.org/wiki/Volleyball_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament",
+          "https://en.wikipedia.org/wiki/Netherlands_men%27s_national_volleyball_team"
+        ]
       }
     ],
     "bonus_question_ids": [
@@ -1039,11 +1122,13 @@
         },
         "year": "1986",
         "summary": {
-          "tr": "1986 Dünya Kupası çeyrek final, Mexico City (Estadio Azteca): Diego Maradona önce elle, sonra 60 metrelik koşuyla gol atar; Arjantin İngiltere'yi 2-1 yener, kaleci Peter Shilton."
+          "tr": "22 Haziran 1986, Estadio Azteca: Diego Maradona 51. dakikada elle, dört dakika sonra beş İngiliz'i geçerek gol atıyor. Arjantin İngiltere'yi 2-1 yeniyor; ikinci gol \"Yüzyılın Golü\" seçiliyor."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+            "[[time:22 Haziran 1986]], Mexico City'deki [[name:Estadio Azteca]], 114.580 seyirci. Dünya Kupası çeyrek finali: Arjantin–İngiltere. Falkland Savaşı'nın üzerinden dört yıl geçmiş ve maç duygusal olarak çok gergin. İlk yarıda İngiltere kalecisi [[name:Peter Shilton]], kaptan [[name:Diego Maradona]]'nın yarattığı birkaç fırsatı kurtarıyor.",
+            "[[time:51. dakika]]da Steve Hodge'un ceza alanına doğru geri çeldiği topa Shilton çıkıyor. Ondan 18 santim kısa Maradona havaya yükselip topu eliyle ağlara gönderiyor. Hakemler eli görmüyor ve gol geçerli sayılıyor. Maradona maçtan sonra golün \"biraz Maradona'nın kafasıyla, biraz da Tanrı'nın eliyle\" atıldığını söylüyor.",
+            "[[time:Dört dakika sonra]] Maradona topu kendi yarı sahasında alıyor. 60 yardlık (yaklaşık 55 metre), 10 saniyelik koşusunda Peter Beardsley, Peter Reid, Terry Butcher (iki kez) ve Terry Fenwick'i geçiyor, Shilton'ı da çalımla yere oturtup topu boş kaleye yolluyor: [[score:2-0]]. Gary Lineker'in 81. dakikadaki golü yetmiyor ve maç [[score:2-1]] bitiyor. Bu ikinci gol 2002'de FIFA'nın oylamasında [[record:Yüzyılın Golü|FIFA.com oylaması, 2002]] seçiliyor."
           ]
         },
         "image_ids": [
@@ -1051,11 +1136,14 @@
           "estadio-azteca"
         ],
         "branch_question_ids": [
-          "ucl3",
-          "pl1",
-          "pl2"
+          "ch10-s1-q1",
+          "ch10-s1-q2",
+          "ch10-s1-q3",
+          "ch10-s1-q4"
         ],
-        "draft": true
+        "sources": [
+          "https://en.wikipedia.org/wiki/Argentina_v_England_(1986_FIFA_World_Cup)"
+        ]
       },
       {
         "id": "ch10-s2",
@@ -1065,23 +1153,32 @@
         },
         "year": "1986",
         "summary": {
-          "tr": "1986 finali, Azteca: Arjantin–Batı Almanya 3-2; 83. dakikada Maradona'nın pasıyla Jorge Burruchaga galibiyet golünü atar."
+          "tr": "29 Haziran 1986, Azteca finali: Arjantin 2-0 öndeyken Batı Almanya 74. ve 81. dakikalarda eşitliyor. Üç dakika sonra Maradona'nın pasıyla Jorge Burruchaga galibiyet golünü atıyor: 3-2."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+            "[[time:29 Haziran 1986]], yine [[name:Estadio Azteca]], 114.600 seyirci. Dünya Kupası finali: Arjantin–Batı Almanya. Hakem Brezilyalı Romualdo Arppi Filho. Arjantin finale İngiltere ve Belçika'yı yenerek gelmiş, Batı Almanya ise Fransa'yı.",
+            "22. dakikada Lothar Matthäus Maradona'yı düşürüp sarı kart görüyor. Burruchaga'nın kullandığı serbest vuruşta [[name:José Luis Brown]] kafayla ilk golü atıyor. 56. dakikada Héctor Enrique'nin pasıyla Jorge Valdano skoru 2-0 yapıyor. Sonra Almanlar geri dönüyor: Andreas Brehme'nin kornerlerinden önce [[time:74. dakika]]da Karl-Heinz Rummenigge, sonra 81. dakikada Rudi Völler'in kafası. Skor 2-2.",
+            "Eşitlikten üç dakika sonra, normal sürenin bitimine altı dakika kala, Maradona sağ kanada [[name:Jorge Burruchaga]]'ya pasını veriyor. Burruchaga kaleci Toni Schumacher'i geçen şutuyla topu uzak köşeye gönderiyor. Arjantin finali [[score:3-2]] kazanıyor ve 1978'den sonra ikinci Dünya Kupası'nı alıyor. Maradona turnuvanın en iyi oyuncusu seçilip Altın Top'u alıyor."
           ]
         },
         "image_ids": [
           "diego-maradona",
+          "jorge-valdano",
+          "lothar-matthaus",
           "estadio-azteca"
         ],
         "branch_question_ids": [
-          "pl1",
-          "pl2",
-          "ll1"
+          "ch10-s2-q1",
+          "ch10-s2-q2",
+          "ch10-s2-q3",
+          "ch10-s2-q4"
         ],
-        "draft": true
+        "sources": [
+          "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_final",
+          "https://en.wikipedia.org/wiki/Jorge_Burruchaga",
+          "https://en.wikipedia.org/wiki/Argentina_v_England_(1986_FIFA_World_Cup)"
+        ]
       },
       {
         "id": "ch10-s3",
@@ -1091,23 +1188,30 @@
         },
         "year": "1958",
         "summary": {
-          "tr": "1958 finali, Stockholm (Råsunda): 17 yaşındaki Pelé iki gol atar; Brezilya ev sahibi İsveç'i 5-2 yener, ilk Dünya Kupası'nı kazanır."
+          "tr": "29 Haziran 1958, Råsunda: 17 yaşındaki Pelé finalde iki gol atıyor ve Brezilya ev sahibi İsveç'i 5-2 yeniyor. Brezilya ilk Dünya Kupası'nı kazanıyor; Pelé finalde gol atan en genç futbolcu."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+            "[[time:29 Haziran 1958]], Stockholm yakınlarındaki Solna'da [[name:Råsunda Stadyumu]], 49.737 seyirci. Dünya Kupası finali: ev sahibi İsveç–Brezilya. Turnuvaya diz sakatlığıyla gelen 17 yaşındaki [[name:Pelé]] ilk iki maçı kaçırmış. Antrenör Vicente Feola onu yine de oynatmış; Pelé çeyrek finalde Galler'e golünü atmış, yarı finalde Fransa'ya ikinci yarıda hat-trick yapmış.",
+            "İsveç [[time:4. dakika]]da kaptan [[name:Nils Liedholm]]'ün golüyle öne geçiyor. Vavá 9. ve 32. dakikalarda iki gol atıp devreyi 2-1 Brezilya lehine kapatıyor. 55. dakikada Pelé topu ceza alanında kontrol ediyor, savunmacının üzerinden aşırıp vole vuruşla ağlara gönderiyor. Bu gol Dünya Kupası tarihinin en güzel gollerinden biri sayılıyor. Zagallo 68. dakikada farkı 4-1'e çıkarıyor.",
+            "Simonsson'un 80. dakikadaki golünden sonra uzatmada Pelé kafayla son golü atıyor. Brezilya [[score:5-2]] kazanıp ilk Dünya Kupası'nı alıyor. Maç bitince Pelé sahada bayılıyor; Garrincha onu ayıltıyor, Pelé ağlıyor. [[record:17 yaş 249 gün|Dünya Kupası finalinde gol atan en genç oyuncu]] ile tarihe geçiyor ve turnuvanın en iyi genç oyuncusu seçiliyor."
           ]
         },
         "image_ids": [
           "pele",
+          "nils-liedholm",
           "rasunda-stadium"
         ],
         "branch_question_ids": [
-          "pl2",
-          "ll1",
-          "fb-wc-1930"
+          "ch10-s3-q1",
+          "ch10-s3-q2",
+          "ch10-s3-q3",
+          "ch10-s3-q4"
         ],
-        "draft": true
+        "sources": [
+          "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_final",
+          "https://en.wikipedia.org/wiki/Pel%C3%A9"
+        ]
       }
     ],
     "bonus_question_ids": [
@@ -1155,6 +1259,7 @@
         },
         "image_ids": [
           "riccardo-patrese",
+          "ayrton-senna",
           "interlagos-circuit"
         ],
         "branch_question_ids": [
@@ -1181,6 +1286,7 @@
         },
         "image_ids": [
           "nigel-mansell",
+          "ayrton-senna",
           "circuit-de-monaco"
         ],
         "branch_question_ids": [
@@ -1206,6 +1312,7 @@
           ]
         },
         "image_ids": [
+          "ayrton-senna",
           "autodromo-enzo-e-dino-ferrari"
         ],
         "branch_question_ids": [
@@ -4773,6 +4880,7 @@
         },
         "image_ids": [
           "alain-prost",
+          "ayrton-senna",
           "circuit-de-monaco"
         ],
         "branch_question_ids": [

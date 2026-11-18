@@ -36,6 +36,15 @@
     "modified": false
   },
   {
+    "id": "alessandro-nannini",
+    "title": "Alessandro Nannini - Alfa Corse - Alfa Romeo 155 V6 TI 94 (46745279511).jpg",
+    "author": "Martin Lee from London, UK",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File%3AAlessandro_Nannini_-_Alfa_Corse_-_Alfa_Romeo_155_V6_TI_94_%2846745279511%29.jpg",
+    "modified": false
+  },
+  {
     "id": "allen-iverson",
     "title": "Allen Iverson Detroit Pistons.jpg",
     "author": "Keith Allison",
@@ -171,12 +180,30 @@
     "modified": false
   },
   {
+    "id": "ayrton-senna",
+    "title": "Ayrton Senna during the race in Spa-Francorchamps on 25 August 1991.jpg",
+    "author": "George Voudouris",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File%3AAyrton_Senna_during_the_race_in_Spa-Francorchamps_on_25_August_1991.jpg",
+    "modified": false
+  },
+  {
     "id": "bartosz-kurek",
     "title": "Bartosz Kurek (2018).JPG",
     "author": "Katarzyna M. Kozłowska from Łódź, Poland",
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "source_url": "https://commons.wikimedia.org/wiki/File%3ABartosz_Kurek_%282018%29.JPG",
+    "modified": false
+  },
+  {
+    "id": "bas-van-de-goor",
+    "title": "Bas van de Goor.jpg",
+    "author": "Guus Herbschleb",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File%3ABas_van_de_Goor.jpg",
     "modified": false
   },
   {
@@ -999,6 +1026,15 @@
     "modified": false
   },
   {
+    "id": "jorge-valdano",
+    "title": "Jorge Valdano .jpg",
+    "author": "Xabier Cañas",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File%3AJorge_Valdano_.jpg",
+    "modified": false
+  },
+  {
     "id": "juan-alberto-schiaffino",
     "title": "Juan Alberto Schiaffino.jpg",
     "author": "Magliarossonera.it",
@@ -1041,6 +1077,15 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "source_url": "https://commons.wikimedia.org/wiki/File%3AKareem_Abdul-Jabbar_May_2014.jpg",
+    "modified": false
+  },
+  {
+    "id": "karl-malone",
+    "title": "NBA HOF’er Karl Malone visits Barksdale (9) (cropped).jpg",
+    "author": "Airman 1st Class Jacob B. Wrightsman",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File%3ANBA_HOF%E2%80%99er_Karl_Malone_visits_Barksdale_%289%29_%28cropped%29.jpg",
     "modified": false
   },
   {
@@ -1224,6 +1269,15 @@
     "modified": false
   },
   {
+    "id": "lothar-matthaus",
+    "title": "2019 Lothar Matthäus.jpg",
+    "author": "Steffen Prößdorf",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File%3A2019_Lothar_Matth%C3%A4us.jpg",
+    "modified": false
+  },
+  {
     "id": "luis-scola",
     "title": "Luis Scola Italy (cropped).jpg",
     "author": "Basketinside il basket a 360°",
@@ -1311,6 +1365,15 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source_url": "https://commons.wikimedia.org/wiki/File%3AMarco_Van_Basten.jpg",
+    "modified": false
+  },
+  {
+    "id": "mario-andretti",
+    "title": "Mario Andretti Goodwood Festival of Speed 2021 (cropped).jpg",
+    "author": "United Autosports",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File%3AMario_Andretti_Goodwood_Festival_of_Speed_2021_%28cropped%29.jpg",
     "modified": false
   },
   {
@@ -1521,6 +1584,15 @@
     "modified": false
   },
   {
+    "id": "nils-liedholm",
+    "title": "Nils Liedholm - AS Roma - ca. 1975.jpg",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File%3ANils_Liedholm_-_AS_Roma_-_ca._1975.jpg",
+    "modified": false
+  },
+  {
     "id": "novak-djokovic",
     "title": "Novak Djokovic Paris 2024 Olympic Games (cropped).jpg",
     "author": "Andymiah",
@@ -1584,6 +1656,15 @@
     "modified": false
   },
   {
+    "id": "omni-coliseum",
+    "title": "Omni Coliseum 1979.jpg",
+    "author": "Acroterion",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File%3AOmni_Coliseum_1979.jpg",
+    "modified": false
+  },
+  {
     "id": "oracle-arena",
     "title": "Oakland Arena.jpg",
     "author": "Quintin Soloviev",
@@ -1599,6 +1680,15 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "source_url": "https://commons.wikimedia.org/wiki/File%3AOtto_Rehhagel_01-2.jpg",
+    "modified": false
+  },
+  {
+    "id": "palau-sant-jordi",
+    "title": "Interior del Palau San Jordi antes de la final.jpg",
+    "author": "Vanbasten 23",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File%3AInterior_del_Palau_San_Jordi_antes_de_la_final.jpg",
     "modified": false
   },
   {
@@ -2079,6 +2169,15 @@
     "modified": false
   },
   {
+    "id": "sydney-entertainment-centre",
+    "title": "Haymarket NSW 2000, Australia - panoramio (14).jpg",
+    "author": "Maksym Kozlenko",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File%3AHaymarket_NSW_2000%2C_Australia_-_panoramio_%2814%29.jpg",
+    "modified": false
+  },
+  {
     "id": "td-garden",
     "title": "TD Garden (54960947755).jpg",
     "author": "ajay_suresh",
@@ -2238,6 +2337,15 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source_url": "https://commons.wikimedia.org/wiki/File%3ANorth_Grandstand_at_the_Yas_Marina_circuit_in_Abu_Dhabi.jpg",
+    "modified": false
+  },
+  {
+    "id": "ze-roberto",
+    "title": "2022-09-17 Deutschland gegen Brasilien (Volleyball-Freundschaftsspiel der Frauen) by Sandro Halank–078.jpg",
+    "author": "Sandro Halank, Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File%3A2022-09-17_Deutschland_gegen_Brasilien_%28Volleyball-Freundschaftsspiel_der_Frauen%29_by_Sandro_Halank%E2%80%93078.jpg",
     "modified": false
   },
   {

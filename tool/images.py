@@ -399,7 +399,7 @@ def cmd_auto(story: str | None, dry: bool) -> None:
               "| Hikaye | Tür | id | Seçilen dosya | Lisans | Yazar |", "|---|---|---|---|---|---|"]
     missing = []
     for w in wanted:
-        if story and w["story"] != story:
+        if story and w["story"] not in story.split(","):
             continue
         if w["id"] in have:
             continue
@@ -441,9 +441,30 @@ def cmd_auto(story: str | None, dry: bool) -> None:
                 if w["id"] not in ids:
                     ids.append(w["id"])
     CHAPTERS_JSON.write_text(json.dumps(chapters, ensure_ascii=False, indent=2) + "\n")
-    REVIEW_MD.write_text("\n".join(report) + "\n")
     cmd_build()
+    cmd_review()
     print(f"\nreview → {REVIEW_MD.relative_to(ROOT)}")
+
+
+def cmd_review() -> None:
+    """Full review table of every attached photo + what is still missing (offline)."""
+    wanted = json.loads(WANTED_JSON.read_text())
+    by = {s["id"]: s for s in _load_sources()}
+    rows = ["# Fotoğraf seçimleri", "",
+            "Kontrol: yanlış kişi/mekân görürsen satırı bildir (ya da dosya adını `tool/images/rejected.json`'a ekle).", "",
+            "| Hikaye | Tür | id | Dosya | Lisans | Yazar |", "|---|---|---|---|---|---|"]
+    missing = []
+    for w in wanted:
+        s = by.get(w["id"])
+        if not s:
+            missing.append(w)
+            continue
+        rows.append(f"| {w['story']} | {w['kind']} | {w['id']} | [{s['title'].removeprefix('File:')}]({s['source_url']}) | "
+                    f"{s['license']} | {(s.get('author') or '')[:40]} |")
+    rows += ["", f"## Bulunamayanlar ({len(missing)})", ""]
+    rows += [f"- {m['story']} · {m['kind']} · {m['query']}" for m in missing]
+    REVIEW_MD.write_text("\n".join(rows) + "\n")
+    print(f"review → {REVIEW_MD.relative_to(ROOT)} ({len(wanted) - len(missing)} attached, {len(missing)} missing)")
 
 
 def cmd_wanted(story: str | None) -> None:
@@ -468,8 +489,11 @@ def main() -> None:
     wa = sub.add_parser("wanted"); wa.add_argument("--story")
     au = sub.add_parser("auto"); au.add_argument("--story"); au.add_argument("--dry", action="store_true")
     sub.add_parser("build")
+    sub.add_parser("review")
     a = ap.parse_args()
-    if a.cmd == "search":
+    if a.cmd == "review":
+        cmd_review()
+    elif a.cmd == "search":
         cmd_search(a.query, a.limit)
     elif a.cmd == "auto":
         cmd_auto(a.story, a.dry)

@@ -1,0 +1,58 @@
+{
+  "stories": {
+    "ch7-s1": {
+      "summary": "1976 sezonunun son yarışı Fuji'de sağanak altında: Niki Lauda iki turda pite girip çekiliyor, James Hunt lastik sorununa rağmen üçüncü bitirip şampiyonluğu bir puan farkla alıyor.",
+      "paragraphs": [
+        "[[time:24 Ekim 1976]], [[name:Fuji Speedway]], Japonya. Sezonun 16. ve son yarışı. Ferrari'nin [[name:Niki Lauda]]'sı, McLaren'in [[name:James Hunt]]'ından [[score:3 puan]] önde. Lauda'nın bu noktaya gelmesi bile mucize: Ağustos'ta Nürburgring'de yanan arabasından ölümün kıyısından dönmüştü.",
+        "Pole pozisyonu Lotus'la [[name:Mario Andretti]]'nin; Hunt ikinci, Lauda üçüncü sırada. Yarış gününe sağanak yağmur damgasını vuruyor. Hunt başlangıçta öne geçiyor. Lauda ikinci turun sonunda pite girip yarışı bırakıyor: \"Hayatım bir şampiyonluktan daha değerli.\" Larry Perkins, Carlos Pace ve Emerson Fittipaldi de aynı kararı veriyor.",
+        "Pist kurudukça Hunt'ın lastikleri dağılıyor; pite girip beşinciliğe düşüyor. Şampiyonluk için en az dördüncü olması gerek. [[time:71. tur]]da Alan Jones ile Clay Regazzoni'yi geçip üçüncülüğe çıkıyor. Yarışı Andretti kazanıyor. Hunt'ın aldığı 4 puan, şampiyonluğu Lauda'nın elinden [[record:1 puan|Sekiz yılın en yakın şampiyonluk farkı]] farkla alıyor. Ferrari ise Lauda'nın çekilmesine rağmen takımlar şampiyonluğunu kazanıyor."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1976_Japanese_Grand_Prix",
+        "https://en.wikipedia.org/wiki/Niki_Lauda",
+        "https://en.wikipedia.org/wiki/James_Hunt"
+      ],
+      "questions": [
+        ["1976 Japonya GP'den önce Lauda, Hunt'tan kaç puan öndeydi?", ["1", "5", "3", "8"], 2, "https://en.wikipedia.org/wiki/1976_Japanese_Grand_Prix"],
+        ["James Hunt 1976 Japonya GP'yi kaçıncı bitirdi?", ["Üçüncü", "Birinci", "İkinci", "Dördüncü"], 0, "https://en.wikipedia.org/wiki/1976_Japanese_Grand_Prix"],
+        ["1976 Japonya GP'yi kim kazandı?", ["James Hunt", "Patrick Depailler", "Clay Regazzoni", "Mario Andretti"], 3, "https://en.wikipedia.org/wiki/1976_Japanese_Grand_Prix"],
+        ["Hunt 1976 şampiyonluğunu Lauda'nın kaç puan önünde kazandı?", ["1", "2", "3", "4"], 0, "https://en.wikipedia.org/wiki/James_Hunt"]
+      ]
+    },
+    "ch7-s2": {
+      "summary": "1 Ağustos 1976, Nürburgring: Niki Lauda'nın Ferrari'si Bergwerk öncesinde alev alıyor; Arturo Merzario onu araçtan çekip çıkarıyor. Lauda yalnız iki yarış kaçırıp altı hafta sonra Monza'da dördüncü oluyor.",
+      "paragraphs": [
+        "[[time:1 Ağustos 1976]], Almanya Grand Prix'si. 22,8 kilometrelik [[name:Nürburgring Nordschleife]], \"Yeşil Cehennem\". Dünya şampiyonu [[name:Niki Lauda]] pistte yeterli itfaiye ve sağlık ekibi olmadığını söyleyip boykot öneriyor. Pilotlar oylamada boykotu [[score:1 oy]] farkla reddediyor ve yarış başlıyor.",
+        "[[time:İkinci tur]]da, Bergwerk virajından önceki hızlı sol kıvrımda Lauda'nın Ferrari 312T2'si sağa kayıp toprak sete çarpıyor ve alevler içinde piste geri dönüyor. Brett Lunger yanan Ferrari'ye, Harald Ertl de Lunger'ın arabasına çarpıyor. Arabasını durduran [[name:Arturo Merzario]] alevlerin arasına girip Lauda'nın emniyet kemerini açıyor ve onu dışarı çekiyor.",
+        "Lauda'nın başı ve elleri yanıyor, ciğerleri zehirli gazdan zarar görüyor. Hastanede komaya giriyor ve ona son dua okunuyor. Ama yalnızca iki yarış kaçırıyor. Kazadan altı hafta sonra Monza'daki İtalya Grand Prix'sine sargılı yanıklarıyla çıkıp [[score:4.]] oluyor. Nürburgring'deki yarışı [[name:James Hunt]] kazanmıştı. 1976, eski Nordschleife'de koşulan son Formula 1 yarışı oluyor."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1976_German_Grand_Prix",
+        "https://en.wikipedia.org/wiki/Niki_Lauda"
+      ],
+      "questions": [
+        ["Lauda'yı 1976'da yanan arabasından çekip çıkaran pilot kimdi?", ["Clay Regazzoni", "Arturo Merzario", "James Hunt", "Jody Scheckter"], 1, "https://en.wikipedia.org/wiki/Niki_Lauda"],
+        ["Lauda kazadan kaç hafta sonra yarışlara döndü?", ["Üç", "On", "Altı", "Sekiz"], 2, "https://en.wikipedia.org/wiki/Niki_Lauda"],
+        ["Lauda kazadan sonraki ilk yarışı Monza'da kaçıncı bitirdi?", ["Altıncı", "Birinci", "İkinci", "Dördüncü"], 3, "https://en.wikipedia.org/wiki/Niki_Lauda"],
+        ["1976 Almanya Grand Prix'sini kim kazandı?", ["James Hunt", "Niki Lauda", "Mario Andretti", "Ronnie Peterson"], 0, "https://en.wikipedia.org/wiki/1976_German_Grand_Prix"]
+      ]
+    },
+    "ch7-s3": {
+      "summary": "Suzuka 1989: McLaren'in iki yıldızı Prost ve Senna 47. turda şikanda çarpışıyor. Senna yarışı ilk bitiriyor ama diskalifiye ediliyor; şampiyonluk Prost'un.",
+      "paragraphs": [
+        "[[time:22 Ekim 1989]], [[name:Suzuka]] pisti, Japonya Grand Prix'si. McLaren'in iki pilotu iki yıldır birbirinin rakibi. [[name:Alain Prost]] şampiyonlukta [[score:76-60]] önde. Senna'nın şansını koruması için son iki yarışı da kazanması gerekiyor. Prost yarıştan önce takım patronu Ron Dennis'e, bu kez Senna'ya kapıyı açık bırakmayacağını söylüyor.",
+        "Senna sıralamada Prost'tan bir buçuk saniye hızlı, ama startta Prost öne geçiyor. Senna 40. turda Prost'a yetişiyor. [[time:53 turun 47.]]sinde 130R'den sonraki şikanda içeriden saldırıyor. Prost virajı dönerken iki araç birbirine çarpıyor ve kaçış yolunun ağzında yan yana duruyor.",
+        "Prost arabasından iniyor. [[name:Ayrton Senna]] ise görevlilere kendisini ittiriyor, motoru yeniden çalıştırıyor ve şikanı atlayarak piste dönüyor. Pitte burnunu değiştirip [[name:Alessandro Nannini]]'yi geçiyor ve yarışı ilk bitiriyor. Yarıştan sonra şikanı atladığı için diskalifiye ediliyor. Galibiyet Nannini'ye, kariyerinin tek zaferi olarak, şampiyonluk da Prost'a gidiyor."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1989_Japanese_Grand_Prix"
+      ],
+      "questions": [
+        ["Prost ile Senna 1989 Suzuka'da kaçıncı turda çarpıştı?", ["40.", "53.", "33.", "47."], 3, "https://en.wikipedia.org/wiki/1989_Japanese_Grand_Prix"],
+        ["1989 Japonya GP sonucunda yarışın galibi kim oldu?", ["Ayrton Senna", "Alessandro Nannini", "Riccardo Patrese", "Thierry Boutsen"], 1, "https://en.wikipedia.org/wiki/1989_Japanese_Grand_Prix"],
+        ["Suzuka 1989 öncesi şampiyonlukta puan durumu neydi (Prost–Senna)?", ["76-60", "60-76", "81-60", "70-66"], 0, "https://en.wikipedia.org/wiki/1989_Japanese_Grand_Prix"],
+        ["Senna yarıştan sonra neden diskalifiye edildi?", ["Fazla yakıt", "Pit hızı", "Şikanı atlamak", "Hatalı start"], 2, "https://en.wikipedia.org/wiki/1989_Japanese_Grand_Prix"]
+      ]
+    }
+  }
+}

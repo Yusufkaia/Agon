@@ -14,9 +14,9 @@ Harita: 50 bölüm × 3 hikaye. Her sezonda (10 sezon) her branştan bir bölüm
 | 1 | 1 · Efsane Geceler | İstanbul Mucizesi | 2005 | ✅ | (yazıldı) | — |
 | 2 | 1 · Efsane Geceler | Uzatmalarda Gelen Kupa | 1999 | ✅ | (yazıldı) | — |
 | 3 | 1 · Efsane Geceler | Kafa Vuruşu ve Tarih | 2014 | ✅ | (yazıldı) | — |
-| 4 | 10 · Meksika'nın Efsaneleri | Tanrı'nın Eli, Azteca | 1986 | ⬜ | 1986 Dünya Kupası çeyrek final, Mexico City (Estadio Azteca): Diego Maradona önce elle, sonra 60 metrelik koşuyla gol atar; Arjantin İngiltere'yi 2-1 yener, kaleci Peter Shilton. | Diego Maradona, Peter Shilton, Estadio Azteca |
-| 5 | 10 · Meksika'nın Efsaneleri | Burruchaga'nın Golü | 1986 | ⬜ | 1986 finali, Azteca: Arjantin–Batı Almanya 3-2; 83. dakikada Maradona'nın pasıyla Jorge Burruchaga galibiyet golünü atar. | Jorge Burruchaga, Diego Maradona, Estadio Azteca |
-| 6 | 10 · Meksika'nın Efsaneleri | 17 Yaşında Pelé | 1958 | ⬜ | 1958 finali, Stockholm (Råsunda): 17 yaşındaki Pelé iki gol atar; Brezilya ev sahibi İsveç'i 5-2 yener, ilk Dünya Kupası'nı kazanır. | Pelé, Garrincha, Råsunda Stadium |
+| 4 | 10 · Meksika'nın Efsaneleri | Tanrı'nın Eli, Azteca | 1986 | ✅ | 1986 Dünya Kupası çeyrek final, Mexico City (Estadio Azteca): Diego Maradona önce elle, sonra 60 metrelik koşuyla gol atar; Arjantin İngiltere'yi 2-1 yener, kaleci Peter Shilton. | Diego Maradona, Peter Shilton, Estadio Azteca |
+| 5 | 10 · Meksika'nın Efsaneleri | Burruchaga'nın Golü | 1986 | ✅ | 1986 finali, Azteca: Arjantin–Batı Almanya 3-2; 83. dakikada Maradona'nın pasıyla Jorge Burruchaga galibiyet golünü atar. | Jorge Burruchaga, Diego Maradona, Estadio Azteca |
+| 6 | 10 · Meksika'nın Efsaneleri | 17 Yaşında Pelé | 1958 | ✅ | 1958 finali, Stockholm (Råsunda): 17 yaşındaki Pelé iki gol atar; Brezilya ev sahibi İsveç'i 5-2 yener, ilk Dünya Kupası'nı kazanır. | Pelé, Garrincha, Råsunda Stadium |
 | 7 | 14 · Dünya Kupası Finalleri | Carlos Alberto'nun Golü | 1970 | ⬜ | 1970 finali, Azteca: Brezilya İtalya'yı 4-1 yener; dördüncü gol Pelé'nin pasıyla kaptan Carlos Alberto'dan gelir. | Carlos Alberto Torres, Pelé, Estadio Azteca |
 | 8 | 14 · Dünya Kupası Finalleri | Maracanazo | 1950 | ⬜ | 1950, Maracanã: Brezilya beraberlikle şampiyon olacakken Uruguay, Schiaffino ve Ghiggia'nın golleriyle 2-1 kazanır. | Alcides Ghiggia, Juan Alberto Schiaffino, Maracanã |
 | 9 | 14 · Dünya Kupası Finalleri | Zidane ve 1998 Finali | 1998 | ⬜ | 1998 finali, Saint-Denis (Stade de France): Zinedine Zidane iki kafa golü atar; Fransa Brezilya'yı 3-0 yener. | Zinedine Zidane, Didier Deschamps, Stade de France |
@@ -49,9 +49,9 @@ Harita: 50 bölüm × 3 hikaye. Her sezonda (10 sezon) her branştan bir bölüm
 | 1 | 2 · Son Saniye | Jordan'ın Son Atışı | 1998 | ✅ | (yazıldı) | — |
 | 2 | 2 · Son Saniye | Chamberlain'in 100 Sayısı | 1962 | ✅ | (yazıldı) | — |
 | 3 | 2 · Son Saniye | Cleveland'ın 3-1 Dönüşü | 2016 | ✅ | (yazıldı) | — |
-| 4 | 6 · Jordan'ın Çağı | Magic'in Rüya Finali | 1980 | ⬜ | 1980 Finalleri 6. maç, Philadelphia: Magic Johnson sakat Kareem Abdul-Jabbar'ın yerine pivot oynar, 42 sayıyla Lakers'ı şampiyon yapar. | Magic Johnson, Kareem Abdul-Jabbar, The Spectrum |
-| 5 | 6 · Jordan'ın Çağı | The Shot: Ehlo'ya Karşı | 1989 | ⬜ | 1989 ilk tur, Cleveland: Michael Jordan Craig Ehlo'nun üzerinden son saniye şutuyla Bulls'u 101-100 kazandırır. | Michael Jordan, Craig Ehlo, Richfield Coliseum |
-| 6 | 6 · Jordan'ın Çağı | Jordan'ın Grip Maçı | 1997 | ⬜ | 1997 Finalleri 5. maç, Salt Lake City: grip hastası Michael Jordan 38 sayı atar; Scottie Pippen'in omzunda kalır. | Michael Jordan, Scottie Pippen, Delta Center |
+| 4 | 6 · Jordan'ın Çağı | Magic'in Rüya Finali | 1980 | ✅ | 1980 Finalleri 6. maç, Philadelphia: Magic Johnson sakat Kareem Abdul-Jabbar'ın yerine pivot oynar, 42 sayıyla Lakers'ı şampiyon yapar. | Magic Johnson, Kareem Abdul-Jabbar, The Spectrum |
+| 5 | 6 · Jordan'ın Çağı | The Shot: Ehlo'ya Karşı | 1989 | ✅ | 1989 ilk tur, Cleveland: Michael Jordan Craig Ehlo'nun üzerinden son saniye şutuyla Bulls'u 101-100 kazandırır. | Michael Jordan, Craig Ehlo, Richfield Coliseum |
+| 6 | 6 · Jordan'ın Çağı | Jordan'ın Grip Maçı | 1997 | ✅ | 1997 Finalleri 5. maç, Salt Lake City: grip hastası Michael Jordan 38 sayı atar; Scottie Pippen'in omzunda kalır. | Michael Jordan, Scottie Pippen, Delta Center |
 | 7 | 15 · Kobe'nin Mirası | Kobe'nin 81 Sayısı | 2006 | ⬜ | 22 Ocak 2006, Staples Center: Kobe Bryant Toronto Raptors'a karşı 81 sayı atar; Lakers 122-104 kazanır. | Kobe Bryant, Phil Jackson, Crypto.com Arena |
 | 8 | 15 · Kobe'nin Mirası | Kobe'nin Veda Maçı | 2016 | ⬜ | 13 Nisan 2016, Staples Center: Kobe Bryant kariyerinin son maçında Utah Jazz'e karşı 60 sayı atar. | Kobe Bryant, Pau Gasol, Crypto.com Arena |
 | 9 | 15 · Kobe'nin Mirası | Ray Allen'ın Üçlüğü | 2013 | ⬜ | 2013 Finalleri 6. maç, Miami: Ray Allen köşeden üçlükle Heat'i uzatmaya taşır; Miami seriyi 4-3 kazanır. | Ray Allen, LeBron James, Kaseya Center |
@@ -84,9 +84,9 @@ Harita: 50 bölüm × 3 hikaye. Her sezonda (10 sezon) her branştan bir bölüm
 | 1 | 3 · Pistin Efsaneleri | Silverstone 1950 | 1950 | ✅ | (yazıldı) | — |
 | 2 | 3 · Pistin Efsaneleri | Senna, Donington 1993 | 1993 | ✅ | (yazıldı) | — |
 | 3 | 3 · Pistin Efsaneleri | Interlagos 2008 | 2008 | ✅ | (yazıldı) | — |
-| 4 | 7 · Senna'nın Çağı | Hunt ve Lauda: 1976 | 1976 | ⬜ | 1976 sezonu: James Hunt, Niki Lauda'yı son yarışta (Fuji, yağmur) bir puanla geçip şampiyon olur. | James Hunt, Niki Lauda, Fuji Speedway |
-| 5 | 7 · Senna'nın Çağı | Lauda'nın Ateşi | 1976 | ⬜ | 1976 Almanya GP, Nürburgring: Niki Lauda Ferrari'siyle kaza yapıp yanar; altı hafta sonra Monza'da yarışa döner. | Niki Lauda, Arturo Merzario, Nürburgring Nordschleife |
-| 6 | 7 · Senna'nın Çağı | Suzuka 1989 Çarpışması | 1989 | ⬜ | 1989 Japonya GP, Suzuka: McLaren takım arkadaşları Prost ve Senna şikanda çarpışır; şampiyonluk Prost'a gider. | Alain Prost, Ayrton Senna, Suzuka International Racing Course |
+| 4 | 7 · Senna'nın Çağı | Hunt ve Lauda: 1976 | 1976 | ✅ | 1976 sezonu: James Hunt, Niki Lauda'yı son yarışta (Fuji, yağmur) bir puanla geçip şampiyon olur. | James Hunt, Niki Lauda, Fuji Speedway |
+| 5 | 7 · Senna'nın Çağı | Lauda'nın Ateşi | 1976 | ✅ | 1976 Almanya GP, Nürburgring: Niki Lauda Ferrari'siyle kaza yapıp yanar; altı hafta sonra Monza'da yarışa döner. | Niki Lauda, Arturo Merzario, Nürburgring Nordschleife |
+| 6 | 7 · Senna'nın Çağı | Suzuka 1989 Çarpışması | 1989 | ✅ | 1989 Japonya GP, Suzuka: McLaren takım arkadaşları Prost ve Senna şikanda çarpışır; şampiyonluk Prost'a gider. | Alain Prost, Ayrton Senna, Suzuka International Racing Course |
 | 7 | 11 · Hunt, Lauda ve Ateş | Senna'nın Altıncı Vitesi | 1991 | ⬜ | 1991 Brezilya GP, Interlagos: Ayrton Senna son turlarda yalnızca altıncı vitesle ev seyircisinin önünde kazanır. | Ayrton Senna, Riccardo Patrese, Interlagos Circuit |
 | 8 | 11 · Hunt, Lauda ve Ateş | Monaco 1992: Senna–Mansell | 1992 | ⬜ | 1992 Monaco GP: Nigel Mansell lastik yenilemeye girince Ayrton Senna son turlarda onu geride tutar ve kazanır. | Ayrton Senna, Nigel Mansell, Circuit de Monaco |
 | 9 | 11 · Hunt, Lauda ve Ateş | Imola 1994 | 1994 | ⬜ | 1 Mayıs 1994, Imola: Ayrton Senna'nın ölümü; Roland Ratzenberger bir gün önce; Formula 1'de güvenlik reformları. | Ayrton Senna, Roland Ratzenberger, Autodromo Enzo e Dino Ferrari |
@@ -119,9 +119,9 @@ Harita: 50 bölüm × 3 hikaye. Her sezonda (10 sezon) her branştan bir bölüm
 | 1 | 4 · Uzun Maçlar | Karanlıkta Wimbledon 2008 | 2008 | ✅ | (yazıldı) | — |
 | 2 | 4 · Uzun Maçlar | Isner–Mahut: 11 Saat | 2010 | ✅ | (yazıldı) | — |
 | 3 | 4 · Uzun Maçlar | Wimbledon 2019 Finali | 2019 | ✅ | (yazıldı) | — |
-| 4 | 8 · Rekabetin Zirvesi | Borg–McEnroe 1980 | 1980 | ⬜ | Wimbledon 1980 finali: Björn Borg John McEnroe'yu 1-6, 7-5, 6-3, 6-7, 8-6 yener; dördüncü setteki 18-16'lık tie-break. | Björn Borg, John McEnroe, Centre Court |
-| 5 | 8 · Rekabetin Zirvesi | Federer–Nadal: AO 2017 | 2017 | ⬜ | 2017 Avustralya Açık finali: 35 yaşındaki Roger Federer beşinci sette geriden gelip Rafael Nadal'ı 6-3'le yener. | Roger Federer, Rafael Nadal, Rod Laver Arena |
-| 6 | 8 · Rekabetin Zirvesi | Graf'ın Altın Slamı | 1988 | ⬜ | 1988: Steffi Graf dört Grand Slam'i ve Seul olimpiyat altınını aynı yıl kazanır. | Steffi Graf, Gabriela Sabatini |
+| 4 | 8 · Rekabetin Zirvesi | Borg–McEnroe 1980 | 1980 | ✅ | Wimbledon 1980 finali: Björn Borg John McEnroe'yu 1-6, 7-5, 6-3, 6-7, 8-6 yener; dördüncü setteki 18-16'lık tie-break. | Björn Borg, John McEnroe, Centre Court |
+| 5 | 8 · Rekabetin Zirvesi | Federer–Nadal: AO 2017 | 2017 | ✅ | 2017 Avustralya Açık finali: 35 yaşındaki Roger Federer beşinci sette geriden gelip Rafael Nadal'ı 6-3'le yener. | Roger Federer, Rafael Nadal, Rod Laver Arena |
+| 6 | 8 · Rekabetin Zirvesi | Graf'ın Altın Slamı | 1988 | ✅ | 1988: Steffi Graf dört Grand Slam'i ve Seul olimpiyat altınını aynı yıl kazanır. | Steffi Graf, Gabriela Sabatini |
 | 7 | 12 · Genç Yıldızlar | 17 Yaşında Becker | 1985 | ⬜ | Wimbledon 1985: seri başı olmayan 17 yaşındaki Boris Becker turnuvayı kazanır; en genç erkek şampiyon. | Boris Becker, Kevin Curren, Centre Court |
 | 8 | 12 · Genç Yıldızlar | Agassi'nin Paris'i | 1999 | ⬜ | Roland Garros 1999 finali: Andre Agassi iki set geriden Andrei Medvedev'i yener ve kariyer Grand Slam'ini tamamlar. | Andre Agassi, Andrei Medvedev, Court Philippe-Chatrier |
 | 9 | 12 · Genç Yıldızlar | Nadal'ın 14. Roland Garros'u | 2022 | ⬜ | 2022 Roland Garros: Rafael Nadal finalde Casper Ruud'u yener ve 14. kez şampiyon olur. | Rafael Nadal, Casper Ruud, Court Philippe-Chatrier |
@@ -151,12 +151,12 @@ Harita: 50 bölüm × 3 hikaye. Her sezonda (10 sezon) her branştan bir bölüm
 
 | # | Bölüm | Hikaye | Yıl | Durum | Plan (kişi · mekân · sonuç) | Fotoğraf listesi |
 |---|---|---|---|---|---|---|
-| 1 | 5 · Filenin Sultanları | Voleybolun Doğuşu | 1895 | ⬜ | 1895, Holyoke (Massachusetts): William G. Morgan "Mintonette" adlı oyunu icat eder; adı sonra voleybol olur. | William G. Morgan, Holyoke, Massachusetts |
-| 2 | 5 · Filenin Sultanları | Tokyo 1964: Doğu Cadıları | 1964 | ⬜ | Tokyo 1964: voleybol ilk kez olimpiyatta; Japon kadınları Sovyetler'i yenip altın alır, "Doğu'nun Cadıları". | Kinuko Tanida, Masae Kasai, Komazawa Gymnasium |
-| 3 | 5 · Filenin Sultanları | Los Angeles 1984 | 1984 | ⬜ | 1984 olimpiyatları: ABD erkekleri Karch Kiraly'li kadrosuyla Brezilya'yı yenip altın alır; Çin kadınları da altın kazanır. | Karch Kiraly, Lang Ping, Pauley Pavilion |
-| 4 | 9 · Olimpiyatın Altın Çağı | Barselona 1992: Brezilya | 1992 | ⬜ | 1992 olimpiyat finali: Brezilya erkekleri Hollanda'yı yener; "Altın Nesil"in başlangıcı. | Tande Ribas, Giovane Gávio |
-| 5 | 9 · Olimpiyatın Altın Çağı | Küba'nın Üçlemesi | 1992 | ⬜ | Küba kadınları Mireya Luis önderliğinde 1992, 1996 ve 2000'de üst üste üç olimpiyat altını kazanır. | Mireya Luis, Regla Torres |
-| 6 | 9 · Olimpiyatın Altın Çağı | Atlanta 1996: Hollanda | 1996 | ⬜ | 1996 olimpiyat finali: Hollanda erkekleri İtalya'yı beş sette yener; Peter Blangé, Ron Zwerver. | Ron Zwerver, Peter Blangé |
+| 1 | 5 · Filenin Sultanları | Voleybolun Doğuşu | 1895 | ✅ | 1895, Holyoke (Massachusetts): William G. Morgan "Mintonette" adlı oyunu icat eder; adı sonra voleybol olur. | William G. Morgan, Holyoke, Massachusetts |
+| 2 | 5 · Filenin Sultanları | Tokyo 1964: Doğu Cadıları | 1964 | ✅ | Tokyo 1964: voleybol ilk kez olimpiyatta; Japon kadınları Sovyetler'i yenip altın alır, "Doğu'nun Cadıları". | Kinuko Tanida, Masae Kasai, Komazawa Gymnasium |
+| 3 | 5 · Filenin Sultanları | Los Angeles 1984 | 1984 | ✅ | 1984 olimpiyatları: ABD erkekleri Karch Kiraly'li kadrosuyla Brezilya'yı yenip altın alır; Çin kadınları da altın kazanır. | Karch Kiraly, Lang Ping, Pauley Pavilion |
+| 4 | 9 · Olimpiyatın Altın Çağı | Barselona 1992: Brezilya | 1992 | ✅ | 1992 olimpiyat finali: Brezilya erkekleri Hollanda'yı yener; "Altın Nesil"in başlangıcı. | Tande Ribas, Giovane Gávio |
+| 5 | 9 · Olimpiyatın Altın Çağı | Küba'nın Üçlemesi | 1992 | ✅ | Küba kadınları Mireya Luis önderliğinde 1992, 1996 ve 2000'de üst üste üç olimpiyat altını kazanır. | Mireya Luis, Regla Torres |
+| 6 | 9 · Olimpiyatın Altın Çağı | Atlanta 1996: Hollanda | 1996 | ✅ | 1996 olimpiyat finali: Hollanda erkekleri İtalya'yı beş sette yener; Peter Blangé, Ron Zwerver. | Ron Zwerver, Peter Blangé |
 | 7 | 13 · Altın Nesiller | Sidney 2000: Yugoslavya | 2000 | ⬜ | 2000 olimpiyat finali: Yugoslavya erkekleri Rusya'yı yenip altın alır; Vladimir Grbić. | Vladimir Grbić, Nikola Grbić |
 | 8 | 13 · Altın Nesiller | Generazione di Fenomeni | 1998 | ⬜ | İtalya erkekleri 1990, 1994 ve 1998 Dünya Şampiyonaları'nı üst üste kazanır; Andrea Zorzi, Lorenzo Bernardi. | Lorenzo Bernardi, Andrea Zorzi |
 | 9 | 13 · Altın Nesiller | Atina 2004: Giba'nın Altını | 2004 | ⬜ | 2004 olimpiyat finali: Brezilya İtalya'yı 3-1 yener; Giba ve Bernardinho. | Giba, Bernardinho |

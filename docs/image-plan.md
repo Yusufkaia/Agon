@@ -70,7 +70,14 @@ Lisansı manifestte olmayan hiçbir görsel uygulamaya giremez (doğrulama beti�
 2. **Lisans süzgeci:** `extmetadata.LicenseShortName` beyaz listede değilse otomatik ret. `Artist`, `LicenseUrl`, `AttributionRequired` alanları manifeste yazılır.
 3. **İnsan kontrolü:** doğru kişi/an mı, kalite yeterli mi, hassas içerik var mı, logo odağı var mı.
 4. **İşleme:** kırp (gerekirse) → WebP, uzun kenar 1200 px, ~120–200 KB. Kırpıldıysa `modified: true`.
-5. **Depolama:** yayın günü uygulama paketine gömülü (`assets/images/`); içerik büyüyünce kendi CDN'imize taşınır. **Wikimedia'ya canlı hotlink yapılmaz.**
+5. **Depolama — karar (2026-11-18): Apple On-Demand Resources (ODR).** Sunucu yok, ek maliyet yok.
+   - Pakette kalan: her fotoğrafın ~170 baytlık önizlemesi (`images.json`) + ilk 2 bölümün (ilk açılış) fotoğrafları.
+   - Diğerleri bölüm başına bir ODR etiketiyle (`ch6`, `ch7`, …) App Store'dan iner. Kullanıcı bir bölüme yaklaşınca
+     (aktif bölüm + 1 ileri) önceden istenir; inene kadar önizleme bulanık görünür. iOS yer daralınca eski etiketleri silebilir, gerekince yeniden iner.
+   - Uygulama: Flutter asset'leri ODR'a giremediği için fotoğraflar `assets/images/photos/` yerine Xcode projesinde etiketli
+     kaynak olarak eklenir; `AgonImage` dosyayı native kanaldan (`NSBundleResourceRequest`) ister ve `Image.file` ile gösterir.
+   - Zamanı: Faz 4 (yayın hazırlığı) — içerik büyürken paket şimdilik gömülü kalır (~53 MB, 2026-11-18).
+   - **Wikimedia'ya canlı hotlink yapılmaz.**
 6. **Doğrulama:** `tool/validate_content.dart` — her içerik görseli manifestte var mı, lisans beyaz listede mi.
 
 ## 6. Görsel ihtiyaç listesi (yayın günü)
