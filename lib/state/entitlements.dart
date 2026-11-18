@@ -32,6 +32,19 @@ class Entitlements {
   bool get guessArchive => isPro;
   bool get guessTraining => isPro;
   bool get earlyAccess => isPro;
+
+  // AI Analiz (docs/ai-analysis-plan.md § 5).
+  int get analysesPerMonth => isPro ? 30 : 1;
+
+  /// Free: score, hook, profile and the top fix. Pro: phases, all fixes,
+  /// drills, measurements.
+  bool get analysisFullReport => isPro;
+
+  /// Reports kept visible in the history; null = all.
+  int? get analysisHistoryLimit => isPro ? null : 3;
+
+  /// "Since last attempt" comparison.
+  bool get analysisCompare => isPro;
 }
 
 final entitlementsProvider = Provider<Entitlements>((ref) {

@@ -366,5 +366,152 @@
   "proActivated": "Agon Pro aktif!",
   "keysLabel": "Anahtar",
   "bonusKey": "Bonus soru: +1 🔑",
-  "finalBadge": "FİNAL"
+  "finalBadge": "FİNAL",
+  "tabAnalysis": "AI Analiz",
+  "mysteryAthlete": "Gizemli Sporcu",
+  "mysteryAthleteSub": "Muhabiri sorgula, sporcuyu bul.",
+  "mysteryQuestionsLeft": "{n} soru hakkı",
+  "@mysteryQuestionsLeft": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "mysterySolved": "Çözüldü",
+  "mysteryPlay": "Sorgula",
+  "searchQuizzes": "Quiz ara",
+  "searchNoResults": "Sonuç yok",
+  "analysisSubtitle": "Videonu yükle, tekniğini yapay zekâ çözümlesin.",
+  "analysisQuota": "Bu ay {used}/{limit}",
+  "@analysisQuota": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "analysisChoose": "Branş ve hareket seç",
+  "analysisHistory": "Geçmiş analizler",
+  "analysisNoHistory": "Henüz analiz yok. İlk videonu yükle!",
+  "analysisHistoryLocked": "Daha eski analizler Agon Pro'da",
+  "analysisGuideTitle": "Nasıl çekmeli?",
+  "analysisPhasesTitle": "Neleri inceleyeceğiz?",
+  "analysisLength": "{min}–{max} saniye",
+  "@analysisLength": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "analysisRecord": "Kamerayla çek",
+  "analysisPick": "Galeriden seç",
+  "analysisTooLong": "Video en fazla {max} saniye olmalı. Kırpıp tekrar dene.",
+  "@analysisTooLong": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "analysisTooShort": "Video en az {min} saniye olmalı.",
+  "@analysisTooShort": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      }
+    }
+  },
+  "analysisVideoError": "Video açılamadı. Başka bir video dene.",
+  "analysisConsentTitle": "Videon nasıl işlenir?",
+  "analysisConsentBody": "Analiz için videon Agon sunucusuna ve Google'ın Gemini yapay zekâsına gönderilir ve 24 saat içinde silinir; rapor sende kalır. Videoda yalnız sen olmalısın. Devam ederek 13 yaşından büyük olduğunu onaylıyorsun.",
+  "analysisConsentAccept": "Kabul ediyorum",
+  "analysisQuotaTitle": "Bu ayın analiz hakkı doldu",
+  "analysisQuotaBody": "Ücretsiz planda ayda {free} analiz var; yeni hakkın ayın 1'inde gelir. Agon Pro ile ayda {pro} analiz ve tam rapor.",
+  "@analysisQuotaBody": {
+    "placeholders": {
+      "free": {
+        "type": "int"
+      },
+      "pro": {
+        "type": "int"
+      }
+    }
+  },
+  "analysisQuotaProBody": "Bu ayki {pro} analizin bitti; yeni hakların ayın 1'inde gelir.",
+  "@analysisQuotaProBody": {
+    "placeholders": {
+      "pro": {
+        "type": "int"
+      }
+    }
+  },
+  "analysisSeePro": "Agon Pro'yu gör",
+  "analysisStepUpload": "Video hazırlanıyor",
+  "analysisStepCheck": "Hareket doğrulanıyor",
+  "analysisStepPose": "Vücut açıları ölçülüyor",
+  "analysisStepCoach": "Yapay zekâ koç raporu yazıyor",
+  "analysisFailed": "Analiz yapılamadı; hakkın düşmedi. Tekrar dene.",
+  "analysisSampleBadge": "ÖRNEK RAPOR",
+  "analysisSampleNote": "Sunucu bağlanana kadar raporlar örnek veriyle üretilir; videon hiçbir yere gönderilmedi.",
+  "analysisLevelBeginner": "Başlangıç",
+  "analysisLevelIntermediate": "Orta",
+  "analysisLevelAdvanced": "İleri",
+  "analysisProfile": "Profilin",
+  "analysisPhases": "Aşama aşama",
+  "analysisFixes": "En önemli düzeltmeler",
+  "analysisDrill": "Alıştırma",
+  "analysisMetrics": "Ölçümler",
+  "analysisTarget": "Hedef {lo}–{hi}",
+  "@analysisTarget": {
+    "placeholders": {
+      "lo": {
+        "type": "String"
+      },
+      "hi": {
+        "type": "String"
+      }
+    }
+  },
+  "analysisSinceLast": "Önceki denemeye göre {delta}",
+  "@analysisSinceLast": {
+    "placeholders": {
+      "delta": {
+        "type": "String"
+      }
+    }
+  },
+  "analysisFirstAttempt": "İlk deneme: bir sonraki videonda ilerlemeni karşılaştıracağız.",
+  "analysisConfidence": "Güven %{pct}",
+  "@analysisConfidence": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      }
+    }
+  },
+  "analysisLockedTitle": "Tam rapor Agon Pro'da",
+  "analysisLockedBody": "Aşama aşama puanlar, tüm düzeltmeler, alıştırmalar ve ölçümler.",
+  "analysisTryAgain": "Yeni video",
+  "analysisVerdictGood": "İyi",
+  "analysisVerdictImprove": "Geliştir",
+  "analysisVerdictMiss": "Eksik",
+  "analysisAt": "{s} sn",
+  "@analysisAt": {
+    "placeholders": {
+      "s": {
+        "type": "String"
+      }
+    }
+  },
+  "analysisNotMedical": "Bu rapor tıbbi ya da fizyoterapi tavsiyesi değildir.",
+  "analysisDelete": "Analizi sil",
+  "analysisDeleteConfirm": "Bu analiz ve video kalıcı olarak silinsin mi?"
 }

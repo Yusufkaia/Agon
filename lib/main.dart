@@ -7,6 +7,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'core/ios_ui.dart';
 import 'core/theme/app_theme.dart';
+import 'data/analysis_models.dart';
 import 'data/content.dart';
 import 'data/image_credits.dart';
 import 'features/shell/main_shell.dart';
@@ -20,6 +21,7 @@ Future<void> main() async {
   final prefs = await SharedPreferences.getInstance();
   await ImageCredits.load();
   await Content.load();
+  await AnalysisCatalog.load();
   runApp(ProviderScope(
     overrides: [sharedPrefsProvider.overrideWithValue(prefs)],
     child: const AgonApp(),

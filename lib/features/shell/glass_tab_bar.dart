@@ -20,14 +20,14 @@ class GlassTabBar extends StatelessWidget {
   static final _tabs = <_TabSpec>[
     _TabSpec((c) => CustomPaint(size: const Size(30, 22), painter: _PitchIcon(c))),
     _TabSpec((c) => Icon(Icons.quiz_outlined, color: c, size: 27)),
-    _TabSpec((c) => Icon(Icons.record_voice_over_outlined, color: c, size: 27)),
+    _TabSpec((c) => Icon(Icons.insights_rounded, color: c, size: 27)),
     _TabSpec((c) => CustomPaint(size: const Size(28, 26), painter: _JerseyIcon(c))),
   ];
 
   @override
   Widget build(BuildContext context) {
     final l = context.l10n;
-    final labels = [l.tabArena, l.tabTrivia, l.tabGuess, l.tabProfile];
+    final labels = [l.tabArena, l.tabTrivia, l.tabAnalysis, l.tabProfile];
     return SizedBox(
       height: Chrome.tabBarHeight,
       child: LiquidGlass(

@@ -1,5 +1,6 @@
 import 'dart:io';
 
+import 'package:agon/data/analysis_models.dart';
 import 'package:agon/data/content.dart';
 import 'package:agon/data/image_credits.dart';
 
@@ -11,4 +12,5 @@ void loadBundledContent() {
     quizzes: File(Content.quizzesPath).readAsStringSync(),
   );
   ImageCredits.loadJson(File(ImageCredits.manifestPath).readAsStringSync());
+  AnalysisCatalog.loadJson(File('assets/content/analysis_skills.json').readAsStringSync());
 }

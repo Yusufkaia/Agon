@@ -10,6 +10,9 @@ import '../../core/widgets/app_toast.dart';
 import '../../core/widgets/layout.dart';
 import '../../data/content.dart';
 import '../../data/models.dart';
+import '../../state/entitlements.dart';
+import '../guess/guess_controller.dart';
+import '../guess/guess_screen.dart';
 import '../../state/history_state.dart';
 import '../../state/mistakes_state.dart';
 import 'quiz_history_screen.dart';
@@ -27,11 +30,24 @@ class _TriviaScreenState extends ConsumerState<TriviaScreen> {
   final _heroCtrl = PageController(viewportFraction: 0.94);
   int _heroPage = 0;
   SportType? _sportFilter;
+  bool _searching = false;
+  final _searchCtrl = TextEditingController();
 
   @override
   void dispose() {
     _heroCtrl.dispose();
+    _searchCtrl.dispose();
     super.dispose();
+  }
+
+  List<Quiz> get _searchResults {
+    final q = _searchCtrl.text.trim().toLowerCase();
+    if (q.isEmpty) return const [];
+    final seen = <String>{};
+    return [
+      for (final quiz in [...Content.heroes, ...Content.forYou])
+        if (quiz.title.toLowerCase().contains(q) && seen.add(quiz.id)) quiz,
+    ];
   }
 
   void _play(Quiz quiz) => QuizScreen.open(
@@ -88,15 +104,70 @@ class _TriviaScreenState extends ConsumerState<TriviaScreen> {
               children: [
                 Text(l.tabTrivia, style: AppText.largeTitle),
                 const Spacer(),
-                const CircleAvatar(
-                  radius: 20,
-                  backgroundColor: AppColors.surface,
-                  child: Icon(Icons.search, color: AppColors.goldLight),
+                Semantics(
+                  button: true,
+                  label: l.searchQuizzes,
+                  child: GestureDetector(
+                    onTap: () => setState(() {
+                      _searching = !_searching;
+                      if (!_searching) _searchCtrl.clear();
+                    }),
+                    child: CircleAvatar(
+                      radius: 20,
+                      backgroundColor: _searching ? AppColors.gold : AppColors.surface,
+                      child: Icon(_searching ? Icons.close_rounded : Icons.search,
+                          color: _searching ? Colors.black : AppColors.goldLight),
+                    ),
+                  ),
                 ),
               ],
             ),
           ),
-          const SizedBox(height: 8),
+          if (_searching) ...[
+            Padding(
+              padding: const EdgeInsets.fromLTRB(16, 10, 16, 4),
+              child: TextField(
+                controller: _searchCtrl,
+                autofocus: true,
+                onChanged: (_) => setState(() {}),
+                textInputAction: TextInputAction.search,
+                decoration: InputDecoration(
+                  hintText: l.searchQuizzes,
+                  prefixIcon: const Icon(Icons.search, color: AppColors.textSecondary),
+                  filled: true,
+                  fillColor: AppColors.surface,
+                  border: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(16),
+                    borderSide: BorderSide.none,
+                  ),
+                ),
+              ),
+            ),
+            if (_searchCtrl.text.trim().isNotEmpty)
+              if (_searchResults.isEmpty)
+                Padding(
+                  padding: const EdgeInsets.all(16),
+                  child: Text(l.searchNoResults, style: AppText.caption),
+                )
+              else
+                SizedBox(
+                  height: 176,
+                  child: ListView.separated(
+                    scrollDirection: Axis.horizontal,
+                    padding: const EdgeInsets.fromLTRB(16, 8, 16, 0),
+                    itemCount: _searchResults.length,
+                    separatorBuilder: (_, _) => const SizedBox(width: 12),
+                    itemBuilder: (_, i) => _QuizCard(quiz: _searchResults[i], onTap: _play),
+                  ),
+                ),
+          ],
+          const SizedBox(height: 10),
+          // Guess lives here now: the most eye-catching block of Trivia.
+          const Padding(
+            padding: EdgeInsets.symmetric(horizontal: 16),
+            child: _MysteryAthleteCard(),
+          ),
+          _sectionTitle(l.trending),
           SizedBox(
             height: 172,
             child: PageView.builder(
@@ -215,6 +286,107 @@ class _TriviaScreenState extends ConsumerState<TriviaScreen> {
     padding: const EdgeInsets.fromLTRB(16, 20, 16, 10),
     child: Text(text, style: AppText.section),
   );
+}
+
+/// Entry to the Guess game (formerly its own tab). Never shows the athlete
+/// or the sport before a correct guess.
+class _MysteryAthleteCard extends ConsumerWidget {
+  const _MysteryAthleteCard();
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final l = context.l10n;
+    final g = ref.watch(guessProvider);
+    final maxQ = ref.watch(entitlementsProvider).guessQuestionsPerCase;
+    final solved = g.status == GuessStatus.won;
+    final left = (maxQ - g.questionsUsed).clamp(0, maxQ);
+    return Semantics(
+      button: true,
+      label: '${l.mysteryAthlete}. ${l.mysteryAthleteSub}',
+      child: GestureDetector(
+        onTap: () => Navigator.of(context).push(IosUi.page(const GuessScreen())),
+        child: Container(
+          constraints: const BoxConstraints(minHeight: 158),
+          clipBehavior: Clip.antiAlias,
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(24),
+            border: Border.all(color: AppColors.gold.withValues(alpha: 0.55), width: 1.2),
+            gradient: const LinearGradient(
+              begin: Alignment.topLeft,
+              end: Alignment.bottomRight,
+              colors: [Color(0xFF2B2416), Color(0xFF16161A), Color(0xFF0E0E10)],
+            ),
+          ),
+          child: Stack(
+            children: [
+              // Hidden athlete: a silhouette with a question mark, no likeness.
+              Positioned(
+                right: -10,
+                bottom: -18,
+                child: Icon(Icons.person_rounded, size: 170, color: Colors.white.withValues(alpha: 0.07)),
+              ),
+              Positioned(
+                right: 46,
+                top: 26,
+                child: Text('?',
+                    style: TextStyle(
+                        fontSize: 64, fontWeight: FontWeight.w900, color: AppColors.goldLight.withValues(alpha: 0.85))),
+              ),
+              Padding(
+                padding: const EdgeInsets.all(16),
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Row(
+                      children: [
+                        const Icon(Icons.record_voice_over_outlined, size: 18, color: AppColors.goldLight),
+                        const SizedBox(width: 6),
+                        Text(
+                          g.gameCase == null ? '#—' : '#${g.gameCase!.caseNumber}',
+                          style: const TextStyle(color: AppColors.goldLight, fontWeight: FontWeight.w800, fontSize: 13),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 6),
+                    Text(l.mysteryAthlete,
+                        style: const TextStyle(fontSize: 26, fontWeight: FontWeight.w900, height: 1.05)),
+                    const SizedBox(height: 4),
+                    SizedBox(
+                      width: 210,
+                      child: Text(l.mysteryAthleteSub, maxLines: 2, style: AppText.caption),
+                    ),
+                    const SizedBox(height: 14),
+                    Row(
+                      children: [
+                        Container(
+                          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 9),
+                          decoration: BoxDecoration(
+                            color: AppColors.proYellow,
+                            borderRadius: BorderRadius.circular(14),
+                          ),
+                          child: Text(l.mysteryPlay,
+                              style: const TextStyle(color: Colors.black, fontWeight: FontWeight.w800, fontSize: 15)),
+                        ),
+                        const SizedBox(width: 10),
+                        Text(
+                          solved ? '✓ ${l.mysterySolved}' : l.mysteryQuestionsLeft(left),
+                          style: TextStyle(
+                            fontWeight: FontWeight.w700,
+                            color: solved ? AppColors.success : AppColors.textSecondary,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ],
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
 }
 
 class _HeroCard extends StatelessWidget {

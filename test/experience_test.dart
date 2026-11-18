@@ -149,10 +149,10 @@ void main() {
 
     testWidgets('inactive tabs are offstage (not painted)', (tester) async {
       await _pumpApp(tester);
-      expect(find.text('Hızlı Aksiyonlar'), findsNothing); // Trivia tab content
+      expect(find.text('Sorgula'), findsNothing); // Trivia tab content (Mystery Athlete card)
       await tester.tap(find.text('Trivia').last);
       await tester.pumpAndSettle();
-      expect(find.text('Hızlı Aksiyonlar'), findsOneWidget);
+      expect(find.text('Sorgula'), findsOneWidget);
     });
 
     testWidgets('Reduce Motion skips confetti and bursts', (tester) async {

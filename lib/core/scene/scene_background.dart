@@ -22,7 +22,9 @@ enum FigureSet {
   media([Icons.camera_alt_outlined, Icons.movie_outlined, Icons.flash_on_rounded, Icons.photo_outlined], FigureMotif.lines),
   jerseys([Icons.checkroom_rounded, Icons.person_outline_rounded, Icons.sports, Icons.shield_outlined], FigureMotif.hex),
   medals([Icons.military_tech_outlined, Icons.workspace_premium_outlined, Icons.emoji_events_outlined, Icons.star_border_rounded], FigureMotif.stars),
-  charts([Icons.bar_chart_rounded, Icons.show_chart_rounded, Icons.pie_chart_outline_rounded, Icons.leaderboard_outlined], FigureMotif.hex);
+  charts([Icons.bar_chart_rounded, Icons.show_chart_rounded, Icons.pie_chart_outline_rounded, Icons.leaderboard_outlined], FigureMotif.hex),
+  // AI Analiz: camera, body pose, angles, timeline.
+  analysis([Icons.videocam_outlined, Icons.accessibility_new_rounded, Icons.straighten_rounded, Icons.timeline_rounded], FigureMotif.grid);
 
   const FigureSet(this.glyphs, this.motif);
   final List<IconData> glyphs;

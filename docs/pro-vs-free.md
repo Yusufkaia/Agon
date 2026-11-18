@@ -29,12 +29,16 @@ temel oyun asla paywall arkasına girmez.
 | Trivia — Gündem kartı | ✅ | ✅ |
 | Trivia — Hatalarını Telafi Et | Son **20** hata | Tüm hatalar |
 | Trivia — Quiz Geçmişi | Son **7 gün** | Tüm geçmiş + branş istatistiği |
-| **Guess** — aktif dosya (3 günde bir) | ✅ | ✅ |
+| **Guess** (Trivia içinde "Gizemli Sporcu" kartı) — aktif dosya (3 günde bir) | ✅ | ✅ |
 | Guess — soru hakkı / dosya | **5** | **10** |
 | Guess — spor seçimi (Guess ayarları) | ✅ | ✅ |
 | Guess — tahmin hakkı | Sınırsız, bekleme yok | Sınırsız, bekleme yok |
 | Guess — geçmiş dosyalar **arşivi** | 🔒 | ✅ |
 | Guess — **Antrenman modu** (sınırsız yeni dosya) | 🔒 | ✅ |
+| **AI Analiz** — video analizi | Ayda **1** | Ayda **30** |
+| AI Analiz — rapor | Puan, kanca cümlesi, profil, **1** düzeltme | Tam rapor: aşamalar, tüm düzeltmeler + alıştırmalar, ölçümler |
+| AI Analiz — geçmiş | Son **3** | Tümü |
+| AI Analiz — önceki denemeyle karşılaştırma | 🔒 | ✅ |
 | **Ekonomi** — yıldız kazanımı | 1× | **1,5×** |
 | Ekonomi — Seri Dondurma | Mağazadan | Ayda **2** ücretsiz + mağaza |
 | **Profile** — avatar / forma | 10 | 12 (+2 Pro'ya özel) |

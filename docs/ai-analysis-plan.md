@@ -1,6 +1,6 @@
 # AI Analiz — Video ile Teknik Analiz Planı
 
-Son güncelleme: 2026-11-18 · Durum: **plan (onay bekliyor)** · Sahibi: ürün kararı kullanıcıda
+Son güncelleme: 2026-11-18 · Durum: **onaylandı (2026-11-18), A1–A2 uygulanıyor** · Sahibi: ürün kararı kullanıcıda
 
 ## 0. Karar özeti
 
@@ -10,7 +10,10 @@ Son güncelleme: 2026-11-18 · Durum: **plan (onay bekliyor)** · Sahibi: ürün
 | 2 | **Tahmin (Guess) Trivia'nın içine taşınır** | Trivia'nın en dikkat çeken bölümü: üstte büyük "Gizemli Sporcu" kartı. Mantık, 4 katmanlı koruma ve tek soru kuralı aynen kalır |
 | 3 | AI Analiz: kullanıcı kendi hareketinin videosunu yükler → yapay zekâ teknik rapor çıkarır | Örn. frikik, penaltı, uzaktan şut, serbest atış, servis |
 | 4 | Model: **Gemini API** (video anlama) | Anahtar **asla uygulamada değil**; istek bizim sunucumuzdan gider |
-| 5 | Tüm branşlarda olacak | F1 hariç: kullanıcı bir F1 hareketi çekemez (§ 2'deki öneriye bak) |
+| 5 | Futbol, basketbol, tenis, voleybol | **F1 yok** (karar 2026-11-18) |
+| 7 | Puan **0–100** + derin, videoya özgü, şaşırtıcı yorum | § 3b rapor derinliği kuralları |
+| 8 | Ücretsiz: **ayda 1 analiz**; Pro: ayda 30 | Pro'yu inşa ediyoruz ama ücretsiz yol da kodlanır ve test edilir |
+| 9 | Sunucu: **Firebase** | Auth + App Check + Storage + Functions/Cloud Run; Tahmin'in AI muhabiri de aynı yerde |
 | 6 | Arena içerik üretimine **ara verildi** | Sezon 1–2 bitti (30/150 hikaye); Sezon 3'ten devam edilecek |
 
 ## 1. Kullanıcı akışı
@@ -44,7 +47,6 @@ Katalog bir JSON dosyasında tutulur (`assets/content/analysis_skills.json`): he
 | 🏀 Basketbol | Serbest atış · Üçlük (jump shot) · Turnike · Ribaunt sıçrayışı | Crossover, pas |
 | 🎾 Tenis | Servis · Forehand · Backhand | Vole, smaç |
 | 🏐 Voleybol | Servis (float / jump) · Smaç · Manşet · Parmak pas | Blok |
-| 🏎️ F1 | **Öneri:** "Reaksiyon & start" mini testi (cihazda, ışıklar söner → dokun) + sim-yarış ekran kaydı analizi (fren noktası, viraj çizgisi) | Bu branş video-hareket analizine uymaz; karar senin |
 
 ## 3. Teknik mimari
 
@@ -96,6 +98,31 @@ koçluğu yapıyor. Böylece rapordaki sayılar ölçüme dayanır, aynı video 
 }
 ```
 
+## 3b. Rapor derinliği — "gerçekten beni izlemiş" hissi
+
+Puan tek başına sıkıcıdır; kullanıcıyı şaşırtan şey, rapordaki her cümlenin **kendi videosuna ait** olmasıdır.
+Kurallar (prompt + sunucu doğrulaması + cihaz ölçümüyle zorlanır):
+
+1. **Kanıtsız yorum yok.** Her tespit bir **zaman damgası** (sn) ve/veya bir **ölçüm** taşır. Dokununca video o kareye gider.
+   Sunucu, kanıtı olmayan maddeyi rapordan atar.
+2. **Kalıp söz yasak.** "Harika iş!", "biraz daha çalış" gibi genel cümleler yasak listesinde; hareketin adıyla, vücut
+   bölümüyle ve sonucuyla konuşulur.
+3. **Neden → sonuç → düzeltme zinciri.** Örn. "Destek ayağın topun ~25 cm gerisinde (1,8 sn) → gövde geriye yatıyor
+   (eğim 21°) → top kalenin üstüne kaçıyor. Düzeltme: destek ayağını topun yanına bas."
+4. **Kanca cümlesi.** Raporun başında tek cümlelik, en şaşırtıcı bulgu ("Topa vurduğun an başın kalkmış: gözün topta değil kalede.").
+5. **Vuruş/atış profili (arketip).** Her harekette 4–6 profil: frikikte "Güç vurucusu / Plase ustası / Falso sanatçısı /
+   Knuckleball denemesi"… Kullanıcı hangi profile yakın olduğunu ve o profilin güçlü yanını öğrenir.
+6. **Ölçüm vs hedef aralığı.** Diz açısı, gövde eğimi, kol açısı, yaklaşma adımı, ritim (sn) — senin değerin, hedef
+   aralığı ve farkı çubukla gösterilir (cihazdaki Apple Vision ölçümü; Gemini yalnız yorumlar).
+7. **Görmediğini uydurmaz.** Top kadraj dışındaysa "topun uçuşu görünmüyor" der; güven düşükse raporda güven etiketi görünür.
+8. **İlerleme hafızası.** Önceki denemeyle karşılaştırır: "Geçen denemeye göre diz açın 12° açıldı, puanın +7."
+9. **Mikro ayrıntılar.** Bakış/baş pozisyonu, serbest kolun dengesi, son adım uzunluğu, ritim — çoğu kullanıcının
+   hiç düşünmediği şeyler; şaşırtan kısım burası.
+10. **Drill'ler somut.** Her düzeltmeye bir alıştırma: tekrar sayısı, süre, ne hissetmesi gerektiği.
+
+Puan formülü (şeffaf): aşama puanlarının ağırlıklı ortalaması (rubric'te her aşamanın ağırlığı) ± ölçüm sapma cezası.
+Rapor, puanın nereden geldiğini aşama aşama gösterir.
+
 ## 4. Güvenlik, gizlilik, App Store
 
 | Konu | Kural |
@@ -115,7 +142,7 @@ Maliyet video süresine bağlı olduğu için **kota şart**. Öneri (sayılar `
 
 | | Ücretsiz | Agon Pro |
 |---|---|---|
-| Analiz | Haftada 1 | Ayda 30 |
+| Analiz | **Ayda 1** | Ayda 30 |
 | Rapor | Puan + 1 düzeltme | Tam rapor, aşamalar, drill'ler, ölçümler |
 | Geçmiş / ilerleme grafiği | Son 3 | Sınırsız |
 | Karşılaştırma (önceki denemeyle yan yana) | — | ✓ |
@@ -145,8 +172,8 @@ Alt barın üçüncü sekmesi `AiAnalysisScreen` olur (Swift tarafındaki Liquid
 | Faz | İçerik | Bitiş ölçütü | Süre (tahmini) |
 |---|---|---|---|
 | **A0** | Bu planın onayı; F1 kararı; kota sayıları | Kararlar § 0'a işlendi | — |
-| **A1** | Trivia'yı tamamla + Tahmin'i Trivia'ya taşı; alt bar: AI Analiz sekmesi (boş durum) | Testler geçer; senin UI kontrolün | 3–4 gün |
-| **A2** | AI Analiz arayüzü **sahte raporla**: branş/hareket kataloğu, çekim rehberi, video çek/seç, ön kontrol, rapor ekranı, geçmiş | Uçtan uca akış sahte veriyle çalışır | 1 hafta |
+| **A1** ✅ | Trivia'yı tamamla + Tahmin'i Trivia'ya taşı; alt bar: AI Analiz sekmesi | 2026-11-18: Gizemli Sporcu kartı, çalışan quiz araması, sekme değişti | — |
+| **A2** ✅ | AI Analiz arayüzü **örnek raporla**: 16 hareketlik katalog, çekim rehberi, video çek/seç, süre kontrolü, izin ekranı, aylık kota (ücretsiz/Pro), rapor ekranı, geçmiş, silme | 2026-11-18: uçtan uca çalışır; örnek raporlar cihazda, deterministik, TR/EN (DE şimdilik EN) | — |
 | **A3** | Cihazda ölçüm: Apple Vision vücut iskeleti (Swift kanalı) → açılar; 2 hareket için (frikik, serbest atış) | Aynı videoda ölçüm tekrarlanabilir | 1 hafta |
 | **A4** | Sunucu + Gemini: yükleme, ön eleme, analiz, şema doğrulama, kota, silme | Gerçek rapor; değerlendirme setinde tutarlılık ölçütleri | 1–1,5 hafta |
 | **A5** | Kalite turu: hareket başına değerlendirme seti, prompt v2; diğer hareketlerin eklenmesi | § 6 ölçütleri tüm ilk sürüm hareketlerinde | 1 hafta |
@@ -155,9 +182,9 @@ Alt barın üçüncü sekmesi `AiAnalysisScreen` olur (Swift tarafındaki Liquid
 Toplam ≈ 5–6 hafta. A1–A3 sunucusuz ilerler; A4 için Google Cloud/Firebase hesabı ve Gemini anahtarı gerekir
 (hesabı sen açarsın; anahtarı bana değil, sunucunun gizli değişkenlerine girersin).
 
-## 9. Açık sorular (A0)
+## 9. A0 kararları (2026-11-18, kullanıcı onayı)
 
-1. F1 için: reaksiyon/start testi mi, sim-yarış ekran kaydı mı, yoksa F1 AI Analiz'de hiç olmasın mı?
-2. Ücretsiz kota haftada 1 uygun mu?
-3. Sunucu: Firebase önerisi uygun mu (Tahmin'in AI muhabiri de aynı sunucuya gelecek)?
-4. Puanlama dili: 0–100 puan mı, yoksa yalnız seviye + rozet mi?
+1. F1 AI Analiz'de **yok**.
+2. Ücretsiz **ayda 1** analiz (Pro ayda 30). Pro inşa ediliyor; ücretsiz yol da kodlanıp testle doğrulanır.
+3. Sunucu **Firebase**.
+4. **0–100 puan** + § 3b'deki derin, videoya özgü yorumlar.

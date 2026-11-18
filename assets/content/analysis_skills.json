@@ -1,0 +1,2388 @@
+[
+ {
+  "id": "football.free_kick",
+  "sport": "football",
+  "icon": "sports_soccer",
+  "min": 2,
+  "max": 15,
+  "title": {
+   "tr": "Frikik",
+   "en": "Free kick",
+   "de": "Freistoß"
+  },
+  "guide": [
+   {
+    "tr": "Yandan çek, 4–6 metre uzaktan; tüm vücudun kadrajda olsun.",
+    "en": "Film from the side, 4–6 m away; keep your whole body in frame.",
+    "de": "Von der Seite filmen, 4–6 m Abstand; ganzer Körper im Bild."
+   },
+   {
+    "tr": "Topun ilk 1–2 metrelik uçuşu da görünsün.",
+    "en": "Keep the first 1–2 m of the ball's flight in view.",
+    "de": "Die ersten 1–2 m des Ballflugs sollten sichtbar sein."
+   },
+   {
+    "tr": "Telefonu sabit tut (tripod ya da bir arkadaş); zoom yapma.",
+    "en": "Keep the phone still (tripod or a friend); don't zoom.",
+    "de": "Handy ruhig halten (Stativ oder Freund); nicht zoomen."
+   }
+  ],
+  "phases": [
+   {
+    "id": "approach",
+    "title": {
+     "tr": "Yaklaşma",
+     "en": "Approach",
+     "de": "Anlauf"
+    },
+    "weight": 0.2
+   },
+   {
+    "id": "plant",
+    "title": {
+     "tr": "Destek ayağı",
+     "en": "Plant foot",
+     "de": "Standbein"
+    },
+    "weight": 0.3
+   },
+   {
+    "id": "contact",
+    "title": {
+     "tr": "Temas",
+     "en": "Contact",
+     "de": "Treffpunkt"
+    },
+    "weight": 0.35
+   },
+   {
+    "id": "follow",
+    "title": {
+     "tr": "Takip",
+     "en": "Follow-through",
+     "de": "Durchschwung"
+    },
+    "weight": 0.15
+   }
+  ],
+  "metrics": [
+   {
+    "id": "plant_knee",
+    "title": {
+     "tr": "Destek dizi açısı",
+     "en": "Plant-knee angle",
+     "de": "Standbein-Kniewinkel"
+    },
+    "unit": "°",
+    "lo": 135,
+    "hi": 155
+   },
+   {
+    "id": "trunk_lean",
+    "title": {
+     "tr": "Gövde eğimi",
+     "en": "Trunk lean",
+     "de": "Oberkörperneigung"
+    },
+    "unit": "°",
+    "lo": 5,
+    "hi": 15
+   },
+   {
+    "id": "approach_steps",
+    "title": {
+     "tr": "Yaklaşma adımı",
+     "en": "Approach steps",
+     "de": "Anlaufschritte"
+    },
+    "unit": "",
+    "lo": 3,
+    "hi": 6
+   }
+  ],
+  "profiles": [
+   {
+    "id": "power",
+    "title": {
+     "tr": "Güç vurucusu",
+     "en": "Power striker",
+     "de": "Kraftschütze"
+    },
+    "text": {
+     "tr": "Topun ortasına bilekle sert vuruyorsun; kalecinin tepki süresini azaltırsın.",
+     "en": "You strike through the middle with a locked ankle — less reaction time for the keeper.",
+     "de": "Du triffst die Ballmitte mit festem Sprunggelenk — weniger Reaktionszeit für den Torwart."
+    }
+   },
+   {
+    "id": "placer",
+    "title": {
+     "tr": "Plase ustası",
+     "en": "Placer",
+     "de": "Platzierer"
+    },
+    "text": {
+     "tr": "Hız yerine köşeyi seçiyorsun; yaklaşman sakin, temasın temiz.",
+     "en": "You pick the corner over pace; calm approach, clean contact.",
+     "de": "Du wählst die Ecke statt Tempo; ruhiger Anlauf, sauberer Kontakt."
+    }
+   },
+   {
+    "id": "curler",
+    "title": {
+     "tr": "Falso sanatçısı",
+     "en": "Curler",
+     "de": "Effetkünstler"
+    },
+    "text": {
+     "tr": "Topun yanına iç üstle vuruyorsun; top barajın üstünden kıvrılıyor.",
+     "en": "You hit the side of the ball with the instep — it bends over the wall.",
+     "de": "Du triffst die Ballseite mit dem Innenrist — er dreht sich über die Mauer."
+    }
+   },
+   {
+    "id": "knuckle",
+    "title": {
+     "tr": "Knuckleball denemesi",
+     "en": "Knuckleball try",
+     "de": "Flatterball-Versuch"
+    },
+    "text": {
+     "tr": "Dönmeyen, havada titreyen top arıyorsun; temas noktası kritik.",
+     "en": "You're after a spinless, wobbling ball — the contact point is everything.",
+     "de": "Du suchst den drallfreien Flatterball — der Treffpunkt ist alles."
+    }
+   }
+  ]
+ },
+ {
+  "id": "football.penalty",
+  "sport": "football",
+  "icon": "sports_soccer",
+  "min": 2,
+  "max": 12,
+  "title": {
+   "tr": "Penaltı",
+   "en": "Penalty",
+   "de": "Elfmeter"
+  },
+  "guide": [
+   {
+    "tr": "Arkadan ve hafif çapraz çek; kale de kadrajda olsun.",
+    "en": "Film from behind, slightly angled; keep the goal in frame.",
+    "de": "Von hinten, leicht schräg filmen; Tor im Bild."
+   },
+   {
+    "tr": "Telefonu sabit tut (tripod ya da bir arkadaş); zoom yapma.",
+    "en": "Keep the phone still (tripod or a friend); don't zoom.",
+    "de": "Handy ruhig halten (Stativ oder Freund); nicht zoomen."
+   },
+   {
+    "tr": "Gün ışığında ya da iyi aydınlatılmış salonda çek; kadrajda yalnız sen ol.",
+    "en": "Use daylight or a well-lit hall; only you in the frame.",
+    "de": "Bei Tageslicht oder in gut beleuchteter Halle; nur du im Bild."
+   }
+  ],
+  "phases": [
+   {
+    "id": "approach",
+    "title": {
+     "tr": "Yaklaşma",
+     "en": "Approach",
+     "de": "Anlauf"
+    },
+    "weight": 0.25
+   },
+   {
+    "id": "head",
+    "title": {
+     "tr": "Baş ve bakış",
+     "en": "Head & eyes",
+     "de": "Kopf & Blick"
+    },
+    "weight": 0.2
+   },
+   {
+    "id": "plant",
+    "title": {
+     "tr": "Destek ayağı",
+     "en": "Plant foot",
+     "de": "Standbein"
+    },
+    "weight": 0.2
+   },
+   {
+    "id": "contact",
+    "title": {
+     "tr": "Temas",
+     "en": "Contact",
+     "de": "Treffpunkt"
+    },
+    "weight": 0.35
+   }
+  ],
+  "metrics": [
+   {
+    "id": "plant_knee",
+    "title": {
+     "tr": "Destek dizi açısı",
+     "en": "Plant-knee angle",
+     "de": "Standbein-Kniewinkel"
+    },
+    "unit": "°",
+    "lo": 135,
+    "hi": 155
+   },
+   {
+    "id": "approach_steps",
+    "title": {
+     "tr": "Yaklaşma adımı",
+     "en": "Approach steps",
+     "de": "Anlaufschritte"
+    },
+    "unit": "",
+    "lo": 3,
+    "hi": 7
+   },
+   {
+    "id": "trunk_lean",
+    "title": {
+     "tr": "Gövde eğimi",
+     "en": "Trunk lean",
+     "de": "Oberkörperneigung"
+    },
+    "unit": "°",
+    "lo": 0,
+    "hi": 12
+   }
+  ],
+  "profiles": [
+   {
+    "id": "keeper_watcher",
+    "title": {
+     "tr": "Kaleciyi okuyan",
+     "en": "Keeper-watcher",
+     "de": "Torwart-Leser"
+    },
+    "text": {
+     "tr": "Son adımda kaleciye bakıp karar veriyorsun.",
+     "en": "You decide on the last step by watching the keeper.",
+     "de": "Du entscheidest beim letzten Schritt mit Blick auf den Torwart."
+    }
+   },
+   {
+    "id": "pre_decided",
+    "title": {
+     "tr": "Önceden karar veren",
+     "en": "Pre-decided",
+     "de": "Vorentschieden"
+    },
+    "text": {
+     "tr": "Köşen baştan belli; vuruşun sert ve net.",
+     "en": "Your corner is set from the start; firm, clear strike.",
+     "de": "Deine Ecke steht fest; harter, klarer Schuss."
+    }
+   },
+   {
+    "id": "stutter",
+    "title": {
+     "tr": "Duraksamalı koşu",
+     "en": "Stutter run",
+     "de": "Stotteranlauf"
+    },
+    "text": {
+     "tr": "Ritim bozarak kaleciyi erken hareket ettiriyorsun.",
+     "en": "You break rhythm to make the keeper move early.",
+     "de": "Du brichst den Rhythmus, damit der Torwart früh reagiert."
+    }
+   },
+   {
+    "id": "panenka",
+    "title": {
+     "tr": "Panenka ruhu",
+     "en": "Panenka spirit",
+     "de": "Panenka-Geist"
+    },
+    "text": {
+     "tr": "Cesaret isteyen yumuşak vuruşlara yatkınsın.",
+     "en": "You lean towards daring soft chips.",
+     "de": "Du neigst zu mutigen, weichen Lupfern."
+    }
+   }
+  ]
+ },
+ {
+  "id": "football.long_shot",
+  "sport": "football",
+  "icon": "sports_soccer",
+  "min": 2,
+  "max": 12,
+  "title": {
+   "tr": "Uzaktan şut",
+   "en": "Long shot",
+   "de": "Fernschuss"
+  },
+  "guide": [
+   {
+    "tr": "Yandan çek, 4–6 metre uzaktan; tüm vücudun kadrajda olsun.",
+    "en": "Film from the side, 4–6 m away; keep your whole body in frame.",
+    "de": "Von der Seite filmen, 4–6 m Abstand; ganzer Körper im Bild."
+   },
+   {
+    "tr": "Topun ilk 1–2 metrelik uçuşu da görünsün.",
+    "en": "Keep the first 1–2 m of the ball's flight in view.",
+    "de": "Die ersten 1–2 m des Ballflugs sollten sichtbar sein."
+   },
+   {
+    "tr": "Telefonu sabit tut (tripod ya da bir arkadaş); zoom yapma.",
+    "en": "Keep the phone still (tripod or a friend); don't zoom.",
+    "de": "Handy ruhig halten (Stativ oder Freund); nicht zoomen."
+   }
+  ],
+  "phases": [
+   {
+    "id": "approach",
+    "title": {
+     "tr": "Yaklaşma",
+     "en": "Approach",
+     "de": "Anlauf"
+    },
+    "weight": 0.2
+   },
+   {
+    "id": "plant",
+    "title": {
+     "tr": "Destek ayağı",
+     "en": "Plant foot",
+     "de": "Standbein"
+    },
+    "weight": 0.25
+   },
+   {
+    "id": "contact",
+    "title": {
+     "tr": "Temas",
+     "en": "Contact",
+     "de": "Treffpunkt"
+    },
+    "weight": 0.35
+   },
+   {
+    "id": "follow",
+    "title": {
+     "tr": "Takip",
+     "en": "Follow-through",
+     "de": "Durchschwung"
+    },
+    "weight": 0.2
+   }
+  ],
+  "metrics": [
+   {
+    "id": "plant_knee",
+    "title": {
+     "tr": "Destek dizi açısı",
+     "en": "Plant-knee angle",
+     "de": "Standbein-Kniewinkel"
+    },
+    "unit": "°",
+    "lo": 130,
+    "hi": 155
+   },
+   {
+    "id": "trunk_lean",
+    "title": {
+     "tr": "Gövde eğimi",
+     "en": "Trunk lean",
+     "de": "Oberkörperneigung"
+    },
+    "unit": "°",
+    "lo": 5,
+    "hi": 18
+   }
+  ],
+  "profiles": [
+   {
+    "id": "power",
+    "title": {
+     "tr": "Füze",
+     "en": "Rocket",
+     "de": "Rakete"
+    },
+    "text": {
+     "tr": "Gücün bilekten geliyor.",
+     "en": "Your power comes from the ankle lock.",
+     "de": "Deine Kraft kommt aus dem festen Sprunggelenk."
+    }
+   },
+   {
+    "id": "dipper",
+    "title": {
+     "tr": "Düşen top",
+     "en": "Dipper",
+     "de": "Senkschuss"
+    },
+    "text": {
+     "tr": "Topun üst yarısına vurup düşürüyorsun.",
+     "en": "You hit the top half so the ball dips.",
+     "de": "Du triffst die obere Hälfte, der Ball senkt sich."
+    }
+   },
+   {
+    "id": "curler",
+    "title": {
+     "tr": "Kıvrık şut",
+     "en": "Curler",
+     "de": "Bogenschuss"
+    },
+    "text": {
+     "tr": "İç üstle uzak köşeye kıvırıyorsun.",
+     "en": "You curl it to the far post with the instep.",
+     "de": "Du drehst ihn mit dem Innenrist ins lange Eck."
+    }
+   },
+   {
+    "id": "volley",
+    "title": {
+     "tr": "Voleci",
+     "en": "Volleyer",
+     "de": "Volleyschütze"
+    },
+    "text": {
+     "tr": "Topu yere düşürmeden vurmayı seviyorsun.",
+     "en": "You like to strike it before it lands.",
+     "de": "Du nimmst den Ball gern direkt."
+    }
+   }
+  ]
+ },
+ {
+  "id": "football.header",
+  "sport": "football",
+  "icon": "sports_soccer",
+  "min": 2,
+  "max": 10,
+  "title": {
+   "tr": "Kafa vuruşu",
+   "en": "Header",
+   "de": "Kopfball"
+  },
+  "guide": [
+   {
+    "tr": "Yandan çek, 4–6 metre uzaktan; tüm vücudun kadrajda olsun.",
+    "en": "Film from the side, 4–6 m away; keep your whole body in frame.",
+    "de": "Von der Seite filmen, 4–6 m Abstand; ganzer Körper im Bild."
+   },
+   {
+    "tr": "Telefonu sabit tut (tripod ya da bir arkadaş); zoom yapma.",
+    "en": "Keep the phone still (tripod or a friend); don't zoom.",
+    "de": "Handy ruhig halten (Stativ oder Freund); nicht zoomen."
+   },
+   {
+    "tr": "Gün ışığında ya da iyi aydınlatılmış salonda çek; kadrajda yalnız sen ol.",
+    "en": "Use daylight or a well-lit hall; only you in the frame.",
+    "de": "Bei Tageslicht oder in gut beleuchteter Halle; nur du im Bild."
+   }
+  ],
+  "phases": [
+   {
+    "id": "jump",
+    "title": {
+     "tr": "Sıçrayış",
+     "en": "Take-off",
+     "de": "Absprung"
+    },
+    "weight": 0.3
+   },
+   {
+    "id": "head",
+    "title": {
+     "tr": "Baş ve bakış",
+     "en": "Head & eyes",
+     "de": "Kopf & Blick"
+    },
+    "weight": 0.25
+   },
+   {
+    "id": "contact",
+    "title": {
+     "tr": "Temas",
+     "en": "Contact",
+     "de": "Treffpunkt"
+    },
+    "weight": 0.3
+   },
+   {
+    "id": "landing",
+    "title": {
+     "tr": "İniş",
+     "en": "Landing",
+     "de": "Landung"
+    },
+    "weight": 0.15
+   }
+  ],
+  "metrics": [
+   {
+    "id": "jump_height",
+    "title": {
+     "tr": "Sıçrayış yüksekliği",
+     "en": "Jump height",
+     "de": "Sprunghöhe"
+    },
+    "unit": "cm",
+    "lo": 30,
+    "hi": 60
+   },
+   {
+    "id": "trunk_lean",
+    "title": {
+     "tr": "Gövde eğimi",
+     "en": "Trunk lean",
+     "de": "Oberkörperneigung"
+    },
+    "unit": "°",
+    "lo": 10,
+    "hi": 30
+   }
+  ],
+  "profiles": [
+   {
+    "id": "attacker",
+    "title": {
+     "tr": "Hava hakimi",
+     "en": "Aerial threat",
+     "de": "Kopfballungeheuer"
+    },
+    "text": {
+     "tr": "Zamanlaman güçlü, en yüksek noktada vuruyorsun.",
+     "en": "Great timing — you hit it at the peak.",
+     "de": "Starkes Timing — du triffst am höchsten Punkt."
+    }
+   },
+   {
+    "id": "glancer",
+    "title": {
+     "tr": "Sıyırıcı",
+     "en": "Glancer",
+     "de": "Verlängerer"
+    },
+    "text": {
+     "tr": "Topa yön vererek köşeye sıyırıyorsun.",
+     "en": "You redirect the ball with a glance.",
+     "de": "Du verlängerst den Ball mit Gefühl."
+    }
+   },
+   {
+    "id": "power",
+    "title": {
+     "tr": "Gövde vuruşu",
+     "en": "Power header",
+     "de": "Wuchtkopfball"
+    },
+    "text": {
+     "tr": "Gövdeni yay gibi kullanıyorsun.",
+     "en": "You use your trunk like a bow.",
+     "de": "Du nutzt den Oberkörper wie einen Bogen."
+    }
+   },
+   {
+    "id": "defender",
+    "title": {
+     "tr": "Savunmacı uzaklaştırma",
+     "en": "Defensive clearance",
+     "de": "Abwehrkopfball"
+    },
+    "text": {
+     "tr": "Yükseklik ve mesafe öncelikli.",
+     "en": "Height and distance first.",
+     "de": "Höhe und Weite zuerst."
+    }
+   }
+  ]
+ },
+ {
+  "id": "football.cross",
+  "sport": "football",
+  "icon": "sports_soccer",
+  "min": 2,
+  "max": 12,
+  "title": {
+   "tr": "Orta",
+   "en": "Cross",
+   "de": "Flanke"
+  },
+  "guide": [
+   {
+    "tr": "Yandan çek, 4–6 metre uzaktan; tüm vücudun kadrajda olsun.",
+    "en": "Film from the side, 4–6 m away; keep your whole body in frame.",
+    "de": "Von der Seite filmen, 4–6 m Abstand; ganzer Körper im Bild."
+   },
+   {
+    "tr": "Topun ilk 1–2 metrelik uçuşu da görünsün.",
+    "en": "Keep the first 1–2 m of the ball's flight in view.",
+    "de": "Die ersten 1–2 m des Ballflugs sollten sichtbar sein."
+   },
+   {
+    "tr": "Telefonu sabit tut (tripod ya da bir arkadaş); zoom yapma.",
+    "en": "Keep the phone still (tripod or a friend); don't zoom.",
+    "de": "Handy ruhig halten (Stativ oder Freund); nicht zoomen."
+   }
+  ],
+  "phases": [
+   {
+    "id": "approach",
+    "title": {
+     "tr": "Yaklaşma",
+     "en": "Approach",
+     "de": "Anlauf"
+    },
+    "weight": 0.2
+   },
+   {
+    "id": "plant",
+    "title": {
+     "tr": "Destek ayağı",
+     "en": "Plant foot",
+     "de": "Standbein"
+    },
+    "weight": 0.25
+   },
+   {
+    "id": "contact",
+    "title": {
+     "tr": "Temas",
+     "en": "Contact",
+     "de": "Treffpunkt"
+    },
+    "weight": 0.35
+   },
+   {
+    "id": "follow",
+    "title": {
+     "tr": "Takip",
+     "en": "Follow-through",
+     "de": "Durchschwung"
+    },
+    "weight": 0.2
+   }
+  ],
+  "metrics": [
+   {
+    "id": "plant_knee",
+    "title": {
+     "tr": "Destek dizi açısı",
+     "en": "Plant-knee angle",
+     "de": "Standbein-Kniewinkel"
+    },
+    "unit": "°",
+    "lo": 135,
+    "hi": 160
+   },
+   {
+    "id": "trunk_lean",
+    "title": {
+     "tr": "Gövde eğimi",
+     "en": "Trunk lean",
+     "de": "Oberkörperneigung"
+    },
+    "unit": "°",
+    "lo": 0,
+    "hi": 15
+   }
+  ],
+  "profiles": [
+   {
+    "id": "whipped",
+    "title": {
+     "tr": "Kesik orta",
+     "en": "Whipped cross",
+     "de": "Scharfe Flanke"
+    },
+    "text": {
+     "tr": "Kaleciyle defans arasına sert ve kıvrık.",
+     "en": "Hard and curling between keeper and defence.",
+     "de": "Scharf und gedreht zwischen Torwart und Abwehr."
+    }
+   },
+   {
+    "id": "floated",
+    "title": {
+     "tr": "Asma orta",
+     "en": "Floated cross",
+     "de": "Hohe Flanke"
+    },
+    "text": {
+     "tr": "Yüksek, uzun direğe.",
+     "en": "High, to the far post.",
+     "de": "Hoch, an den langen Pfosten."
+    }
+   },
+   {
+    "id": "driven",
+    "title": {
+     "tr": "Yerden orta",
+     "en": "Driven low",
+     "de": "Flache Hereingabe"
+    },
+    "text": {
+     "tr": "Altı pasa yerden ve hızlı.",
+     "en": "Low and fast across the six-yard box.",
+     "de": "Flach und schnell durch den Fünfer."
+    }
+   },
+   {
+    "id": "early",
+    "title": {
+     "tr": "Erken orta",
+     "en": "Early cross",
+     "de": "Frühe Flanke"
+    },
+    "text": {
+     "tr": "Rakip yerleşmeden gönderiyorsun.",
+     "en": "You deliver before the defence sets.",
+     "de": "Du flankst, bevor die Abwehr steht."
+    }
+   }
+  ]
+ },
+ {
+  "id": "basketball.free_throw",
+  "sport": "basketball",
+  "icon": "sports_basketball",
+  "min": 2,
+  "max": 10,
+  "title": {
+   "tr": "Serbest atış",
+   "en": "Free throw",
+   "de": "Freiwurf"
+  },
+  "guide": [
+   {
+    "tr": "Atış elinin tarafından, yandan çek; pota da kadrajda olsun.",
+    "en": "Film from your shooting-hand side; keep the rim in frame.",
+    "de": "Von der Wurfhand-Seite filmen; Korb im Bild."
+   },
+   {
+    "tr": "Telefonu sabit tut (tripod ya da bir arkadaş); zoom yapma.",
+    "en": "Keep the phone still (tripod or a friend); don't zoom.",
+    "de": "Handy ruhig halten (Stativ oder Freund); nicht zoomen."
+   },
+   {
+    "tr": "Gün ışığında ya da iyi aydınlatılmış salonda çek; kadrajda yalnız sen ol.",
+    "en": "Use daylight or a well-lit hall; only you in the frame.",
+    "de": "Bei Tageslicht oder in gut beleuchteter Halle; nur du im Bild."
+   }
+  ],
+  "phases": [
+   {
+    "id": "stance",
+    "title": {
+     "tr": "Duruş",
+     "en": "Stance",
+     "de": "Stand"
+    },
+    "weight": 0.2
+   },
+   {
+    "id": "load",
+    "title": {
+     "tr": "Yüklenme",
+     "en": "Load",
+     "de": "Ausholen"
+    },
+    "weight": 0.25
+   },
+   {
+    "id": "release",
+    "title": {
+     "tr": "Bırakış",
+     "en": "Release",
+     "de": "Abwurf"
+    },
+    "weight": 0.4
+   },
+   {
+    "id": "follow",
+    "title": {
+     "tr": "Takip",
+     "en": "Follow-through",
+     "de": "Durchschwung"
+    },
+    "weight": 0.15
+   }
+  ],
+  "metrics": [
+   {
+    "id": "elbow",
+    "title": {
+     "tr": "Dirsek açısı",
+     "en": "Elbow angle",
+     "de": "Ellbogenwinkel"
+    },
+    "unit": "°",
+    "lo": 80,
+    "hi": 100
+   },
+   {
+    "id": "knee_bend",
+    "title": {
+     "tr": "Diz bükümü",
+     "en": "Knee bend",
+     "de": "Kniebeugung"
+    },
+    "unit": "°",
+    "lo": 110,
+    "hi": 140
+   },
+   {
+    "id": "release_time",
+    "title": {
+     "tr": "Bırakış süresi",
+     "en": "Release time",
+     "de": "Abwurfzeit"
+    },
+    "unit": "sn",
+    "lo": 0.4,
+    "hi": 0.8
+   }
+  ],
+  "profiles": [
+   {
+    "id": "one_motion",
+    "title": {
+     "tr": "Tek hareket",
+     "en": "One-motion",
+     "de": "Ein-Bewegung"
+    },
+    "text": {
+     "tr": "Dizden bileğe kesintisiz bir akış.",
+     "en": "One fluid chain from knees to wrist.",
+     "de": "Eine fließende Kette von Knie bis Handgelenk."
+    }
+   },
+   {
+    "id": "set_shot",
+    "title": {
+     "tr": "Duraklı atış",
+     "en": "Two-motion set",
+     "de": "Zwei-Phasen-Wurf"
+    },
+    "text": {
+     "tr": "Topu alnında bekletip bırakıyorsun.",
+     "en": "You pause the ball at your forehead, then release.",
+     "de": "Du hältst den Ball an der Stirn, dann Abwurf."
+    }
+   },
+   {
+    "id": "high_arc",
+    "title": {
+     "tr": "Yüksek kavis",
+     "en": "High arc",
+     "de": "Hoher Bogen"
+    },
+    "text": {
+     "tr": "Topu yüksek gönderiyorsun; çember daha geniş görünür.",
+     "en": "You shoot high — the rim plays bigger.",
+     "de": "Du wirfst hoch — der Ring wirkt größer."
+    }
+   },
+   {
+    "id": "flat",
+    "title": {
+     "tr": "Düz atış",
+     "en": "Flat shot",
+     "de": "Flacher Wurf"
+    },
+    "text": {
+     "tr": "Kavis düşük; isabet için hata payın dar.",
+     "en": "Low arc — a small margin for error.",
+     "de": "Flacher Bogen — wenig Fehlertoleranz."
+    }
+   }
+  ]
+ },
+ {
+  "id": "basketball.jump_shot",
+  "sport": "basketball",
+  "icon": "sports_basketball",
+  "min": 2,
+  "max": 10,
+  "title": {
+   "tr": "Üçlük / sıçrayarak atış",
+   "en": "Jump shot",
+   "de": "Sprungwurf"
+  },
+  "guide": [
+   {
+    "tr": "Yandan çek, potayı ve tüm vücudunu kadrajda tut.",
+    "en": "Film from the side with the rim and your whole body in view.",
+    "de": "Seitlich filmen, Korb und ganzer Körper im Bild."
+   },
+   {
+    "tr": "Telefonu sabit tut (tripod ya da bir arkadaş); zoom yapma.",
+    "en": "Keep the phone still (tripod or a friend); don't zoom.",
+    "de": "Handy ruhig halten (Stativ oder Freund); nicht zoomen."
+   },
+   {
+    "tr": "Gün ışığında ya da iyi aydınlatılmış salonda çek; kadrajda yalnız sen ol.",
+    "en": "Use daylight or a well-lit hall; only you in the frame.",
+    "de": "Bei Tageslicht oder in gut beleuchteter Halle; nur du im Bild."
+   }
+  ],
+  "phases": [
+   {
+    "id": "load",
+    "title": {
+     "tr": "Yüklenme",
+     "en": "Load",
+     "de": "Ausholen"
+    },
+    "weight": 0.2
+   },
+   {
+    "id": "jump",
+    "title": {
+     "tr": "Sıçrayış",
+     "en": "Take-off",
+     "de": "Absprung"
+    },
+    "weight": 0.25
+   },
+   {
+    "id": "release",
+    "title": {
+     "tr": "Bırakış",
+     "en": "Release",
+     "de": "Abwurf"
+    },
+    "weight": 0.4
+   },
+   {
+    "id": "landing",
+    "title": {
+     "tr": "İniş",
+     "en": "Landing",
+     "de": "Landung"
+    },
+    "weight": 0.15
+   }
+  ],
+  "metrics": [
+   {
+    "id": "elbow",
+    "title": {
+     "tr": "Dirsek açısı",
+     "en": "Elbow angle",
+     "de": "Ellbogenwinkel"
+    },
+    "unit": "°",
+    "lo": 80,
+    "hi": 100
+   },
+   {
+    "id": "jump_height",
+    "title": {
+     "tr": "Sıçrayış yüksekliği",
+     "en": "Jump height",
+     "de": "Sprunghöhe"
+    },
+    "unit": "cm",
+    "lo": 15,
+    "hi": 45
+   },
+   {
+    "id": "release_time",
+    "title": {
+     "tr": "Bırakış süresi",
+     "en": "Release time",
+     "de": "Abwurfzeit"
+    },
+    "unit": "sn",
+    "lo": 0.35,
+    "hi": 0.7
+   }
+  ],
+  "profiles": [
+   {
+    "id": "quick",
+    "title": {
+     "tr": "Hızlı bırakış",
+     "en": "Quick release",
+     "de": "Schneller Abwurf"
+    },
+    "text": {
+     "tr": "Topu tepe noktasından önce bırakıyorsun.",
+     "en": "You release before the peak.",
+     "de": "Du wirfst vor dem höchsten Punkt ab."
+    }
+   },
+   {
+    "id": "high_release",
+    "title": {
+     "tr": "Tepede bırakış",
+     "en": "Peak release",
+     "de": "Abwurf am Scheitel"
+    },
+    "text": {
+     "tr": "Sıçrayışın tepesinde, savunmanın üstünden.",
+     "en": "At the top of the jump, over the defence.",
+     "de": "Am Scheitelpunkt, über der Verteidigung."
+    }
+   },
+   {
+    "id": "step_back",
+    "title": {
+     "tr": "Geri adım",
+     "en": "Step-back",
+     "de": "Step-back"
+    },
+    "text": {
+     "tr": "Alan yaratıp atıyorsun.",
+     "en": "You create space, then shoot.",
+     "de": "Du schaffst Raum, dann Wurf."
+    }
+   },
+   {
+    "id": "catch_shoot",
+    "title": {
+     "tr": "Al-at",
+     "en": "Catch & shoot",
+     "de": "Catch & Shoot"
+    },
+    "text": {
+     "tr": "Topu alır almaz atıyorsun.",
+     "en": "You shoot straight off the catch.",
+     "de": "Du wirfst direkt nach dem Fangen."
+    }
+   }
+  ]
+ },
+ {
+  "id": "basketball.layup",
+  "sport": "basketball",
+  "icon": "sports_basketball",
+  "min": 2,
+  "max": 10,
+  "title": {
+   "tr": "Turnike",
+   "en": "Layup",
+   "de": "Korbleger"
+  },
+  "guide": [
+   {
+    "tr": "Yandan çek, 4–6 metre uzaktan; tüm vücudun kadrajda olsun.",
+    "en": "Film from the side, 4–6 m away; keep your whole body in frame.",
+    "de": "Von der Seite filmen, 4–6 m Abstand; ganzer Körper im Bild."
+   },
+   {
+    "tr": "Telefonu sabit tut (tripod ya da bir arkadaş); zoom yapma.",
+    "en": "Keep the phone still (tripod or a friend); don't zoom.",
+    "de": "Handy ruhig halten (Stativ oder Freund); nicht zoomen."
+   },
+   {
+    "tr": "Gün ışığında ya da iyi aydınlatılmış salonda çek; kadrajda yalnız sen ol.",
+    "en": "Use daylight or a well-lit hall; only you in the frame.",
+    "de": "Bei Tageslicht oder in gut beleuchteter Halle; nur du im Bild."
+   }
+  ],
+  "phases": [
+   {
+    "id": "approach",
+    "title": {
+     "tr": "Yaklaşma",
+     "en": "Approach",
+     "de": "Anlauf"
+    },
+    "weight": 0.25
+   },
+   {
+    "id": "jump",
+    "title": {
+     "tr": "Sıçrayış",
+     "en": "Take-off",
+     "de": "Absprung"
+    },
+    "weight": 0.3
+   },
+   {
+    "id": "release",
+    "title": {
+     "tr": "Bırakış",
+     "en": "Release",
+     "de": "Abwurf"
+    },
+    "weight": 0.3
+   },
+   {
+    "id": "landing",
+    "title": {
+     "tr": "İniş",
+     "en": "Landing",
+     "de": "Landung"
+    },
+    "weight": 0.15
+   }
+  ],
+  "metrics": [
+   {
+    "id": "approach_steps",
+    "title": {
+     "tr": "Yaklaşma adımı",
+     "en": "Approach steps",
+     "de": "Anlaufschritte"
+    },
+    "unit": "",
+    "lo": 2,
+    "hi": 2
+   },
+   {
+    "id": "jump_height",
+    "title": {
+     "tr": "Sıçrayış yüksekliği",
+     "en": "Jump height",
+     "de": "Sprunghöhe"
+    },
+    "unit": "cm",
+    "lo": 25,
+    "hi": 60
+   }
+  ],
+  "profiles": [
+   {
+    "id": "classic",
+    "title": {
+     "tr": "Klasik",
+     "en": "Classic",
+     "de": "Klassisch"
+    },
+    "text": {
+     "tr": "İki adım, panya kullanımı.",
+     "en": "Two steps, use of the glass.",
+     "de": "Zwei Schritte, Brett benutzt."
+    }
+   },
+   {
+    "id": "finger_roll",
+    "title": {
+     "tr": "Parmak ucu",
+     "en": "Finger roll",
+     "de": "Finger Roll"
+    },
+    "text": {
+     "tr": "Topu yumuşakça yuvarlıyorsun.",
+     "en": "You roll it softly off the fingertips.",
+     "de": "Du rollst ihn sanft ab."
+    }
+   },
+   {
+    "id": "euro",
+    "title": {
+     "tr": "Euro step",
+     "en": "Euro step",
+     "de": "Euro-Step"
+    },
+    "text": {
+     "tr": "Yön değiştirerek savunmayı atlatıyorsun.",
+     "en": "You change direction to beat the defender.",
+     "de": "Du wechselst die Richtung am Verteidiger vorbei."
+    }
+   },
+   {
+    "id": "power",
+    "title": {
+     "tr": "Güçlü bitiriş",
+     "en": "Power finish",
+     "de": "Kraftvoller Abschluss"
+    },
+    "text": {
+     "tr": "Temasa rağmen çembere gidiyorsun.",
+     "en": "You finish through contact.",
+     "de": "Du schließt trotz Kontakt ab."
+    }
+   }
+  ]
+ },
+ {
+  "id": "basketball.rebound",
+  "sport": "basketball",
+  "icon": "sports_basketball",
+  "min": 2,
+  "max": 10,
+  "title": {
+   "tr": "Ribaund sıçrayışı",
+   "en": "Rebound jump",
+   "de": "Rebound-Sprung"
+  },
+  "guide": [
+   {
+    "tr": "Yandan çek, 4–6 metre uzaktan; tüm vücudun kadrajda olsun.",
+    "en": "Film from the side, 4–6 m away; keep your whole body in frame.",
+    "de": "Von der Seite filmen, 4–6 m Abstand; ganzer Körper im Bild."
+   },
+   {
+    "tr": "Telefonu sabit tut (tripod ya da bir arkadaş); zoom yapma.",
+    "en": "Keep the phone still (tripod or a friend); don't zoom.",
+    "de": "Handy ruhig halten (Stativ oder Freund); nicht zoomen."
+   },
+   {
+    "tr": "Gün ışığında ya da iyi aydınlatılmış salonda çek; kadrajda yalnız sen ol.",
+    "en": "Use daylight or a well-lit hall; only you in the frame.",
+    "de": "Bei Tageslicht oder in gut beleuchteter Halle; nur du im Bild."
+   }
+  ],
+  "phases": [
+   {
+    "id": "stance",
+    "title": {
+     "tr": "Duruş",
+     "en": "Stance",
+     "de": "Stand"
+    },
+    "weight": 0.25
+   },
+   {
+    "id": "jump",
+    "title": {
+     "tr": "Sıçrayış",
+     "en": "Take-off",
+     "de": "Absprung"
+    },
+    "weight": 0.35
+   },
+   {
+    "id": "contact",
+    "title": {
+     "tr": "Temas",
+     "en": "Contact",
+     "de": "Treffpunkt"
+    },
+    "weight": 0.25
+   },
+   {
+    "id": "landing",
+    "title": {
+     "tr": "İniş",
+     "en": "Landing",
+     "de": "Landung"
+    },
+    "weight": 0.15
+   }
+  ],
+  "metrics": [
+   {
+    "id": "knee_bend",
+    "title": {
+     "tr": "Diz bükümü",
+     "en": "Knee bend",
+     "de": "Kniebeugung"
+    },
+    "unit": "°",
+    "lo": 90,
+    "hi": 120
+   },
+   {
+    "id": "jump_height",
+    "title": {
+     "tr": "Sıçrayış yüksekliği",
+     "en": "Jump height",
+     "de": "Sprunghöhe"
+    },
+    "unit": "cm",
+    "lo": 30,
+    "hi": 70
+   }
+  ],
+  "profiles": [
+   {
+    "id": "box_out",
+    "title": {
+     "tr": "Perdeleyici",
+     "en": "Box-out",
+     "de": "Ausboxer"
+    },
+    "text": {
+     "tr": "Önce pozisyon, sonra sıçrayış.",
+     "en": "Position first, then jump.",
+     "de": "Erst Position, dann Sprung."
+    }
+   },
+   {
+    "id": "explosive",
+    "title": {
+     "tr": "Patlayıcı",
+     "en": "Explosive",
+     "de": "Explosiv"
+    },
+    "text": {
+     "tr": "Yerden çabuk kopuyorsun.",
+     "en": "You leave the floor fast.",
+     "de": "Du hebst schnell ab."
+    }
+   },
+   {
+    "id": "tip",
+    "title": {
+     "tr": "Dokundurucu",
+     "en": "Tipper",
+     "de": "Tipper"
+    },
+    "text": {
+     "tr": "Topu havada yönlendiriyorsun.",
+     "en": "You tip it in the air.",
+     "de": "Du tippst ihn in der Luft."
+    }
+   },
+   {
+    "id": "two_hands",
+    "title": {
+     "tr": "İki el sağlam",
+     "en": "Two-hand secure",
+     "de": "Beidhändig sicher"
+    },
+    "text": {
+     "tr": "Topu iki elle güvenceye alıyorsun.",
+     "en": "You secure it with both hands.",
+     "de": "Du sicherst ihn mit beiden Händen."
+    }
+   }
+  ]
+ },
+ {
+  "id": "tennis.serve",
+  "sport": "tennis",
+  "icon": "sports_tennis",
+  "min": 2,
+  "max": 10,
+  "title": {
+   "tr": "Servis",
+   "en": "Serve",
+   "de": "Aufschlag"
+  },
+  "guide": [
+   {
+    "tr": "Yandan, file tarafına dönük çek; raket ve top atışı kadrajda olsun.",
+    "en": "Film side-on; keep racket and toss in frame.",
+    "de": "Seitlich filmen; Schläger und Ballwurf im Bild."
+   },
+   {
+    "tr": "Telefonu sabit tut (tripod ya da bir arkadaş); zoom yapma.",
+    "en": "Keep the phone still (tripod or a friend); don't zoom.",
+    "de": "Handy ruhig halten (Stativ oder Freund); nicht zoomen."
+   },
+   {
+    "tr": "Gün ışığında ya da iyi aydınlatılmış salonda çek; kadrajda yalnız sen ol.",
+    "en": "Use daylight or a well-lit hall; only you in the frame.",
+    "de": "Bei Tageslicht oder in gut beleuchteter Halle; nur du im Bild."
+   }
+  ],
+  "phases": [
+   {
+    "id": "toss",
+    "title": {
+     "tr": "Top atma",
+     "en": "Toss",
+     "de": "Ballwurf"
+    },
+    "weight": 0.25
+   },
+   {
+    "id": "trophy",
+    "title": {
+     "tr": "Kupa pozisyonu",
+     "en": "Trophy position",
+     "de": "Trophäenhaltung"
+    },
+    "weight": 0.25
+   },
+   {
+    "id": "contact",
+    "title": {
+     "tr": "Temas",
+     "en": "Contact",
+     "de": "Treffpunkt"
+    },
+    "weight": 0.35
+   },
+   {
+    "id": "follow",
+    "title": {
+     "tr": "Takip",
+     "en": "Follow-through",
+     "de": "Durchschwung"
+    },
+    "weight": 0.15
+   }
+  ],
+  "metrics": [
+   {
+    "id": "knee_bend",
+    "title": {
+     "tr": "Diz bükümü",
+     "en": "Knee bend",
+     "de": "Kniebeugung"
+    },
+    "unit": "°",
+    "lo": 110,
+    "hi": 140
+   },
+   {
+    "id": "contact_height",
+    "title": {
+     "tr": "Temas yüksekliği",
+     "en": "Contact height",
+     "de": "Treffhöhe"
+    },
+    "unit": "%",
+    "lo": 140,
+    "hi": 160
+   },
+   {
+    "id": "trunk_lean",
+    "title": {
+     "tr": "Gövde eğimi",
+     "en": "Trunk lean",
+     "de": "Oberkörperneigung"
+    },
+    "unit": "°",
+    "lo": 10,
+    "hi": 25
+   }
+  ],
+  "profiles": [
+   {
+    "id": "flat",
+    "title": {
+     "tr": "Düz bombacı",
+     "en": "Flat bomber",
+     "de": "Flacher Kanonier"
+    },
+    "text": {
+     "tr": "Hız öncelikli, düz temas.",
+     "en": "Pace first, flat contact.",
+     "de": "Tempo zuerst, flacher Treffpunkt."
+    }
+   },
+   {
+    "id": "kick",
+    "title": {
+     "tr": "Kick servisçi",
+     "en": "Kick server",
+     "de": "Kick-Aufschläger"
+    },
+    "text": {
+     "tr": "Topa üstten dönme veriyorsun; yüksek sekiyor.",
+     "en": "Heavy topspin — it kicks up high.",
+     "de": "Viel Topspin — er springt hoch ab."
+    }
+   },
+   {
+    "id": "slice",
+    "title": {
+     "tr": "Slice ustası",
+     "en": "Slicer",
+     "de": "Slice-Spieler"
+    },
+    "text": {
+     "tr": "Top yana kaçıyor, rakibi dışarı çekiyor.",
+     "en": "It swings wide and pulls the opponent out.",
+     "de": "Er dreht weg und zieht den Gegner raus."
+    }
+   },
+   {
+    "id": "placer",
+    "title": {
+     "tr": "Yerleştirici",
+     "en": "Placer",
+     "de": "Platzierer"
+    },
+    "text": {
+     "tr": "Hız değil isabet; T noktası ve köşeler.",
+     "en": "Accuracy over speed — the T and the corners.",
+     "de": "Präzision statt Tempo — T und Ecken."
+    }
+   }
+  ]
+ },
+ {
+  "id": "tennis.forehand",
+  "sport": "tennis",
+  "icon": "sports_tennis",
+  "min": 2,
+  "max": 10,
+  "title": {
+   "tr": "Forehand",
+   "en": "Forehand",
+   "de": "Vorhand"
+  },
+  "guide": [
+   {
+    "tr": "Yandan çek, 4–6 metre uzaktan; tüm vücudun kadrajda olsun.",
+    "en": "Film from the side, 4–6 m away; keep your whole body in frame.",
+    "de": "Von der Seite filmen, 4–6 m Abstand; ganzer Körper im Bild."
+   },
+   {
+    "tr": "Telefonu sabit tut (tripod ya da bir arkadaş); zoom yapma.",
+    "en": "Keep the phone still (tripod or a friend); don't zoom.",
+    "de": "Handy ruhig halten (Stativ oder Freund); nicht zoomen."
+   },
+   {
+    "tr": "Gün ışığında ya da iyi aydınlatılmış salonda çek; kadrajda yalnız sen ol.",
+    "en": "Use daylight or a well-lit hall; only you in the frame.",
+    "de": "Bei Tageslicht oder in gut beleuchteter Halle; nur du im Bild."
+   }
+  ],
+  "phases": [
+   {
+    "id": "prep",
+    "title": {
+     "tr": "Hazırlık",
+     "en": "Preparation",
+     "de": "Vorbereitung"
+    },
+    "weight": 0.25
+   },
+   {
+    "id": "swing",
+    "title": {
+     "tr": "Vuruş",
+     "en": "Swing",
+     "de": "Schlag"
+    },
+    "weight": 0.25
+   },
+   {
+    "id": "contact",
+    "title": {
+     "tr": "Temas",
+     "en": "Contact",
+     "de": "Treffpunkt"
+    },
+    "weight": 0.35
+   },
+   {
+    "id": "follow",
+    "title": {
+     "tr": "Takip",
+     "en": "Follow-through",
+     "de": "Durchschwung"
+    },
+    "weight": 0.15
+   }
+  ],
+  "metrics": [
+   {
+    "id": "knee_bend",
+    "title": {
+     "tr": "Diz bükümü",
+     "en": "Knee bend",
+     "de": "Kniebeugung"
+    },
+    "unit": "°",
+    "lo": 120,
+    "hi": 150
+   },
+   {
+    "id": "elbow",
+    "title": {
+     "tr": "Dirsek açısı",
+     "en": "Elbow angle",
+     "de": "Ellbogenwinkel"
+    },
+    "unit": "°",
+    "lo": 100,
+    "hi": 160
+   }
+  ],
+  "profiles": [
+   {
+    "id": "topspin",
+    "title": {
+     "tr": "Topspin makinesi",
+     "en": "Topspin machine",
+     "de": "Topspin-Maschine"
+    },
+    "text": {
+     "tr": "Aşağıdan yukarı, ağır top.",
+     "en": "Low to high, heavy ball.",
+     "de": "Von unten nach oben, schwerer Ball."
+    }
+   },
+   {
+    "id": "flat",
+    "title": {
+     "tr": "Düz vurucu",
+     "en": "Flat hitter",
+     "de": "Flachspieler"
+    },
+    "text": {
+     "tr": "Topu erken ve düz alıyorsun.",
+     "en": "You take it early and flat.",
+     "de": "Du nimmst ihn früh und flach."
+    }
+   },
+   {
+    "id": "inside_out",
+    "title": {
+     "tr": "Ters forehand",
+     "en": "Inside-out",
+     "de": "Inside-out"
+    },
+    "text": {
+     "tr": "Backhand köşesinden dönüp vuruyorsun.",
+     "en": "You run around the backhand.",
+     "de": "Du umläufst die Rückhand."
+    }
+   },
+   {
+    "id": "counter",
+    "title": {
+     "tr": "Karşı vurucu",
+     "en": "Counter-puncher",
+     "de": "Konterspieler"
+    },
+    "text": {
+     "tr": "Rakibin gücünü kullanıyorsun.",
+     "en": "You use the opponent's pace.",
+     "de": "Du nutzt das Tempo des Gegners."
+    }
+   }
+  ]
+ },
+ {
+  "id": "tennis.backhand",
+  "sport": "tennis",
+  "icon": "sports_tennis",
+  "min": 2,
+  "max": 10,
+  "title": {
+   "tr": "Backhand",
+   "en": "Backhand",
+   "de": "Rückhand"
+  },
+  "guide": [
+   {
+    "tr": "Yandan çek, 4–6 metre uzaktan; tüm vücudun kadrajda olsun.",
+    "en": "Film from the side, 4–6 m away; keep your whole body in frame.",
+    "de": "Von der Seite filmen, 4–6 m Abstand; ganzer Körper im Bild."
+   },
+   {
+    "tr": "Telefonu sabit tut (tripod ya da bir arkadaş); zoom yapma.",
+    "en": "Keep the phone still (tripod or a friend); don't zoom.",
+    "de": "Handy ruhig halten (Stativ oder Freund); nicht zoomen."
+   },
+   {
+    "tr": "Gün ışığında ya da iyi aydınlatılmış salonda çek; kadrajda yalnız sen ol.",
+    "en": "Use daylight or a well-lit hall; only you in the frame.",
+    "de": "Bei Tageslicht oder in gut beleuchteter Halle; nur du im Bild."
+   }
+  ],
+  "phases": [
+   {
+    "id": "prep",
+    "title": {
+     "tr": "Hazırlık",
+     "en": "Preparation",
+     "de": "Vorbereitung"
+    },
+    "weight": 0.25
+   },
+   {
+    "id": "swing",
+    "title": {
+     "tr": "Vuruş",
+     "en": "Swing",
+     "de": "Schlag"
+    },
+    "weight": 0.25
+   },
+   {
+    "id": "contact",
+    "title": {
+     "tr": "Temas",
+     "en": "Contact",
+     "de": "Treffpunkt"
+    },
+    "weight": 0.35
+   },
+   {
+    "id": "follow",
+    "title": {
+     "tr": "Takip",
+     "en": "Follow-through",
+     "de": "Durchschwung"
+    },
+    "weight": 0.15
+   }
+  ],
+  "metrics": [
+   {
+    "id": "knee_bend",
+    "title": {
+     "tr": "Diz bükümü",
+     "en": "Knee bend",
+     "de": "Kniebeugung"
+    },
+    "unit": "°",
+    "lo": 120,
+    "hi": 150
+   },
+   {
+    "id": "trunk_lean",
+    "title": {
+     "tr": "Gövde eğimi",
+     "en": "Trunk lean",
+     "de": "Oberkörperneigung"
+    },
+    "unit": "°",
+    "lo": 0,
+    "hi": 15
+   }
+  ],
+  "profiles": [
+   {
+    "id": "one_hand",
+    "title": {
+     "tr": "Tek el sanatçı",
+     "en": "One-hander",
+     "de": "Einhänder"
+    },
+    "text": {
+     "tr": "Geniş açı ve slice seçenekleri.",
+     "en": "Wide angles and slice options.",
+     "de": "Weite Winkel und Slice-Optionen."
+    }
+   },
+   {
+    "id": "two_hand",
+    "title": {
+     "tr": "Çift el duvar",
+     "en": "Two-hand wall",
+     "de": "Beidhändige Wand"
+    },
+    "text": {
+     "tr": "Sağlam ve istikrarlı.",
+     "en": "Solid and consistent.",
+     "de": "Solide und konstant."
+    }
+   },
+   {
+    "id": "slice",
+    "title": {
+     "tr": "Slice'çı",
+     "en": "Slicer",
+     "de": "Slice-Spieler"
+    },
+    "text": {
+     "tr": "Alçak ve kayan toplar.",
+     "en": "Low, skidding balls.",
+     "de": "Flache, rutschende Bälle."
+    }
+   },
+   {
+    "id": "line",
+    "title": {
+     "tr": "Çizgi avcısı",
+     "en": "Line hunter",
+     "de": "Linienjäger"
+    },
+    "text": {
+     "tr": "Paralele cesur vuruşlar.",
+     "en": "Brave shots down the line.",
+     "de": "Mutige Schläge die Linie entlang."
+    }
+   }
+  ]
+ },
+ {
+  "id": "volleyball.serve",
+  "sport": "volleyball",
+  "icon": "sports_volleyball",
+  "min": 2,
+  "max": 10,
+  "title": {
+   "tr": "Servis",
+   "en": "Serve",
+   "de": "Aufschlag"
+  },
+  "guide": [
+   {
+    "tr": "Yandan çek; top atışı ve vuruş kolu kadrajda olsun.",
+    "en": "Film from the side; keep the toss and hitting arm in frame.",
+    "de": "Seitlich filmen; Ballwurf und Schlagarm im Bild."
+   },
+   {
+    "tr": "Telefonu sabit tut (tripod ya da bir arkadaş); zoom yapma.",
+    "en": "Keep the phone still (tripod or a friend); don't zoom.",
+    "de": "Handy ruhig halten (Stativ oder Freund); nicht zoomen."
+   },
+   {
+    "tr": "Gün ışığında ya da iyi aydınlatılmış salonda çek; kadrajda yalnız sen ol.",
+    "en": "Use daylight or a well-lit hall; only you in the frame.",
+    "de": "Bei Tageslicht oder in gut beleuchteter Halle; nur du im Bild."
+   }
+  ],
+  "phases": [
+   {
+    "id": "toss",
+    "title": {
+     "tr": "Top atma",
+     "en": "Toss",
+     "de": "Ballwurf"
+    },
+    "weight": 0.25
+   },
+   {
+    "id": "approach",
+    "title": {
+     "tr": "Yaklaşma",
+     "en": "Approach",
+     "de": "Anlauf"
+    },
+    "weight": 0.2
+   },
+   {
+    "id": "contact",
+    "title": {
+     "tr": "Temas",
+     "en": "Contact",
+     "de": "Treffpunkt"
+    },
+    "weight": 0.4
+   },
+   {
+    "id": "follow",
+    "title": {
+     "tr": "Takip",
+     "en": "Follow-through",
+     "de": "Durchschwung"
+    },
+    "weight": 0.15
+   }
+  ],
+  "metrics": [
+   {
+    "id": "elbow",
+    "title": {
+     "tr": "Dirsek açısı",
+     "en": "Elbow angle",
+     "de": "Ellbogenwinkel"
+    },
+    "unit": "°",
+    "lo": 150,
+    "hi": 180
+   },
+   {
+    "id": "contact_height",
+    "title": {
+     "tr": "Temas yüksekliği",
+     "en": "Contact height",
+     "de": "Treffhöhe"
+    },
+    "unit": "%",
+    "lo": 130,
+    "hi": 150
+   }
+  ],
+  "profiles": [
+   {
+    "id": "float",
+    "title": {
+     "tr": "Float",
+     "en": "Float",
+     "de": "Flatteraufschlag"
+    },
+    "text": {
+     "tr": "Dönmeyen, havada sallanan top.",
+     "en": "Spinless ball that wobbles in the air.",
+     "de": "Drallfreier, flatternder Ball."
+    }
+   },
+   {
+    "id": "jump_spin",
+    "title": {
+     "tr": "Smaç servis",
+     "en": "Jump spin",
+     "de": "Sprungaufschlag"
+    },
+    "text": {
+     "tr": "Sıçrayıp üstten dönme veriyorsun.",
+     "en": "You jump and add heavy topspin.",
+     "de": "Sprung mit viel Topspin."
+    }
+   },
+   {
+    "id": "jump_float",
+    "title": {
+     "tr": "Sıçramalı float",
+     "en": "Jump float",
+     "de": "Sprung-Flatter"
+    },
+    "text": {
+     "tr": "Sıçrayış + dönmeyen top.",
+     "en": "Jump plus a spinless ball.",
+     "de": "Sprung plus drallfreier Ball."
+    }
+   },
+   {
+    "id": "tactical",
+    "title": {
+     "tr": "Taktik servisçi",
+     "en": "Tactical server",
+     "de": "Taktischer Aufschläger"
+    },
+    "text": {
+     "tr": "Boşluğa ve zayıf alıcıya.",
+     "en": "Into the seams and the weak receiver.",
+     "de": "In die Lücken, auf den schwachen Annahmespieler."
+    }
+   }
+  ]
+ },
+ {
+  "id": "volleyball.spike",
+  "sport": "volleyball",
+  "icon": "sports_volleyball",
+  "min": 2,
+  "max": 10,
+  "title": {
+   "tr": "Smaç",
+   "en": "Spike",
+   "de": "Angriffsschlag"
+  },
+  "guide": [
+   {
+    "tr": "Yandan, file hizasından çek; yaklaşma ve sıçrayış tam görünsün.",
+    "en": "Film side-on from the net line; approach and jump fully visible.",
+    "de": "Seitlich auf Netzhöhe filmen; Anlauf und Sprung ganz sichtbar."
+   },
+   {
+    "tr": "Telefonu sabit tut (tripod ya da bir arkadaş); zoom yapma.",
+    "en": "Keep the phone still (tripod or a friend); don't zoom.",
+    "de": "Handy ruhig halten (Stativ oder Freund); nicht zoomen."
+   },
+   {
+    "tr": "Gün ışığında ya da iyi aydınlatılmış salonda çek; kadrajda yalnız sen ol.",
+    "en": "Use daylight or a well-lit hall; only you in the frame.",
+    "de": "Bei Tageslicht oder in gut beleuchteter Halle; nur du im Bild."
+   }
+  ],
+  "phases": [
+   {
+    "id": "approach",
+    "title": {
+     "tr": "Yaklaşma",
+     "en": "Approach",
+     "de": "Anlauf"
+    },
+    "weight": 0.25
+   },
+   {
+    "id": "jump",
+    "title": {
+     "tr": "Sıçrayış",
+     "en": "Take-off",
+     "de": "Absprung"
+    },
+    "weight": 0.25
+   },
+   {
+    "id": "contact",
+    "title": {
+     "tr": "Temas",
+     "en": "Contact",
+     "de": "Treffpunkt"
+    },
+    "weight": 0.35
+   },
+   {
+    "id": "landing",
+    "title": {
+     "tr": "İniş",
+     "en": "Landing",
+     "de": "Landung"
+    },
+    "weight": 0.15
+   }
+  ],
+  "metrics": [
+   {
+    "id": "approach_steps",
+    "title": {
+     "tr": "Yaklaşma adımı",
+     "en": "Approach steps",
+     "de": "Anlaufschritte"
+    },
+    "unit": "",
+    "lo": 3,
+    "hi": 4
+   },
+   {
+    "id": "jump_height",
+    "title": {
+     "tr": "Sıçrayış yüksekliği",
+     "en": "Jump height",
+     "de": "Sprunghöhe"
+    },
+    "unit": "cm",
+    "lo": 40,
+    "hi": 80
+   },
+   {
+    "id": "elbow",
+    "title": {
+     "tr": "Dirsek açısı",
+     "en": "Elbow angle",
+     "de": "Ellbogenwinkel"
+    },
+    "unit": "°",
+    "lo": 150,
+    "hi": 180
+   }
+  ],
+  "profiles": [
+   {
+    "id": "power",
+    "title": {
+     "tr": "Çekiç",
+     "en": "Hammer",
+     "de": "Hammer"
+    },
+    "text": {
+     "tr": "Tam kol, en yüksek noktada sert vuruş.",
+     "en": "Full arm swing, hard at the peak.",
+     "de": "Voller Armzug, hart am Scheitel."
+    }
+   },
+   {
+    "id": "tooler",
+    "title": {
+     "tr": "Bloğu kullanan",
+     "en": "Tooler",
+     "de": "Block-Ausnutzer"
+    },
+    "text": {
+     "tr": "Topu bloğa çarptırıp dışarı atıyorsun.",
+     "en": "You wipe it off the block.",
+     "de": "Du schlägst den Block an."
+    }
+   },
+   {
+    "id": "angle",
+    "title": {
+     "tr": "Açı ustası",
+     "en": "Angle hitter",
+     "de": "Winkelspieler"
+    },
+    "text": {
+     "tr": "Çapraza keskin açılar.",
+     "en": "Sharp cross-court angles.",
+     "de": "Scharfe Diagonalwinkel."
+    }
+   },
+   {
+    "id": "quick",
+    "title": {
+     "tr": "Hızlı hücumcu",
+     "en": "Quick attacker",
+     "de": "Schnellangreifer"
+    },
+    "text": {
+     "tr": "Pasörle kısa ritim.",
+     "en": "Short tempo with the setter.",
+     "de": "Kurzes Tempo mit dem Zuspieler."
+    }
+   }
+  ]
+ },
+ {
+  "id": "volleyball.dig",
+  "sport": "volleyball",
+  "icon": "sports_volleyball",
+  "min": 2,
+  "max": 10,
+  "title": {
+   "tr": "Manşet",
+   "en": "Dig / pass",
+   "de": "Baggern"
+  },
+  "guide": [
+   {
+    "tr": "Yandan çek, 4–6 metre uzaktan; tüm vücudun kadrajda olsun.",
+    "en": "Film from the side, 4–6 m away; keep your whole body in frame.",
+    "de": "Von der Seite filmen, 4–6 m Abstand; ganzer Körper im Bild."
+   },
+   {
+    "tr": "Telefonu sabit tut (tripod ya da bir arkadaş); zoom yapma.",
+    "en": "Keep the phone still (tripod or a friend); don't zoom.",
+    "de": "Handy ruhig halten (Stativ oder Freund); nicht zoomen."
+   },
+   {
+    "tr": "Gün ışığında ya da iyi aydınlatılmış salonda çek; kadrajda yalnız sen ol.",
+    "en": "Use daylight or a well-lit hall; only you in the frame.",
+    "de": "Bei Tageslicht oder in gut beleuchteter Halle; nur du im Bild."
+   }
+  ],
+  "phases": [
+   {
+    "id": "stance",
+    "title": {
+     "tr": "Duruş",
+     "en": "Stance",
+     "de": "Stand"
+    },
+    "weight": 0.3
+   },
+   {
+    "id": "platform",
+    "title": {
+     "tr": "Platform",
+     "en": "Platform",
+     "de": "Plattform"
+    },
+    "weight": 0.35
+   },
+   {
+    "id": "contact",
+    "title": {
+     "tr": "Temas",
+     "en": "Contact",
+     "de": "Treffpunkt"
+    },
+    "weight": 0.25
+   },
+   {
+    "id": "follow",
+    "title": {
+     "tr": "Takip",
+     "en": "Follow-through",
+     "de": "Durchschwung"
+    },
+    "weight": 0.1
+   }
+  ],
+  "metrics": [
+   {
+    "id": "knee_bend",
+    "title": {
+     "tr": "Diz bükümü",
+     "en": "Knee bend",
+     "de": "Kniebeugung"
+    },
+    "unit": "°",
+    "lo": 90,
+    "hi": 130
+   },
+   {
+    "id": "trunk_lean",
+    "title": {
+     "tr": "Gövde eğimi",
+     "en": "Trunk lean",
+     "de": "Oberkörperneigung"
+    },
+    "unit": "°",
+    "lo": 20,
+    "hi": 40
+   }
+  ],
+  "profiles": [
+   {
+    "id": "rock",
+    "title": {
+     "tr": "Kaya",
+     "en": "Rock",
+     "de": "Fels"
+    },
+    "text": {
+     "tr": "Platformun sabit, top hep aynı yere.",
+     "en": "Stable platform, ball to the same spot.",
+     "de": "Stabile Plattform, Ball immer gleich."
+    }
+   },
+   {
+    "id": "digger",
+    "title": {
+     "tr": "Plonjoncu",
+     "en": "Floor digger",
+     "de": "Abwehrkünstler"
+    },
+    "text": {
+     "tr": "Zor topları yerden çıkarıyorsun.",
+     "en": "You save the hard ones off the floor.",
+     "de": "Du holst die schweren Bälle vom Boden."
+    }
+   },
+   {
+    "id": "soft",
+    "title": {
+     "tr": "Yumuşak eller",
+     "en": "Soft hands",
+     "de": "Weiche Hände"
+    },
+    "text": {
+     "tr": "Topun hızını iyi emiyorsun.",
+     "en": "You absorb pace well.",
+     "de": "Du nimmst Tempo gut raus."
+    }
+   },
+   {
+    "id": "reader",
+    "title": {
+     "tr": "Okuyucu",
+     "en": "Reader",
+     "de": "Leser"
+    },
+    "text": {
+     "tr": "Erken pozisyon alıyorsun.",
+     "en": "You get to position early.",
+     "de": "Du bist früh in Position."
+    }
+   }
+  ]
+ },
+ {
+  "id": "volleyball.set",
+  "sport": "volleyball",
+  "icon": "sports_volleyball",
+  "min": 2,
+  "max": 10,
+  "title": {
+   "tr": "Parmak pas",
+   "en": "Set",
+   "de": "Pritschen"
+  },
+  "guide": [
+   {
+    "tr": "Yandan çek, 4–6 metre uzaktan; tüm vücudun kadrajda olsun.",
+    "en": "Film from the side, 4–6 m away; keep your whole body in frame.",
+    "de": "Von der Seite filmen, 4–6 m Abstand; ganzer Körper im Bild."
+   },
+   {
+    "tr": "Telefonu sabit tut (tripod ya da bir arkadaş); zoom yapma.",
+    "en": "Keep the phone still (tripod or a friend); don't zoom.",
+    "de": "Handy ruhig halten (Stativ oder Freund); nicht zoomen."
+   },
+   {
+    "tr": "Gün ışığında ya da iyi aydınlatılmış salonda çek; kadrajda yalnız sen ol.",
+    "en": "Use daylight or a well-lit hall; only you in the frame.",
+    "de": "Bei Tageslicht oder in gut beleuchteter Halle; nur du im Bild."
+   }
+  ],
+  "phases": [
+   {
+    "id": "stance",
+    "title": {
+     "tr": "Duruş",
+     "en": "Stance",
+     "de": "Stand"
+    },
+    "weight": 0.25
+   },
+   {
+    "id": "prep",
+    "title": {
+     "tr": "Hazırlık",
+     "en": "Preparation",
+     "de": "Vorbereitung"
+    },
+    "weight": 0.25
+   },
+   {
+    "id": "release",
+    "title": {
+     "tr": "Bırakış",
+     "en": "Release",
+     "de": "Abwurf"
+    },
+    "weight": 0.35
+   },
+   {
+    "id": "follow",
+    "title": {
+     "tr": "Takip",
+     "en": "Follow-through",
+     "de": "Durchschwung"
+    },
+    "weight": 0.15
+   }
+  ],
+  "metrics": [
+   {
+    "id": "elbow",
+    "title": {
+     "tr": "Dirsek açısı",
+     "en": "Elbow angle",
+     "de": "Ellbogenwinkel"
+    },
+    "unit": "°",
+    "lo": 90,
+    "hi": 120
+   },
+   {
+    "id": "knee_bend",
+    "title": {
+     "tr": "Diz bükümü",
+     "en": "Knee bend",
+     "de": "Kniebeugung"
+    },
+    "unit": "°",
+    "lo": 120,
+    "hi": 150
+   }
+  ],
+  "profiles": [
+   {
+    "id": "high",
+    "title": {
+     "tr": "Yüksek pas",
+     "en": "High ball",
+     "de": "Hohes Zuspiel"
+    },
+    "text": {
+     "tr": "Smaççıya zaman tanıyorsun.",
+     "en": "You give the hitter time.",
+     "de": "Du gibst dem Angreifer Zeit."
+    }
+   },
+   {
+    "id": "tempo",
+    "title": {
+     "tr": "Tempo pası",
+     "en": "Tempo set",
+     "de": "Tempozuspiel"
+    },
+    "text": {
+     "tr": "Hızlı ve alçak.",
+     "en": "Fast and low.",
+     "de": "Schnell und flach."
+    }
+   },
+   {
+    "id": "back",
+    "title": {
+     "tr": "Arka pas",
+     "en": "Back set",
+     "de": "Rückwärtszuspiel"
+    },
+    "text": {
+     "tr": "Gövdeyi çevirmeden arkaya.",
+     "en": "Backwards without turning the body.",
+     "de": "Nach hinten ohne Körperdrehung."
+    }
+   },
+   {
+    "id": "jump",
+    "title": {
+     "tr": "Sıçramalı pas",
+     "en": "Jump set",
+     "de": "Sprungzuspiel"
+    },
+    "text": {
+     "tr": "Havada pas, bloğu yanıltır.",
+     "en": "Set in the air to fool the block.",
+     "de": "Zuspiel im Sprung, täuscht den Block."
+    }
+   }
+  ]
+ }
+]

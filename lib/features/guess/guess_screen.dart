@@ -14,7 +14,6 @@ import '../../core/theme/app_theme.dart';
 import '../../core/widgets/app_toast.dart';
 import '../../core/widgets/celebration.dart';
 import '../../core/widgets/credited_photo.dart';
-import '../../core/widgets/layout.dart';
 import '../../core/widgets/liquid_glass.dart';
 import '../../core/widgets/shimmer_effect.dart';
 import '../../data/image_credits.dart';
@@ -137,13 +136,18 @@ class _GuessScreenState extends ConsumerState<GuessScreen> {
     final maxQ = ent.guessQuestionsPerCase;
     ref.listen(guessProvider.select((v) => v.messages.length), (_, _) => _scrollToEnd());
 
-    final pad = Chrome.contentPadding(context);
+    // Opened as a page from Trivia (no top status bar / tab bar here).
+    final safe = MediaQuery.paddingOf(context);
     final keyboard = MediaQuery.viewInsetsOf(context).bottom;
-    final bottom = math.max(keyboard + 8, pad.bottom - 12);
+    final bottom = math.max(keyboard + 8, safe.bottom + 12);
     final playing = s.status == GuessStatus.playing;
     final outOfQuestions = s.questionsUsed >= maxQ;
 
-    return SceneBackground(
+    return Scaffold(
+      backgroundColor: AppColors.background,
+      // The chat handles the keyboard inset itself (see `bottom`).
+      resizeToAvoidBottomInset: false,
+      body: SceneBackground(
       // Microphones → magnifiers & case files → camera flashes (D2).
       controller: _scroll,
       resolve: SceneResolvers.cycle(
@@ -151,14 +155,26 @@ class _GuessScreenState extends ConsumerState<GuessScreen> {
         every: 420,
       ),
       child: Padding(
-      padding: EdgeInsets.fromLTRB(16, pad.top, 16, bottom),
+      padding: EdgeInsets.fromLTRB(16, safe.top + 6, 16, bottom),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Row(
             children: [
+              Semantics(
+                button: true,
+                label: MaterialLocalizations.of(context).backButtonTooltip,
+                child: GestureDetector(
+                  onTap: () => Navigator.of(context).maybePop(),
+                  behavior: HitTestBehavior.opaque,
+                  child: const Padding(
+                    padding: EdgeInsets.fromLTRB(0, 8, 10, 8),
+                    child: Icon(Icons.arrow_back_ios_new_rounded, size: 22, color: AppColors.goldLight),
+                  ),
+                ),
+              ),
               Expanded(
-                child: Text(l.tabGuess,
+                child: Text(l.mysteryAthlete,
                     maxLines: 1, overflow: TextOverflow.ellipsis, style: AppText.largeTitle),
               ),
               _Chip(l.questionsCounter(s.questionsUsed, maxQ)),
@@ -241,6 +257,7 @@ class _GuessScreenState extends ConsumerState<GuessScreen> {
           ],
         ],
       ),
+    ),
     ),
     );
   }

@@ -38,9 +38,11 @@ void main() {
     expect(find.text('Efsane Geceler'), findsNothing);
   });
 
-  testWidgets('Guess settings opens on the Guess tab', (tester) async {
+  testWidgets("Guess opens from Trivia's Mystery Athlete card; its settings work", (tester) async {
     await _pumpApp(tester);
-    await tester.tap(find.text('Tahmin'));
+    await tester.tap(find.text('Trivia'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Sorgula'));
     await tester.pumpAndSettle();
     await tester.tap(find.bySemanticsLabel('Tahmin Ayarları'));
     await tester.pumpAndSettle();
@@ -49,7 +51,16 @@ void main() {
 
   testWidgets('Language switch to German relabels tabs', (tester) async {
     await _pumpApp(tester, prefs: {'settings.locale': 'de'});
-    expect(find.text('Raten'), findsOneWidget);
+    expect(find.text('KI-Analyse'), findsOneWidget);
     expect(find.text('Profil'), findsOneWidget);
+  });
+
+  testWidgets('Third tab is AI Analiz with the four sports (no F1)', (tester) async {
+    await _pumpApp(tester);
+    await tester.tap(find.text('AI Analiz'));
+    await tester.pumpAndSettle();
+    expect(find.text('Frikik'), findsOneWidget);
+    expect(find.text('Serbest atış'), findsOneWidget);
+    expect(find.text('Formula 1'), findsNothing);
   });
 }

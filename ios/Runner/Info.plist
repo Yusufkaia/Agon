@@ -2,6 +2,12 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>NSCameraUsageDescription</key>
+	<string>Agon uses the camera to record your shot, kick or serve for AI technique analysis.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Video recording includes sound; Agon does not analyse or keep the audio.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Choose a video of your shot, kick or serve for AI technique analysis.</string>
 	<key>CADisableMinimumFrameDurationOnPhone</key>
 	<true/>
 	<key>CFBundleDevelopmentRegion</key>

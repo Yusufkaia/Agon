@@ -9,7 +9,7 @@ import '../../core/theme/app_colors.dart';
 import '../../core/widgets/layout.dart';
 import '../../state/player_state.dart';
 import '../arena/arena_screen.dart';
-import '../guess/guess_screen.dart';
+import '../analysis/analysis_screen.dart';
 import '../profile/profile_screen.dart';
 import '../trivia/trivia_screen.dart';
 import 'glass_tab_bar.dart';
@@ -34,7 +34,7 @@ class _MainShellState extends ConsumerState<MainShell> with RouteAware {
   static const _tabs = <Widget>[
     ArenaScreen(),
     TriviaScreen(),
-    GuessScreen(),
+    AnalysisScreen(),
     ProfileScreen(),
   ];
 
