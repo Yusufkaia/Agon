@@ -23,12 +23,14 @@ formatta hazırlanacağını tanımlar. İlgili dokümanlar:
 | 6 | Guess | Yanlış tahmin dosyayı **kapatmaz**. Soru hakkı **10** (Pro). Mesajda birden fazla soru varsa **yalnızca ilki** cevaplanır. Guess ekranında **ayarlar**: kullanıcı istediği branşları seçer (1 veya daha fazla), sporcular bu branşlardan **rastgele** gelir. |
 | 7 | Arena | **Uzun yolculuk**, tüm branşları içerir. Kullanıcı ilgilenmediği branşları **Arena Ayarları**'ndan kaldırabilir. |
 | 8 | Sürüm | Şu an Pro sürüm inşa ediliyor; kısıtlamalar sonra (pro-vs-free.md). |
+| 9 | **Hikaye sayısı** | **Her branştan 30 hikaye = 150.** Yalnız en ünlü ve en unutulmaz anlar; liste: [story-roster.md](story-roster.md). 50 bölüm × 3 hikaye, 10 sezon (her sezonda her branştan bir bölüm, branş sırası döner). |
+| 10 | **Fotoğraf önceliği** | Her hikayede sırayla: **1) o anın sporcusu · 2) anın kendisi (aksiyon) · 3) stadyum/mekân · 4) manzara.** Kapak = sporcu veya an. |
 
 ## 1. Yayın hedefleri (özet)
 
 | Bölüm | İçerik türü | Yayın günü hedefi | Yayın sonrası tempo |
 |---|---|---|---|
-| Arena | Bölüm (3 hikaye + 2 bonus + 6 soruluk final) | **15 bölüm** = 45 hikaye, 30 bonus, 90 final sorusu | haftada 1 bölüm |
+| Arena | Bölüm (3 hikaye + 2 bonus + 6 soruluk final) | **50 bölüm = 150 hikaye** (her branştan 30), 100 bonus, ~300 final sorusu | haftada 15–20 hikaye |
 | Trivia | Soru bankası | **600 soru** | haftada 40 soru |
 | Trivia | Quiz paketi (10 soru) | **40 paket** | haftada 2–3 paket |
 | Trivia | Gündem (hero) kartı | **4 haftalık** stok + 4 joker | haftada 1 |
@@ -37,13 +39,13 @@ formatta hazırlanacağını tanımlar. İlgili dokümanlar:
 | Profile | Avatar / forma | **12** (10 ücretsiz, 2 Pro) | sezonluk |
 | Profile | Rozet | **15** | — |
 | Genel | Günlük görev tipi | **10** | — |
-| Görsel | Gerçek fotoğraf | **~140** (image-plan.md § 6) | içerikle birlikte |
+| Görsel | Gerçek fotoğraf | **~420–600** (hikaye başına 1 kapak + 2–3 galeri; liste `tool/images/wanted.json`) | içerikle birlikte |
 | Dil | Tüm metin ve içerik | **TR + EN + DE** | her yeni içerik 3 dilde |
 
 Guess dosyası 30'dan 60'a çıktı: kullanıcı tek bir branş seçebildiği için her branşta en az
 8 dosya (≈ 24 gün) bulunmalı.
 
-Yayın günü asgari eşiği (altında çıkılmaz): 10 Arena bölümü (her branştan ≥ 2),
+Yayın günü asgari eşiği (altında çıkılmaz): 25 Arena bölümü (her branştan ≥ 5, yani her branştan ≥ 15 hikaye),
 400 soru, 25 paket, 40 Guess dosyası, tüm arayüz 3 dilde.
 
 ## 2. Arena — uzun yolculuk
@@ -66,30 +68,12 @@ Yayın günü asgari eşiği (altında çıkılmaz): 10 Arena bölümü (her bra
 - **Haptik geri bildirim** aç/kapat
 - Yeni branş eklendiğinde varsayılan: açık.
 
-### Bölüm listesi (yayın günü, 15 bölüm × 3 hikaye)
+### Bölüm listesi (yayın günü, 50 bölüm × 3 hikaye)
 
-Her hikaye gerçek bir olay; kişi, mekân, tarih ve skor bellidir. Ayrıntılı plan her taslak hikayenin
-`summary` alanında (`assets/content/chapters.json`); uygulamada da taslak kartında görünür.
+150 hikayenin tamamı **[story-roster.md](story-roster.md)** içinde (hikaye, yıl, kişi · mekân · sonuç, fotoğraf listesi).
+Yapı: 10 sezon; her sezonda 5 bölüm (her branştan biri, sıra sezonlarla döner); sezonun 5. bölümü sezon finali (10 soru).
+Seçim ölçütü: branşın **en ünlü ve en unutulmaz** anları; Türk sporu her branşta temsil edilir.
 
-| # | Sezon | Branş | Tema | Hikayeler (olay · kişi · mekân) |
-|---|---|---|---|---|
-| 1 | 1 | Futbol | Efsane Geceler | İstanbul Mucizesi (2005) · Uzatmalarda Gelen Kupa (1999) · Kafa Vuruşu ve Tarih (2014) |
-| 2 | 1 | Basketbol | Son Saniye | Jordan'ın Son Atışı (1998) · Chamberlain'in 100 Sayısı (1962) · Cleveland'ın 3-1 Dönüşü (2016) |
-| 3 | 1 | F1 | Pistin Efsaneleri | Silverstone 1950 (1950) · Senna, Donington 1993 (1993) · Interlagos 2008 (2008) |
-| 4 | 1 | Tenis | Uzun Maçlar | Karanlıkta Wimbledon 2008 (2008) · Isner–Mahut: 11 Saat (2010) · Wimbledon 2019 Finali (2019) |
-| 5 | 1 | Voleybol | Filenin Sultanları | EuroVolley 2023 Zaferi (2023) · Milletler Ligi 2023 (2023) · Paris 2024 Yarı Finali (2024) |
-| 6 | 2 | Futbol | Türk Futbolunun Zirveleri | Kopenhag 2000 (2000) · Daegu 2002: Üçüncülük (2002) · EURO 2008 Geri Dönüşleri (2008) |
-| 7 | 2 | Basketbol | 12 Dev Adam | EuroBasket 2001 Gümüşü (2001) · Kerem'in Son Saniyesi (2010) · Efes'in Avrupa Tacı (2021) |
-| 8 | 2 | F1 | Büyük Rekabetler | Suzuka 1989 (1989) · Lauda'nın Yarım Puanı (1984) · Massa'nın İstanbul Parkı (2006) |
-| 9 | 2 | Tenis | Grand Slam Rekorları | Graf'ın Altın Slamı (1988) · Nadal: 14 Roland Garros (2022) · 17 Yaşında Becker (1985) |
-| 10 | 2 | Futbol | Dünya Kupası Anları | Montevideo 1930 (1930) · Azteca 1970 (1970) · Götze, Maracanã 2014 (2014) |
-| 11 | 3 | Basketbol | Hanedanlar | Russell'ın 8 Şampiyonluğu (1966) · Curry'nin 402 Üçlüğü (2016) · 73-9 Sezonu (2016) |
-| 12 | 3 | Voleybol | Altın Nesil | Ankara 2003 Gümüşü (2003) · Atina 2004: Brezilya (2004) · VakıfBank'ın Avrupa Zirvesi (2023) |
-| 13 | 3 | F1 | Rekorlar | Hamilton'ın 100. Zaferi (2021) · 18 Yaşında Verstappen (2016) · Pole Rekorları (2017) |
-| 14 | 3 | Futbol | Yenilmezler | Arsenal'in Yenilmezleri (2004) · Barcelona'nın Üçlemesi (2009) · Leverkusen 2023-24 (2024) |
-| 15 | 3 | Futbol + Basketbol + Voleybol | Olimpiyat Anları | Neymar, Rio 2016 (2016) · Rüya Takım 1992 (1992) · İtalya'nın Paris Altını (2024) |
-
-Branş dağılımı: Futbol 4 · Basketbol 3 · F1 3 · Tenis 2 · Voleybol 2 · Karışık 1 (futbol, basketbol, voleybol).
 
 ### Anlatım derinliği (zorunlu — 2026-11-18 kararı)
 Hikayeler yüzeysel anlatılmaz. Her yayınlanan hikayede:

@@ -452,22 +452,22 @@
         "id": "ch5-s1",
         "number": 1,
         "title": {
-          "tr": "EuroVolley 2023 Zaferi"
+          "tr": "Voleybolun Doğuşu"
         },
-        "year": "2023",
+        "year": "1895",
         "summary": {
-          "tr": "2023 Kadınlar Avrupa Şampiyonası, Brüksel: Filenin Sultanları finalde Sırbistan'ı 3-2 yener ve ilk Avrupa şampiyonluğunu kazanır; Melissa Vargas turnuvanın en değerli oyuncusu seçilir."
+          "tr": "1895, Holyoke (Massachusetts): William G. Morgan \"Mintonette\" adlı oyunu icat eder; adı sonra voleybol olur."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
         "image_ids": [],
         "branch_question_ids": [
-          "v1",
-          "v2",
-          "v3"
+          "vb-fifth-set",
+          "vb-best-of",
+          "vb-net-men"
         ],
         "draft": true
       },
@@ -475,22 +475,22 @@
         "id": "ch5-s2",
         "number": 2,
         "title": {
-          "tr": "Milletler Ligi 2023"
+          "tr": "Tokyo 1964: Doğu Cadıları"
         },
-        "year": "2023",
+        "year": "1964",
         "summary": {
-          "tr": "2023 FIVB Milletler Ligi, Arlington (Teksas): Daniele Santarelli'nin çalıştırdığı Türkiye, finalde Çin'i 3-1 yenerek şampiyon olur."
+          "tr": "Tokyo 1964: voleybol ilk kez olimpiyatta; Japon kadınları Sovyetler'i yenip altın alır, \"Doğu'nun Cadıları\"."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
         "image_ids": [],
         "branch_question_ids": [
-          "v2",
-          "v3",
-          "v1"
+          "vb-best-of",
+          "vb-net-men",
+          "vb-touches"
         ],
         "draft": true
       },
@@ -498,22 +498,22 @@
         "id": "ch5-s3",
         "number": 3,
         "title": {
-          "tr": "Paris 2024 Yarı Finali"
+          "tr": "Los Angeles 1984"
         },
-        "year": "2024",
+        "year": "1984",
         "summary": {
-          "tr": "Paris 2024 Olimpiyatları: Filenin Sultanları olimpiyatlarda ilk kez yarı finale yükselir; İtalya'ya yenilir, bronz maçında Brezilya'ya kaybedip dördüncü olur."
+          "tr": "1984 olimpiyatları: ABD erkekleri Karch Kiraly'li kadrosuyla Brezilya'yı yenip altın alır; Çin kadınları da altın kazanır."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
         "image_ids": [],
         "branch_question_ids": [
-          "v3",
-          "v1",
-          "v2"
+          "vb-net-men",
+          "vb-touches",
+          "v1"
         ],
         "draft": true
       }
@@ -523,14 +523,14 @@
       "v2"
     ],
     "final_question_ids": [
-      "v1",
-      "v2",
-      "v3",
-      "vb-inventor",
       "vb-fifth-set",
       "vb-best-of",
       "vb-net-men",
-      "vb-touches"
+      "vb-touches",
+      "v1",
+      "v2",
+      "v3",
+      "vb-inventor"
     ]
   },
   {
@@ -538,32 +538,32 @@
     "number": 6,
     "season": 2,
     "title": {
-      "tr": "Türk Futbolunun Zirveleri"
+      "tr": "Jordan'ın Çağı"
     },
     "sports": [
-      "football"
+      "basketball"
     ],
     "stages": [
       {
         "id": "ch6-s1",
         "number": 1,
         "title": {
-          "tr": "Kopenhag 2000"
+          "tr": "Magic'in Rüya Finali"
         },
-        "year": "2000",
+        "year": "1980",
         "summary": {
-          "tr": "17 Mayıs 2000, Kopenhag (Parken Stadyumu): Fatih Terim'in Galatasaray'ı UEFA Kupası finalinde Arsenal'le 0-0 berabere kalır; uzatmada Gheorghe Hagi kırmızı kart görür, penaltılarda Claudio Taffarel parlar ve son vuruşu Gheorghe Popescu atar: 4-1."
+          "tr": "1980 Finalleri 6. maç, Philadelphia: Magic Johnson sakat Kareem Abdul-Jabbar'ın yerine pivot oynar, 42 sayıyla Lakers'ı şampiyon yapar."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
         "image_ids": [],
         "branch_question_ids": [
-          "ucl1",
-          "ucl2",
-          "ucl3"
+          "nba1",
+          "nba2",
+          "bb1"
         ],
         "draft": true
       },
@@ -571,22 +571,22 @@
         "id": "ch6-s2",
         "number": 2,
         "title": {
-          "tr": "Daegu 2002: Üçüncülük"
+          "tr": "The Shot: Ehlo'ya Karşı"
         },
-        "year": "2002",
+        "year": "1989",
         "summary": {
-          "tr": "2002 Dünya Kupası, Güney Kore: Şenol Güneş'in Türkiye'si çeyrek finalde Senegal'i İlhan Mansız'ın altın golüyle yener, yarı finalde Brezilya'ya 1-0 yenilir ve Daegu'daki üçüncülük maçında Güney Kore'yi 3-2 geçer."
+          "tr": "1989 ilk tur, Cleveland: Michael Jordan Craig Ehlo'nun üzerinden son saniye şutuyla Bulls'u 101-100 kazandırır."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
         "image_ids": [],
         "branch_question_ids": [
-          "ucl2",
-          "ucl3",
-          "pl1"
+          "nba2",
+          "bb1",
+          "bb-jordan-titles"
         ],
         "draft": true
       },
@@ -594,36 +594,37 @@
         "id": "ch6-s3",
         "number": 3,
         "title": {
-          "tr": "EURO 2008 Geri Dönüşleri"
+          "tr": "Jordan'ın Grip Maçı"
         },
-        "year": "2008",
+        "year": "1997",
         "summary": {
-          "tr": "EURO 2008: İsviçre'ye Arda Turan'ın 90+2 golüyle 2-1, Çekya'ya Nihat Kahveci'nin son dakika golleriyle 3-2 (Volkan Demirel'in kırmızı kartı sonrası kaleye Tuncay geçer), Hırvatistan'a Semih Şentürk'ün 120+2 golü ve penaltılarla 3-1."
+          "tr": "1997 Finalleri 5. maç, Salt Lake City: grip hastası Michael Jordan 38 sayı atar; Scottie Pippen'in omzunda kalır."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
         "image_ids": [],
         "branch_question_ids": [
-          "ucl3",
-          "pl1",
-          "pl2"
+          "bb1",
+          "bb-jordan-titles",
+          "bb-kareem-mvp"
         ],
         "draft": true
       }
     ],
     "bonus_question_ids": [
-      "fb-gs-2000",
-      "fb-euro-2008-tr"
+      "bb-five",
+      "bb-tr-2010"
     ],
     "final_question_ids": [
-      "ucl1",
-      "ucl2",
-      "ucl3",
-      "pl1",
-      "fb-tr-2002"
+      "nba1",
+      "nba2",
+      "bb1",
+      "bb-jordan-titles",
+      "bb-kareem-mvp",
+      "bb-kobe-81"
     ]
   },
   {
@@ -631,32 +632,32 @@
     "number": 7,
     "season": 2,
     "title": {
-      "tr": "12 Dev Adam"
+      "tr": "Senna'nın Çağı"
     },
     "sports": [
-      "basketball"
+      "formula1"
     ],
     "stages": [
       {
         "id": "ch7-s1",
         "number": 1,
         "title": {
-          "tr": "EuroBasket 2001 Gümüşü"
+          "tr": "Hunt ve Lauda: 1976"
         },
-        "year": "2001",
+        "year": "1976",
         "summary": {
-          "tr": "EuroBasket 2001, İstanbul (Abdi İpekçi): ev sahibi Türkiye finale yükselir, Yugoslavya'ya yenilir ve ilk büyük gümüş madalyasını kazanır."
+          "tr": "1976 sezonu: James Hunt, Niki Lauda'yı son yarışta (Fuji, yağmur) bir puanla geçip şampiyon olur."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
         "image_ids": [],
         "branch_question_ids": [
-          "nba1",
-          "nba2",
-          "bb1"
+          "f1-fangio",
+          "f1-istanbul-park",
+          "f1-verstappen-young"
         ],
         "draft": true
       },
@@ -664,22 +665,22 @@
         "id": "ch7-s2",
         "number": 2,
         "title": {
-          "tr": "Kerem'in Son Saniyesi"
+          "tr": "Lauda'nın Ateşi"
         },
-        "year": "2010",
+        "year": "1976",
         "summary": {
-          "tr": "2010 FIBA Dünya Şampiyonası, İstanbul (Sinan Erdem): yarı finalde Kerem Tunçeri'nin son saniye turnikesiyle Sırbistan 83-82 geçilir; finalde ABD'ye kaybeden 12 Dev Adam gümüş madalya alır."
+          "tr": "1976 Almanya GP, Nürburgring: Niki Lauda Ferrari'siyle kaza yapıp yanar; altı hafta sonra Monza'da yarışa döner."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
         "image_ids": [],
         "branch_question_ids": [
-          "nba2",
-          "bb1",
-          "nba1"
+          "f1-istanbul-park",
+          "f1-verstappen-young",
+          "f1-alonso"
         ],
         "draft": true
       },
@@ -687,37 +688,37 @@
         "id": "ch7-s3",
         "number": 3,
         "title": {
-          "tr": "Efes'in Avrupa Tacı"
+          "tr": "Suzuka 1989 Çarpışması"
         },
-        "year": "2021",
+        "year": "1989",
         "summary": {
-          "tr": "Anadolu Efes, 2021'de Köln'de Barcelona'yı, 2022'de Belgrad'da Real Madrid'i yenerek üst üste iki EuroLeague şampiyonluğu kazanır; iki finalde de Vasilije Micić en değerli oyuncu seçilir."
+          "tr": "1989 Japonya GP, Suzuka: McLaren takım arkadaşları Prost ve Senna şikanda çarpışır; şampiyonluk Prost'a gider."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
         "image_ids": [],
         "branch_question_ids": [
-          "bb1",
-          "nba1",
-          "nba2"
+          "f1-verstappen-young",
+          "f1-alonso",
+          "f1-lauda-half"
         ],
         "draft": true
       }
     ],
     "bonus_question_ids": [
-      "bb-curry-402",
-      "bb-dream-team"
+      "f13",
+      "f1-most-titles"
     ],
     "final_question_ids": [
-      "nba1",
-      "nba2",
-      "bb1",
-      "bb-okur-2004",
-      "bb-efes-2021",
-      "bb-celtics-8"
+      "f1-fangio",
+      "f1-istanbul-park",
+      "f1-verstappen-young",
+      "f1-alonso",
+      "f11",
+      "f12"
     ]
   },
   {
@@ -725,32 +726,32 @@
     "number": 8,
     "season": 2,
     "title": {
-      "tr": "Büyük Rekabetler"
+      "tr": "Rekabetin Zirvesi"
     },
     "sports": [
-      "formula1"
+      "tennis"
     ],
     "stages": [
       {
         "id": "ch8-s1",
         "number": 1,
         "title": {
-          "tr": "Suzuka 1989"
+          "tr": "Borg–McEnroe 1980"
         },
-        "year": "1989",
+        "year": "1980",
         "summary": {
-          "tr": "1989 Japonya Grand Prix'si, Suzuka: McLaren takım arkadaşları Alain Prost ve Ayrton Senna şikanda çarpışır; şampiyonluk Prost'a gider."
+          "tr": "Wimbledon 1980 finali: Björn Borg John McEnroe'yu 1-6, 7-5, 6-3, 6-7, 8-6 yener; dördüncü setteki 18-16'lık tie-break."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
         "image_ids": [],
         "branch_question_ids": [
-          "f11",
-          "f12",
-          "f13"
+          "tn-usopen",
+          "tn-ao",
+          "tn-love"
         ],
         "draft": true
       },
@@ -758,22 +759,22 @@
         "id": "ch8-s2",
         "number": 2,
         "title": {
-          "tr": "Lauda'nın Yarım Puanı"
+          "tr": "Federer–Nadal: AO 2017"
         },
-        "year": "1984",
+        "year": "2017",
         "summary": {
-          "tr": "1984 sezonu: McLaren'da takım arkadaşı Alain Prost'un önünde Niki Lauda yarım puan farkla (72 – 71,5) üçüncü dünya şampiyonluğunu kazanır."
+          "tr": "2017 Avustralya Açık finali: 35 yaşındaki Roger Federer beşinci sette geriden gelip Rafael Nadal'ı 6-3'le yener."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
         "image_ids": [],
         "branch_question_ids": [
-          "f12",
-          "f13",
-          "f11"
+          "tn-ao",
+          "tn-love",
+          "tn-federer-wim"
         ],
         "draft": true
       },
@@ -781,37 +782,37 @@
         "id": "ch8-s3",
         "number": 3,
         "title": {
-          "tr": "Massa'nın İstanbul Parkı"
+          "tr": "Graf'ın Altın Slamı"
         },
-        "year": "2006",
+        "year": "1988",
         "summary": {
-          "tr": "İstanbul Park'ta düzenlenen Türkiye Grand Prix'sini Felipe Massa 2006, 2007 ve 2008'de üst üste kazanır."
+          "tr": "1988: Steffi Graf dört Grand Slam'i ve Seul olimpiyat altınını aynı yıl kazanır."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
         "image_ids": [],
         "branch_question_ids": [
-          "f13",
-          "f11",
-          "f12"
+          "tn-love",
+          "tn-federer-wim",
+          "tn-slams"
         ],
         "draft": true
       }
     ],
     "bonus_question_ids": [
-      "f1-senna-titles",
-      "f1-fangio"
+      "t3",
+      "tn-nadal-rg"
     ],
     "final_question_ids": [
-      "f11",
-      "f12",
-      "f13",
-      "f1-suzuka-1989",
-      "f1-vettel",
-      "f1-most-titles"
+      "tn-usopen",
+      "tn-ao",
+      "tn-love",
+      "tn-federer-wim",
+      "t1",
+      "t2"
     ]
   },
   {
@@ -819,311 +820,25 @@
     "number": 9,
     "season": 2,
     "title": {
-      "tr": "Grand Slam Rekorları"
-    },
-    "sports": [
-      "tennis"
-    ],
-    "stages": [
-      {
-        "id": "ch9-s1",
-        "number": 1,
-        "title": {
-          "tr": "Graf'ın Altın Slamı"
-        },
-        "year": "1988",
-        "summary": {
-          "tr": "1988: Steffi Graf dört Grand Slam turnuvasını ve Seul Olimpiyatları altın madalyasını aynı yıl kazanarak \"Altın Slam\"ı tamamlar."
-        },
-        "paragraphs": {
-          "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
-          ]
-        },
-        "image_ids": [],
-        "branch_question_ids": [
-          "t1",
-          "t2",
-          "t3"
-        ],
-        "draft": true
-      },
-      {
-        "id": "ch9-s2",
-        "number": 2,
-        "title": {
-          "tr": "Nadal: 14 Roland Garros"
-        },
-        "year": "2022",
-        "summary": {
-          "tr": "Rafael Nadal, Roland Garros'u 2005'ten 2022'ye kadar rekor 14 kez kazanır; \"toprağın kralı\" unvanının hikayesi."
-        },
-        "paragraphs": {
-          "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
-          ]
-        },
-        "image_ids": [],
-        "branch_question_ids": [
-          "t2",
-          "t3",
-          "t1"
-        ],
-        "draft": true
-      },
-      {
-        "id": "ch9-s3",
-        "number": 3,
-        "title": {
-          "tr": "17 Yaşında Becker"
-        },
-        "year": "1985",
-        "summary": {
-          "tr": "Wimbledon 1985: seri başı olmayan 17 yaşındaki Boris Becker turnuvayı kazanır ve erkekler tekler tarihinin en genç Wimbledon şampiyonu olur."
-        },
-        "paragraphs": {
-          "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
-          ]
-        },
-        "image_ids": [],
-        "branch_question_ids": [
-          "t3",
-          "t1",
-          "t2"
-        ],
-        "draft": true
-      }
-    ],
-    "bonus_question_ids": [
-      "tn-serena",
-      "tn-graf-golden"
-    ],
-    "final_question_ids": [
-      "t1",
-      "t2",
-      "t3",
-      "tn-slams",
-      "tn-nadal-rg",
-      "tn-djokovic-gs"
-    ]
-  },
-  {
-    "id": "ch10",
-    "number": 10,
-    "season": 2,
-    "title": {
-      "tr": "Dünya Kupası Anları"
-    },
-    "sports": [
-      "football"
-    ],
-    "stages": [
-      {
-        "id": "ch10-s1",
-        "number": 1,
-        "title": {
-          "tr": "Montevideo 1930"
-        },
-        "year": "1930",
-        "summary": {
-          "tr": "İlk Dünya Kupası, Uruguay: Montevideo'daki Estadio Centenario'da oynanan finalde ev sahibi Uruguay, Arjantin'i 4-2 yener."
-        },
-        "paragraphs": {
-          "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
-          ]
-        },
-        "image_ids": [],
-        "branch_question_ids": [
-          "ucl1",
-          "ucl2",
-          "ucl3"
-        ],
-        "draft": true
-      },
-      {
-        "id": "ch10-s2",
-        "number": 2,
-        "title": {
-          "tr": "Azteca 1970"
-        },
-        "year": "1970",
-        "summary": {
-          "tr": "1970 Dünya Kupası finali, Mexico City (Estadio Azteca): Pelé'li Brezilya, İtalya'yı 4-1 yener; dördüncü golü Carlos Alberto atar, Pelé üçüncü Dünya Kupası'nı kazanır."
-        },
-        "paragraphs": {
-          "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
-          ]
-        },
-        "image_ids": [],
-        "branch_question_ids": [
-          "ucl2",
-          "ucl3",
-          "pl1"
-        ],
-        "draft": true
-      },
-      {
-        "id": "ch10-s3",
-        "number": 3,
-        "title": {
-          "tr": "Götze, Maracanã 2014"
-        },
-        "year": "2014",
-        "summary": {
-          "tr": "2014 Dünya Kupası finali, Rio de Janeiro (Maracanã): Almanya–Arjantin maçında 113. dakikada Mario Götze'nin golü kupayı Almanya'ya getirir: 1-0."
-        },
-        "paragraphs": {
-          "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
-          ]
-        },
-        "image_ids": [],
-        "branch_question_ids": [
-          "ucl3",
-          "pl1",
-          "pl2"
-        ],
-        "draft": true
-      }
-    ],
-    "bonus_question_ids": [
-      "fb-penalty",
-      "fb-invincibles-coach"
-    ],
-    "final_question_ids": [
-      "ucl1",
-      "ucl2",
-      "ucl3",
-      "pl1",
-      "fb-euro-2008",
-      "fb-pl-first",
-      "fb-messi-bdo",
-      "fb-ucl-top",
-      "fb-maracana",
-      "fb-azteca"
-    ]
-  },
-  {
-    "id": "ch11",
-    "number": 11,
-    "season": 3,
-    "title": {
-      "tr": "Hanedanlar"
-    },
-    "sports": [
-      "basketball"
-    ],
-    "stages": [
-      {
-        "id": "ch11-s1",
-        "number": 1,
-        "title": {
-          "tr": "Russell'ın 8 Şampiyonluğu"
-        },
-        "year": "1966",
-        "summary": {
-          "tr": "1959–1966: Bill Russell ve Red Auerbach'lı Boston Celtics üst üste sekiz NBA şampiyonluğu kazanır."
-        },
-        "paragraphs": {
-          "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
-          ]
-        },
-        "image_ids": [],
-        "branch_question_ids": [
-          "nba1",
-          "nba2",
-          "bb1"
-        ],
-        "draft": true
-      },
-      {
-        "id": "ch11-s2",
-        "number": 2,
-        "title": {
-          "tr": "Curry'nin 402 Üçlüğü"
-        },
-        "year": "2016",
-        "summary": {
-          "tr": "2015-16 sezonu: Stephen Curry tek sezonda 402 üçlük atarak NBA rekoru kırar ve oybirliğiyle MVP seçilir."
-        },
-        "paragraphs": {
-          "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
-          ]
-        },
-        "image_ids": [],
-        "branch_question_ids": [
-          "nba2",
-          "bb1",
-          "nba1"
-        ],
-        "draft": true
-      },
-      {
-        "id": "ch11-s3",
-        "number": 3,
-        "title": {
-          "tr": "73-9 Sezonu"
-        },
-        "year": "2016",
-        "summary": {
-          "tr": "2015-16: Golden State Warriors 73 galibiyet 9 yenilgiyle normal sezon rekorunu, 1995-96 Chicago Bulls'un 72-10'unu geçer."
-        },
-        "paragraphs": {
-          "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
-          ]
-        },
-        "image_ids": [],
-        "branch_question_ids": [
-          "bb1",
-          "nba1",
-          "nba2"
-        ],
-        "draft": true
-      }
-    ],
-    "bonus_question_ids": [
-      "bb-kobe-81",
-      "bb-five"
-    ],
-    "final_question_ids": [
-      "nba1",
-      "nba2",
-      "bb1",
-      "bb-dream-team",
-      "bb-jordan-titles",
-      "bb-kareem-mvp"
-    ]
-  },
-  {
-    "id": "ch12",
-    "number": 12,
-    "season": 3,
-    "title": {
-      "tr": "Altın Nesil"
+      "tr": "Olimpiyatın Altın Çağı"
     },
     "sports": [
       "volleyball"
     ],
     "stages": [
       {
-        "id": "ch12-s1",
+        "id": "ch9-s1",
         "number": 1,
         "title": {
-          "tr": "Ankara 2003 Gümüşü"
+          "tr": "Barselona 1992: Brezilya"
         },
-        "year": "2003",
+        "year": "1992",
         "summary": {
-          "tr": "2003 Kadınlar Avrupa Şampiyonası, Ankara: ev sahibi Türkiye finale kadar yükselir, Polonya'ya yenilip gümüş madalya kazanır."
+          "tr": "1992 olimpiyat finali: Brezilya erkekleri Hollanda'yı yener; \"Altın Nesil\"in başlangıcı."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
         "image_ids": [],
@@ -1135,25 +850,311 @@
         "draft": true
       },
       {
-        "id": "ch12-s2",
+        "id": "ch9-s2",
         "number": 2,
         "title": {
-          "tr": "Atina 2004: Brezilya"
+          "tr": "Küba'nın Üçlemesi"
         },
-        "year": "2004",
+        "year": "1992",
         "summary": {
-          "tr": "Atina 2004 Olimpiyatları: Giba'lı Brezilya erkek voleybol takımı finalde İtalya'yı 3-1 yenerek olimpiyat şampiyonu olur."
+          "tr": "Küba kadınları Mireya Luis önderliğinde 1992, 1996 ve 2000'de üst üste üç olimpiyat altını kazanır."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
         "image_ids": [],
         "branch_question_ids": [
           "v2",
           "v3",
-          "v1"
+          "vb-inventor"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch9-s3",
+        "number": 3,
+        "title": {
+          "tr": "Atlanta 1996: Hollanda"
+        },
+        "year": "1996",
+        "summary": {
+          "tr": "1996 olimpiyat finali: Hollanda erkekleri İtalya'yı beş sette yener; Peter Blangé, Ron Zwerver."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "v3",
+          "vb-inventor",
+          "vb-fifth-set"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "vb-net-men",
+      "vb-touches"
+    ],
+    "final_question_ids": [
+      "v1",
+      "v2",
+      "v3",
+      "vb-inventor",
+      "vb-fifth-set",
+      "vb-best-of"
+    ]
+  },
+  {
+    "id": "ch10",
+    "number": 10,
+    "season": 2,
+    "title": {
+      "tr": "Meksika'nın Efsaneleri"
+    },
+    "sports": [
+      "football"
+    ],
+    "stages": [
+      {
+        "id": "ch10-s1",
+        "number": 1,
+        "title": {
+          "tr": "Tanrı'nın Eli, Azteca"
+        },
+        "year": "1986",
+        "summary": {
+          "tr": "1986 Dünya Kupası çeyrek final, Mexico City (Estadio Azteca): Diego Maradona önce elle, sonra 60 metrelik koşuyla gol atar; Arjantin İngiltere'yi 2-1 yener, kaleci Peter Shilton."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "ucl3",
+          "pl1",
+          "pl2"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch10-s2",
+        "number": 2,
+        "title": {
+          "tr": "Burruchaga'nın Golü"
+        },
+        "year": "1986",
+        "summary": {
+          "tr": "1986 finali, Azteca: Arjantin–Batı Almanya 3-2; 83. dakikada Maradona'nın pasıyla Jorge Burruchaga galibiyet golünü atar."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "pl1",
+          "pl2",
+          "ll1"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch10-s3",
+        "number": 3,
+        "title": {
+          "tr": "17 Yaşında Pelé"
+        },
+        "year": "1958",
+        "summary": {
+          "tr": "1958 finali, Stockholm (Råsunda): 17 yaşındaki Pelé iki gol atar; Brezilya ev sahibi İsveç'i 5-2 yener, ilk Dünya Kupası'nı kazanır."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "pl2",
+          "ll1",
+          "fb-wc-1930"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "fb-wc-2014",
+      "fb-tr-2002"
+    ],
+    "final_question_ids": [
+      "ucl3",
+      "pl1",
+      "pl2",
+      "ll1",
+      "ucl1",
+      "ucl2",
+      "fb-wc-1930",
+      "fb-wc-most",
+      "fb-wc-2022",
+      "fb-wc-pele"
+    ]
+  },
+  {
+    "id": "ch11",
+    "number": 11,
+    "season": 3,
+    "title": {
+      "tr": "Hunt, Lauda ve Ateş"
+    },
+    "sports": [
+      "formula1"
+    ],
+    "stages": [
+      {
+        "id": "ch11-s1",
+        "number": 1,
+        "title": {
+          "tr": "Senna'nın Altıncı Vitesi"
+        },
+        "year": "1991",
+        "summary": {
+          "tr": "1991 Brezilya GP, Interlagos: Ayrton Senna son turlarda yalnızca altıncı vitesle ev seyircisinin önünde kazanır."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "f1-senna-titles",
+          "f1-fangio",
+          "f1-istanbul-park"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch11-s2",
+        "number": 2,
+        "title": {
+          "tr": "Monaco 1992: Senna–Mansell"
+        },
+        "year": "1992",
+        "summary": {
+          "tr": "1992 Monaco GP: Nigel Mansell lastik yenilemeye girince Ayrton Senna son turlarda onu geride tutar ve kazanır."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "f1-fangio",
+          "f1-istanbul-park",
+          "f1-verstappen-young"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch11-s3",
+        "number": 3,
+        "title": {
+          "tr": "Imola 1994"
+        },
+        "year": "1994",
+        "summary": {
+          "tr": "1 Mayıs 1994, Imola: Ayrton Senna'nın ölümü; Roland Ratzenberger bir gün önce; Formula 1'de güvenlik reformları."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "f1-istanbul-park",
+          "f1-verstappen-young",
+          "f1-alonso"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "f13",
+      "f1-most-titles"
+    ],
+    "final_question_ids": [
+      "f1-senna-titles",
+      "f1-fangio",
+      "f1-istanbul-park",
+      "f1-verstappen-young",
+      "f11",
+      "f12"
+    ]
+  },
+  {
+    "id": "ch12",
+    "number": 12,
+    "season": 3,
+    "title": {
+      "tr": "Genç Yıldızlar"
+    },
+    "sports": [
+      "tennis"
+    ],
+    "stages": [
+      {
+        "id": "ch12-s1",
+        "number": 1,
+        "title": {
+          "tr": "17 Yaşında Becker"
+        },
+        "year": "1985",
+        "summary": {
+          "tr": "Wimbledon 1985: seri başı olmayan 17 yaşındaki Boris Becker turnuvayı kazanır; en genç erkek şampiyon."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "tn-becker",
+          "tn-usopen",
+          "tn-ao"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch12-s2",
+        "number": 2,
+        "title": {
+          "tr": "Agassi'nin Paris'i"
+        },
+        "year": "1999",
+        "summary": {
+          "tr": "Roland Garros 1999 finali: Andre Agassi iki set geriden Andrei Medvedev'i yener ve kariyer Grand Slam'ini tamamlar."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "tn-usopen",
+          "tn-ao",
+          "tn-love"
         ],
         "draft": true
       },
@@ -1161,37 +1162,37 @@
         "id": "ch12-s3",
         "number": 3,
         "title": {
-          "tr": "VakıfBank'ın Avrupa Zirvesi"
+          "tr": "Nadal'ın 14. Roland Garros'u"
         },
-        "year": "2023",
+        "year": "2022",
         "summary": {
-          "tr": "Giovanni Guidetti'nin çalıştırdığı VakıfBank, CEV Şampiyonlar Ligi'ni birçok kez kazanarak Avrupa kadın voleybolunun en başarılı kulüplerinden biri olur."
+          "tr": "2022 Roland Garros: Rafael Nadal finalde Casper Ruud'u yener ve 14. kez şampiyon olur."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
         "image_ids": [],
         "branch_question_ids": [
-          "v3",
-          "v1",
-          "v2"
+          "tn-ao",
+          "tn-love",
+          "tn-federer-wim"
         ],
         "draft": true
       }
     ],
     "bonus_question_ids": [
-      "vb-inventor",
-      "vb-fifth-set"
+      "t3",
+      "tn-nadal-rg"
     ],
     "final_question_ids": [
-      "v1",
-      "v2",
-      "v3",
-      "vb-best-of",
-      "vb-net-men",
-      "vb-touches"
+      "tn-becker",
+      "tn-usopen",
+      "tn-ao",
+      "tn-love",
+      "t1",
+      "t2"
     ]
   },
   {
@@ -1199,32 +1200,32 @@
     "number": 13,
     "season": 3,
     "title": {
-      "tr": "Rekorlar"
+      "tr": "Altın Nesiller"
     },
     "sports": [
-      "formula1"
+      "volleyball"
     ],
     "stages": [
       {
         "id": "ch13-s1",
         "number": 1,
         "title": {
-          "tr": "Hamilton'ın 100. Zaferi"
+          "tr": "Sidney 2000: Yugoslavya"
         },
-        "year": "2021",
+        "year": "2000",
         "summary": {
-          "tr": "2021 Rusya Grand Prix'si, Soçi: Lewis Hamilton Formula 1 tarihinde 100 yarış kazanan ilk pilot olur."
+          "tr": "2000 olimpiyat finali: Yugoslavya erkekleri Rusya'yı yenip altın alır; Vladimir Grbić."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
         "image_ids": [],
         "branch_question_ids": [
-          "f11",
-          "f12",
-          "f13"
+          "vb-fifth-set",
+          "vb-best-of",
+          "vb-net-men"
         ],
         "draft": true
       },
@@ -1232,22 +1233,22 @@
         "id": "ch13-s2",
         "number": 2,
         "title": {
-          "tr": "18 Yaşında Verstappen"
+          "tr": "Generazione di Fenomeni"
         },
-        "year": "2016",
+        "year": "1998",
         "summary": {
-          "tr": "2016 İspanya Grand Prix'si, Barselona: Red Bull'daki ilk yarışında Max Verstappen, 18 yaşında Formula 1'in en genç yarış galibi olur."
+          "tr": "İtalya erkekleri 1990, 1994 ve 1998 Dünya Şampiyonaları'nı üst üste kazanır; Andrea Zorzi, Lorenzo Bernardi."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
         "image_ids": [],
         "branch_question_ids": [
-          "f12",
-          "f13",
-          "f11"
+          "vb-best-of",
+          "vb-net-men",
+          "vb-touches"
         ],
         "draft": true
       },
@@ -1255,37 +1256,37 @@
         "id": "ch13-s3",
         "number": 3,
         "title": {
-          "tr": "Pole Rekorları"
+          "tr": "Atina 2004: Giba'nın Altını"
         },
-        "year": "2017",
+        "year": "2004",
         "summary": {
-          "tr": "2017 İtalya Grand Prix'si, Monza: Lewis Hamilton 69. pole pozisyonuyla Michael Schumacher'in 68'lik rekorunu geçer; 2021'de 100. pole'e ulaşan ilk pilot olur."
+          "tr": "2004 olimpiyat finali: Brezilya İtalya'yı 3-1 yener; Giba ve Bernardinho."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
         "image_ids": [],
         "branch_question_ids": [
-          "f13",
-          "f11",
-          "f12"
+          "vb-net-men",
+          "vb-touches",
+          "v1"
         ],
         "draft": true
       }
     ],
     "bonus_question_ids": [
-      "f1-lauda-half",
-      "f1-hamilton-100"
+      "v3",
+      "vb-inventor"
     ],
     "final_question_ids": [
-      "f11",
-      "f12",
-      "f13",
-      "f1-istanbul-park",
-      "f1-verstappen-young",
-      "f1-alonso"
+      "vb-fifth-set",
+      "vb-best-of",
+      "vb-net-men",
+      "vb-touches",
+      "v1",
+      "v2"
     ]
   },
   {
@@ -1293,7 +1294,7 @@
     "number": 14,
     "season": 3,
     "title": {
-      "tr": "Yenilmezler"
+      "tr": "Dünya Kupası Finalleri"
     },
     "sports": [
       "football"
@@ -1303,22 +1304,22 @@
         "id": "ch14-s1",
         "number": 1,
         "title": {
-          "tr": "Arsenal'in Yenilmezleri"
+          "tr": "Carlos Alberto'nun Golü"
         },
-        "year": "2004",
+        "year": "1970",
         "summary": {
-          "tr": "2003-04 Premier Lig: Arsène Wenger'in Arsenal'i ve Thierry Henry 38 maçı 26 galibiyet, 12 beraberlikle yenilgisiz tamamlar."
+          "tr": "1970 finali, Azteca: Brezilya İtalya'yı 4-1 yener; dördüncü gol Pelé'nin pasıyla kaptan Carlos Alberto'dan gelir."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
         "image_ids": [],
         "branch_question_ids": [
-          "ucl1",
-          "ucl2",
-          "ucl3"
+          "fb-euro-2008",
+          "fb-pl-first",
+          "fb-messi-bdo"
         ],
         "draft": true
       },
@@ -1326,15 +1327,372 @@
         "id": "ch14-s2",
         "number": 2,
         "title": {
-          "tr": "Barcelona'nın Üçlemesi"
+          "tr": "Maracanazo"
         },
-        "year": "2009",
+        "year": "1950",
         "summary": {
-          "tr": "2008-09: Pep Guardiola'nın ilk sezonunda Barcelona La Liga, Kral Kupası ve Şampiyonlar Ligi'ni kazanır; Roma'daki finalde Eto'o ve Messi'nin golleriyle Manchester United 2-0 yenilir."
+          "tr": "1950, Maracanã: Brezilya beraberlikle şampiyon olacakken Uruguay, Schiaffino ve Ghiggia'nın golleriyle 2-1 kazanır."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "fb-pl-first",
+          "fb-messi-bdo",
+          "fb-ucl-top"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch14-s3",
+        "number": 3,
+        "title": {
+          "tr": "Zidane ve 1998 Finali"
+        },
+        "year": "1998",
+        "summary": {
+          "tr": "1998 finali, Saint-Denis (Stade de France): Zinedine Zidane iki kafa golü atar; Fransa Brezilya'yı 3-0 yener."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "fb-messi-bdo",
+          "fb-ucl-top",
+          "fb-maracana"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "ucl3",
+      "pl1"
+    ],
+    "final_question_ids": [
+      "fb-euro-2008",
+      "fb-pl-first",
+      "fb-messi-bdo",
+      "fb-ucl-top",
+      "ucl1",
+      "ucl2"
+    ]
+  },
+  {
+    "id": "ch15",
+    "number": 15,
+    "season": 3,
+    "title": {
+      "tr": "Kobe'nin Mirası"
+    },
+    "sports": [
+      "basketball"
+    ],
+    "stages": [
+      {
+        "id": "ch15-s1",
+        "number": 1,
+        "title": {
+          "tr": "Kobe'nin 81 Sayısı"
+        },
+        "year": "2006",
+        "summary": {
+          "tr": "22 Ocak 2006, Staples Center: Kobe Bryant Toronto Raptors'a karşı 81 sayı atar; Lakers 122-104 kazanır."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "bb-celtics-8",
+          "bb-curry-402",
+          "bb-dream-team"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch15-s2",
+        "number": 2,
+        "title": {
+          "tr": "Kobe'nin Veda Maçı"
+        },
+        "year": "2016",
+        "summary": {
+          "tr": "13 Nisan 2016, Staples Center: Kobe Bryant kariyerinin son maçında Utah Jazz'e karşı 60 sayı atar."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "bb-curry-402",
+          "bb-dream-team",
+          "nba1"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch15-s3",
+        "number": 3,
+        "title": {
+          "tr": "Ray Allen'ın Üçlüğü"
+        },
+        "year": "2013",
+        "summary": {
+          "tr": "2013 Finalleri 6. maç, Miami: Ray Allen köşeden üçlükle Heat'i uzatmaya taşır; Miami seriyi 4-3 kazanır."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "bb-dream-team",
+          "nba1",
+          "nba2"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "bb-tr-2010",
+      "bb-tr-2001"
+    ],
+    "final_question_ids": [
+      "bb-celtics-8",
+      "bb-curry-402",
+      "bb-dream-team",
+      "nba1",
+      "nba2",
+      "bb1",
+      "bb-jordan-titles",
+      "bb-kareem-mvp",
+      "bb-kobe-81",
+      "bb-five"
+    ]
+  },
+  {
+    "id": "ch16",
+    "number": 16,
+    "season": 4,
+    "title": {
+      "tr": "Rekor Kıranlar"
+    },
+    "sports": [
+      "tennis"
+    ],
+    "stages": [
+      {
+        "id": "ch16-s1",
+        "number": 1,
+        "title": {
+          "tr": "Djokovic: 5 Saat 53"
+        },
+        "year": "2012",
+        "summary": {
+          "tr": "2012 Avustralya Açık finali, Melbourne: Novak Djokovic Rafael Nadal'ı 5 saat 53 dakikada yener."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "tn-graf-golden",
+          "tn-becker",
+          "tn-usopen"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch16-s2",
+        "number": 2,
+        "title": {
+          "tr": "Murray'in 77 Yılı"
+        },
+        "year": "2013",
+        "summary": {
+          "tr": "Wimbledon 2013 finali: Andy Murray Novak Djokovic'i yener; Fred Perry'den (1936) sonra ilk İngiliz şampiyon."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "tn-becker",
+          "tn-usopen",
+          "tn-ao"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch16-s3",
+        "number": 3,
+        "title": {
+          "tr": "Londra 2012: Murray–Federer"
+        },
+        "year": "2012",
+        "summary": {
+          "tr": "2012 Olimpiyat finali, Wimbledon: Andy Murray Roger Federer'i 6-2, 6-1, 6-4 yenip altın alır."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "tn-usopen",
+          "tn-ao",
+          "tn-love"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "t3",
+      "tn-nadal-rg"
+    ],
+    "final_question_ids": [
+      "tn-graf-golden",
+      "tn-becker",
+      "tn-usopen",
+      "tn-ao",
+      "t1",
+      "t2"
+    ]
+  },
+  {
+    "id": "ch17",
+    "number": 17,
+    "season": 4,
+    "title": {
+      "tr": "Fileden Plaja"
+    },
+    "sports": [
+      "volleyball"
+    ],
+    "stages": [
+      {
+        "id": "ch17-s1",
+        "number": 1,
+        "title": {
+          "tr": "Rusya: 2006 Dünya Tacı"
+        },
+        "year": "2006",
+        "summary": {
+          "tr": "2006 Kadınlar Dünya Şampiyonası, Japonya: Rusya finalde Brezilya'yı yener; Ekaterina Gamova."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "v1",
+          "v2",
+          "v3"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch17-s2",
+        "number": 2,
+        "title": {
+          "tr": "Londra 2012: Rus Dönüşü"
+        },
+        "year": "2012",
+        "summary": {
+          "tr": "2012 olimpiyat finali, Londra (Earls Court): Rusya erkekleri Brezilya'ya iki set ve iki maç sayısı geriden gelip kazanır."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "v2",
+          "v3",
+          "vb-inventor"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch17-s3",
+        "number": 3,
+        "title": {
+          "tr": "Londra 2012: Brezilya Kadın"
+        },
+        "year": "2012",
+        "summary": {
+          "tr": "2012 olimpiyat finali, Londra: Brezilya kadınları ABD'yi 3-1 yenip altın alır; Zé Roberto."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "v3",
+          "vb-inventor",
+          "vb-fifth-set"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "vb-net-men",
+      "vb-touches"
+    ],
+    "final_question_ids": [
+      "v1",
+      "v2",
+      "v3",
+      "vb-inventor",
+      "vb-fifth-set",
+      "vb-best-of"
+    ]
+  },
+  {
+    "id": "ch18",
+    "number": 18,
+    "season": 4,
+    "title": {
+      "tr": "Büyük Final Geceleri"
+    },
+    "sports": [
+      "football"
+    ],
+    "stages": [
+      {
+        "id": "ch18-s1",
+        "number": 1,
+        "title": {
+          "tr": "Hampden'da Zidane Voleyi"
+        },
+        "year": "2002",
+        "summary": {
+          "tr": "2002 Şampiyonlar Ligi finali, Glasgow (Hampden Park): Zidane'ın voleyi Real Madrid'i Bayer Leverkusen karşısında 2-1 öne taşır."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
         "image_ids": [],
@@ -1346,18 +1704,18 @@
         "draft": true
       },
       {
-        "id": "ch14-s3",
-        "number": 3,
+        "id": "ch18-s2",
+        "number": 2,
         "title": {
-          "tr": "Leverkusen 2023-24"
+          "tr": "Katar 2022 Finali"
         },
-        "year": "2024",
+        "year": "2022",
         "summary": {
-          "tr": "2023-24: Xabi Alonso'nun Bayer Leverkusen'i Bundesliga'yı yenilgisiz şampiyon olarak bitirir; 51 maçlık seri Dublin'deki Avrupa Ligi finalinde Atalanta karşısında biter."
+          "tr": "2022 finali, Lusail Stadyumu: Messi iki gol, Mbappé hat-trick; Arjantin–Fransa 3-3, penaltılarda 4-2."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
         "image_ids": [],
@@ -1367,47 +1725,734 @@
           "pl2"
         ],
         "draft": true
+      },
+      {
+        "id": "ch18-s3",
+        "number": 3,
+        "title": {
+          "tr": "Kopenhag 2000"
+        },
+        "year": "2000",
+        "summary": {
+          "tr": "UEFA Kupası finali, Parken: Galatasaray Arsenal'i penaltılarda 4-1 yener; Fatih Terim, Taffarel, Popescu, Hagi'nin kırmızı kartı."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "pl1",
+          "pl2",
+          "ll1"
+        ],
+        "draft": true
       }
     ],
     "bonus_question_ids": [
-      "fb-penalty",
-      "fb-invincibles-coach"
+      "fb-wc-1930",
+      "fb-wc-most"
     ],
     "final_question_ids": [
-      "ucl1",
       "ucl2",
       "ucl3",
       "pl1",
-      "fb-maracana",
-      "fb-azteca"
+      "pl2",
+      "ucl1",
+      "ll1"
     ]
   },
   {
-    "id": "ch15",
-    "number": 15,
-    "season": 3,
+    "id": "ch19",
+    "number": 19,
+    "season": 4,
     "title": {
-      "tr": "Olimpiyat Anları"
+      "tr": "Rüya Takım ve Ötesi"
     },
     "sports": [
-      "football",
-      "basketball",
+      "basketball"
+    ],
+    "stages": [
+      {
+        "id": "ch19-s1",
+        "number": 1,
+        "title": {
+          "tr": "Rüya Takım 1992"
+        },
+        "year": "1992",
+        "summary": {
+          "tr": "Barselona 1992: Michael Jordan, Magic Johnson, Larry Bird; NBA oyuncularının ilk olimpiyatında ABD altın alır."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "bb-hido-mip",
+          "bb-okur-2004",
+          "bb-efes-2021"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch19-s2",
+        "number": 2,
+        "title": {
+          "tr": "Münih 1972 Finali"
+        },
+        "year": "1972",
+        "summary": {
+          "tr": "1972 olimpiyat finali, Münih: SSCB son saniyelerde tekrarlanan atışla ABD'yi 51-50 yener; Aleksandr Belov."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "bb-okur-2004",
+          "bb-efes-2021",
+          "bb-celtics-8"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch19-s3",
+        "number": 3,
+        "title": {
+          "tr": "Dirk'ün Şampiyonluğu"
+        },
+        "year": "2011",
+        "summary": {
+          "tr": "2011 Finalleri: Dirk Nowitzki'nin Dallas Mavericks'i Miami Heat'i 4-2 yener; Dirk Finaller MVP'si."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "bb-efes-2021",
+          "bb-celtics-8",
+          "bb-curry-402"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "bb1",
+      "bb-jordan-titles"
+    ],
+    "final_question_ids": [
+      "bb-hido-mip",
+      "bb-okur-2004",
+      "bb-efes-2021",
+      "bb-celtics-8",
+      "nba1",
+      "nba2"
+    ]
+  },
+  {
+    "id": "ch20",
+    "number": 20,
+    "season": 4,
+    "title": {
+      "tr": "Schumacher ve Häkkinen"
+    },
+    "sports": [
+      "formula1"
+    ],
+    "stages": [
+      {
+        "id": "ch20-s1",
+        "number": 1,
+        "title": {
+          "tr": "Ferrari'nin 21 Yılı"
+        },
+        "year": "2000",
+        "summary": {
+          "tr": "2000 Japonya GP, Suzuka: Michael Schumacher kazanır ve Ferrari'ye 21 yıl sonra ilk pilotlar şampiyonluğunu getirir."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "f1-fangio",
+          "f1-istanbul-park",
+          "f1-verstappen-young"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch20-s2",
+        "number": 2,
+        "title": {
+          "tr": "Häkkinen'in Spa Geçişi"
+        },
+        "year": "2000",
+        "summary": {
+          "tr": "2000 Belçika GP, Spa-Francorchamps: Mika Häkkinen düzlükte Schumacher ve Zonta'yı iki yandan geçer."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "f1-istanbul-park",
+          "f1-verstappen-young",
+          "f1-alonso"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch20-s3",
+        "number": 3,
+        "title": {
+          "tr": "Abu Dabi 2021"
+        },
+        "year": "2021",
+        "summary": {
+          "tr": "2021 Abu Dabi GP, Yas Marina: puanlar eşitken son turdaki yarış; Max Verstappen ilk şampiyonluğunu kazanır, Lewis Hamilton ikinci."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "f1-verstappen-young",
+          "f1-alonso",
+          "f1-lauda-half"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "f1-hamilton-100",
+      "f1-suzuka-1989"
+    ],
+    "final_question_ids": [
+      "f1-fangio",
+      "f1-istanbul-park",
+      "f1-verstappen-young",
+      "f1-alonso",
+      "f11",
+      "f12",
+      "f13",
+      "f1-most-titles",
+      "f1-senna-titles",
+      "f1-lauda-half"
+    ]
+  },
+  {
+    "id": "ch21",
+    "number": 21,
+    "season": 5,
+    "title": {
+      "tr": "Dünya Şampiyonları"
+    },
+    "sports": [
       "volleyball"
     ],
     "stages": [
       {
-        "id": "ch15-s1",
+        "id": "ch21-s1",
         "number": 1,
         "title": {
-          "tr": "Neymar, Rio 2016"
+          "tr": "May-Treanor ve Walsh"
         },
-        "year": "2016",
+        "year": "2012",
         "summary": {
-          "tr": "Rio 2016, Maracanã: Brezilya, Almanya'yla 1-1 biten futbol finalini penaltılarda 5-4 kazanır; son penaltıyı Neymar atar ve ülkesine ilk olimpiyat futbol altınını getirir."
+          "tr": "Plaj voleybolu: Misty May-Treanor ve Kerri Walsh Jennings 2004, 2008 ve 2012'de üst üste üç olimpiyat altını kazanır."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "vb-fifth-set",
+          "vb-best-of",
+          "vb-net-men"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch21-s2",
+        "number": 2,
+        "title": {
+          "tr": "Atlanta 1996: Plaj Voleybolu"
+        },
+        "year": "1996",
+        "summary": {
+          "tr": "1996 Atlanta: plaj voleybolu olimpiyat programına girer; Karch Kiraly ve Kent Steffes altın alır."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "vb-best-of",
+          "vb-net-men",
+          "vb-touches"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch21-s3",
+        "number": 3,
+        "title": {
+          "tr": "Polonya Dünya Şampiyonu"
+        },
+        "year": "2014",
+        "summary": {
+          "tr": "2014 Dünya Şampiyonası finali, Katowice (Spodek): Polonya Brezilya'yı yenip şampiyon olur; Mariusz Wlazły."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "vb-net-men",
+          "vb-touches",
+          "v1"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "v3",
+      "vb-inventor"
+    ],
+    "final_question_ids": [
+      "vb-fifth-set",
+      "vb-best-of",
+      "vb-net-men",
+      "vb-touches",
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "ch22",
+    "number": 22,
+    "season": 5,
+    "title": {
+      "tr": "Beklenmedik Zaferler"
+    },
+    "sports": [
+      "football"
+    ],
+    "stages": [
+      {
+        "id": "ch22-s1",
+        "number": 1,
+        "title": {
+          "tr": "Daegu 2002: Üçüncülük"
+        },
+        "year": "2002",
+        "summary": {
+          "tr": "2002 Dünya Kupası: Şenol Güneş'in Türkiye'si Senegal'i İlhan Mansız'ın altın golüyle yener, Güney Kore'yi Daegu'da 3-2 geçip üçüncü olur."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "fb-euro-2008-tr",
+          "fb-euro-2008",
+          "fb-pl-first"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch22-s2",
+        "number": 2,
+        "title": {
+          "tr": "Viyana'da Şentürk"
+        },
+        "year": "2008",
+        "summary": {
+          "tr": "EURO 2008 çeyrek final, Viyana: Hırvatistan'a geriden gelen Türkiye, Semih Şentürk'ün son saniye golüyle penaltılara gider ve kazanır."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "fb-euro-2008",
+          "fb-pl-first",
+          "fb-messi-bdo"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch22-s3",
+        "number": 3,
+        "title": {
+          "tr": "Yunan Masalı: EURO 2004"
+        },
+        "year": "2004",
+        "summary": {
+          "tr": "EURO 2004 finali, Lizbon (Estádio da Luz): Yunanistan Charisteas'ın golüyle Portekiz'i 1-0 yener; teknik direktör Otto Rehhagel."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "fb-pl-first",
+          "fb-messi-bdo",
+          "fb-ucl-top"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "ucl3",
+      "pl1"
+    ],
+    "final_question_ids": [
+      "fb-euro-2008-tr",
+      "fb-euro-2008",
+      "fb-pl-first",
+      "fb-messi-bdo",
+      "ucl1",
+      "ucl2"
+    ]
+  },
+  {
+    "id": "ch23",
+    "number": 23,
+    "season": 5,
+    "title": {
+      "tr": "Smaçlar ve Sürprizler"
+    },
+    "sports": [
+      "basketball"
+    ],
+    "stages": [
+      {
+        "id": "ch23-s1",
+        "number": 1,
+        "title": {
+          "tr": "Kareem'in Skyhook Rekoru"
+        },
+        "year": "1984",
+        "summary": {
+          "tr": "5 Nisan 1984, Las Vegas: Kareem Abdul-Jabbar Wilt Chamberlain'i geçip NBA'in en çok sayı atan oyuncusu olur."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "bb-five",
+          "bb-tr-2010",
+          "bb-tr-2001"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch23-s2",
+        "number": 2,
+        "title": {
+          "tr": "Reggie'nin 9 Saniyesi"
+        },
+        "year": "1995",
+        "summary": {
+          "tr": "1995 Doğu yarı final, Madison Square Garden: Reggie Miller 9 saniyede 8 sayı atar; Indiana Knicks'e 107-105 kazanır."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "bb-tr-2010",
+          "bb-tr-2001",
+          "bb-hido-mip"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch23-s3",
+        "number": 3,
+        "title": {
+          "tr": "Iverson'ın Lue'yu Geçişi"
+        },
+        "year": "2001",
+        "summary": {
+          "tr": "2001 Finalleri 1. maç, Philadelphia: Allen Iverson Tyronn Lue'yu geçip üzerinden adım atar; 76ers uzatmada 107-101 kazanır."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "bb-tr-2001",
+          "bb-hido-mip",
+          "bb-okur-2004"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "bb1",
+      "bb-jordan-titles"
+    ],
+    "final_question_ids": [
+      "bb-five",
+      "bb-tr-2010",
+      "bb-tr-2001",
+      "bb-hido-mip",
+      "nba1",
+      "nba2"
+    ]
+  },
+  {
+    "id": "ch24",
+    "number": 24,
+    "season": 5,
+    "title": {
+      "tr": "Yeni Çağın Şampiyonları"
+    },
+    "sports": [
+      "formula1"
+    ],
+    "stages": [
+      {
+        "id": "ch24-s1",
+        "number": 1,
+        "title": {
+          "tr": "Silverstone Yağmuru 2008"
+        },
+        "year": "2008",
+        "summary": {
+          "tr": "2008 İngiltere GP, Silverstone: yağmurda Lewis Hamilton yarışı bir dakikayı aşan farkla kazanır."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "f1-senna-titles",
+          "f1-fangio",
+          "f1-istanbul-park"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch24-s2",
+        "number": 2,
+        "title": {
+          "tr": "Vettel'in Monza'sı"
+        },
+        "year": "2008",
+        "summary": {
+          "tr": "2008 İtalya GP, Monza: 21 yaşındaki Sebastian Vettel Toro Rosso'yla yağmurda pole ve zafer kazanır; en genç galip."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "f1-fangio",
+          "f1-istanbul-park",
+          "f1-verstappen-young"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch24-s3",
+        "number": 3,
+        "title": {
+          "tr": "Kimi'nin 2007'si"
+        },
+        "year": "2007",
+        "summary": {
+          "tr": "2007 Brezilya GP: Kimi Räikkönen Ferrari'yle kazanır, Hamilton ve Alonso'yu bir puanla geçip şampiyon olur."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "f1-istanbul-park",
+          "f1-verstappen-young",
+          "f1-alonso"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "f13",
+      "f1-most-titles"
+    ],
+    "final_question_ids": [
+      "f1-senna-titles",
+      "f1-fangio",
+      "f1-istanbul-park",
+      "f1-verstappen-young",
+      "f11",
+      "f12"
+    ]
+  },
+  {
+    "id": "ch25",
+    "number": 25,
+    "season": 5,
+    "title": {
+      "tr": "Sürprizlerin Gecesi"
+    },
+    "sports": [
+      "tennis"
+    ],
+    "stages": [
+      {
+        "id": "ch25-s1",
+        "number": 1,
+        "title": {
+          "tr": "Battle of the Sexes"
+        },
+        "year": "1973",
+        "summary": {
+          "tr": "20 Eylül 1973, Houston Astrodome: Billie Jean King Bobby Riggs'i yener."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "tn-becker",
+          "tn-usopen",
+          "tn-ao"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch25-s2",
+        "number": 2,
+        "title": {
+          "tr": "Connors'ın 1991'i"
+        },
+        "year": "1991",
+        "summary": {
+          "tr": "US Open 1991: 39 yaşındaki Jimmy Connors doğum gününde Aaron Krickstein'i beş sette yener, yarı finale kadar yürür."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "tn-usopen",
+          "tn-ao",
+          "tn-love"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch25-s3",
+        "number": 3,
+        "title": {
+          "tr": "Nadal'ın Gözyaşları"
+        },
+        "year": "2009",
+        "summary": {
+          "tr": "2009 Avustralya Açık finali: Rafael Nadal Roger Federer'i beş sette yener; Federer kupa töreninde ağlar."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "tn-ao",
+          "tn-love",
+          "tn-federer-wim"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "tn-graf-golden",
+      "tn-federer-wim"
+    ],
+    "final_question_ids": [
+      "tn-becker",
+      "tn-usopen",
+      "tn-ao",
+      "tn-love",
+      "t1",
+      "t2",
+      "t3",
+      "tn-nadal-rg",
+      "tn-djokovic-gs",
+      "tn-serena"
+    ]
+  },
+  {
+    "id": "ch26",
+    "number": 26,
+    "season": 6,
+    "title": {
+      "tr": "Wembley'den Leicester'a"
+    },
+    "sports": [
+      "football"
+    ],
+    "stages": [
+      {
+        "id": "ch26-s1",
+        "number": 1,
+        "title": {
+          "tr": "Van Basten'in Voleyi"
+        },
+        "year": "1988",
+        "summary": {
+          "tr": "EURO 1988 finali, Münih: Hollanda SSCB'yi 2-0 yener; Marco van Basten'in açıdan voleyi, Ruud Gullit'in kafa golü."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
         "image_ids": [],
@@ -1419,18 +2464,18 @@
         "draft": true
       },
       {
-        "id": "ch15-s2",
+        "id": "ch26-s2",
         "number": 2,
         "title": {
-          "tr": "Rüya Takım 1992"
+          "tr": "Wembley 1966"
         },
-        "year": "1992",
+        "year": "1966",
         "summary": {
-          "tr": "Barselona 1992: Michael Jordan, Magic Johnson ve Larry Bird'lü ABD \"Rüya Takım\"ı, NBA oyuncularının ilk katıldığı olimpiyatta altın madalya kazanır."
+          "tr": "1966 finali, Wembley: İngiltere Batı Almanya'yı uzatmada 4-2 yener; Geoff Hurst hat-trick yapar, kaptan Bobby Moore kupayı kaldırır."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
         "image_ids": [],
@@ -1442,18 +2487,18 @@
         "draft": true
       },
       {
-        "id": "ch15-s3",
+        "id": "ch26-s3",
         "number": 3,
         "title": {
-          "tr": "İtalya'nın Paris Altını"
+          "tr": "Leicester'ın Mucizesi"
         },
-        "year": "2024",
+        "year": "2016",
         "summary": {
-          "tr": "Paris 2024: Paola Egonu'lu İtalya kadın voleybol takımı finalde ABD'yi 3-0 yenerek ilk olimpiyat altınını kazanır."
+          "tr": "2015-16 Premier Lig: Claudio Ranieri'nin Leicester City'si 5000-1 oranla şampiyon olur; Jamie Vardy, Riyad Mahrez, N'Golo Kanté."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
         "image_ids": [],
@@ -1466,20 +2511,2295 @@
       }
     ],
     "bonus_question_ids": [
-      "nba1",
-      "nba2"
+      "fb-wc-1930",
+      "fb-wc-most"
     ],
     "final_question_ids": [
       "ucl1",
       "ucl2",
       "ucl3",
       "pl1",
-      "fb-azteca",
-      "fb-penalty",
-      "fb-invincibles-coach",
-      "fb-barca-2009",
-      "fb-zidane-2006",
-      "fb-maldini-club"
+      "pl2",
+      "ll1"
+    ]
+  },
+  {
+    "id": "ch27",
+    "number": 27,
+    "season": 6,
+    "title": {
+      "tr": "Serilerin Efsanesi"
+    },
+    "sports": [
+      "basketball"
+    ],
+    "stages": [
+      {
+        "id": "ch27-s1",
+        "number": 1,
+        "title": {
+          "tr": "Vince Carter'ın Smacı"
+        },
+        "year": "2000",
+        "summary": {
+          "tr": "2000 Smaç Yarışması, Oakland: Vince Carter dirseğini potaya geçirir; \"yarı insan, yarı muhteşem\"."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "bb-jordan-titles",
+          "bb-kareem-mvp",
+          "bb-kobe-81"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch27-s2",
+        "number": 2,
+        "title": {
+          "tr": "Jordan'ın 63 Sayısı"
+        },
+        "year": "1986",
+        "summary": {
+          "tr": "20 Nisan 1986, Boston Garden: Jordan Celtics'e play-off rekoru 63 sayı atar; Bulls iki uzatmada kaybeder, Larry Bird \"Tanrı Jordan kılığında\"."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "bb-kareem-mvp",
+          "bb-kobe-81",
+          "bb-five"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch27-s3",
+        "number": 3,
+        "title": {
+          "tr": "Shaq–Kobe Alley-oop"
+        },
+        "year": "2000",
+        "summary": {
+          "tr": "2000 Batı Finali 7. maç, Los Angeles: Kobe Bryant'ın havadan pası Shaquille O'Neal'ın smacıyla biter; Lakers Portland'ı geçer."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "bb-kobe-81",
+          "bb-five",
+          "bb-tr-2010"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "bb1",
+      "bb-tr-2010"
+    ],
+    "final_question_ids": [
+      "bb-jordan-titles",
+      "bb-kareem-mvp",
+      "bb-kobe-81",
+      "bb-five",
+      "nba1",
+      "nba2"
+    ]
+  },
+  {
+    "id": "ch28",
+    "number": 28,
+    "season": 6,
+    "title": {
+      "tr": "Tutku ve Rekabet"
+    },
+    "sports": [
+      "formula1"
+    ],
+    "stages": [
+      {
+        "id": "ch28-s1",
+        "number": 1,
+        "title": {
+          "tr": "Alonso ve Yeni Çağ"
+        },
+        "year": "2005",
+        "summary": {
+          "tr": "2005: Fernando Alonso Renault'yla en genç şampiyon olur; Schumacher–Ferrari dönemi biter."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "f1-most-titles",
+          "f1-senna-titles",
+          "f1-fangio"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch28-s2",
+        "number": 2,
+        "title": {
+          "tr": "Mansell'in Şampiyonluğu"
+        },
+        "year": "1992",
+        "summary": {
+          "tr": "1992 Macaristan GP, Hungaroring: Nigel Mansell Williams'la şampiyonluğu garantiler; sezonda dokuz yarış kazanır."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "f1-senna-titles",
+          "f1-fangio",
+          "f1-istanbul-park"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch28-s3",
+        "number": 3,
+        "title": {
+          "tr": "Prost'un İlk Tacı"
+        },
+        "year": "1985",
+        "summary": {
+          "tr": "1985: Alain Prost McLaren'le Fransa'ya ilk F1 dünya şampiyonluğunu getirir."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "f1-fangio",
+          "f1-istanbul-park",
+          "f1-verstappen-young"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "f13",
+      "f1-verstappen-young"
+    ],
+    "final_question_ids": [
+      "f1-most-titles",
+      "f1-senna-titles",
+      "f1-fangio",
+      "f1-istanbul-park",
+      "f11",
+      "f12"
+    ]
+  },
+  {
+    "id": "ch29",
+    "number": 29,
+    "season": 6,
+    "title": {
+      "tr": "Grand Slam Destanları"
+    },
+    "sports": [
+      "tennis"
+    ],
+    "stages": [
+      {
+        "id": "ch29-s1",
+        "number": 1,
+        "title": {
+          "tr": "Federer–Roddick: 16-14"
+        },
+        "year": "2009",
+        "summary": {
+          "tr": "Wimbledon 2009 finali: Federer Andy Roddick'i beşinci sette 16-14 yener; 15. Grand Slam'iyle Sampras'ı geçer."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "tn-graf-golden",
+          "tn-becker",
+          "tn-usopen"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch29-s2",
+        "number": 2,
+        "title": {
+          "tr": "Nadal'ın 2022 Dönüşü"
+        },
+        "year": "2022",
+        "summary": {
+          "tr": "2022 Avustralya Açık finali: Nadal Daniil Medvedev'e iki set geriden gelip 21. Grand Slam'ini kazanır."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "tn-becker",
+          "tn-usopen",
+          "tn-ao"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch29-s3",
+        "number": 3,
+        "title": {
+          "tr": "Alcaraz–Djokovic 2023"
+        },
+        "year": "2023",
+        "summary": {
+          "tr": "Wimbledon 2023 finali: Carlos Alcaraz Novak Djokovic'i beş sette yener."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "tn-usopen",
+          "tn-ao",
+          "tn-love"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "t3",
+      "tn-nadal-rg"
+    ],
+    "final_question_ids": [
+      "tn-graf-golden",
+      "tn-becker",
+      "tn-usopen",
+      "tn-ao",
+      "t1",
+      "t2"
+    ]
+  },
+  {
+    "id": "ch30",
+    "number": 30,
+    "season": 6,
+    "title": {
+      "tr": "Sürpriz Altınlar"
+    },
+    "sports": [
+      "volleyball"
+    ],
+    "stages": [
+      {
+        "id": "ch30-s1",
+        "number": 1,
+        "title": {
+          "tr": "Polonya'nın 2018'i"
+        },
+        "year": "2018",
+        "summary": {
+          "tr": "2018 Dünya Şampiyonası finali, Torino: Polonya Brezilya'yı 3-0 yenip şampiyonluğunu korur."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "vb-touches",
+          "v1",
+          "v2"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch30-s2",
+        "number": 2,
+        "title": {
+          "tr": "Sırbistan'ın 2018'i"
+        },
+        "year": "2018",
+        "summary": {
+          "tr": "2018 Kadınlar Dünya Şampiyonası, Japonya: Sırbistan ilk Dünya şampiyonluğunu kazanır; Tijana Bošković."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "v1",
+          "v2",
+          "v3"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch30-s3",
+        "number": 3,
+        "title": {
+          "tr": "Rio 2016: Lang Ping'in Çin'i"
+        },
+        "year": "2016",
+        "summary": {
+          "tr": "2016 olimpiyat finali, Rio: Çin kadınları Sırbistan'ı 3-1 yenip altın alır; Zhu Ting MVP, koç Lang Ping."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "v2",
+          "v3",
+          "vb-inventor"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "vb-inventor",
+      "vb-fifth-set"
+    ],
+    "final_question_ids": [
+      "vb-touches",
+      "v1",
+      "v2",
+      "v3",
+      "vb-inventor",
+      "vb-fifth-set",
+      "vb-best-of",
+      "vb-net-men"
+    ]
+  },
+  {
+    "id": "ch31",
+    "number": 31,
+    "season": 7,
+    "title": {
+      "tr": "Olimpiyat Şokları"
+    },
+    "sports": [
+      "basketball"
+    ],
+    "stages": [
+      {
+        "id": "ch31-s1",
+        "number": 1,
+        "title": {
+          "tr": "33 Maçlık Seri"
+        },
+        "year": "1972",
+        "summary": {
+          "tr": "1971-72: Wilt Chamberlain'li Lakers 33 maç üst üste kazanır; rekor hâlâ kırılmadı."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "nba1",
+          "nba2",
+          "bb1"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch31-s2",
+        "number": 2,
+        "title": {
+          "tr": "Bird'ün Çalması"
+        },
+        "year": "1987",
+        "summary": {
+          "tr": "1987 Doğu Finali 5. maç, Boston Garden: Larry Bird Isiah Thomas'ın pasını çalıp Dennis Johnson'a asist yapar."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "nba2",
+          "bb1",
+          "bb-jordan-titles"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch31-s3",
+        "number": 3,
+        "title": {
+          "tr": "Atina 2004'te ABD Yenildi"
+        },
+        "year": "2004",
+        "summary": {
+          "tr": "2004 Atina yarı final: Arjantin ABD'yi 89-81 yener; Manu Ginóbili; Arjantin altın kazanır."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "bb1",
+          "bb-jordan-titles",
+          "bb-kareem-mvp"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "bb-five",
+      "bb-tr-2010"
+    ],
+    "final_question_ids": [
+      "nba1",
+      "nba2",
+      "bb1",
+      "bb-jordan-titles",
+      "bb-kareem-mvp",
+      "bb-kobe-81"
+    ]
+  },
+  {
+    "id": "ch32",
+    "number": 32,
+    "season": 7,
+    "title": {
+      "tr": "Efsanevi Düellolar"
+    },
+    "sports": [
+      "formula1"
+    ],
+    "stages": [
+      {
+        "id": "ch32-s1",
+        "number": 1,
+        "title": {
+          "tr": "Fangio'nun Nürburgring'i"
+        },
+        "year": "1957",
+        "summary": {
+          "tr": "1957 Almanya GP, Nürburgring: Juan Manuel Fangio geriden gelerek kazanır ve beşinci şampiyonluğunu alır."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "f13",
+          "f1-most-titles",
+          "f1-senna-titles"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch32-s2",
+        "number": 2,
+        "title": {
+          "tr": "Villeneuve–Arnoux Düellosu"
+        },
+        "year": "1979",
+        "summary": {
+          "tr": "1979 Fransa GP, Dijon: Gilles Villeneuve ve René Arnoux son turlarda tekerlek tekerleğe mücadele eder."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "f1-most-titles",
+          "f1-senna-titles",
+          "f1-fangio"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch32-s3",
+        "number": 3,
+        "title": {
+          "tr": "Monza 1971: 0,01 Saniye"
+        },
+        "year": "1971",
+        "summary": {
+          "tr": "1971 İtalya GP, Monza: Peter Gethin 0,01 saniye farkla kazanır; ilk beş pilot yarım saniye içinde."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "f1-senna-titles",
+          "f1-fangio",
+          "f1-istanbul-park"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "f1-istanbul-park",
+      "f1-verstappen-young"
+    ],
+    "final_question_ids": [
+      "f13",
+      "f1-most-titles",
+      "f1-senna-titles",
+      "f1-fangio",
+      "f11",
+      "f12"
+    ]
+  },
+  {
+    "id": "ch33",
+    "number": 33,
+    "season": 7,
+    "title": {
+      "tr": "Çimin Krallığı"
+    },
+    "sports": [
+      "tennis"
+    ],
+    "stages": [
+      {
+        "id": "ch33-s1",
+        "number": 1,
+        "title": {
+          "tr": "Djokovic'in Paris Altını"
+        },
+        "year": "2024",
+        "summary": {
+          "tr": "Paris 2024 olimpiyat finali, Roland Garros: Novak Djokovic Carlos Alcaraz'ı yenip altın madalyayı alır."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "tn-serena",
+          "tn-graf-golden",
+          "tn-becker"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch33-s2",
+        "number": 2,
+        "title": {
+          "tr": "Chang'ın Alttan Servisi"
+        },
+        "year": "1989",
+        "summary": {
+          "tr": "Roland Garros 1989: 17 yaşındaki Michael Chang Ivan Lendl'a karşı alttan servis atar, şampiyon olur."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "tn-graf-golden",
+          "tn-becker",
+          "tn-usopen"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch33-s3",
+        "number": 3,
+        "title": {
+          "tr": "Ivanišević 2001"
+        },
+        "year": "2001",
+        "summary": {
+          "tr": "Wimbledon 2001 finali: wild card Goran Ivanišević Pat Rafter'ı beş sette yener."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "tn-becker",
+          "tn-usopen",
+          "tn-ao"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "t3",
+      "tn-nadal-rg"
+    ],
+    "final_question_ids": [
+      "tn-serena",
+      "tn-graf-golden",
+      "tn-becker",
+      "tn-usopen",
+      "t1",
+      "t2"
+    ]
+  },
+  {
+    "id": "ch34",
+    "number": 34,
+    "season": 7,
+    "title": {
+      "tr": "Gözyaşı ve Zafer"
+    },
+    "sports": [
+      "volleyball"
+    ],
+    "stages": [
+      {
+        "id": "ch34-s1",
+        "number": 1,
+        "title": {
+          "tr": "Tokyo 2020: Fransa Altını"
+        },
+        "year": "2021",
+        "summary": {
+          "tr": "2021 olimpiyat finali, Tokyo: Fransa erkekleri Rus Olimpiyat Komitesi'ni beş sette yenip ilk altınını alır; Earvin Ngapeth."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "vb-inventor",
+          "vb-fifth-set",
+          "vb-best-of"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch34-s2",
+        "number": 2,
+        "title": {
+          "tr": "Tokyo 2020: ABD Kadınları"
+        },
+        "year": "2021",
+        "summary": {
+          "tr": "2021 olimpiyat finali, Tokyo: ABD kadınları Brezilya'yı 3-0 yenip ilk olimpiyat altınını alır; Karch Kiraly koç."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "vb-fifth-set",
+          "vb-best-of",
+          "vb-net-men"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch34-s3",
+        "number": 3,
+        "title": {
+          "tr": "Paris 2024: İtalya Altını"
+        },
+        "year": "2024",
+        "summary": {
+          "tr": "2024 olimpiyat finali, Paris: İtalya kadınları ABD'yi 3-0 yenip ilk altınını alır; Paola Egonu, koç Julio Velasco."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "vb-best-of",
+          "vb-net-men",
+          "vb-touches"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "v3",
+      "vb-touches"
+    ],
+    "final_question_ids": [
+      "vb-inventor",
+      "vb-fifth-set",
+      "vb-best-of",
+      "vb-net-men",
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "ch35",
+    "number": 35,
+    "season": 7,
+    "title": {
+      "tr": "Son Dakika Dramları"
+    },
+    "sports": [
+      "football"
+    ],
+    "stages": [
+      {
+        "id": "ch35-s1",
+        "number": 1,
+        "title": {
+          "tr": "Agüero'nun 93:20'si"
+        },
+        "year": "2012",
+        "summary": {
+          "tr": "2011-12 son hafta, Etihad: Manchester City QPR'yi 3-2 yener; Sergio Agüero 93:20'de attığı golle şampiyonluğu gol farkıyla alır."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "ucl3",
+          "pl1",
+          "pl2"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch35-s2",
+        "number": 2,
+        "title": {
+          "tr": "Iniesta, Johannesburg"
+        },
+        "year": "2010",
+        "summary": {
+          "tr": "2010 finali, Soccer City: İspanya Hollanda'yı uzatmada Andrés Iniesta'nın 116. dakika golüyle 1-0 yener."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "pl1",
+          "pl2",
+          "ll1"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch35-s3",
+        "number": 3,
+        "title": {
+          "tr": "Baggio'nun Penaltısı"
+        },
+        "year": "1994",
+        "summary": {
+          "tr": "1994 finali, Pasadena (Rose Bowl): Brezilya–İtalya 0-0; penaltılarda Roberto Baggio'nun kaçırdığı vuruşla Brezilya kazanır."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "pl2",
+          "ll1",
+          "fb-wc-1930"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "fb-wc-2014",
+      "fb-tr-2002"
+    ],
+    "final_question_ids": [
+      "ucl3",
+      "pl1",
+      "pl2",
+      "ll1",
+      "ucl1",
+      "ucl2",
+      "fb-wc-1930",
+      "fb-wc-most",
+      "fb-wc-2022",
+      "fb-wc-pele"
+    ]
+  },
+  {
+    "id": "ch36",
+    "number": 36,
+    "season": 8,
+    "title": {
+      "tr": "Yağmurdaki Ustalar"
+    },
+    "sports": [
+      "formula1"
+    ],
+    "stages": [
+      {
+        "id": "ch36-s1",
+        "number": 1,
+        "title": {
+          "tr": "Brawn GP'nin Masalı"
+        },
+        "year": "2009",
+        "summary": {
+          "tr": "2009: Ross Brawn'un yeni takımı ilk yarışta pole alır; Jenson Button ilk yedi yarışın altısını kazanıp şampiyon olur."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "f12",
+          "f13",
+          "f1-most-titles"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch36-s2",
+        "number": 2,
+        "title": {
+          "tr": "Istanbul Park 2005"
+        },
+        "year": "2005",
+        "summary": {
+          "tr": "21 Ağustos 2005, Istanbul Park: Türkiye Grand Prix'si ilk kez koşulur; Kimi Räikkönen kazanır."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "f13",
+          "f1-most-titles",
+          "f1-senna-titles"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch36-s3",
+        "number": 3,
+        "title": {
+          "tr": "Verstappen'in Yağmur Dersi"
+        },
+        "year": "2016",
+        "summary": {
+          "tr": "2016 Brezilya GP, Interlagos: sağanakta Max Verstappen son sıralardan podyuma çıkar."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "f1-most-titles",
+          "f1-senna-titles",
+          "f1-fangio"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "f1-istanbul-park",
+      "f1-verstappen-young"
+    ],
+    "final_question_ids": [
+      "f12",
+      "f13",
+      "f1-most-titles",
+      "f1-senna-titles",
+      "f11",
+      "f1-fangio"
+    ]
+  },
+  {
+    "id": "ch37",
+    "number": 37,
+    "season": 8,
+    "title": {
+      "tr": "Toprağın Krallığı"
+    },
+    "sports": [
+      "tennis"
+    ],
+    "stages": [
+      {
+        "id": "ch37-s1",
+        "number": 1,
+        "title": {
+          "tr": "Raducanu'nun Masalı"
+        },
+        "year": "2021",
+        "summary": {
+          "tr": "US Open 2021: eleme turundan gelen Emma Raducanu finalde Leylah Fernandez'i yener."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "tn-djokovic-gs",
+          "tn-serena",
+          "tn-graf-golden"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch37-s2",
+        "number": 2,
+        "title": {
+          "tr": "Serena Slam"
+        },
+        "year": "2003",
+        "summary": {
+          "tr": "2002-03: Serena Williams art arda dört Grand Slam'i kazanır; Wimbledon 2003."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "tn-serena",
+          "tn-graf-golden",
+          "tn-becker"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch37-s3",
+        "number": 3,
+        "title": {
+          "tr": "Sampras'ın Veda Zaferi"
+        },
+        "year": "2002",
+        "summary": {
+          "tr": "US Open 2002 finali: Pete Sampras Andre Agassi'yi yenip kariyerinin son maçında şampiyon olur."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "tn-graf-golden",
+          "tn-becker",
+          "tn-usopen"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "t3",
+      "tn-nadal-rg"
+    ],
+    "final_question_ids": [
+      "tn-djokovic-gs",
+      "tn-serena",
+      "tn-graf-golden",
+      "tn-becker",
+      "t1",
+      "t2"
+    ]
+  },
+  {
+    "id": "ch38",
+    "number": 38,
+    "season": 8,
+    "title": {
+      "tr": "Türk Voleybolu Zirvede"
+    },
+    "sports": [
+      "volleyball"
+    ],
+    "stages": [
+      {
+        "id": "ch38-s1",
+        "number": 1,
+        "title": {
+          "tr": "Paris 2024: Fransa Erkekleri"
+        },
+        "year": "2024",
+        "summary": {
+          "tr": "2024 olimpiyat finali, Paris: Fransa erkekleri Polonya'yı yenip üst üste ikinci altınını alır."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "vb-touches",
+          "v1",
+          "v2"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch38-s2",
+        "number": 2,
+        "title": {
+          "tr": "EuroVolley 2023: Sultanlar"
+        },
+        "year": "2023",
+        "summary": {
+          "tr": "2023 Kadınlar Avrupa Şampiyonası: Türkiye ilk Avrupa şampiyonluğunu kazanır; Melissa Vargas, Ebrar Karakurt. (DOĞRULANACAK)"
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "v1",
+          "v2",
+          "v3"
+        ],
+        "draft": true,
+        "verify": true
+      },
+      {
+        "id": "ch38-s3",
+        "number": 3,
+        "title": {
+          "tr": "Milletler Ligi 2023"
+        },
+        "year": "2023",
+        "summary": {
+          "tr": "2023 FIVB Milletler Ligi: Türkiye şampiyon olur; koç Daniele Santarelli. (DOĞRULANACAK)"
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "v2",
+          "v3",
+          "vb-inventor"
+        ],
+        "draft": true,
+        "verify": true
+      }
+    ],
+    "bonus_question_ids": [
+      "vb-best-of",
+      "vb-net-men"
+    ],
+    "final_question_ids": [
+      "vb-touches",
+      "v1",
+      "v2",
+      "v3",
+      "vb-inventor",
+      "vb-fifth-set"
+    ]
+  },
+  {
+    "id": "ch39",
+    "number": 39,
+    "season": 8,
+    "title": {
+      "tr": "Büyük Gece Şokları"
+    },
+    "sports": [
+      "football"
+    ],
+    "stages": [
+      {
+        "id": "ch39-s1",
+        "number": 1,
+        "title": {
+          "tr": "Mineirazo: 7-1"
+        },
+        "year": "2014",
+        "summary": {
+          "tr": "2014 yarı final, Belo Horizonte: Almanya Brezilya'yı 7-1 yener; Miroslav Klose Dünya Kupası gol rekorunu kırar."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "fb-euro-2008",
+          "fb-pl-first",
+          "fb-messi-bdo"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch39-s2",
+        "number": 2,
+        "title": {
+          "tr": "Barça'nın 6-1 Dönüşü"
+        },
+        "year": "2017",
+        "summary": {
+          "tr": "2017 son 16, Camp Nou: PSG'ye ilk maçta 0-4 yenilen Barcelona 6-1 kazanır; Sergi Roberto 95. dakikada attığı golle."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "fb-pl-first",
+          "fb-messi-bdo",
+          "fb-ucl-top"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch39-s3",
+        "number": 3,
+        "title": {
+          "tr": "Anfield'da Origi"
+        },
+        "year": "2019",
+        "summary": {
+          "tr": "2019 yarı final, Anfield: Barcelona'ya ilk maçta 0-3 yenilen Liverpool 4-0 kazanır; Divock Origi iki gol, Salah ve Firmino yok."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "fb-messi-bdo",
+          "fb-ucl-top",
+          "fb-maracana"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "ucl3",
+      "pl1"
+    ],
+    "final_question_ids": [
+      "fb-euro-2008",
+      "fb-pl-first",
+      "fb-messi-bdo",
+      "fb-ucl-top",
+      "ucl1",
+      "ucl2"
+    ]
+  },
+  {
+    "id": "ch40",
+    "number": 40,
+    "season": 8,
+    "title": {
+      "tr": "12 Dev Adam"
+    },
+    "sports": [
+      "basketball"
+    ],
+    "stages": [
+      {
+        "id": "ch40-s1",
+        "number": 1,
+        "title": {
+          "tr": "Kerem'in Son Saniyesi"
+        },
+        "year": "2010",
+        "summary": {
+          "tr": "2010 Dünya Şampiyonası yarı final, İstanbul: Kerem Tunçeri'nin son saniye turnikesiyle Türkiye Sırbistan'ı 83-82 yener."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "bb-celtics-8",
+          "bb-curry-402",
+          "bb-dream-team"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch40-s2",
+        "number": 2,
+        "title": {
+          "tr": "EuroBasket 2001 Gümüşü"
+        },
+        "year": "2001",
+        "summary": {
+          "tr": "EuroBasket 2001, İstanbul: ev sahibi Türkiye finale çıkar, Yugoslavya'ya yenilir; Mirsad Türkcan, Hidayet Türkoğlu."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "bb-curry-402",
+          "bb-dream-team",
+          "nba1"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch40-s3",
+        "number": 3,
+        "title": {
+          "tr": "Efes'in Köln Zaferi"
+        },
+        "year": "2021",
+        "summary": {
+          "tr": "2021 EuroLeague finali, Köln: Anadolu Efes Barcelona'yı 86-81 yener; Vasilije Micić Final Four MVP'si, Ergin Ataman."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "bb-dream-team",
+          "nba1",
+          "nba2"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "bb-tr-2010",
+      "bb-tr-2001"
+    ],
+    "final_question_ids": [
+      "bb-celtics-8",
+      "bb-curry-402",
+      "bb-dream-team",
+      "nba1",
+      "nba2",
+      "bb1",
+      "bb-jordan-titles",
+      "bb-kareem-mvp",
+      "bb-kobe-81",
+      "bb-five"
+    ]
+  },
+  {
+    "id": "ch41",
+    "number": 41,
+    "season": 9,
+    "title": {
+      "tr": "Olimpiyat ve Efsaneler"
+    },
+    "sports": [
+      "tennis"
+    ],
+    "stages": [
+      {
+        "id": "ch41-s1",
+        "number": 1,
+        "title": {
+          "tr": "Federer'in İlk Wimbledon'ı"
+        },
+        "year": "2003",
+        "summary": {
+          "tr": "Wimbledon 2003 finali: Roger Federer Mark Philippoussis'i yenip ilk Grand Slam'ini kazanır."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "tn-nadal-rg",
+          "tn-djokovic-gs",
+          "tn-serena"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch41-s2",
+        "number": 2,
+        "title": {
+          "tr": "McEnroe'nun 1984'ü"
+        },
+        "year": "1984",
+        "summary": {
+          "tr": "1984: John McEnroe sezonu 82-3 bitirir; Wimbledon finalinde Jimmy Connors'u 6-1, 6-1, 6-2 yener."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "tn-djokovic-gs",
+          "tn-serena",
+          "tn-graf-golden"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch41-s3",
+        "number": 3,
+        "title": {
+          "tr": "Navratilova'nın 9. Tacı"
+        },
+        "year": "1990",
+        "summary": {
+          "tr": "Wimbledon 1990: Martina Navratilova dokuzuncu Wimbledon şampiyonluğunu kazanır; rekor."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "tn-serena",
+          "tn-graf-golden",
+          "tn-becker"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "t3",
+      "tn-becker"
+    ],
+    "final_question_ids": [
+      "tn-nadal-rg",
+      "tn-djokovic-gs",
+      "tn-serena",
+      "tn-graf-golden",
+      "t1",
+      "t2"
+    ]
+  },
+  {
+    "id": "ch42",
+    "number": 42,
+    "season": 9,
+    "title": {
+      "tr": "Avrupa Tahtı"
+    },
+    "sports": [
+      "volleyball"
+    ],
+    "stages": [
+      {
+        "id": "ch42-s1",
+        "number": 1,
+        "title": {
+          "tr": "Paris 2024: Türkiye"
+        },
+        "year": "2024",
+        "summary": {
+          "tr": "Paris 2024 olimpiyatları: Filenin Sultanları olimpiyatlarda ilk kez yarı finale çıkar. (DOĞRULANACAK)"
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "vb-inventor",
+          "vb-fifth-set",
+          "vb-best-of"
+        ],
+        "draft": true,
+        "verify": true
+      },
+      {
+        "id": "ch42-s2",
+        "number": 2,
+        "title": {
+          "tr": "Ankara 2003 Gümüşü"
+        },
+        "year": "2003",
+        "summary": {
+          "tr": "2003 Kadınlar Avrupa Şampiyonası, Ankara: ev sahibi Türkiye finale çıkar, gümüş madalya alır. (DOĞRULANACAK)"
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "vb-fifth-set",
+          "vb-best-of",
+          "vb-net-men"
+        ],
+        "draft": true,
+        "verify": true
+      },
+      {
+        "id": "ch42-s3",
+        "number": 3,
+        "title": {
+          "tr": "VakıfBank'ın Avrupa Tahtı"
+        },
+        "year": "2018",
+        "summary": {
+          "tr": "VakıfBank, Giovanni Guidetti'nin çalıştırmasında CEV Şampiyonlar Ligi'ni kazanır; Gözde Kırdar. (DOĞRULANACAK)"
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "vb-best-of",
+          "vb-net-men",
+          "vb-touches"
+        ],
+        "draft": true,
+        "verify": true
+      }
+    ],
+    "bonus_question_ids": [
+      "v3",
+      "vb-touches"
+    ],
+    "final_question_ids": [
+      "vb-inventor",
+      "vb-fifth-set",
+      "vb-best-of",
+      "vb-net-men",
+      "v1",
+      "v2"
+    ]
+  },
+  {
+    "id": "ch43",
+    "number": 43,
+    "season": 9,
+    "title": {
+      "tr": "Tarihin Gölgesinde"
+    },
+    "sports": [
+      "football"
+    ],
+    "stages": [
+      {
+        "id": "ch43-s1",
+        "number": 1,
+        "title": {
+          "tr": "Wembley 6-3"
+        },
+        "year": "1953",
+        "summary": {
+          "tr": "1953, Wembley: Macaristan İngiltere'yi 6-3 yener; Ferenc Puskás ve Nándor Hidegkuti; İngiltere'nin kendi sahasındaki ilk yenilgisi."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "ucl2",
+          "ucl3",
+          "pl1"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch43-s2",
+        "number": 2,
+        "title": {
+          "tr": "Eusébio ve Kuzey Kore"
+        },
+        "year": "1966",
+        "summary": {
+          "tr": "1966 Dünya Kupası çeyrek final, Goodison Park: Kuzey Kore'ye 0-3 gerideyken Eusébio'nun dört golüyle Portekiz 5-3 kazanır."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "ucl3",
+          "pl1",
+          "pl2"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch43-s3",
+        "number": 3,
+        "title": {
+          "tr": "Napoli'de Maradona"
+        },
+        "year": "1987",
+        "summary": {
+          "tr": "1986-87: Diego Maradona'nın Napoli'si ilk Serie A şampiyonluğunu kazanır; San Paolo Stadyumu."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "pl1",
+          "pl2",
+          "ll1"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "fb-wc-1930",
+      "fb-wc-most"
+    ],
+    "final_question_ids": [
+      "ucl2",
+      "ucl3",
+      "pl1",
+      "pl2",
+      "ucl1",
+      "ll1"
+    ]
+  },
+  {
+    "id": "ch44",
+    "number": 44,
+    "season": 9,
+    "title": {
+      "tr": "Türk Basketbolu Zirvede"
+    },
+    "sports": [
+      "basketball"
+    ],
+    "stages": [
+      {
+        "id": "ch44-s1",
+        "number": 1,
+        "title": {
+          "tr": "Slovenya'nın İstanbul Gecesi"
+        },
+        "year": "2017",
+        "summary": {
+          "tr": "EuroBasket 2017 finali, İstanbul: Slovenya Sırbistan'ı 93-85 yener; Goran Dragić MVP, genç Luka Dončić."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "bb-hido-mip",
+          "bb-okur-2004",
+          "bb-efes-2021"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch44-s2",
+        "number": 2,
+        "title": {
+          "tr": "Okur ve Pistons"
+        },
+        "year": "2004",
+        "summary": {
+          "tr": "2004 Finalleri: Detroit Pistons Lakers'ı 4-1 yener; Mehmet Okur şampiyonluk yüzüğü alan ilk Türk oyunculardan olur."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "bb-okur-2004",
+          "bb-efes-2021",
+          "bb-celtics-8"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch44-s3",
+        "number": 3,
+        "title": {
+          "tr": "Russell'ın 11. Yüzüğü"
+        },
+        "year": "1969",
+        "summary": {
+          "tr": "1969 Finalleri 7. maç, Los Angeles: Oyuncu-koç Bill Russell'ın Celtics'i Lakers'ı 108-106 yener; Russell'ın 11. şampiyonluğu."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "bb-efes-2021",
+          "bb-celtics-8",
+          "bb-curry-402"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "bb1",
+      "bb-jordan-titles"
+    ],
+    "final_question_ids": [
+      "bb-hido-mip",
+      "bb-okur-2004",
+      "bb-efes-2021",
+      "bb-celtics-8",
+      "nba1",
+      "nba2"
+    ]
+  },
+  {
+    "id": "ch45",
+    "number": 45,
+    "season": 9,
+    "title": {
+      "tr": "Türkiye'de Formula 1"
+    },
+    "sports": [
+      "formula1"
+    ],
+    "stages": [
+      {
+        "id": "ch45-s1",
+        "number": 1,
+        "title": {
+          "tr": "Hamilton'ın 91. Zaferi"
+        },
+        "year": "2020",
+        "summary": {
+          "tr": "2020 Eifel GP, Nürburgring: Lewis Hamilton Michael Schumacher'in 91 yarış galibiyeti rekorunu eşitler."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "f13",
+          "f1-most-titles",
+          "f1-senna-titles"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch45-s2",
+        "number": 2,
+        "title": {
+          "tr": "Schumacher'in 2004'ü"
+        },
+        "year": "2004",
+        "summary": {
+          "tr": "2004: Michael Schumacher 18 yarışın 13'ünü kazanıp yedinci şampiyonluğunu alır."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "f1-most-titles",
+          "f1-senna-titles",
+          "f1-fangio"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch45-s3",
+        "number": 3,
+        "title": {
+          "tr": "Senna'nın Yağmurlu Monaco'su"
+        },
+        "year": "1984",
+        "summary": {
+          "tr": "1984 Monaco GP: Toleman'lı Ayrton Senna yağmurda ikinciye yükselir; yarış erken durdurulur."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "f1-senna-titles",
+          "f1-fangio",
+          "f1-istanbul-park"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "f1-hamilton-100",
+      "f1-suzuka-1989"
+    ],
+    "final_question_ids": [
+      "f13",
+      "f1-most-titles",
+      "f1-senna-titles",
+      "f1-fangio",
+      "f11",
+      "f12",
+      "f1-istanbul-park",
+      "f1-verstappen-young",
+      "f1-alonso",
+      "f1-lauda-half"
+    ]
+  },
+  {
+    "id": "ch46",
+    "number": 46,
+    "season": 10,
+    "title": {
+      "tr": "Efsane Koçlar ve Oyuncular"
+    },
+    "sports": [
+      "volleyball"
+    ],
+    "stages": [
+      {
+        "id": "ch46-s1",
+        "number": 1,
+        "title": {
+          "tr": "Bernardinho'nun Brezilya'sı"
+        },
+        "year": "2006",
+        "summary": {
+          "tr": "Bernardinho'nun Brezilya'sı 2002 ve 2006 Dünya Şampiyonalarını kazanır; Giba, Dante."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "vb-touches",
+          "v1",
+          "v2"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch46-s2",
+        "number": 2,
+        "title": {
+          "tr": "Montreal 1976: Japonya"
+        },
+        "year": "1976",
+        "summary": {
+          "tr": "1976 olimpiyat finali, Montreal: Japon kadınları Sovyetler'i yenip altın alır; Takako Shirai."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "v1",
+          "v2",
+          "v3"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch46-s3",
+        "number": 3,
+        "title": {
+          "tr": "Moskova 1980: Sovyet Altını"
+        },
+        "year": "1980",
+        "summary": {
+          "tr": "1980 Moskova olimpiyat finali: SSCB erkekleri Bulgaristan'ı yener; Vyacheslav Zaytsev."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "v2",
+          "v3",
+          "vb-inventor"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "vb-best-of",
+      "vb-net-men"
+    ],
+    "final_question_ids": [
+      "vb-touches",
+      "v1",
+      "v2",
+      "v3",
+      "vb-inventor",
+      "vb-fifth-set"
+    ]
+  },
+  {
+    "id": "ch47",
+    "number": 47,
+    "season": 10,
+    "title": {
+      "tr": "Zidane'dan Ronaldo'ya"
+    },
+    "sports": [
+      "football"
+    ],
+    "stages": [
+      {
+        "id": "ch47-s1",
+        "number": 1,
+        "title": {
+          "tr": "Berlin'de Zidane'ın Kafası"
+        },
+        "year": "2006",
+        "summary": {
+          "tr": "2006 finali, Berlin: Zidane'ın penaltı golü ve uzatmada Marco Materazzi'ye kafa atıp kırmızı kart görmesi; İtalya penaltılarda 5-3."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "fb-euro-2008-tr",
+          "fb-euro-2008",
+          "fb-pl-first"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch47-s2",
+        "number": 2,
+        "title": {
+          "tr": "Cruyff Dönüşü"
+        },
+        "year": "1974",
+        "summary": {
+          "tr": "1974 Dünya Kupası, Dortmund: Johan Cruyff İsveç karşısında ilk kez \"Cruyff dönüşü\"nü yapar; Hollanda finalde Batı Almanya'ya 2-1 yenilir."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "fb-euro-2008",
+          "fb-pl-first",
+          "fb-messi-bdo"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch47-s3",
+        "number": 3,
+        "title": {
+          "tr": "Ronaldo'nun Röveşatası"
+        },
+        "year": "2018",
+        "summary": {
+          "tr": "2018 çeyrek final, Torino: Cristiano Ronaldo'nun röveşata golü Real Madrid'i Juventus karşısında 3-0 öne taşır."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "fb-pl-first",
+          "fb-messi-bdo",
+          "fb-ucl-top"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "ucl3",
+      "pl1"
+    ],
+    "final_question_ids": [
+      "fb-euro-2008-tr",
+      "fb-euro-2008",
+      "fb-pl-first",
+      "fb-messi-bdo",
+      "ucl1",
+      "ucl2"
+    ]
+  },
+  {
+    "id": "ch48",
+    "number": 48,
+    "season": 10,
+    "title": {
+      "tr": "Şampiyonlar Hanedanı"
+    },
+    "sports": [
+      "basketball"
+    ],
+    "stages": [
+      {
+        "id": "ch48-s1",
+        "number": 1,
+        "title": {
+          "tr": "Spurs'ün Güzel Oyunu"
+        },
+        "year": "2014",
+        "summary": {
+          "tr": "2014 Finalleri: San Antonio Spurs Miami Heat'i 4-1 yener; Kawhi Leonard Finaller MVP, Tim Duncan, Tony Parker."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "bb-five",
+          "bb-tr-2010",
+          "bb-tr-2001"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch48-s2",
+        "number": 2,
+        "title": {
+          "tr": "Magic–Bird: 1979"
+        },
+        "year": "1979",
+        "summary": {
+          "tr": "1979 NCAA finali, Salt Lake City: Magic Johnson'lı Michigan State, Larry Bird'lü Indiana State'i yener; NBA rekabetinin başlangıcı."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "bb-tr-2010",
+          "bb-tr-2001",
+          "bb-hido-mip"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch48-s3",
+        "number": 3,
+        "title": {
+          "tr": "Jordan'ın İlk Şampiyonluğu"
+        },
+        "year": "1991",
+        "summary": {
+          "tr": "1991 Finalleri: Chicago Bulls Lakers'ı 4-1 yener; Michael Jordan ilk şampiyonluğunda Magic Johnson'a karşı."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "bb-tr-2001",
+          "bb-hido-mip",
+          "bb-okur-2004"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "bb1",
+      "bb-jordan-titles"
+    ],
+    "final_question_ids": [
+      "bb-five",
+      "bb-tr-2010",
+      "bb-tr-2001",
+      "bb-hido-mip",
+      "nba1",
+      "nba2"
+    ]
+  },
+  {
+    "id": "ch49",
+    "number": 49,
+    "season": 10,
+    "title": {
+      "tr": "Rekorlar ve Tarih"
+    },
+    "sports": [
+      "formula1"
+    ],
+    "stages": [
+      {
+        "id": "ch49-s1",
+        "number": 1,
+        "title": {
+          "tr": "Moss'un Monaco'su"
+        },
+        "year": "1961",
+        "summary": {
+          "tr": "1961 Monaco GP: Stirling Moss Lotus'la güçlü Ferrari'lere karşı kazanır."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "f12",
+          "f13",
+          "f1-most-titles"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch49-s2",
+        "number": 2,
+        "title": {
+          "tr": "Verstappen'in 2023 Sezonu"
+        },
+        "year": "2023",
+        "summary": {
+          "tr": "2023: Max Verstappen 22 yarışın 19'unu kazanır; Red Bull RB19."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "f13",
+          "f1-most-titles",
+          "f1-senna-titles"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch49-s3",
+        "number": 3,
+        "title": {
+          "tr": "Clark: F1 ve Indy 500"
+        },
+        "year": "1965",
+        "summary": {
+          "tr": "1965: Jim Clark Formula 1 dünya şampiyonluğunu ve Indianapolis 500'ü aynı yıl kazanır."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "f1-most-titles",
+          "f1-senna-titles",
+          "f1-fangio"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "f1-istanbul-park",
+      "f1-verstappen-young"
+    ],
+    "final_question_ids": [
+      "f12",
+      "f13",
+      "f1-most-titles",
+      "f1-senna-titles",
+      "f11",
+      "f1-fangio"
+    ]
+  },
+  {
+    "id": "ch50",
+    "number": 50,
+    "season": 10,
+    "title": {
+      "tr": "Büyük Veda Anları"
+    },
+    "sports": [
+      "tennis"
+    ],
+    "stages": [
+      {
+        "id": "ch50-s1",
+        "number": 1,
+        "title": {
+          "tr": "Wawrinka'nın Sürprizi"
+        },
+        "year": "2014",
+        "summary": {
+          "tr": "2014 Avustralya Açık finali: Stan Wawrinka Rafael Nadal'ı yenip ilk Grand Slam'ini kazanır."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "tn-djokovic-gs",
+          "tn-serena",
+          "tn-graf-golden"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch50-s2",
+        "number": 2,
+        "title": {
+          "tr": "Sinner'in Melbourne'u"
+        },
+        "year": "2024",
+        "summary": {
+          "tr": "2024 Avustralya Açık finali: Jannik Sinner Daniil Medvedev'e iki set geriden gelip ilk Grand Slam'ini kazanır."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "tn-serena",
+          "tn-graf-golden",
+          "tn-becker"
+        ],
+        "draft": true
+      },
+      {
+        "id": "ch50-s3",
+        "number": 3,
+        "title": {
+          "tr": "Federer'in Veda Maçı"
+        },
+        "year": "2022",
+        "summary": {
+          "tr": "Eylül 2022, Londra (O2): Roger Federer kariyerini Rafael Nadal'la çiftlerde oynadığı maçla bitirir."
+        },
+        "paragraphs": {
+          "tr": [
+            "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
+          ]
+        },
+        "image_ids": [],
+        "branch_question_ids": [
+          "tn-graf-golden",
+          "tn-becker",
+          "tn-usopen"
+        ],
+        "draft": true
+      }
+    ],
+    "bonus_question_ids": [
+      "tn-love",
+      "tn-federer-wim"
+    ],
+    "final_question_ids": [
+      "tn-djokovic-gs",
+      "tn-serena",
+      "tn-graf-golden",
+      "tn-becker",
+      "t1",
+      "t2",
+      "t3",
+      "tn-nadal-rg",
+      "tn-usopen",
+      "tn-ao"
     ]
   }
 ]

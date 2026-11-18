@@ -43,17 +43,16 @@ Ayrıntı: [experience-plan.md](experience-plan.md)
 - [x] `tool/images.py` (Commons arama + lisans süzgeci + varyant + manifest)
 - [x] Oyun ilerlemesi, hatalar ve quiz geçmişi kalıcı + gün dönümü (günlük görev sıfırlama, seri, Seri Dondurma)
 
-### Faz 1 — İçerik üretimi (≈ 6 hafta, Faz 2 ile paralel)
-Haftalık hedef: 150 soru · 10 hikaye · 15 Guess dosyası · 35 görsel; çeviri bir hafta arkadan.
-- [~] Hafta 1 (2026-11-18): Bölüm 1–4 yayında (12 hikaye, ~1.500 kelime, kişi/mekân/skor vurgulu) · **122 soru** (hedef 150) · 10 paket dolu · **10 Tahmin kartı** (`content_src/guess/`, pakete girmez)
-  - [ ] Bölüm 5 (voleybol): skor/rakip ayrıntıları çevrimiçi doğrulanamadı → taslak
-  - [ ] Fotoğraflar: Commons erişimi kapalı (94 fotoğraflık liste hazır)
-  - [ ] Kaynak bağlantılarının açıldığı çevrimiçi kontrol edilmedi
-- [ ] Hafta 2: Sezon 2 (bölüm 6–10) · 150 soru · 15 Guess · 10 paket · Sezon 1 çevirisi
-- [ ] Hafta 3: Sezon 3 (bölüm 11–15) · 150 soru · 15 Guess · 15 paket · Sezon 2 çevirisi
-- [ ] Hafta 4: 150 soru · 15 Guess + 20 antrenman · 15 paket · 8 gündem kartı · Sezon 3 çevirisi
-- [ ] Hafta 5: 45 Detaylı Analiz metni · sporcu arama listesi · rozet/görev/bildirim/muhabir metinleri
-- [ ] Hafta 6: kalan çeviriler + anadili okuması · tüm içerik doğrulama betiğinden geçer
+### Faz 1 — İçerik üretimi (**yeniden planlandı 2026-11-18: 150 hikaye**, ≈ 9–10 hafta, Faz 2 ile paralel)
+Karar: her branştan 30 en ünlü/unutulmaz hikaye (150), fotoğraf önceliği sporcu > an > mekân > manzara. Liste: [story-roster.md](story-roster.md).
+Her hikaye: kaynakla doğrulanmış metin (kişi/mekân/dakika/skor) + 3–4 dallanan soru + 3–4 fotoğraf. Yeni kalan: **138 hikaye**.
+- [x] Hafta 0: iskelet — 50 bölüm / 150 hikaye planlı, yapı ve fotoğraf listesi (420 kayıt) hazır
+- [~] Hafta 1: Bölüm 1–4 yayında (12 hikaye); 121 soru; 10 paket; 9 Tahmin kartı
+- [ ] Hafta 2–9: haftada ~15–17 hikaye (branş başına ~3) + ~70 soru + ~50 fotoğraf; sezon sezon (Sezon 2 → 10)
+- [ ] Hafta 10: Tahmin dosyaları 9 → 60, kalan sorular (hedef ≥ 600 bankada + hikaye soruları), paketler 40
+- [ ] EN/DE çeviri: içerik bittikçe bir hafta arkadan, hafta 10–11'de anadili okuması
+- [ ] Doğrulama kuralı: her hikaye `python3 tool/wiki.py extract` metniyle karşılaştırılmadan yayına girmez
+Önemli: bu faz **en büyük kalem**; önceki toplam tahmin ~11–13 haftaydı, yeni tahmin **~17–19 hafta**.
 
 ### Faz 2 — Görsel ve deneyim (≈ 3 hafta, Faz 1 ile paralel)
 - [ ] Uygulama ikonu, açılış ekranı, muhabir illüstrasyonları, silüetler, avatarlar, rozetler

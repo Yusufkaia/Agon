@@ -11,11 +11,12 @@ Oyunlaştırılmış spor bilgi yarışması — iOS için Flutter. Kullanıcıy
 - [docs/guess-backend.md](docs/guess-backend.md) — AI muhabir sunucu sözleşmesi, 4 koruma katmanı, tek soru kuralı
 
 ## Nerede kaldık (2026-11-18)
-- D1–D5 ve Faz 0 tamam. **Faz 1 · Hafta 1 kısmen tamam:** Bölüm 1–4 yayında (12 hikaye), 122 soru, 10 dolu quiz paketi, 10 Tahmin kartı (`content_src/guess/cases.json`, sunucu için; pakete girmez).
-- Açık: Bölüm 5 (voleybol) taslak — final skorları/rakipler çevrimiçi doğrulanmadan yazılmayacak. Fotoğraflar ve kaynak linkleri ağ kapalı olduğu için kontrol edilmedi.
-- Kural: yalnız emin olunan olgular yazılır; emin olunmayan taslak kalır ve raporda söylenir.
+- D1–D5 ve Faz 0 tamam. **Karar (2026-11-18): her branştan 30 hikaye = 150** (en ünlü/unutulmaz anlar), 50 bölüm × 3 hikaye, 10 sezon; liste `docs/story-roster.md`. Fotoğraf önceliği: **sporcu > an > mekân > manzara**.
+- Yazılı: Bölüm 1–4 (12 hikaye). Taslak iskelet: kalan 138 hikaye (özet/plan var, metin yok). 121 soru, 10 paket, 9 Tahmin kartı. `tool/images/wanted.json` ~420 fotoğraf.
+- Fotoğraf: ağ yalnız kullanıcının terminalinde çalışır (sandbox Wikimedia'yı engelliyor); `run_in_terminal` ile `python3 tool/images.py auto`. Seçimleri `tool/images/review.md`'den kullanıcı kontrol eder. 34 foto indirildi, uygulamaya bağlanmadı.
+- Doğrulama: `python3 tool/wiki.py check|extract` (terminalde); hikaye yazmadan önce kaynak metnini indir, olguları karşılaştır. Hakan Şükür içerikte yer almaz (kullanıcı kararı).
 - Şu an **Pro sürüm** inşa ediliyor: `Entitlements.devUnlockAll = true`. Görsel/UI testlerini kullanıcı yapar.
-- Sıradaki: Hafta 1'in kalanı (Bölüm 5, ~30 soru, fotoğraflar) → Hafta 2 (Sezon 2: Bölüm 6–10).
+- Sıradaki: Sezon 1'in kalanı (Bölüm 5 voleybol), fotoğrafları bağla, sonra Sezon 2.
 
 ## Proje bilgisi
 - Flutter 3.50 (Homebrew), yalnızca iOS. Material importu `package:material_ui/material_ui.dart` (`flutter/material.dart` değil).
@@ -42,5 +43,6 @@ Oyunlaştırılmış spor bilgi yarışması — iOS için Flutter. Kullanıcıy
 - Pro/ücretsiz sayılarını ekrana gömme; `Entitlements` üzerinden oku ve pro-vs-free.md'yi güncelle.
 - Fotoğraf: yalnız image-plan.md § 1'deki lisanslar; her görsel `ImageCredits`'e kayıtlı ve atıflı olmalı. App Store görselleri, paywall ve reklamda tanınabilir sporcu fotoğrafı yok. Logo/arma tek başına kullanılmaz.
 - Guess: sporcunun kimliği ve branşı oyun öncesi ekranda ipucu olarak gösterilmez; foto yalnız doğru tahminden sonra. Yayın sürümünde gizli sporcu verisi uygulamada olmamalı.
-- Her soru/hikaye olgusu kaynaklı olmalı.
+- Her soru/hikaye olgusu kaynaklı ve kaynak metniyle karşılaştırılmış olmalı.
+- Fotoğraf sırası: o anın sporcusu > anın kendisi > stadyum > manzara.
 - Hikayeler yüzeysel olamaz: kişi, mekân, tarih/dakika ve skor adıyla (content-plan.md § Anlatım derinliği; doğrulayıcı ≥ 3 `[[name:…]]` + skor + zaman ister). Her hikayeye kapak + kilit sporcu fotoğrafları (`tool/images/wanted.json`).

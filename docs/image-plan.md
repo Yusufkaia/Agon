@@ -87,11 +87,19 @@ Lisansı manifestte olmayan hiçbir görsel uygulamaya giremez (doğrulama beti�
 Commons'ta bulunamayan bir an için sıra: aynı maç/turnuvanın başka bir fotoğrafı → stadyum/mekan
 fotoğrafı → branş fotoğrafı. Yine yoksa ücretli ajans değerlendirilir.
 
-## 6b. Hikaye başına fotoğraf seti
-Her hikaye: **1 kapak** (mekân veya o an) + **2–3 sporcu portresi** (golü atan, kaleci, teknik direktör…).
-Aranacak fotoğrafların listesi: `tool/images/wanted.json` (şu an 94 fotoğraf, 45 hikaye).
-Ağ açıkken: `python3 tool/images.py wanted --story ch1-s1` → adayları gör → `fetch` → `build` →
-hikayenin `image_ids` listesine ekle → `dart run tool/validate_content.dart`.
+## 6b. Hikaye başına fotoğraf seti (öncelik sırası)
+Her hikayede, bu sırayla aranır ve bu sırayla gösterilir:
+1. **O anın sporcusu** — hikayenin kahramanı (mümkünse o dönemden; yoksa herhangi bir lisanslı portre). **Kapak bu.**
+2. **Anın kendisi** — aksiyon / maç / kutlama fotoğrafı.
+3. **Stadyum / salon / pist / kort.**
+4. **Manzara / şehir.**
+
+Hikaye başına 1 kapak + 2–3 galeri. Liste: `tool/images/wanted.json` (şu an ~420 fotoğraf, 150 hikaye).
+Gerçek durum: tarihî maçların (1950'ler–80'ler) "an" fotoğrafları açık lisansla nadiren bulunur; o hikayelerde
+sporcu portresi + mekân yeterli sayılır. Bu boşluğu kapatmanın yolları: Flickr CC arşivleri, ulusal arşivler
+(kamu malı), federasyon/olimpiyat arşivleri ve — **bütçe kararı gerektirir** — editoryal lisanslı ajans (Getty/Alamy)
+yalnızca en ikonik ~30–40 an için.
+Ağ açıkken: `python3 tool/images.py auto` → `tool/images/review.md` (seçimleri kontrol et) → `dart run tool/validate_content.dart`.
 
 ## 7. Uygulamaya giren ilk örnekler
 
