@@ -1,7 +1,10 @@
+import 'dart:convert';
+
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../data/models.dart';
 import 'entitlements.dart';
+import 'settings_state.dart';
 
 /// Shop items purchasable with stars. Texts are localized in the UI.
 enum ShopItem {
@@ -36,6 +39,8 @@ class PlayerState {
     this.inventory = const {},
     this.favouriteSports = const {SportType.football, SportType.basketball, SportType.formula1},
     this.isPro = false,
+    this.dailyDay,
+    this.lastStreakDay,
   });
 
   final String username;
@@ -70,6 +75,12 @@ class PlayerState {
   /// Real purchase state (StoreKit). See [Entitlements] for effective access.
   final bool isPro;
 
+  /// Day (yyyy-mm-dd) that [dailyDone] counts for.
+  final String? dailyDay;
+
+  /// Last day the streak was extended (first daily task of that day).
+  final String? lastStreakDay;
+
   static const xpPerLevel = 100;
   int get level => xp ~/ xpPerLevel + 1;
   int get levelXp => xp % xpPerLevel;
@@ -94,6 +105,8 @@ class PlayerState {
     Map<ShopItem, int>? inventory,
     Set<SportType>? favouriteSports,
     bool? isPro,
+    String? dailyDay,
+    String? lastStreakDay,
   }) {
     return PlayerState(
       username: username,
@@ -115,14 +128,145 @@ class PlayerState {
       inventory: inventory ?? this.inventory,
       favouriteSports: favouriteSports ?? this.favouriteSports,
       isPro: isPro ?? this.isPro,
+      dailyDay: dailyDay ?? this.dailyDay,
+      lastStreakDay: lastStreakDay ?? this.lastStreakDay,
+    );
+  }
+
+  // ---------------------------------------------------------------- storage
+
+  static const schemaVersion = 1;
+
+  Map<String, Object?> toJson() => {
+        'v': schemaVersion,
+        'username': username,
+        'streak': streak,
+        'longestStreak': longestStreak,
+        'stars': stars,
+        'xp': xp,
+        'dailyDone': dailyDone,
+        'dailyDay': dailyDay,
+        'lastStreakDay': lastStreakDay,
+        'keyWallet': keyWallet,
+        'openedStages': openedStages.toList(),
+        'readStages': readStages.toList(),
+        'branchAnswers': branchAnswers,
+        'completedStages': completedStages.toList(),
+        'completedChapters': completedChapters.toList(),
+        'completedBonus': completedBonus.toList(),
+        'correctAnswers': correctAnswers,
+        'solvedEvents': solvedEvents,
+        'inventory': {for (final e in inventory.entries) e.key.name: e.value},
+        'favouriteSports': [for (final s in favouriteSports) s.name],
+        'isPro': isPro,
+      };
+
+  /// Tolerant reader: unknown/missing fields fall back to defaults so an
+  /// app update never wipes progress.
+  factory PlayerState.fromJson(Map<String, dynamic> j) {
+    Set<String> strings(Object? v) => {...?(v as List?)?.whereType<String>()};
+    int n(Object? v) => v is int ? v : 0;
+    const d = PlayerState();
+    final fav = {...?(j['favouriteSports'] as List?)?.map((e) => SportType.byName(e as String)).whereType<SportType>()};
+    return PlayerState(
+      username: j['username'] as String? ?? d.username,
+      streak: n(j['streak']),
+      longestStreak: n(j['longestStreak']),
+      stars: n(j['stars']),
+      xp: n(j['xp']),
+      dailyDone: n(j['dailyDone']),
+      dailyDay: j['dailyDay'] as String?,
+      lastStreakDay: j['lastStreakDay'] as String?,
+      keyWallet: n(j['keyWallet']),
+      openedStages: strings(j['openedStages']),
+      readStages: strings(j['readStages']),
+      branchAnswers: {
+        for (final e in ((j['branchAnswers'] as Map?) ?? const {}).entries)
+          if (e.key is String && e.value is bool) e.key as String: e.value as bool,
+      },
+      completedStages: strings(j['completedStages']),
+      completedChapters: strings(j['completedChapters']),
+      completedBonus: strings(j['completedBonus']),
+      correctAnswers: n(j['correctAnswers']),
+      solvedEvents: n(j['solvedEvents']),
+      inventory: {
+        for (final e in ((j['inventory'] as Map?) ?? const {}).entries)
+          for (final item in ShopItem.values)
+            if (item.name == e.key && e.value is int) item: e.value as int,
+      },
+      favouriteSports: fav.isEmpty && j['favouriteSports'] == null ? d.favouriteSports : fav,
+      isPro: j['isPro'] as bool? ?? false,
     );
   }
 }
 
-/// In-memory player progress. Persistence is a Faz 0 item.
+/// yyyy-mm-dd in local time.
+String dayKey(DateTime t) =>
+    '${t.year.toString().padLeft(4, '0')}-${t.month.toString().padLeft(2, '0')}-${t.day.toString().padLeft(2, '0')}';
+
+/// Player progress, persisted on device (shared_preferences, key [storageKey]).
+/// Every state change is saved; on load and app resume [rollover] resets
+/// the daily tasks and keeps or breaks the streak.
 class PlayerController extends Notifier<PlayerState> {
+  static const storageKey = 'player.v1';
+
+  /// Injectable clock (tests).
+  static DateTime Function() clock = DateTime.now;
+
   @override
-  PlayerState build() => const PlayerState();
+  PlayerState build() {
+    final prefs = ref.watch(sharedPrefsProvider);
+    var loaded = const PlayerState();
+    final raw = prefs.getString(storageKey);
+    if (raw != null) {
+      try {
+        loaded = PlayerState.fromJson(jsonDecode(raw) as Map<String, dynamic>);
+      } on FormatException {
+        loaded = const PlayerState();
+      } on TypeError {
+        loaded = const PlayerState();
+      }
+    }
+    listenSelf((_, next) => prefs.setString(storageKey, jsonEncode(next.toJson())));
+    return _rolledOver(loaded, clock());
+  }
+
+  /// New day: daily tasks reset. Missed days: one Streak Freeze per missed
+  /// day keeps the streak; without enough freezes the streak resets.
+  void rollover() {
+    final next = _rolledOver(state, clock());
+    if (!identical(next, state)) state = next;
+  }
+
+  static PlayerState _rolledOver(PlayerState s, DateTime now) {
+    final today = dayKey(now);
+    var out = s;
+    if (s.dailyDay != today) {
+      out = out.copyWith(dailyDone: 0, dailyDay: today);
+    }
+    final last = s.lastStreakDay;
+    if (last != null && s.streak > 0) {
+      final lastDate = DateTime.tryParse(last);
+      if (lastDate != null) {
+        final todayDate = DateTime(now.year, now.month, now.day);
+        final gap = todayDate.difference(lastDate).inDays;
+        final missed = gap - 1;
+        if (missed > 0) {
+          final freezes = s.inventory[ShopItem.streakFreeze] ?? 0;
+          if (freezes >= missed) {
+            final yesterday = todayDate.subtract(const Duration(days: 1));
+            out = out.copyWith(
+              inventory: {...s.inventory, ShopItem.streakFreeze: freezes - missed},
+              lastStreakDay: dayKey(yesterday),
+            );
+          } else {
+            out = PlayerState.fromJson({...out.toJson(), 'streak': 0, 'lastStreakDay': null});
+          }
+        }
+      }
+    }
+    return out;
+  }
 
   void addReward({int stars = 0, int xp = 0}) {
     final doubleXp = (state.inventory[ShopItem.doubleXp] ?? 0) > 0;
@@ -141,10 +285,15 @@ class PlayerController extends Notifier<PlayerState> {
   void completeDailyTask() {
     if (state.dailyDone >= state.dailyTotal) return;
     final done = state.dailyDone + 1;
+    final today = dayKey(clock());
     var streak = state.streak;
-    if (done == 1) streak += 1; // first task of the day keeps the streak alive
+    // First task of the day extends the streak (once per day).
+    final extends_ = state.lastStreakDay != today;
+    if (extends_) streak += 1;
     state = state.copyWith(
       dailyDone: done,
+      dailyDay: today,
+      lastStreakDay: extends_ ? today : null,
       streak: streak,
       longestStreak: streak > state.longestStreak ? streak : null,
       // All daily tasks done → +1 key.

@@ -73,10 +73,11 @@ void main() {
     late PlayerController p;
     late StoryStage stage;
 
-    setUp(() {
+    setUp(() async {
       stage = Content.chapters.first.stages.first;
       SharedPreferences.setMockInitialValues({});
-      c = ProviderContainer();
+      final prefs = await SharedPreferences.getInstance();
+      c = ProviderContainer(overrides: [sharedPrefsProvider.overrideWithValue(prefs)]);
       p = c.read(playerProvider.notifier);
     });
     tearDown(() => c.dispose());

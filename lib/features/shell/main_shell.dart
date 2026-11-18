@@ -42,7 +42,13 @@ class _MainShellState extends ConsumerState<MainShell> with RouteAware {
   void initState() {
     super.initState();
     Fx.refreshLowPower();
-    _life = AppLifecycleListener(onResume: Fx.refreshLowPower);
+    _life = AppLifecycleListener(
+      onResume: () {
+        Fx.refreshLowPower();
+        // New day while the app was in the background → reset daily tasks / streak check.
+        ref.read(playerProvider.notifier).rollover();
+      },
+    );
   }
 
   @override
