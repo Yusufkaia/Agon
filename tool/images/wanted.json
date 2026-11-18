@@ -1,0 +1,566 @@
+[
+ {
+  "story": "ch1-s1",
+  "id": "istanbul-ataturk-olympic-stadium",
+  "kind": "venue",
+  "query": "Atatürk Olympic Stadium"
+ },
+ {
+  "story": "ch1-s1",
+  "id": "steven-gerrard",
+  "kind": "athlete",
+  "query": "Steven Gerrard Liverpool"
+ },
+ {
+  "story": "ch1-s1",
+  "id": "jerzy-dudek",
+  "kind": "athlete",
+  "query": "Jerzy Dudek"
+ },
+ {
+  "story": "ch1-s1",
+  "id": "xabi-alonso",
+  "kind": "athlete",
+  "query": "Xabi Alonso Liverpool"
+ },
+ {
+  "story": "ch1-s2",
+  "id": "camp-nou",
+  "kind": "venue",
+  "query": "Camp Nou stadium"
+ },
+ {
+  "story": "ch1-s2",
+  "id": "ole-gunnar-solskjaer",
+  "kind": "athlete",
+  "query": "Ole Gunnar Solskjær"
+ },
+ {
+  "story": "ch1-s2",
+  "id": "teddy-sheringham",
+  "kind": "athlete",
+  "query": "Teddy Sheringham"
+ },
+ {
+  "story": "ch1-s2",
+  "id": "david-beckham",
+  "kind": "athlete",
+  "query": "David Beckham Manchester United"
+ },
+ {
+  "story": "ch1-s3",
+  "id": "estadio-da-luz",
+  "kind": "venue",
+  "query": "Estádio da Luz"
+ },
+ {
+  "story": "ch1-s3",
+  "id": "sergio-ramos",
+  "kind": "athlete",
+  "query": "Sergio Ramos Real Madrid"
+ },
+ {
+  "story": "ch1-s3",
+  "id": "gareth-bale",
+  "kind": "athlete",
+  "query": "Gareth Bale Real Madrid"
+ },
+ {
+  "story": "ch1-s3",
+  "id": "diego-godin",
+  "kind": "athlete",
+  "query": "Diego Godín Atlético"
+ },
+ {
+  "story": "ch2-s1",
+  "id": "delta-center-salt-lake-city",
+  "kind": "venue",
+  "query": "Delta Center Salt Lake City"
+ },
+ {
+  "story": "ch2-s1",
+  "id": "michael-jordan-bulls",
+  "kind": "athlete",
+  "query": "Michael Jordan Bulls"
+ },
+ {
+  "story": "ch2-s2",
+  "id": "hersheypark-arena",
+  "kind": "venue",
+  "query": "Hersheypark Arena"
+ },
+ {
+  "story": "ch2-s2",
+  "id": "wilt-chamberlain",
+  "kind": "athlete",
+  "query": "Wilt Chamberlain"
+ },
+ {
+  "story": "ch2-s3",
+  "id": "oracle-arena",
+  "kind": "venue",
+  "query": "Oracle Arena"
+ },
+ {
+  "story": "ch2-s3",
+  "id": "lebron-james-cavaliers",
+  "kind": "athlete",
+  "query": "LeBron James Cavaliers"
+ },
+ {
+  "story": "ch2-s3",
+  "id": "kyrie-irving-cavaliers",
+  "kind": "athlete",
+  "query": "Kyrie Irving Cavaliers"
+ },
+ {
+  "story": "ch3-s1",
+  "id": "silverstone-circuit",
+  "kind": "venue",
+  "query": "Silverstone Circuit"
+ },
+ {
+  "story": "ch3-s1",
+  "id": "giuseppe-farina",
+  "kind": "athlete",
+  "query": "Giuseppe Farina"
+ },
+ {
+  "story": "ch3-s2",
+  "id": "donington-park",
+  "kind": "venue",
+  "query": "Donington Park"
+ },
+ {
+  "story": "ch3-s2",
+  "id": "ayrton-senna",
+  "kind": "athlete",
+  "query": "Ayrton Senna"
+ },
+ {
+  "story": "ch3-s3",
+  "id": "aut-dromo-jose-carlos-pace",
+  "kind": "venue",
+  "query": "Autódromo José Carlos Pace"
+ },
+ {
+  "story": "ch3-s3",
+  "id": "lewis-hamilton-2008",
+  "kind": "athlete",
+  "query": "Lewis Hamilton 2008"
+ },
+ {
+  "story": "ch3-s3",
+  "id": "felipe-massa",
+  "kind": "athlete",
+  "query": "Felipe Massa"
+ },
+ {
+  "story": "ch4-s1",
+  "id": "wimbledon-centre-court",
+  "kind": "venue",
+  "query": "Wimbledon Centre Court"
+ },
+ {
+  "story": "ch4-s1",
+  "id": "rafael-nadal-wimbledon",
+  "kind": "athlete",
+  "query": "Rafael Nadal Wimbledon"
+ },
+ {
+  "story": "ch4-s1",
+  "id": "roger-federer-wimbledon",
+  "kind": "athlete",
+  "query": "Roger Federer Wimbledon"
+ },
+ {
+  "story": "ch4-s2",
+  "id": "isner-mahut-scoreboard",
+  "kind": "moment",
+  "query": "Isner Mahut scoreboard"
+ },
+ {
+  "story": "ch4-s2",
+  "id": "john-isner",
+  "kind": "athlete",
+  "query": "John Isner"
+ },
+ {
+  "story": "ch4-s2",
+  "id": "nicolas-mahut",
+  "kind": "athlete",
+  "query": "Nicolas Mahut"
+ },
+ {
+  "story": "ch4-s3",
+  "id": "wimbledon-centre-court",
+  "kind": "venue",
+  "query": "Wimbledon Centre Court"
+ },
+ {
+  "story": "ch4-s3",
+  "id": "novak-djokovic-wimbledon",
+  "kind": "athlete",
+  "query": "Novak Djokovic Wimbledon"
+ },
+ {
+  "story": "ch5-s1",
+  "id": "turkey-womens-national-volleyball-team-2023",
+  "kind": "moment",
+  "query": "Turkey women's national volleyball team 2023"
+ },
+ {
+  "story": "ch5-s1",
+  "id": "melissa-vargas",
+  "kind": "athlete",
+  "query": "Melissa Vargas"
+ },
+ {
+  "story": "ch5-s2",
+  "id": "turkey-women-volleyball-nations-league-2023",
+  "kind": "moment",
+  "query": "Turkey women volleyball Nations League 2023"
+ },
+ {
+  "story": "ch5-s2",
+  "id": "daniele-santarelli",
+  "kind": "athlete",
+  "query": "Daniele Santarelli"
+ },
+ {
+  "story": "ch5-s3",
+  "id": "south-paris-arena",
+  "kind": "venue",
+  "query": "South Paris Arena"
+ },
+ {
+  "story": "ch5-s3",
+  "id": "eda-erdem-dundar",
+  "kind": "athlete",
+  "query": "Eda Erdem Dündar"
+ },
+ {
+  "story": "ch6-s1",
+  "id": "parken-stadium-copenhagen",
+  "kind": "venue",
+  "query": "Parken Stadium Copenhagen"
+ },
+ {
+  "story": "ch6-s1",
+  "id": "gheorghe-hagi",
+  "kind": "athlete",
+  "query": "Gheorghe Hagi"
+ },
+ {
+  "story": "ch6-s1",
+  "id": "claudio-taffarel",
+  "kind": "athlete",
+  "query": "Cláudio Taffarel"
+ },
+ {
+  "story": "ch6-s2",
+  "id": "daegu-stadium",
+  "kind": "venue",
+  "query": "Daegu Stadium"
+ },
+ {
+  "story": "ch6-s2",
+  "id": "hakan-sukur",
+  "kind": "athlete",
+  "query": "Hakan Şükür"
+ },
+ {
+  "story": "ch6-s3",
+  "id": "turkey-euro-2008",
+  "kind": "moment",
+  "query": "Turkey Euro 2008"
+ },
+ {
+  "story": "ch6-s3",
+  "id": "arda-turan",
+  "kind": "athlete",
+  "query": "Arda Turan"
+ },
+ {
+  "story": "ch6-s3",
+  "id": "semih-senturk",
+  "kind": "athlete",
+  "query": "Semih Şentürk"
+ },
+ {
+  "story": "ch7-s1",
+  "id": "abdi-i-pekci-arena",
+  "kind": "venue",
+  "query": "Abdi İpekçi Arena"
+ },
+ {
+  "story": "ch7-s2",
+  "id": "sinan-erdem-dome",
+  "kind": "venue",
+  "query": "Sinan Erdem Dome"
+ },
+ {
+  "story": "ch7-s2",
+  "id": "kerem-tunceri",
+  "kind": "athlete",
+  "query": "Kerem Tunçeri"
+ },
+ {
+  "story": "ch7-s2",
+  "id": "hidayet-turkoglu",
+  "kind": "athlete",
+  "query": "Hidayet Türkoğlu"
+ },
+ {
+  "story": "ch7-s3",
+  "id": "vasilije-micic",
+  "kind": "athlete",
+  "query": "Vasilije Micić"
+ },
+ {
+  "story": "ch7-s3",
+  "id": "shane-larkin",
+  "kind": "athlete",
+  "query": "Shane Larkin"
+ },
+ {
+  "story": "ch8-s1",
+  "id": "suzuka-circuit",
+  "kind": "venue",
+  "query": "Suzuka Circuit"
+ },
+ {
+  "story": "ch8-s1",
+  "id": "alain-prost",
+  "kind": "athlete",
+  "query": "Alain Prost"
+ },
+ {
+  "story": "ch8-s1",
+  "id": "ayrton-senna-mclaren",
+  "kind": "athlete",
+  "query": "Ayrton Senna McLaren"
+ },
+ {
+  "story": "ch8-s2",
+  "id": "niki-lauda-1984",
+  "kind": "athlete",
+  "query": "Niki Lauda 1984"
+ },
+ {
+  "story": "ch8-s3",
+  "id": "istanbul-park",
+  "kind": "venue",
+  "query": "Istanbul Park"
+ },
+ {
+  "story": "ch8-s3",
+  "id": "felipe-massa-ferrari",
+  "kind": "athlete",
+  "query": "Felipe Massa Ferrari"
+ },
+ {
+  "story": "ch9-s1",
+  "id": "steffi-graf",
+  "kind": "athlete",
+  "query": "Steffi Graf"
+ },
+ {
+  "story": "ch9-s2",
+  "id": "court-philippe-chatrier",
+  "kind": "venue",
+  "query": "Court Philippe-Chatrier"
+ },
+ {
+  "story": "ch9-s2",
+  "id": "rafael-nadal-roland-garros",
+  "kind": "athlete",
+  "query": "Rafael Nadal Roland Garros"
+ },
+ {
+  "story": "ch9-s3",
+  "id": "boris-becker",
+  "kind": "athlete",
+  "query": "Boris Becker"
+ },
+ {
+  "story": "ch10-s1",
+  "id": "estadio-centenario",
+  "kind": "venue",
+  "query": "Estadio Centenario"
+ },
+ {
+  "story": "ch10-s2",
+  "id": "estadio-azteca",
+  "kind": "venue",
+  "query": "Estadio Azteca"
+ },
+ {
+  "story": "ch10-s2",
+  "id": "pele",
+  "kind": "athlete",
+  "query": "Pelé"
+ },
+ {
+  "story": "ch10-s3",
+  "id": "maracana",
+  "kind": "venue",
+  "query": "Maracanã"
+ },
+ {
+  "story": "ch10-s3",
+  "id": "mario-gotze",
+  "kind": "athlete",
+  "query": "Mario Götze"
+ },
+ {
+  "story": "ch11-s1",
+  "id": "bill-russell",
+  "kind": "athlete",
+  "query": "Bill Russell"
+ },
+ {
+  "story": "ch11-s2",
+  "id": "stephen-curry",
+  "kind": "athlete",
+  "query": "Stephen Curry"
+ },
+ {
+  "story": "ch11-s3",
+  "id": "oracle-arena",
+  "kind": "venue",
+  "query": "Oracle Arena"
+ },
+ {
+  "story": "ch11-s3",
+  "id": "golden-state-warriors-2016",
+  "kind": "athlete",
+  "query": "Golden State Warriors 2016"
+ },
+ {
+  "story": "ch12-s1",
+  "id": "turkey-womens-volleyball-2003",
+  "kind": "moment",
+  "query": "Turkey women's volleyball 2003"
+ },
+ {
+  "story": "ch12-s2",
+  "id": "giba-volleyball",
+  "kind": "athlete",
+  "query": "Giba volleyball"
+ },
+ {
+  "story": "ch12-s3",
+  "id": "giovanni-guidetti",
+  "kind": "athlete",
+  "query": "Giovanni Guidetti"
+ },
+ {
+  "story": "ch13-s1",
+  "id": "sochi-autodrom",
+  "kind": "venue",
+  "query": "Sochi Autodrom"
+ },
+ {
+  "story": "ch13-s1",
+  "id": "lewis-hamilton-mercedes",
+  "kind": "athlete",
+  "query": "Lewis Hamilton Mercedes"
+ },
+ {
+  "story": "ch13-s2",
+  "id": "circuit-de-barcelona-catalunya",
+  "kind": "venue",
+  "query": "Circuit de Barcelona-Catalunya"
+ },
+ {
+  "story": "ch13-s2",
+  "id": "max-verstappen-2016",
+  "kind": "athlete",
+  "query": "Max Verstappen 2016"
+ },
+ {
+  "story": "ch13-s3",
+  "id": "monza-circuit",
+  "kind": "venue",
+  "query": "Monza circuit"
+ },
+ {
+  "story": "ch13-s3",
+  "id": "lewis-hamilton-pole",
+  "kind": "athlete",
+  "query": "Lewis Hamilton pole"
+ },
+ {
+  "story": "ch14-s1",
+  "id": "highbury-stadium",
+  "kind": "venue",
+  "query": "Highbury stadium"
+ },
+ {
+  "story": "ch14-s1",
+  "id": "thierry-henry-arsenal",
+  "kind": "athlete",
+  "query": "Thierry Henry Arsenal"
+ },
+ {
+  "story": "ch14-s2",
+  "id": "stadio-olimpico-rome",
+  "kind": "venue",
+  "query": "Stadio Olimpico Rome"
+ },
+ {
+  "story": "ch14-s2",
+  "id": "lionel-messi-2009",
+  "kind": "athlete",
+  "query": "Lionel Messi 2009"
+ },
+ {
+  "story": "ch14-s2",
+  "id": "pep-guardiola",
+  "kind": "athlete",
+  "query": "Pep Guardiola"
+ },
+ {
+  "story": "ch14-s3",
+  "id": "bayarena",
+  "kind": "venue",
+  "query": "BayArena"
+ },
+ {
+  "story": "ch14-s3",
+  "id": "xabi-alonso-coach",
+  "kind": "athlete",
+  "query": "Xabi Alonso coach"
+ },
+ {
+  "story": "ch15-s1",
+  "id": "maracana",
+  "kind": "venue",
+  "query": "Maracanã"
+ },
+ {
+  "story": "ch15-s1",
+  "id": "neymar-rio-2016",
+  "kind": "athlete",
+  "query": "Neymar Rio 2016"
+ },
+ {
+  "story": "ch15-s2",
+  "id": "dream-team-1992",
+  "kind": "moment",
+  "query": "Dream Team 1992"
+ },
+ {
+  "story": "ch15-s2",
+  "id": "magic-johnson",
+  "kind": "athlete",
+  "query": "Magic Johnson"
+ },
+ {
+  "story": "ch15-s3",
+  "id": "paola-egonu",
+  "kind": "athlete",
+  "query": "Paola Egonu"
+ }
+]

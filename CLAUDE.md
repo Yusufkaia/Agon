@@ -43,3 +43,4 @@ Oyunlaştırılmış spor bilgi yarışması — iOS için Flutter. Kullanıcıy
 - Fotoğraf: yalnız image-plan.md § 1'deki lisanslar; her görsel `ImageCredits`'e kayıtlı ve atıflı olmalı. App Store görselleri, paywall ve reklamda tanınabilir sporcu fotoğrafı yok. Logo/arma tek başına kullanılmaz.
 - Guess: sporcunun kimliği ve branşı oyun öncesi ekranda ipucu olarak gösterilmez; foto yalnız doğru tahminden sonra. Yayın sürümünde gizli sporcu verisi uygulamada olmamalı.
 - Her soru/hikaye olgusu kaynaklı olmalı.
+- Hikayeler yüzeysel olamaz: kişi, mekân, tarih/dakika ve skor adıyla (content-plan.md § Anlatım derinliği; doğrulayıcı ≥ 3 `[[name:…]]` + skor + zaman ister). Her hikayeye kapak + kilit sporcu fotoğrafları (`tool/images/wanted.json`).

@@ -87,6 +87,12 @@ Lisansı manifestte olmayan hiçbir görsel uygulamaya giremez (doğrulama beti�
 Commons'ta bulunamayan bir an için sıra: aynı maç/turnuvanın başka bir fotoğrafı → stadyum/mekan
 fotoğrafı → branş fotoğrafı. Yine yoksa ücretli ajans değerlendirilir.
 
+## 6b. Hikaye başına fotoğraf seti
+Her hikaye: **1 kapak** (mekân veya o an) + **2–3 sporcu portresi** (golü atan, kaleci, teknik direktör…).
+Aranacak fotoğrafların listesi: `tool/images/wanted.json` (şu an 94 fotoğraf, 45 hikaye).
+Ağ açıkken: `python3 tool/images.py wanted --story ch1-s1` → adayları gör → `fetch` → `build` →
+hikayenin `image_ids` listesine ekle → `dart run tool/validate_content.dart`.
+
 ## 7. Uygulamaya giren ilk örnekler
 
 | Dosya | Yazar | Lisans | Kullanım |

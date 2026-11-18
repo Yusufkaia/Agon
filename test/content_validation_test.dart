@@ -72,6 +72,18 @@ void main() {
       expect(_validate(chapters: d).errors, isEmpty);
     });
 
+    test('published stories must name people/venues, score and moment', () {
+      final c = _chapters();
+      final st = (c[0]['stages'] as List)[0] as Map;
+      st['paragraphs'] = {
+        'tr': ['Bir takım geriden geldi ve kupayı kazandı. Çok güzel bir geceydi.'],
+      };
+      final all = _validate(chapters: c).errors.join('\n');
+      expect(all, contains('named people/venues'));
+      expect(all, contains('no [[score:'));
+      expect(all, contains('no [[time:'));
+    });
+
     test('chapter numbers must be continuous', () {
       final c = _chapters()..removeAt(3);
       expect(_validate(chapters: c).errors.join('\n'), contains('without gaps'));

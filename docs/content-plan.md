@@ -66,27 +66,42 @@ Yayın günü asgari eşiği (altında çıkılmaz): 10 Arena bölümü (her bra
 - **Haptik geri bildirim** aç/kapat
 - Yeni branş eklendiğinde varsayılan: açık.
 
-### Bölüm listesi (yayın günü, 15 bölüm)
+### Bölüm listesi (yayın günü, 15 bölüm × 3 hikaye)
 
-| # | Sezon | Branş | Tema | Hikayeler (çalışma başlıkları) |
+Her hikaye gerçek bir olay; kişi, mekân, tarih ve skor bellidir. Ayrıntılı plan her taslak hikayenin
+`summary` alanında (`assets/content/chapters.json`); uygulamada da taslak kartında görünür.
+
+| # | Sezon | Branş | Tema | Hikayeler (olay · kişi · mekân) |
 |---|---|---|---|---|
-| 1 | 1 | Futbol | Efsane Geceler | İstanbul 2005 · Camp Nou 1999 · Lizbon 2014 |
-| 2 | 1 | Basketbol | Son Saniye | Son saniye basketi · 100 sayılık maç · 3-1'den dönüş |
-| 3 | 1 | Formula 1 | Pistin Efsaneleri | İlk şampiyona 1950 · yağmurda zafer · son turda şampiyonluk |
-| 4 | 1 | Tenis | Uzun Maçlar | Wimbledon 2008 finali · 11 saatlik maç · maç puanından dönüş |
-| 5 | 1 | Voleybol | Filenin Sultanları | Avrupa şampiyonluğu · olimpiyat yolu · rekor seri |
-| 6 | 2 | Futbol | Türk Futbolunun Zirveleri | 2000 UEFA Kupası · 2002 Dünya Kupası 3.lüğü · EURO 2008 geri dönüşleri |
-| 7 | 2 | Basketbol | 12 Dev Adam | EuroBasket 2001 · 2010 Dünya Şampiyonası · Avrupa kupaları |
-| 8 | 2 | Formula 1 | Büyük Rekabetler | takım arkadaşı düellosu · tek puanla şampiyonluk · İstanbul Park |
-| 9 | 2 | Tenis | Grand Slam Rekorları | Takvim yılı Grand Slam · en çok Roland Garros · en genç şampiyon |
-| 10 | 2 | Futbol | Dünya Kupası Anları | ilk Dünya Kupası 1930 · 1970 finali · uzatma golleri |
-| 11 | 3 | Basketbol | Hanedanlar | 8 üst üste şampiyonluk · üçlük devrimi · 73 galibiyetlik sezon |
-| 12 | 3 | Voleybol | Altın Nesil | ilk büyük madalya · Milletler Ligi · kulüp başarıları |
-| 13 | 3 | Formula 1 | Rekorlar | en çok galibiyet · en genç kazanan · pole rekorları |
-| 14 | 3 | Futbol | Yenilmezler | yenilgisiz sezon · üç kupa sezonu · uzun yenilmezlik serileri |
-| 15 | 3 | Karışık | Olimpiyat Anları | branş başına bir olimpiyat anı (futbol, basketbol, tenis, voleybol) |
+| 1 | 1 | Futbol | Efsane Geceler | İstanbul Mucizesi (2005) · Uzatmalarda Gelen Kupa (1999) · Kafa Vuruşu ve Tarih (2014) |
+| 2 | 1 | Basketbol | Son Saniye | Jordan'ın Son Atışı (1998) · Chamberlain'in 100 Sayısı (1962) · Cleveland'ın 3-1 Dönüşü (2016) |
+| 3 | 1 | F1 | Pistin Efsaneleri | Silverstone 1950 (1950) · Senna, Donington 1993 (1993) · Interlagos 2008 (2008) |
+| 4 | 1 | Tenis | Uzun Maçlar | Karanlıkta Wimbledon 2008 (2008) · Isner–Mahut: 11 Saat (2010) · Wimbledon 2019 Finali (2019) |
+| 5 | 1 | Voleybol | Filenin Sultanları | EuroVolley 2023 Zaferi (2023) · Milletler Ligi 2023 (2023) · Paris 2024 Yarı Finali (2024) |
+| 6 | 2 | Futbol | Türk Futbolunun Zirveleri | Kopenhag 2000 (2000) · Hakan Şükür'ün 11 Saniyesi (2002) · EURO 2008 Geri Dönüşleri (2008) |
+| 7 | 2 | Basketbol | 12 Dev Adam | EuroBasket 2001 Gümüşü (2001) · Kerem'in Son Saniyesi (2010) · Efes'in Avrupa Tacı (2021) |
+| 8 | 2 | F1 | Büyük Rekabetler | Suzuka 1989 (1989) · Lauda'nın Yarım Puanı (1984) · Massa'nın İstanbul Parkı (2006) |
+| 9 | 2 | Tenis | Grand Slam Rekorları | Graf'ın Altın Slamı (1988) · Nadal: 14 Roland Garros (2022) · 17 Yaşında Becker (1985) |
+| 10 | 2 | Futbol | Dünya Kupası Anları | Montevideo 1930 (1930) · Azteca 1970 (1970) · Götze, Maracanã 2014 (2014) |
+| 11 | 3 | Basketbol | Hanedanlar | Russell'ın 8 Şampiyonluğu (1966) · Curry'nin 402 Üçlüğü (2016) · 73-9 Sezonu (2016) |
+| 12 | 3 | Voleybol | Altın Nesil | Ankara 2003 Gümüşü (2003) · Atina 2004: Brezilya (2004) · VakıfBank'ın Avrupa Zirvesi (2023) |
+| 13 | 3 | F1 | Rekorlar | Hamilton'ın 100. Zaferi (2021) · 18 Yaşında Verstappen (2016) · Pole Rekorları (2017) |
+| 14 | 3 | Futbol | Yenilmezler | Arsenal'in Yenilmezleri (2004) · Barcelona'nın Üçlemesi (2009) · Leverkusen 2023-24 (2024) |
+| 15 | 3 | Futbol + Basketbol + Voleybol | Olimpiyat Anları | Neymar, Rio 2016 (2016) · Rüya Takım 1992 (1992) · İtalya'nın Paris Altını (2024) |
 
-Branş dağılımı: Futbol 4 · Basketbol 3 · F1 3 · Tenis 2 · Voleybol 2 · Karışık 1.
+Branş dağılımı: Futbol 4 · Basketbol 3 · F1 3 · Tenis 2 · Voleybol 2 · Karışık 1 (futbol, basketbol, voleybol).
+
+### Anlatım derinliği (zorunlu — 2026-11-18 kararı)
+Hikayeler yüzeysel anlatılmaz. Her yayınlanan hikayede:
+- **Kişiler adıyla:** golü atan, kurtaran, asist yapan, teknik direktör, kaptan; rakip taraftaki kilit isimler.
+- **Mekân adıyla:** stadyum / salon / pist / kort ve şehir.
+- **An ve sonuç:** tarih, kritik dakikalar (54', 90+3, 5,2 sn kala), ara ve final skorları.
+- **Bağlam:** neden önemliydi (rekor, ilk kez, geri dönüş, son maç, sezonun anlamı).
+- **Fotoğraf:** kapak (mekân veya an) + hikayenin kilit sporcularının portreleri (`tool/images/wanted.json`).
+- Dallanan sorular da bu ayrıntılardan sorulur ("kim attı?", "kim kurtardı?", "hangi dakikada?", "hangi stadyumda?").
+
+Doğrulayıcı zorunlu tutar: en az **3 farklı `[[name:…]]`**, en az 1 `[[score:…]]`, en az 1 `[[time:…]]`;
+özet ≥ 80 karakter ve kişi/yer/sonuç içermeli. Aynı ilke Trivia sorularında ve Tahmin dosyalarında geçerli.
 
 ### Hikaye formatı (D1 ile güncellendi)
 - **Akış:** etap → hikaye kartı (kapak + 2–3 cümlelik `summary`) → "Devam et" (sorular) veya

@@ -5,6 +5,8 @@ Commands
   search "<query>" [--limit N]      List Wikimedia Commons candidates with license info.
   fetch "<File:Title.jpg>" --id ID  Download a ~2000px source if the license is whitelisted
                                     and record attribution in tool/images/sources.json.
+  wanted [--story ch1-s1]           For each photo in tool/images/wanted.json (athletes,
+                                    venues, moments per story) list licensed candidates.
   build                             Produce responsive WebP variants (480/828/1290 px),
                                     a tiny blur preview, and assets/content/images.json.
 
@@ -176,16 +178,35 @@ def cmd_build() -> None:
     print(f"{len(manifest)} images, {total / 1024:.0f} KB of variants → {MANIFEST.relative_to(ROOT)}")
 
 
+WANTED_JSON = ROOT / "tool" / "images" / "wanted.json"
+
+
+def cmd_wanted(story: str | None) -> None:
+    have = {s["id"] for s in _load_sources()}
+    for w in json.loads(WANTED_JSON.read_text()):
+        if story and w["story"] != story:
+            continue
+        mark = "✓ have" if w["id"] in have else "… need"
+        print(f"\n[{w['story']}] {w['kind']}: {w['id']}  {mark}")
+        if w["id"] in have:
+            continue
+        cmd_search(w["query"], 6)
+        print(f"  → python3 tool/images.py fetch \"File:…\" --id {w['id']}")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
     s = sub.add_parser("search"); s.add_argument("query"); s.add_argument("--limit", type=int, default=12)
     f = sub.add_parser("fetch"); f.add_argument("title"); f.add_argument("--id", required=True)
     f.add_argument("--modified", action="store_true")
+    wa = sub.add_parser("wanted"); wa.add_argument("--story")
     sub.add_parser("build")
     a = ap.parse_args()
     if a.cmd == "search":
         cmd_search(a.query, a.limit)
+    elif a.cmd == "wanted":
+        cmd_wanted(a.story)
     elif a.cmd == "fetch":
         cmd_fetch(a.title, a.id, a.modified)
     else:

@@ -27,6 +27,11 @@ const maxStoryTitle = 28;
 const maxChapterTitle = 40;
 const storyWords = (min: 120, max: 180);
 
+/// Depth rules for published stories (not superficial): real people and
+/// venues by name, the score and the moment (docs/content-plan.md § 2).
+const minNamedHighlights = 3;
+const minSummaryChars = 80;
+
 class ContentReport {
   final errors = <String>[];
   final warnings = <String>[];
@@ -220,7 +225,13 @@ ContentReport validateContent({
       final draft = st['draft'] == true;
       if (!stageIds.add(sid)) r.error('$sw: duplicate id');
       text(st['title'], '$sw.title', max: maxStoryTitle);
-      text(st['summary'], '$sw.summary');
+      final summary = text(st['summary'], '$sw.summary');
+      if (!draft && summary.length < minSummaryChars) {
+        r.warn('$sw.summary: ${summary.length} chars — name the people, place and result');
+      }
+      if (draft && summary.contains('yazılacak')) {
+        r.warn('$sw: draft has no concrete plan yet (event, people, venue)');
+      }
       final paras = st['paragraphs'];
       if (paras is! Map || paras[sourceLanguage] is! List || (paras[sourceLanguage] as List).isEmpty) {
         r.error('$sw.paragraphs: missing "tr" list');
@@ -231,7 +242,21 @@ ContentReport validateContent({
           if (list == null) continue;
           r.coverage[l]![0]++;
           var words = 0;
+          final names = <String>{};
+          var scores = 0, times = 0;
           for (final p in (list as List).cast<String>()) {
+            for (final seg in parseStoryMarkup(p).whereType<HighlightSegment>()) {
+              switch (seg.kind) {
+                case HighlightKind.name:
+                  names.add(seg.text.toLowerCase());
+                case HighlightKind.score:
+                  scores++;
+                case HighlightKind.time:
+                  times++;
+                case HighlightKind.record:
+                  break;
+              }
+            }
             for (final m in RegExp(r'\[\[(\w+):').allMatches(p)) {
               if (!HighlightKind.values.any((k) => k.name == m[1])) {
                 r.error('$sw.paragraphs.$l: unknown highlight kind "${m[1]}"');
@@ -245,6 +270,14 @@ ContentReport validateContent({
           }
           if (!draft && l == sourceLanguage && (words < storyWords.min || words > storyWords.max)) {
             r.warn('$sw: $words words (target ${storyWords.min}–${storyWords.max})');
+          }
+          if (!draft && l == sourceLanguage) {
+            if (names.length < minNamedHighlights) {
+              r.error('$sw: only ${names.length} named people/venues highlighted '
+                  '(need ≥ $minNamedHighlights [[name:…]] — athletes, coaches, stadiums)');
+            }
+            if (scores == 0) r.error('$sw: no [[score:…]] highlight');
+            if (times == 0) r.error('$sw: no [[time:…]] highlight (date or minute)');
           }
         }
       }

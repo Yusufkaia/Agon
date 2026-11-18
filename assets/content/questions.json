@@ -358,36 +358,39 @@
     "id": "ch1-s1-q3",
     "sport": "football",
     "question": {
-      "tr": "2005 finali İstanbul'da hangi stadyumda oynandı?"
+      "tr": "Liverpool'un ilk golünü kafayla atan kaptan kimdi?"
     },
     "options": {
       "tr": [
-        "Şükrü Saracoğlu",
-        "Atatürk Olimpiyat",
-        "Ali Sami Yen",
-        "İnönü"
+        "Jamie Carragher",
+        "Steven Gerrard",
+        "Dietmar Hamann",
+        "John Arne Riise"
       ]
     },
     "answer": 1,
+    "explanation": {
+      "tr": "Gerrard 54. dakikada kafayla attı."
+    },
     "source": "https://en.wikipedia.org/wiki/2005_UEFA_Champions_League_final"
   },
   {
     "id": "ch1-s1-q4",
     "sport": "football",
     "question": {
-      "tr": "Kupa nasıl kazanıldı?"
+      "tr": "Uzatmada ve penaltılarda Shevchenko'yu durduran kaleci kimdi?"
     },
     "options": {
       "tr": [
-        "Normal sürede",
-        "Uzatmada golle",
-        "Penaltılarla",
-        "Tekrar maçıyla"
+        "Dida",
+        "Jerzy Dudek",
+        "Chris Kirkland",
+        "Pepe Reina"
       ]
     },
-    "answer": 2,
+    "answer": 1,
     "explanation": {
-      "tr": "Penaltı serisi 3-2 bitti."
+      "tr": "Dudek önce çifte kurtarış yaptı, sonra son penaltıyı çıkardı."
     },
     "source": "https://en.wikipedia.org/wiki/2005_UEFA_Champions_League_final"
   },
@@ -486,17 +489,20 @@
     "id": "ch1-s3-q3",
     "sport": "football",
     "question": {
-      "tr": "Eşitlik golü hangi dakikada geldi?"
+      "tr": "Eşitlik golünü kafayla atan oyuncu kimdi?"
     },
     "options": {
       "tr": [
-        "85",
-        "88",
-        "90+3",
-        "120"
+        "Raphaël Varane",
+        "Pepe",
+        "Sergio Ramos",
+        "Karim Benzema"
       ]
     },
     "answer": 2,
+    "explanation": {
+      "tr": "Ramos 92:48'de Modrić'in kornerine kafa vurdu."
+    },
     "source": "https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final"
   },
   {
@@ -515,5 +521,25 @@
     },
     "answer": 2,
     "source": "https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final"
+  },
+  {
+    "id": "ch1-s2-q4",
+    "sport": "football",
+    "question": {
+      "tr": "Galibiyet golünü atan oyuncu kimdi?"
+    },
+    "options": {
+      "tr": [
+        "Teddy Sheringham",
+        "David Beckham",
+        "Ole Gunnar Solskjær",
+        "Andy Cole"
+      ]
+    },
+    "answer": 2,
+    "explanation": {
+      "tr": "Solskjær 90+3. dakikada attı."
+    },
+    "source": "https://en.wikipedia.org/wiki/1999_UEFA_Champions_League_final"
   }
 ]
