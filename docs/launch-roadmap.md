@@ -45,8 +45,9 @@ Ayrıntı: [experience-plan.md](experience-plan.md)
 
 ### Faz 1 — İçerik üretimi (**yeniden planlandı 2026-11-18: 150 hikaye**, ≈ 9–10 hafta, Faz 2 ile paralel)
 Karar: her branştan 30 en ünlü/unutulmaz hikaye (150), fotoğraf önceliği sporcu > an > mekân > manzara. Liste: [story-roster.md](story-roster.md).
-Her hikaye: kaynakla doğrulanmış metin (kişi/mekân/dakika/skor) + 3–4 dallanan soru + 3–4 fotoğraf. Yeni kalan: **138 hikaye**.
+Her hikaye: kaynakla doğrulanmış metin (kişi/mekân/dakika/skor) + 3–4 dallanan soru + 3–4 fotoğraf. Yeni kalan: **135 hikaye**.
 - [x] Hafta 0: iskelet — 50 bölüm / 150 hikaye planlı, yapı ve fotoğraf listesi (420 kayıt) hazır
+- [x] Sezon 1 tamam (Bölüm 1–5, 15 hikaye); 253 fotoğraf indirildi, elle denetlendi ve bağlandı (145/150 hikaye)
 - [~] Hafta 1: Bölüm 1–4 yayında (12 hikaye); 121 soru; 10 paket; 9 Tahmin kartı
 - [ ] Hafta 2–9: haftada ~15–17 hikaye (branş başına ~3) + ~70 soru + ~50 fotoğraf; sezon sezon (Sezon 2 → 10)
 - [ ] Hafta 10: Tahmin dosyaları 9 → 60, kalan sorular (hedef ≥ 600 bankada + hikaye soruları), paketler 40

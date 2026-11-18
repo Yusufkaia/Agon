@@ -265,13 +265,6 @@
     "query": "Lang Ping"
   },
   {
-    "story": "ch5-s3",
-    "id": "pauley-pavilion",
-    "kind": "venue",
-    "query": "Pauley Pavilion",
-    "article": "Pauley Pavilion"
-  },
-  {
     "story": "ch6-s1",
     "id": "magic-johnson",
     "kind": "athlete",
@@ -2646,5 +2639,18 @@
     "kind": "venue",
     "query": "The O2 Arena",
     "article": "The O2 Arena"
+  },
+  {
+    "story": "ch5-s3",
+    "id": "long-beach-arena",
+    "kind": "venue",
+    "query": "Long Beach Arena",
+    "article": "Long Beach Arena"
+  },
+  {
+    "story": "ch5-s2",
+    "id": "sata-isobe-1964",
+    "kind": "moment",
+    "query": "Sata Isobe 1964"
   }
 ]

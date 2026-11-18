@@ -28,6 +28,9 @@
           ]
         },
         "image_ids": [
+          "steven-gerrard",
+          "jerzy-dudek",
+          "xabi-alonso",
           "istanbul-ataturk-olympic-stadium"
         ],
         "branch_question_ids": [
@@ -57,7 +60,12 @@
             "[[time:90+1. dakikada]] [[name:David Beckham]]'ın kornerinden sonra Sheringham dengeyi kuruyor: [[score:1-1]]. İki dakika sonra yine bir Beckham kornerini Sheringham kafayla indiriyor, Solskjær topu ayağının ucuyla ağların tavanına gönderiyor: [[score:2-1]]. United aynı sezonda lig, FA Cup ve Şampiyonlar Ligi'ni kazanarak [[record:tarihi üçlemeyi|Treble: 1998-99 sezonu]] tamamlıyor."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "ole-gunnar-solskjaer",
+          "teddy-sheringham",
+          "david-beckham",
+          "camp-nou"
+        ],
         "branch_question_ids": [
           "ch1-s2-q1",
           "ch1-s2-q2",
@@ -85,7 +93,10 @@
             "Uzatma devrelerinde [[time:110. dakikada]] [[name:Ángel Di María]] sol kanattan sızıp şutunu çekiyor; [[name:Thibaut Courtois]]'nun çıkardığı topu [[name:Gareth Bale]] kafayla ağlara gönderiyor. Ardından [[name:Marcelo]] ve penaltıdan [[name:Cristiano Ronaldo]] farkı açıyor: [[score:4-1]]. Real Madrid, [[record:12 yıllık bekleyişi|2002'den sonraki ilk Avrupa kupası]] bitirip onuncu Avrupa kupasını, \"La Décima\"yı kazanıyor."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "gareth-bale",
+          "estadio-da-luz"
+        ],
         "branch_question_ids": [
           "ch1-s3-q1",
           "ch1-s3-q2",
@@ -138,7 +149,10 @@
             "[[time:5,2 saniye kala]] bıraktığı şut ağları buluyor: [[score:87-86]]. Utah'ın son hücumunda Stockton'ın üçlüğü yan çıkıyor. Maçı 45 sayıyla bitiren Jordan, [[name:Phil Jackson]]'ın Bulls'una [[record:sekiz yılda altıncı şampiyonluğu|1991-93 ve 1996-98: iki kez üst üste üç kupa]] getiriyor ve altıncı kez Finaller MVP'si seçiliyor. Bu atış, \"The Last Shot\" adıyla anılıyor."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "michael-jordan-bulls",
+          "delta-center-salt-lake-city"
+        ],
         "branch_question_ids": [
           "ch2-s1-q1",
           "ch2-s1-q2",
@@ -166,7 +180,10 @@
             "Son çeyrekte takım arkadaşları topu hep ona veriyor; [[name:Guy Rodgers]] maçı 20 asistle bitiriyor. [[time:46 saniye kala]] gelen smaçla 100. sayı geliyor ve seyirci sahaya doluyor. Warriors maçı [[score:169-147]] kazanıyor. Maçın görüntü kaydı yok; yalnızca dördüncü çeyreğin radyo yayını kaydı kalmış. [[record:Tek maçta 100 sayı]] rekoru hâlâ yerinde duruyor."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "wilt-chamberlain",
+          "hersheypark-arena"
+        ],
         "branch_question_ids": [
           "ch2-s2-q1",
           "ch2-s2-q2",
@@ -194,7 +211,11 @@
             "[[time:53 saniye kala]] [[name:Kyrie Irving]], [[name:Stephen Curry]]'nin üzerinden üçlüğü atıyor ve Cavs öne geçiyor. Maç [[score:93-89]] bitiyor. 27 sayı, 11 ribaund ve 11 asistle triple-double yapan LeBron oybirliğiyle Finaller MVP'si. [[name:Tyronn Lue]]'nun takımı Cleveland'ın 52 yıllık kupa hasretine son veriyor. LeBron tüm seri boyunca iki takımın da sayı, asist, top çalma ve blok liderliğini tek başına üstleniyor; bunu başaran tek oyuncu."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "lebron-james-cavaliers",
+          "kyrie-irving-cavaliers",
+          "oracle-arena"
+        ],
         "branch_question_ids": [
           "ch2-s3-q1",
           "ch2-s3-q2",
@@ -247,7 +268,10 @@
             "Sezon boyunca Alfa'lı üç pilot şampiyonluğu paylaşamıyor. Monza'daki son yarışta Fangio'nun vites kutusu bozuluyor; takım arkadaşının arabasına geçtiğinde bu kez motor arızasıyla yarışı bırakıyor, Farina yarışı kazanıyor ve Farina [[score:30 puanla|Fangio 27, Fagioli 24 puan]] Formula 1 tarihinin [[record:ilk dünya şampiyonu]] oluyor. Farina o gün 43 yaşında; Formula 1'in şampiyonluk tablosu onun adıyla açılıyor."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "giuseppe-farina",
+          "silverstone-circuit"
+        ],
         "branch_question_ids": [
           "ch3-s1-q1",
           "ch3-s1-q2",
@@ -276,7 +300,9 @@
             "Pist bir kuruyup bir ıslanıyor, pilotlar lastik değiştirmek için defalarca pite giriyor. Senna yarışı yalnızca [[score:dört pit duruşuyla|Prost'un yedi duruşuna karşılık]] tamamlıyor; [[score:76 tur|Yarış 76 tur sürdü]] sonunda Hill ikinci, Prost üçüncü bitiriyor. Yarışın ardından Senna'nın açılış turu, ıslak zeminde ustalığın ölçüsü olarak anılıyor."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "donington-park"
+        ],
         "branch_question_ids": [
           "ch3-s2-q1",
           "ch3-s2-q2",
@@ -303,7 +329,11 @@
             "Ama son turda kuru pist lastikleriyle kalan [[name:Timo Glock]] ıslak zeminde yavaşlamıştır. Hamilton [[time:son turun son virajlarında]] Glock'u geçiyor ve beşinci sıraya yükseliyor. Sezon [[score:98-97]] bitiyor: Hamilton bir puan farkla, o güne kadarki [[record:en genç dünya şampiyonu|23 yaşında]] oluyor. Massa, Interlagos'ta üst üste üçüncü pole pozisyonunu almıştı. Hamilton aynı zamanda Formula 1 tarihinin ilk siyahi dünya şampiyonu."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "lewis-hamilton-2008",
+          "felipe-massa",
+          "aut-dromo-jose-carlos-pace"
+        ],
         "branch_question_ids": [
           "ch3-s3-q1",
           "ch3-s3-q2",
@@ -356,7 +386,11 @@
             "Beşinci sette tie-break yok. Işık azaldıkça iki oyuncu da servisini koruyor; Nadal Federer'in servisini kırıp beşinci seti [[score:9-7]] kazanıyor. [[record:4 saat 48 dakika|O güne kadarki en uzun Wimbledon finali]] süren maç neredeyse karanlıkta tamamlanıyor. 22 yaşındaki Nadal ilk Wimbledon şampiyonluğunu kazanıyor ve Federer'in Wimbledon'daki 40 maçlık yenilmezlik serisini bitiriyor. Roland Garros'u da kazanan Nadal, [[name:Rod Laver]] ve [[name:Björn Borg]]'dan sonra bu çifte zaferi yapan üçüncü erkek tenisçi oluyor."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "rafael-nadal-wimbledon",
+          "roger-federer-wimbledon",
+          "wimbledon-centre-court"
+        ],
         "branch_question_ids": [
           "ch4-s1-q1",
           "ch4-s1-q2",
@@ -384,7 +418,10 @@
             "Üçüncü gün, toplam [[time:11 saat 5 dakika]] sonra Isner nihayet servis kırıyor ve beşinci seti [[score:70-68]] kazanıyor. Maçta [[record:216 ace|Isner 113, Mahut 103]] atılıyor. Maçı İsveçli hakem [[name:Mohamed Lahyani]] yönetiyor; Court 18'e maçı anan bir plaket konuyor. Isner ertesi gün ikinci turda Court 5'te [[name:Thiemo de Bakker]]'la oynuyor."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "john-isner",
+          "nicolas-mahut"
+        ],
         "branch_question_ids": [
           "ch4-s2-q1",
           "ch4-s2-q2",
@@ -412,7 +449,10 @@
             "Wimbledon o yıl beşinci sete 12-12'de tie-break kuralı getirmişti. Skor [[time:12-12'ye|Beşinci setin 24. oyunu]] geldiğinde finallerde ilk kez tie-break oynanıyor; Djokovic onu 7-3 alıp maçı [[score:13-12]] bitiriyor. [[record:4 saat 57 dakika|En uzun Wimbledon finali]] süren karşılaşma, Djokovic'e beşinci Wimbledon'ını getiriyor. Djokovic maçtaki üç tie-break'in üçünü de kazanıyor; Federer istatistiklerin neredeyse hepsinde önde bitirmesine rağmen kupayı kaçırıyor. Zafer, Djokovic'in 16. Grand Slam şampiyonluğu oluyor."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "novak-djokovic-wimbledon",
+          "wimbledon-centre-court"
+        ],
         "branch_question_ids": [
           "ch4-s3-q1",
           "ch4-s3-q2",
@@ -465,7 +505,10 @@
             "İlk kurallarda oyuncu sayısı sınırsız; maç [[score:9 devre]] sürüyor ve her takım her devrede üç servis atıyor. [[time:1896]]'daki Springfield gösterisinde [[name:Alfred Halstead]], topun sürekli havada \"vole\" edildiğini görüp yeni bir ad öneriyor: volleyball. 1917'de bir oyunu kazanmak için gereken sayı [[score:21]]'den [[score:15]]'e iniyor. Morgan'ın oyunu 1964 Tokyo'da olimpiyat sporu oluyor."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "william-g-morgan",
+          "holyoke-massachusetts"
+        ],
         "branch_question_ids": [
           "ch5-s1-q1",
           "ch5-s1-q2",
@@ -494,7 +537,10 @@
             "Kaptan [[name:Masae Kasai]] ve [[name:Sata Isobe]]'li Japonya finali [[score:15-11, 15-8, 15-13]] ile 3-0 kazanıyor ve turnuvayı 5'te 5 yaparak bitiriyor. NHK'ya göre maçı Japonya nüfusunun [[record:%80'inden fazlası|NHK verisi]] izliyor; tribünde Prenses Michiko var. Olimpiyat voleybolunun ilk kadın şampiyonu Japonya."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "komazawa-gymnasium",
+          "sata-isobe-1964"
+        ],
         "branch_question_ids": [
           "ch5-s2-q1",
           "ch5-s2-q2",
@@ -524,7 +570,11 @@
             "Kadınlarda da ev sahibi finalde: kaptan Sue Woodstra ve Flo Hyman'lı ABD. Grupta ABD'ye 3-1 yenilen Çin, [[time:7 Ağustos]]'ta rövanşı [[score:16-14, 15-3, 15-9]] ile alıyor. \"Demir Çekiç\" lakaplı [[name:Lang Ping]] turnuvanın en değerli oyuncusu; Çin 1981 Dünya Kupası ve 1982 Dünya Şampiyonası'ndan sonra [[record:üst üste üçüncü büyük kupa|1981, 1982, 1984]]'yı kazanıyor."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "karch-kiraly",
+          "lang-ping",
+          "long-beach-arena"
+        ],
         "branch_question_ids": [
           "ch5-s3-q1",
           "ch5-s3-q2",
@@ -583,7 +633,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "magic-johnson",
+          "kareem-abdul-jabbar",
+          "the-spectrum"
+        ],
         "branch_question_ids": [
           "nba1",
           "nba2",
@@ -606,7 +660,9 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "michael-jordan"
+        ],
         "branch_question_ids": [
           "nba2",
           "bb1",
@@ -629,7 +685,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "michael-jordan",
+          "scottie-pippen",
+          "delta-center"
+        ],
         "branch_question_ids": [
           "bb1",
           "bb-jordan-titles",
@@ -677,7 +737,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "james-hunt",
+          "niki-lauda",
+          "fuji-speedway"
+        ],
         "branch_question_ids": [
           "f1-fangio",
           "f1-istanbul-park",
@@ -700,7 +764,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "niki-lauda",
+          "arturo-merzario",
+          "nurburgring-nordschleife"
+        ],
         "branch_question_ids": [
           "f1-istanbul-park",
           "f1-verstappen-young",
@@ -723,7 +791,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "alain-prost",
+          "suzuka-international-racing-course"
+        ],
         "branch_question_ids": [
           "f1-verstappen-young",
           "f1-alonso",
@@ -771,7 +842,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "bjorn-borg",
+          "john-mcenroe",
+          "centre-court"
+        ],
         "branch_question_ids": [
           "tn-usopen",
           "tn-ao",
@@ -794,7 +869,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "roger-federer",
+          "rafael-nadal",
+          "rod-laver-arena"
+        ],
         "branch_question_ids": [
           "tn-ao",
           "tn-love",
@@ -817,7 +896,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "steffi-graf",
+          "gabriela-sabatini"
+        ],
         "branch_question_ids": [
           "tn-love",
           "tn-federer-wim",
@@ -888,7 +970,9 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "mireya-luis"
+        ],
         "branch_question_ids": [
           "v2",
           "v3",
@@ -911,7 +995,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "ron-zwerver",
+          "peter-blange"
+        ],
         "branch_question_ids": [
           "v3",
           "vb-inventor",
@@ -959,7 +1046,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "diego-maradona",
+          "estadio-azteca"
+        ],
         "branch_question_ids": [
           "ucl3",
           "pl1",
@@ -982,7 +1072,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "diego-maradona",
+          "estadio-azteca"
+        ],
         "branch_question_ids": [
           "pl1",
           "pl2",
@@ -1005,7 +1098,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "pele",
+          "rasunda-stadium"
+        ],
         "branch_question_ids": [
           "pl2",
           "ll1",
@@ -1057,7 +1153,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "riccardo-patrese",
+          "interlagos-circuit"
+        ],
         "branch_question_ids": [
           "f1-senna-titles",
           "f1-fangio",
@@ -1080,7 +1179,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "nigel-mansell",
+          "circuit-de-monaco"
+        ],
         "branch_question_ids": [
           "f1-fangio",
           "f1-istanbul-park",
@@ -1103,7 +1205,9 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "autodromo-enzo-e-dino-ferrari"
+        ],
         "branch_question_ids": [
           "f1-istanbul-park",
           "f1-verstappen-young",
@@ -1151,7 +1255,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "boris-becker",
+          "kevin-curren",
+          "centre-court"
+        ],
         "branch_question_ids": [
           "tn-becker",
           "tn-usopen",
@@ -1174,7 +1282,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "andre-agassi",
+          "andrei-medvedev"
+        ],
         "branch_question_ids": [
           "tn-usopen",
           "tn-ao",
@@ -1197,7 +1308,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "rafael-nadal",
+          "casper-ruud"
+        ],
         "branch_question_ids": [
           "tn-ao",
           "tn-love",
@@ -1245,7 +1359,9 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "nikola-grbic"
+        ],
         "branch_question_ids": [
           "vb-fifth-set",
           "vb-best-of",
@@ -1291,7 +1407,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "giba",
+          "bernardinho"
+        ],
         "branch_question_ids": [
           "vb-net-men",
           "vb-touches",
@@ -1339,7 +1458,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "carlos-alberto-torres",
+          "pele",
+          "estadio-azteca"
+        ],
         "branch_question_ids": [
           "fb-euro-2008",
           "fb-pl-first",
@@ -1362,7 +1485,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "juan-alberto-schiaffino",
+          "maracana"
+        ],
         "branch_question_ids": [
           "fb-pl-first",
           "fb-messi-bdo",
@@ -1385,7 +1511,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "zinedine-zidane",
+          "didier-deschamps",
+          "stade-de-france"
+        ],
         "branch_question_ids": [
           "fb-messi-bdo",
           "fb-ucl-top",
@@ -1433,7 +1563,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "kobe-bryant",
+          "phil-jackson",
+          "crypto-com-arena"
+        ],
         "branch_question_ids": [
           "bb-celtics-8",
           "bb-curry-402",
@@ -1456,7 +1590,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "kobe-bryant",
+          "pau-gasol",
+          "crypto-com-arena"
+        ],
         "branch_question_ids": [
           "bb-curry-402",
           "bb-dream-team",
@@ -1479,7 +1617,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "ray-allen",
+          "lebron-james",
+          "kaseya-center"
+        ],
         "branch_question_ids": [
           "bb-dream-team",
           "nba1",
@@ -1531,7 +1673,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "novak-djokovic",
+          "rafael-nadal",
+          "rod-laver-arena"
+        ],
         "branch_question_ids": [
           "tn-graf-golden",
           "tn-becker",
@@ -1554,7 +1700,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "andy-murray",
+          "novak-djokovic",
+          "centre-court"
+        ],
         "branch_question_ids": [
           "tn-becker",
           "tn-usopen",
@@ -1577,7 +1727,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "andy-murray",
+          "roger-federer",
+          "centre-court"
+        ],
         "branch_question_ids": [
           "tn-usopen",
           "tn-ao",
@@ -1625,7 +1779,9 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "ekaterina-gamova"
+        ],
         "branch_question_ids": [
           "v1",
           "v2",
@@ -1648,7 +1804,9 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "dmitry-muserskiy"
+        ],
         "branch_question_ids": [
           "v2",
           "v3",
@@ -1671,7 +1829,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "fabiana-claudino",
+          "jaqueline-carvalho"
+        ],
         "branch_question_ids": [
           "v3",
           "vb-inventor",
@@ -1719,7 +1880,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "zinedine-zidane",
+          "raul",
+          "hampden-park"
+        ],
         "branch_question_ids": [
           "ucl2",
           "ucl3",
@@ -1742,7 +1907,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "lionel-messi",
+          "kylian-mbappe",
+          "lusail-stadium"
+        ],
         "branch_question_ids": [
           "ucl3",
           "pl1",
@@ -1765,7 +1934,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "claudio-taffarel",
+          "gheorghe-hagi",
+          "parken-stadium"
+        ],
         "branch_question_ids": [
           "pl1",
           "pl2",
@@ -1813,7 +1986,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "michael-jordan",
+          "magic-johnson"
+        ],
         "branch_question_ids": [
           "bb-hido-mip",
           "bb-okur-2004",
@@ -1836,7 +2012,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "sergei-belov",
+          "rudi-sedlmayer-halle"
+        ],
         "branch_question_ids": [
           "bb-okur-2004",
           "bb-efes-2021",
@@ -1859,7 +2038,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "dirk-nowitzki",
+          "jason-kidd",
+          "american-airlines-center"
+        ],
         "branch_question_ids": [
           "bb-efes-2021",
           "bb-celtics-8",
@@ -1907,7 +2090,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "michael-schumacher",
+          "jean-todt",
+          "suzuka-international-racing-course"
+        ],
         "branch_question_ids": [
           "f1-fangio",
           "f1-istanbul-park",
@@ -1930,7 +2117,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "mika-hakkinen",
+          "michael-schumacher",
+          "circuit-de-spa-francorchamps"
+        ],
         "branch_question_ids": [
           "f1-istanbul-park",
           "f1-verstappen-young",
@@ -1953,7 +2144,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "max-verstappen",
+          "lewis-hamilton",
+          "yas-marina-circuit"
+        ],
         "branch_question_ids": [
           "f1-verstappen-young",
           "f1-alonso",
@@ -2005,7 +2200,9 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "misty-may-treanor"
+        ],
         "branch_question_ids": [
           "vb-fifth-set",
           "vb-best-of",
@@ -2028,7 +2225,9 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "karch-kiraly"
+        ],
         "branch_question_ids": [
           "vb-best-of",
           "vb-net-men",
@@ -2051,7 +2250,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "mariusz-wlaz-y",
+          "stephane-antiga",
+          "spodek"
+        ],
         "branch_question_ids": [
           "vb-net-men",
           "vb-touches",
@@ -2099,7 +2302,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "ilhan-mansiz",
+          "daegu-stadium"
+        ],
         "branch_question_ids": [
           "fb-euro-2008-tr",
           "fb-euro-2008",
@@ -2122,7 +2328,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "semih-senturk",
+          "volkan-demirel",
+          "ernst-happel-stadion"
+        ],
         "branch_question_ids": [
           "fb-euro-2008",
           "fb-pl-first",
@@ -2145,7 +2355,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "angelos-charisteas",
+          "otto-rehhagel",
+          "estadio-da-luz"
+        ],
         "branch_question_ids": [
           "fb-pl-first",
           "fb-messi-bdo",
@@ -2193,7 +2407,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "kareem-abdul-jabbar",
+          "magic-johnson"
+        ],
         "branch_question_ids": [
           "bb-five",
           "bb-tr-2010",
@@ -2216,7 +2433,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "reggie-miller",
+          "spike-lee",
+          "madison-square-garden"
+        ],
         "branch_question_ids": [
           "bb-tr-2010",
           "bb-tr-2001",
@@ -2239,7 +2460,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "allen-iverson",
+          "tyronn-lue"
+        ],
         "branch_question_ids": [
           "bb-tr-2001",
           "bb-hido-mip",
@@ -2287,7 +2511,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "lewis-hamilton",
+          "heikki-kovalainen",
+          "silverstone-circuit"
+        ],
         "branch_question_ids": [
           "f1-senna-titles",
           "f1-fangio",
@@ -2310,7 +2538,9 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "sebastian-vettel"
+        ],
         "branch_question_ids": [
           "f1-fangio",
           "f1-istanbul-park",
@@ -2333,7 +2563,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "kimi-raikkonen",
+          "felipe-massa",
+          "interlagos-circuit"
+        ],
         "branch_question_ids": [
           "f1-istanbul-park",
           "f1-verstappen-young",
@@ -2381,7 +2615,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "billie-jean-king",
+          "bobby-riggs",
+          "houston-astrodome"
+        ],
         "branch_question_ids": [
           "tn-becker",
           "tn-usopen",
@@ -2404,7 +2642,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "jimmy-connors",
+          "aaron-krickstein",
+          "arthur-ashe-stadium"
+        ],
         "branch_question_ids": [
           "tn-usopen",
           "tn-ao",
@@ -2427,7 +2669,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "rafael-nadal",
+          "roger-federer",
+          "rod-laver-arena"
+        ],
         "branch_question_ids": [
           "tn-ao",
           "tn-love",
@@ -2479,7 +2725,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "marco-van-basten",
+          "ruud-gullit"
+        ],
         "branch_question_ids": [
           "ucl1",
           "ucl2",
@@ -2502,7 +2751,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "geoff-hurst",
+          "bobby-moore",
+          "wembley-stadium-1923"
+        ],
         "branch_question_ids": [
           "ucl2",
           "ucl3",
@@ -2525,7 +2778,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "jamie-vardy",
+          "claudio-ranieri",
+          "king-power-stadium"
+        ],
         "branch_question_ids": [
           "ucl3",
           "pl1",
@@ -2573,7 +2830,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "vince-carter",
+          "tracy-mcgrady",
+          "oakland-arena"
+        ],
         "branch_question_ids": [
           "bb-jordan-titles",
           "bb-kareem-mvp",
@@ -2596,7 +2857,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "michael-jordan",
+          "td-garden"
+        ],
         "branch_question_ids": [
           "bb-kareem-mvp",
           "bb-kobe-81",
@@ -2619,7 +2883,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "shaquille-o-neal",
+          "kobe-bryant",
+          "crypto-com-arena"
+        ],
         "branch_question_ids": [
           "bb-kobe-81",
           "bb-five",
@@ -2667,7 +2935,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "fernando-alonso",
+          "flavio-briatore"
+        ],
         "branch_question_ids": [
           "f1-most-titles",
           "f1-senna-titles",
@@ -2690,7 +2961,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "nigel-mansell",
+          "hungaroring"
+        ],
         "branch_question_ids": [
           "f1-senna-titles",
           "f1-fangio",
@@ -2713,7 +2987,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "alain-prost",
+          "ron-dennis"
+        ],
         "branch_question_ids": [
           "f1-fangio",
           "f1-istanbul-park",
@@ -2761,7 +3038,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "roger-federer",
+          "andy-roddick",
+          "centre-court"
+        ],
         "branch_question_ids": [
           "tn-graf-golden",
           "tn-becker",
@@ -2784,7 +3065,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "rafael-nadal",
+          "daniil-medvedev",
+          "rod-laver-arena"
+        ],
         "branch_question_ids": [
           "tn-becker",
           "tn-usopen",
@@ -2807,7 +3092,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "carlos-alcaraz",
+          "novak-djokovic",
+          "centre-court"
+        ],
         "branch_question_ids": [
           "tn-usopen",
           "tn-ao",
@@ -2855,7 +3144,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "bartosz-kurek",
+          "micha-kubiak"
+        ],
         "branch_question_ids": [
           "vb-touches",
           "v1",
@@ -2878,7 +3170,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "tijana-boskovic",
+          "brankica-mihajlovic"
+        ],
         "branch_question_ids": [
           "v1",
           "v2",
@@ -2901,7 +3196,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "zhu-ting",
+          "lang-ping",
+          "maracanazinho"
+        ],
         "branch_question_ids": [
           "v2",
           "v3",
@@ -2951,7 +3250,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "wilt-chamberlain",
+          "jerry-west"
+        ],
         "branch_question_ids": [
           "nba1",
           "nba2",
@@ -2974,7 +3276,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "isiah-thomas",
+          "td-garden"
+        ],
         "branch_question_ids": [
           "nba2",
           "bb1",
@@ -2997,7 +3302,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "manu-ginobili",
+          "luis-scola"
+        ],
         "branch_question_ids": [
           "bb1",
           "bb-jordan-titles",
@@ -3045,7 +3353,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "juan-manuel-fangio",
+          "mike-hawthorn",
+          "nurburgring-nordschleife"
+        ],
         "branch_question_ids": [
           "f13",
           "f1-most-titles",
@@ -3068,7 +3380,9 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "dijon-prenois"
+        ],
         "branch_question_ids": [
           "f1-most-titles",
           "f1-senna-titles",
@@ -3091,7 +3405,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "peter-gethin",
+          "ronnie-peterson"
+        ],
         "branch_question_ids": [
           "f1-senna-titles",
           "f1-fangio",
@@ -3139,7 +3456,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "novak-djokovic",
+          "carlos-alcaraz"
+        ],
         "branch_question_ids": [
           "tn-serena",
           "tn-graf-golden",
@@ -3162,7 +3482,9 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "ivan-lendl"
+        ],
         "branch_question_ids": [
           "tn-graf-golden",
           "tn-becker",
@@ -3185,7 +3507,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "goran-ivanisevic",
+          "centre-court"
+        ],
         "branch_question_ids": [
           "tn-becker",
           "tn-usopen",
@@ -3233,7 +3558,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "earvin-ngapeth",
+          "laurent-tillie"
+        ],
         "branch_question_ids": [
           "vb-inventor",
           "vb-fifth-set",
@@ -3256,7 +3584,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "jordan-larson",
+          "karch-kiraly"
+        ],
         "branch_question_ids": [
           "vb-fifth-set",
           "vb-best-of",
@@ -3279,7 +3610,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "paola-egonu",
+          "south-paris-arena"
+        ],
         "branch_question_ids": [
           "vb-best-of",
           "vb-net-men",
@@ -3327,7 +3661,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "sergio-aguero",
+          "roberto-mancini",
+          "etihad-stadium"
+        ],
         "branch_question_ids": [
           "ucl3",
           "pl1",
@@ -3350,7 +3688,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "andres-iniesta",
+          "iker-casillas",
+          "soccer-city"
+        ],
         "branch_question_ids": [
           "pl1",
           "pl2",
@@ -3373,7 +3715,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "roberto-baggio",
+          "claudio-taffarel"
+        ],
         "branch_question_ids": [
           "pl2",
           "ll1",
@@ -3425,7 +3770,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "jenson-button",
+          "ross-brawn",
+          "albert-park-circuit"
+        ],
         "branch_question_ids": [
           "f12",
           "f13",
@@ -3448,7 +3797,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "kimi-raikkonen",
+          "fernando-alonso"
+        ],
         "branch_question_ids": [
           "f13",
           "f1-most-titles",
@@ -3471,7 +3823,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "max-verstappen",
+          "lewis-hamilton",
+          "interlagos-circuit"
+        ],
         "branch_question_ids": [
           "f1-most-titles",
           "f1-senna-titles",
@@ -3519,7 +3875,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "emma-raducanu",
+          "leylah-fernandez",
+          "arthur-ashe-stadium"
+        ],
         "branch_question_ids": [
           "tn-djokovic-gs",
           "tn-serena",
@@ -3542,7 +3902,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "serena-williams",
+          "venus-williams",
+          "centre-court"
+        ],
         "branch_question_ids": [
           "tn-serena",
           "tn-graf-golden",
@@ -3565,7 +3929,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "pete-sampras",
+          "andre-agassi",
+          "arthur-ashe-stadium"
+        ],
         "branch_question_ids": [
           "tn-graf-golden",
           "tn-becker",
@@ -3613,7 +3981,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "earvin-ngapeth",
+          "antoine-brizard",
+          "south-paris-arena"
+        ],
         "branch_question_ids": [
           "vb-touches",
           "v1",
@@ -3636,7 +4008,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "melissa-vargas",
+          "ebrar-karakurt"
+        ],
         "branch_question_ids": [
           "v1",
           "v2",
@@ -3660,7 +4035,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "daniele-santarelli",
+          "meryem-boz"
+        ],
         "branch_question_ids": [
           "v2",
           "v3",
@@ -3709,7 +4087,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "miroslav-klose",
+          "toni-kroos",
+          "estadio-mineirao"
+        ],
         "branch_question_ids": [
           "fb-euro-2008",
           "fb-pl-first",
@@ -3732,7 +4114,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "sergi-roberto",
+          "neymar",
+          "camp-nou"
+        ],
         "branch_question_ids": [
           "fb-pl-first",
           "fb-messi-bdo",
@@ -3755,7 +4141,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "divock-origi",
+          "jurgen-klopp",
+          "anfield"
+        ],
         "branch_question_ids": [
           "fb-messi-bdo",
           "fb-ucl-top",
@@ -3803,7 +4193,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "kerem-tunceri",
+          "hidayet-turkoglu",
+          "sinan-erdem-dome"
+        ],
         "branch_question_ids": [
           "bb-celtics-8",
           "bb-curry-402",
@@ -3826,7 +4220,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "mirsad-turkcan",
+          "hidayet-turkoglu",
+          "abdi-ipekci-arena"
+        ],
         "branch_question_ids": [
           "bb-curry-402",
           "bb-dream-team",
@@ -3849,7 +4247,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "vasilije-micic",
+          "ergin-ataman",
+          "lanxess-arena"
+        ],
         "branch_question_ids": [
           "bb-dream-team",
           "nba1",
@@ -3901,7 +4303,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "roger-federer",
+          "mark-philippoussis",
+          "centre-court"
+        ],
         "branch_question_ids": [
           "tn-nadal-rg",
           "tn-djokovic-gs",
@@ -3924,7 +4330,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "john-mcenroe",
+          "jimmy-connors",
+          "centre-court"
+        ],
         "branch_question_ids": [
           "tn-djokovic-gs",
           "tn-serena",
@@ -3947,7 +4357,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "martina-navratilova",
+          "zina-garrison",
+          "centre-court"
+        ],
         "branch_question_ids": [
           "tn-serena",
           "tn-graf-golden",
@@ -3995,7 +4409,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "eda-erdem-dundar",
+          "zehra-gunes"
+        ],
         "branch_question_ids": [
           "vb-inventor",
           "vb-fifth-set",
@@ -4043,7 +4460,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "giovanni-guidetti",
+          "gozde-kirdar"
+        ],
         "branch_question_ids": [
           "vb-best-of",
           "vb-net-men",
@@ -4092,7 +4512,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "ferenc-puskas",
+          "wembley-stadium-1923"
+        ],
         "branch_question_ids": [
           "ucl2",
           "ucl3",
@@ -4115,7 +4538,9 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "goodison-park"
+        ],
         "branch_question_ids": [
           "ucl3",
           "pl1",
@@ -4138,7 +4563,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "diego-maradona",
+          "stadio-san-paolo"
+        ],
         "branch_question_ids": [
           "pl1",
           "pl2",
@@ -4186,7 +4614,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "goran-dragic",
+          "luka-doncic",
+          "sinan-erdem-dome"
+        ],
         "branch_question_ids": [
           "bb-hido-mip",
           "bb-okur-2004",
@@ -4209,7 +4641,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "mehmet-okur",
+          "chauncey-billups"
+        ],
         "branch_question_ids": [
           "bb-okur-2004",
           "bb-efes-2021",
@@ -4232,7 +4667,9 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "jerry-west"
+        ],
         "branch_question_ids": [
           "bb-efes-2021",
           "bb-celtics-8",
@@ -4280,7 +4717,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "lewis-hamilton",
+          "mick-schumacher",
+          "nurburgring"
+        ],
         "branch_question_ids": [
           "f13",
           "f1-most-titles",
@@ -4303,7 +4744,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "michael-schumacher",
+          "rubens-barrichello",
+          "hockenheimring"
+        ],
         "branch_question_ids": [
           "f1-most-titles",
           "f1-senna-titles",
@@ -4326,7 +4771,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "alain-prost",
+          "circuit-de-monaco"
+        ],
         "branch_question_ids": [
           "f1-senna-titles",
           "f1-fangio",
@@ -4378,7 +4826,9 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "bernardinho"
+        ],
         "branch_question_ids": [
           "vb-touches",
           "v1",
@@ -4472,7 +4922,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "zinedine-zidane",
+          "marco-materazzi",
+          "olympiastadion-berlin"
+        ],
         "branch_question_ids": [
           "fb-euro-2008-tr",
           "fb-euro-2008",
@@ -4495,7 +4949,9 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "johan-cruyff"
+        ],
         "branch_question_ids": [
           "fb-euro-2008",
           "fb-pl-first",
@@ -4518,7 +4974,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "cristiano-ronaldo",
+          "gianluigi-buffon"
+        ],
         "branch_question_ids": [
           "fb-pl-first",
           "fb-messi-bdo",
@@ -4566,7 +5025,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "kawhi-leonard",
+          "tim-duncan",
+          "at-t-center"
+        ],
         "branch_question_ids": [
           "bb-five",
           "bb-tr-2010",
@@ -4589,7 +5052,9 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "magic-johnson"
+        ],
         "branch_question_ids": [
           "bb-tr-2010",
           "bb-tr-2001",
@@ -4612,7 +5077,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "michael-jordan",
+          "magic-johnson",
+          "chicago-stadium"
+        ],
         "branch_question_ids": [
           "bb-tr-2001",
           "bb-hido-mip",
@@ -4660,7 +5129,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "stirling-moss",
+          "richie-ginther",
+          "circuit-de-monaco"
+        ],
         "branch_question_ids": [
           "f12",
           "f13",
@@ -4683,7 +5156,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "max-verstappen",
+          "sergio-perez",
+          "suzuka-international-racing-course"
+        ],
         "branch_question_ids": [
           "f13",
           "f1-most-titles",
@@ -4706,7 +5183,9 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "indianapolis-motor-speedway"
+        ],
         "branch_question_ids": [
           "f1-most-titles",
           "f1-senna-titles",
@@ -4754,7 +5233,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "stan-wawrinka",
+          "rafael-nadal",
+          "rod-laver-arena"
+        ],
         "branch_question_ids": [
           "tn-djokovic-gs",
           "tn-serena",
@@ -4777,7 +5260,11 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "jannik-sinner",
+          "daniil-medvedev",
+          "rod-laver-arena"
+        ],
         "branch_question_ids": [
           "tn-serena",
           "tn-graf-golden",
@@ -4800,7 +5287,10 @@
             "Bu hikaye içerik üretiminde (Faz 1) yazılacak: kaynaktan doğrulanmış kişi, mekân, dakika ve skorlarla."
           ]
         },
-        "image_ids": [],
+        "image_ids": [
+          "roger-federer",
+          "rafael-nadal"
+        ],
         "branch_question_ids": [
           "tn-graf-golden",
           "tn-becker",

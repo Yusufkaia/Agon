@@ -42,6 +42,7 @@ UA = "AgonImagePipeline/1.0 (https://commons.wikimedia.org/wiki/Commons:API)"
 
 WIDTHS = [480, 828, 1290]
 WEBP_QUALITY = 80
+BUDGET = {480: 60_000, 828: 130_000, 1290: 220_000}  # bytes per variant (test limit: 250 KB)
 PREVIEW_WIDTH = 20
 
 # docs/image-plan.md § 1 — anything else is rejected automatically.
@@ -108,6 +109,14 @@ def cmd_search(query: str, limit: int) -> None:
         print(f"{ok}{page['title']}  [{meta['license']}]  {meta['width']}x{meta['height']}  by {meta['author'][:40]}")
 
 
+REJECTED_JSON = Path(__file__).resolve().parent / "images" / "rejected.json"
+
+
+def _rejected() -> set[str]:
+    """Files a human marked wrong (wrong person, statue, namesake venue…): never pick again."""
+    return set(json.loads(REJECTED_JSON.read_text())) if REJECTED_JSON.exists() else set()
+
+
 def _load_sources() -> list[dict]:
     if SOURCES_JSON.exists():
         return json.loads(SOURCES_JSON.read_text())
@@ -172,7 +181,21 @@ def cmd_build() -> None:
             target = min(w, img.width)
             h = round(img.height * target / img.width)
             path = OUT_DIR / f"{s['id']}_w{w}.webp"
-            img.resize((target, h), Image.LANCZOS).save(path, "WEBP", quality=WEBP_QUALITY, method=6)
+            resized = img.resize((target, h), Image.LANCZOS)
+            # Size budget per width: start at WEBP_QUALITY, step down until it fits
+            # (busy crowd/track shots and tall portraits otherwise reach ~500 KB).
+            budget = BUDGET.get(w, 240_000)
+            q = WEBP_QUALITY
+            while True:
+                resized.save(path, "WEBP", quality=q, method=6)
+                if path.stat().st_size <= budget:
+                    break
+                if q > 60:
+                    q -= 5
+                else:  # quality floor reached: shrink by 10 % instead of blurring further
+                    target = round(target * 0.9)
+                    h = round(img.height * target / img.width)
+                    resized = img.resize((target, h), Image.LANCZOS)
             variants[str(target)] = str(path.relative_to(ROOT))
             total += path.stat().st_size
         ph = round(img.height * PREVIEW_WIDTH / img.width)
@@ -198,7 +221,8 @@ BAD_WORDS = ("via", "vista", "aerial", "skysat", "street", "road", "villino", "l
              "card", "flag", "map", "plan", "poster", "ticket", "coin", "banknote", "autograph",
              "drawing", "painting", "cartoon", "lego", "figure", "doll", "grave", "tomb",
              "graffiti", "socks", "museum", "musee", "museo", "torcedores", "fans", "supporters", "car", "helmet",
-             "wax", "tussauds", "sculpture", "bust", "plaque")
+             "wax", "tussauds", "sculpture", "bust", "plaque", "estatua", "szobra", "placa", "huellas",
+             "bridge", "advertisement", "suit", "concert", "tour", "accident", "crash", "red carpet")
 STOP = {"the", "of", "de", "la", "stadium", "stadyumu", "arena", "circuit", "park", "center", "centre",
         "court", "2008", "2016", "2019", "2023", "2024", "2021", "1950", "pole", "coach", "mercedes",
         "ferrari", "liverpool", "bulls", "cavaliers", "wimbledon", "real", "madrid", "atletico",
@@ -304,6 +328,8 @@ def _article_images(article: str, w: dict) -> list[tuple[float, str, dict]]:
                 out.append((lead + min(meta["width"], 4000) / 1000, page["title"], meta))
         if len(out) >= 4:
             break
+    rej = _rejected()
+    out = [o for o in out if o[1] not in rej]
     out.sort(key=lambda x: -x[0])
     return out
 
@@ -339,7 +365,8 @@ def _lead_candidate(w: dict) -> tuple[float, str, dict] | None:
                 meta["mime"] = page["imageinfo"][0].get("mime")
                 if (_allowed(meta["license"]) and meta["author"] and (meta["width"] or 0) >= 800
                         and meta["mime"] == "image/jpeg"):
-                    return (100.0, page["title"], meta)
+                    if page["title"] not in _rejected():
+                        return (100.0, page["title"], meta)
     return None
 
 
@@ -355,7 +382,7 @@ def _candidates(w: dict) -> list[tuple[float, str, dict]]:
         meta = _meta(page["imageinfo"][0])
         meta["mime"] = page["imageinfo"][0].get("mime")
         sc = _score(w, page["title"], meta)
-        if sc >= 0:
+        if sc >= 0 and page["title"] not in _rejected():
             out.append((sc, page["title"], meta))
     out.sort(key=lambda x: -x[0])
     return out
