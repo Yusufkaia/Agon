@@ -66,8 +66,11 @@ void main() {
       ((c[0]['stages'] as List)[0] as Map).remove('sources');
       expect(_validate(chapters: c).errors.join('\n'), contains('needs sources'));
       final d = _chapters();
-      final draft = (d[1]['stages'] as List)[0] as Map;
-      expect(draft['draft'], isTrue);
+      final draft = [
+        for (final c in d)
+          for (final st in (c as Map)['stages'] as List)
+            if ((st as Map)['draft'] == true) st,
+      ].first;
       draft.remove('sources');
       expect(_validate(chapters: d).errors, isEmpty);
     });
@@ -82,6 +85,21 @@ void main() {
       expect(all, contains('named people/venues'));
       expect(all, contains('no [[score:'));
       expect(all, contains('no [[time:'));
+    });
+
+    test('guess case facts must not reveal the athlete', () {
+      final cases = jsonDecode(_read('content_src/guess/cases.json')) as List;
+      (cases.first as Map)['fun_facts'] = {
+        'tr': ['Babası Cesare Maldini de kaptandı.'],
+      };
+      final r = validateContent(
+        chaptersJson: _read('assets/content/chapters.json'),
+        questionsJson: _read('assets/content/questions.json'),
+        quizzesJson: _read('assets/content/quizzes.json'),
+        imagesJson: _read('assets/content/images.json'),
+        guessCasesJson: jsonEncode(cases),
+      );
+      expect(r.errors.join('\n'), contains('reveals the name'));
     });
 
     test('chapter numbers must be continuous', () {

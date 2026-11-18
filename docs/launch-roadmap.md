@@ -45,7 +45,10 @@ Ayrıntı: [experience-plan.md](experience-plan.md)
 
 ### Faz 1 — İçerik üretimi (≈ 6 hafta, Faz 2 ile paralel)
 Haftalık hedef: 150 soru · 10 hikaye · 15 Guess dosyası · 35 görsel; çeviri bir hafta arkadan.
-- [ ] Hafta 1: Sezon 1 (bölüm 1–5, 15 hikaye) · 150 soru · 15 Guess · görseller
+- [~] Hafta 1 (2026-11-18): Bölüm 1–4 yayında (12 hikaye, ~1.500 kelime, kişi/mekân/skor vurgulu) · **122 soru** (hedef 150) · 10 paket dolu · **10 Tahmin kartı** (`content_src/guess/`, pakete girmez)
+  - [ ] Bölüm 5 (voleybol): skor/rakip ayrıntıları çevrimiçi doğrulanamadı → taslak
+  - [ ] Fotoğraflar: Commons erişimi kapalı (94 fotoğraflık liste hazır)
+  - [ ] Kaynak bağlantılarının açıldığı çevrimiçi kontrol edilmedi
 - [ ] Hafta 2: Sezon 2 (bölüm 6–10) · 150 soru · 15 Guess · 10 paket · Sezon 1 çevirisi
 - [ ] Hafta 3: Sezon 3 (bölüm 11–15) · 150 soru · 15 Guess · 15 paket · Sezon 2 çevirisi
 - [ ] Hafta 4: 150 soru · 15 Guess + 20 antrenman · 15 paket · 8 gündem kartı · Sezon 3 çevirisi

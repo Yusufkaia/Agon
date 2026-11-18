@@ -1,0 +1,620 @@
+[
+  {
+    "id": "paolo-maldini",
+    "display_name": "Paolo Maldini",
+    "aliases": [
+      "Il Capitano"
+    ],
+    "sport": "football",
+    "nationality": "Italy",
+    "birth_year": 1968,
+    "active": false,
+    "era": "1985–2009",
+    "positions": [
+      "Sol bek",
+      "Stoper"
+    ],
+    "clubs": [
+      {
+        "club": "AC Milan",
+        "from": 1985,
+        "to": 2009
+      }
+    ],
+    "national_team": "İtalya (126 maç)",
+    "trophies": [
+      {
+        "name": "Avrupa Kupası / Şampiyonlar Ligi",
+        "count": 5
+      },
+      {
+        "name": "Serie A",
+        "count": 7
+      }
+    ],
+    "individual_awards": [],
+    "key_stats": [
+      "Tüm profesyonel kariyeri tek kulüpte",
+      "1994 Dünya Kupası finalisti"
+    ],
+    "fun_facts": {
+      "tr": [
+        "Babası da aynı kulübün kaptanıydı ve daha sonra İtalya milli takımını çalıştırdı."
+      ]
+    },
+    "difficulty": "rookie",
+    "result_summary": {
+      "tr": "Tek kulüp efsanesi; Milan'la beş kez Avrupa şampiyonu savunmacı."
+    },
+    "image_id": "paolo-maldini",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paolo_Maldini"
+    ]
+  },
+  {
+    "id": "hakan-sukur",
+    "display_name": "Hakan Şükür",
+    "aliases": [
+      "Kral"
+    ],
+    "sport": "football",
+    "nationality": "Turkey",
+    "birth_year": 1971,
+    "active": false,
+    "era": "1987–2008",
+    "positions": [
+      "Santrfor"
+    ],
+    "clubs": [
+      {
+        "club": "Sakaryaspor",
+        "from": 1987,
+        "to": 1990
+      },
+      {
+        "club": "Bursaspor",
+        "from": 1990,
+        "to": 1992
+      },
+      {
+        "club": "Galatasaray",
+        "from": 1992,
+        "to": 1995
+      },
+      {
+        "club": "Torino",
+        "from": 1995,
+        "to": 1995
+      },
+      {
+        "club": "Galatasaray",
+        "from": 1995,
+        "to": 2000
+      },
+      {
+        "club": "Inter",
+        "from": 2000,
+        "to": 2001
+      },
+      {
+        "club": "Parma",
+        "from": 2001,
+        "to": 2002
+      },
+      {
+        "club": "Blackburn Rovers",
+        "from": 2002,
+        "to": 2003
+      },
+      {
+        "club": "Galatasaray",
+        "from": 2003,
+        "to": 2008
+      }
+    ],
+    "national_team": "Türkiye",
+    "trophies": [
+      {
+        "name": "UEFA Kupası",
+        "count": 1
+      }
+    ],
+    "individual_awards": [],
+    "key_stats": [
+      "Dünya Kupası tarihinin en hızlı golü (11 sn, 2002)",
+      "Türkiye milli takımının en golcü oyuncusu"
+    ],
+    "fun_facts": {
+      "tr": [
+        "2002 Dünya Kupası'nda üçüncü olan kadroda forvetti."
+      ]
+    },
+    "difficulty": "rookie",
+    "result_summary": {
+      "tr": "UEFA Kupası şampiyonu golcü, Dünya Kupası'nın en hızlı golünün sahibi."
+    },
+    "image_id": null,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hakan_Şükür"
+    ]
+  },
+  {
+    "id": "zinedine-zidane",
+    "display_name": "Zinedine Zidane",
+    "aliases": [
+      "Zizou"
+    ],
+    "sport": "football",
+    "nationality": "France",
+    "birth_year": 1972,
+    "active": false,
+    "era": "1989–2006",
+    "positions": [
+      "Ofansif orta saha"
+    ],
+    "clubs": [
+      {
+        "club": "Cannes",
+        "from": 1989,
+        "to": 1992
+      },
+      {
+        "club": "Bordeaux",
+        "from": 1992,
+        "to": 1996
+      },
+      {
+        "club": "Juventus",
+        "from": 1996,
+        "to": 2001
+      },
+      {
+        "club": "Real Madrid",
+        "from": 2001,
+        "to": 2006
+      }
+    ],
+    "national_team": "Fransa",
+    "trophies": [
+      {
+        "name": "Dünya Kupası",
+        "count": 1
+      },
+      {
+        "name": "Avrupa Şampiyonası",
+        "count": 1
+      },
+      {
+        "name": "Şampiyonlar Ligi",
+        "count": 1
+      }
+    ],
+    "individual_awards": [
+      {
+        "name": "Ballon d'Or",
+        "year": 1998
+      }
+    ],
+    "key_stats": [
+      "1998 Dünya Kupası finalinde iki kafa golü",
+      "2002 Şampiyonlar Ligi finalinde vole golü"
+    ],
+    "fun_facts": {
+      "tr": [
+        "Kariyerinin son maçı olan 2006 Dünya Kupası finalinde kırmızı kart gördü."
+      ]
+    },
+    "difficulty": "rookie",
+    "result_summary": {
+      "tr": "1998 Dünya Kupası'nı iki kafa golüyle kazandıran sihirbaz."
+    },
+    "image_id": null,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zinedine_Zidane"
+    ]
+  },
+  {
+    "id": "michael-jordan",
+    "display_name": "Michael Jordan",
+    "aliases": [
+      "MJ",
+      "Air Jordan"
+    ],
+    "sport": "basketball",
+    "nationality": "USA",
+    "birth_year": 1963,
+    "active": false,
+    "era": "1984–2003",
+    "positions": [
+      "Şutör guard"
+    ],
+    "clubs": [
+      {
+        "club": "Chicago Bulls",
+        "from": 1984,
+        "to": 1998
+      },
+      {
+        "club": "Washington Wizards",
+        "from": 2001,
+        "to": 2003
+      }
+    ],
+    "national_team": "ABD",
+    "trophies": [
+      {
+        "name": "NBA şampiyonluğu",
+        "count": 6
+      },
+      {
+        "name": "Olimpiyat altını",
+        "count": 2
+      }
+    ],
+    "individual_awards": [
+      {
+        "name": "NBA MVP",
+        "count": 5
+      },
+      {
+        "name": "Finaller MVP",
+        "count": 6
+      }
+    ],
+    "key_stats": [
+      "Kariyer sayı ortalaması rekoru (30,1)"
+    ],
+    "fun_facts": {
+      "tr": [
+        "1993'te basketbolu bırakıp bir süre beyzbol oynadı."
+      ]
+    },
+    "difficulty": "rookie",
+    "result_summary": {
+      "tr": "Altı NBA şampiyonluğu ve altı Finaller MVP'si."
+    },
+    "image_id": null,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michael_Jordan"
+    ]
+  },
+  {
+    "id": "hedo-turkoglu",
+    "display_name": "Hidayet Türkoğlu",
+    "aliases": [
+      "Hedo"
+    ],
+    "sport": "basketball",
+    "nationality": "Turkey",
+    "birth_year": 1979,
+    "active": false,
+    "era": "1995–2015",
+    "positions": [
+      "Forvet"
+    ],
+    "clubs": [
+      {
+        "club": "Efes Pilsen",
+        "from": 1995,
+        "to": 2000
+      },
+      {
+        "club": "Sacramento Kings",
+        "from": 2000,
+        "to": 2003
+      },
+      {
+        "club": "San Antonio Spurs",
+        "from": 2003,
+        "to": 2004
+      },
+      {
+        "club": "Orlando Magic",
+        "from": 2004,
+        "to": 2009
+      },
+      {
+        "club": "Toronto Raptors",
+        "from": 2009,
+        "to": 2010
+      },
+      {
+        "club": "Phoenix Suns",
+        "from": 2010,
+        "to": 2010
+      },
+      {
+        "club": "Orlando Magic",
+        "from": 2010,
+        "to": 2014
+      },
+      {
+        "club": "LA Clippers",
+        "from": 2014,
+        "to": 2015
+      }
+    ],
+    "national_team": "Türkiye",
+    "trophies": [],
+    "individual_awards": [
+      {
+        "name": "NBA En Çok Gelişen Oyuncu",
+        "year": 2008
+      }
+    ],
+    "key_stats": [
+      "2009 NBA Finalleri'nde Orlando'yla oynadı"
+    ],
+    "fun_facts": {
+      "tr": [
+        "2010 Dünya Şampiyonası'nda gümüş madalya alan 12 Dev Adam'ın lideriydi."
+      ]
+    },
+    "difficulty": "pro",
+    "result_summary": {
+      "tr": "NBA'in \"En Çok Gelişen Oyuncusu\", 12 Dev Adam'ın lideri."
+    },
+    "image_id": null,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hidayet_Türkoğlu"
+    ]
+  },
+  {
+    "id": "ayrton-senna",
+    "display_name": "Ayrton Senna",
+    "aliases": [],
+    "sport": "formula1",
+    "nationality": "Brazil",
+    "birth_year": 1960,
+    "active": false,
+    "era": "1984–1994",
+    "positions": [
+      "Pilot"
+    ],
+    "clubs": [
+      {
+        "club": "Toleman",
+        "from": 1984,
+        "to": 1984
+      },
+      {
+        "club": "Lotus",
+        "from": 1985,
+        "to": 1987
+      },
+      {
+        "club": "McLaren",
+        "from": 1988,
+        "to": 1993
+      },
+      {
+        "club": "Williams",
+        "from": 1994,
+        "to": 1994
+      }
+    ],
+    "national_team": "Brezilya",
+    "trophies": [
+      {
+        "name": "Dünya şampiyonluğu",
+        "count": 3
+      }
+    ],
+    "individual_awards": [],
+    "key_stats": [
+      "41 yarış galibiyeti",
+      "65 pole pozisyonu"
+    ],
+    "fun_facts": {
+      "tr": [
+        "Monaco Grand Prix'sini rekor altı kez kazandı."
+      ]
+    },
+    "difficulty": "pro",
+    "result_summary": {
+      "tr": "Üç kez dünya şampiyonu, Monaco'nun altı kez galibi."
+    },
+    "image_id": null,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ayrton_Senna"
+    ]
+  },
+  {
+    "id": "michael-schumacher",
+    "display_name": "Michael Schumacher",
+    "aliases": [
+      "Schumi"
+    ],
+    "sport": "formula1",
+    "nationality": "Germany",
+    "birth_year": 1969,
+    "active": false,
+    "era": "1991–2012",
+    "positions": [
+      "Pilot"
+    ],
+    "clubs": [
+      {
+        "club": "Jordan",
+        "from": 1991,
+        "to": 1991
+      },
+      {
+        "club": "Benetton",
+        "from": 1991,
+        "to": 1995
+      },
+      {
+        "club": "Ferrari",
+        "from": 1996,
+        "to": 2006
+      },
+      {
+        "club": "Mercedes",
+        "from": 2010,
+        "to": 2012
+      }
+    ],
+    "national_team": "Almanya",
+    "trophies": [
+      {
+        "name": "Dünya şampiyonluğu",
+        "count": 7
+      }
+    ],
+    "individual_awards": [],
+    "key_stats": [
+      "91 yarış galibiyeti",
+      "Ferrari'yle üst üste beş şampiyonluk (2000-2004)"
+    ],
+    "fun_facts": {
+      "tr": [
+        "İlk iki şampiyonluğunu Benetton'la kazandı."
+      ]
+    },
+    "difficulty": "rookie",
+    "result_summary": {
+      "tr": "Yedi kez dünya şampiyonu, Ferrari'nin efsanesi."
+    },
+    "image_id": null,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michael_Schumacher"
+    ]
+  },
+  {
+    "id": "roger-federer",
+    "display_name": "Roger Federer",
+    "aliases": [
+      "FedEx"
+    ],
+    "sport": "tennis",
+    "nationality": "Switzerland",
+    "birth_year": 1981,
+    "active": false,
+    "era": "1998–2022",
+    "positions": [
+      "Tekler"
+    ],
+    "clubs": [],
+    "national_team": "İsviçre",
+    "trophies": [
+      {
+        "name": "Grand Slam tekler",
+        "count": 20
+      },
+      {
+        "name": "Wimbledon",
+        "count": 8
+      },
+      {
+        "name": "Davis Kupası",
+        "count": 1
+      }
+    ],
+    "individual_awards": [],
+    "key_stats": [
+      "Tek elli backhand",
+      "237 hafta üst üste dünya bir numarası"
+    ],
+    "fun_facts": {
+      "tr": [
+        "2008 Pekin Olimpiyatları'nda çiftlerde altın madalya kazandı."
+      ]
+    },
+    "difficulty": "rookie",
+    "result_summary": {
+      "tr": "20 Grand Slam, 8 Wimbledon şampiyonluğu."
+    },
+    "image_id": null,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roger_Federer"
+    ]
+  },
+  {
+    "id": "serena-williams",
+    "display_name": "Serena Williams",
+    "aliases": [],
+    "sport": "tennis",
+    "nationality": "USA",
+    "birth_year": 1981,
+    "active": false,
+    "era": "1995–2022",
+    "positions": [
+      "Tekler",
+      "Çiftler"
+    ],
+    "clubs": [],
+    "national_team": "ABD",
+    "trophies": [
+      {
+        "name": "Grand Slam tekler",
+        "count": 23
+      },
+      {
+        "name": "Olimpiyat altını",
+        "count": 4
+      }
+    ],
+    "individual_awards": [],
+    "key_stats": [
+      "Açık dönemde en çok Grand Slam tekler şampiyonluğu (kadınlar)"
+    ],
+    "fun_facts": {
+      "tr": [
+        "Ablası Venus'le birlikte çiftlerde 14 Grand Slam kazandı."
+      ]
+    },
+    "difficulty": "rookie",
+    "result_summary": {
+      "tr": "Açık dönemin 23 Grand Slam'lık şampiyonu."
+    },
+    "image_id": null,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Serena_Williams"
+    ]
+  },
+  {
+    "id": "giba",
+    "display_name": "Giba",
+    "aliases": [
+      "Gilberto Godoy Filho"
+    ],
+    "sport": "volleyball",
+    "nationality": "Brazil",
+    "birth_year": 1976,
+    "active": false,
+    "era": "1995–2014",
+    "positions": [
+      "Smaçör"
+    ],
+    "clubs": [],
+    "national_team": "Brezilya",
+    "trophies": [
+      {
+        "name": "Olimpiyat altını",
+        "count": 1
+      },
+      {
+        "name": "Dünya Şampiyonası",
+        "count": 3
+      }
+    ],
+    "individual_awards": [],
+    "key_stats": [
+      "Atina 2004 olimpiyat şampiyonu"
+    ],
+    "fun_facts": {
+      "tr": [
+        "Gerçek adı Gilberto Amauri de Godoy Filho."
+      ]
+    },
+    "difficulty": "pro",
+    "result_summary": {
+      "tr": "Atina 2004 olimpiyat şampiyonu efsane smaçör."
+    },
+    "image_id": null,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Giba"
+    ]
+  }
+]

@@ -11,11 +11,11 @@ Oyunlaştırılmış spor bilgi yarışması — iOS için Flutter. Kullanıcıy
 - [docs/guess-backend.md](docs/guess-backend.md) — AI muhabir sunucu sözleşmesi, 4 koruma katmanı, tek soru kuralı
 
 ## Nerede kaldık (2026-11-18)
-- **D1–D5 ve Faz 0 tamamlandı.** Git deposu `main` dalında; her adım ayrı commit.
-- İçerik `assets/content/*.json` (Bölüm 1 gerçek + kaynaklı; 2–15 taslak). Doğrulayıcı: 0 hata, 19 uyarı (Faz 1 hedefleri). Çeviri kapsamı EN/DE %0.
-- Şu an **Pro sürüm** inşa ediliyor: `Entitlements.devUnlockAll = true`. Yanlış tahmin sonrası bekleme yok.
-- Görsel/UI testlerini kullanıcı yapar; bitiş raporundan sonra sıradaki fazı kullanıcı başlatır.
-- Sıradaki: **Faz 1 (içerik üretimi)** ve paralelinde Faz 2. Ağ açıkken Bölüm 1 için ek fotoğraflar (`tool/images.py`).
+- D1–D5 ve Faz 0 tamam. **Faz 1 · Hafta 1 kısmen tamam:** Bölüm 1–4 yayında (12 hikaye), 122 soru, 10 dolu quiz paketi, 10 Tahmin kartı (`content_src/guess/cases.json`, sunucu için; pakete girmez).
+- Açık: Bölüm 5 (voleybol) taslak — final skorları/rakipler çevrimiçi doğrulanmadan yazılmayacak. Fotoğraflar ve kaynak linkleri ağ kapalı olduğu için kontrol edilmedi.
+- Kural: yalnız emin olunan olgular yazılır; emin olunmayan taslak kalır ve raporda söylenir.
+- Şu an **Pro sürüm** inşa ediliyor: `Entitlements.devUnlockAll = true`. Görsel/UI testlerini kullanıcı yapar.
+- Sıradaki: Hafta 1'in kalanı (Bölüm 5, ~30 soru, fotoğraflar) → Hafta 2 (Sezon 2: Bölüm 6–10).
 
 ## Proje bilgisi
 - Flutter 3.50 (Homebrew), yalnızca iOS. Material importu `package:material_ui/material_ui.dart` (`flutter/material.dart` değil).

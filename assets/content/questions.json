@@ -541,5 +541,1791 @@
       "tr": "Solskjær 90+3. dakikada attı."
     },
     "source": "https://en.wikipedia.org/wiki/1999_UEFA_Champions_League_final"
+  },
+  {
+    "id": "ch2-s1-q1",
+    "sport": "basketball",
+    "question": {
+      "tr": "Jordan'ın galibiyet şutu kaç saniye kala geldi?"
+    },
+    "options": {
+      "tr": [
+        "2,1 saniye",
+        "5,2 saniye",
+        "8,6 saniye",
+        "12 saniye"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/1998_NBA_Finals",
+    "explanation": {
+      "tr": "Şut 5,2 saniye kala ağları buldu: 87-86."
+    }
+  },
+  {
+    "id": "ch2-s1-q2",
+    "sport": "basketball",
+    "question": {
+      "tr": "Jordan son hücumdan önce topu hangi oyuncudan çaldı?"
+    },
+    "options": {
+      "tr": [
+        "John Stockton",
+        "Jeff Hornacek",
+        "Karl Malone",
+        "Bryon Russell"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/1998_NBA_Finals"
+  },
+  {
+    "id": "ch2-s1-q3",
+    "sport": "basketball",
+    "question": {
+      "tr": "Son şutta Jordan'ı savunan oyuncu kimdi?"
+    },
+    "options": {
+      "tr": [
+        "Bryon Russell",
+        "Karl Malone",
+        "Greg Ostertag",
+        "Shandon Anderson"
+      ]
+    },
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/1998_NBA_Finals"
+  },
+  {
+    "id": "ch2-s1-q4",
+    "sport": "basketball",
+    "question": {
+      "tr": "1998'de Chicago Bulls'un başantrenörü kimdi?"
+    },
+    "options": {
+      "tr": [
+        "Pat Riley",
+        "Phil Jackson",
+        "Jerry Sloan",
+        "Doug Collins"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/1998_NBA_Finals"
+  },
+  {
+    "id": "ch2-s2-q1",
+    "sport": "basketball",
+    "question": {
+      "tr": "Wilt Chamberlain 100 sayıyı hangi takıma karşı attı?"
+    },
+    "options": {
+      "tr": [
+        "Boston Celtics",
+        "New York Knicks",
+        "Los Angeles Lakers",
+        "Detroit Pistons"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Wilt_Chamberlain%27s_100-point_game"
+  },
+  {
+    "id": "ch2-s2-q2",
+    "sport": "basketball",
+    "question": {
+      "tr": "Chamberlain'in 100 sayı attığı maç kaç kaç bitti?"
+    },
+    "options": {
+      "tr": [
+        "150-140",
+        "169-147",
+        "158-141",
+        "172-160"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Wilt_Chamberlain%27s_100-point_game",
+    "explanation": {
+      "tr": "Philadelphia Warriors 169-147 kazandı."
+    }
+  },
+  {
+    "id": "ch2-s2-q3",
+    "sport": "basketball",
+    "question": {
+      "tr": "Maç hangi salonda oynandı?"
+    },
+    "options": {
+      "tr": [
+        "Madison Square Garden",
+        "Hersheypark Arena",
+        "The Spectrum",
+        "Boston Garden"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Wilt_Chamberlain%27s_100-point_game",
+    "explanation": {
+      "tr": "Warriors o maçı Hershey kasabasında oynadı."
+    }
+  },
+  {
+    "id": "ch2-s2-q4",
+    "sport": "basketball",
+    "question": {
+      "tr": "Chamberlain o gece 32 serbest atışın kaçını attı?"
+    },
+    "options": {
+      "tr": [
+        "16",
+        "22",
+        "28",
+        "32"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Wilt_Chamberlain%27s_100-point_game",
+    "explanation": {
+      "tr": "Normalde zayıf olduğu serbest atışta 28/32 yaptı."
+    }
+  },
+  {
+    "id": "ch2-s3-q1",
+    "sport": "basketball",
+    "question": {
+      "tr": "Cleveland seride kaç kaç gerideyken dönüş başladı?"
+    },
+    "options": {
+      "tr": [
+        "0-2",
+        "1-3",
+        "2-3",
+        "0-3"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/2016_NBA_Finals",
+    "explanation": {
+      "tr": "Finaller tarihinde 1-3 geriden dönen ilk takım oldu."
+    }
+  },
+  {
+    "id": "ch2-s3-q2",
+    "sport": "basketball",
+    "question": {
+      "tr": "Kyrie Irving son dakikadaki üçlüğü kimin üzerinden attı?"
+    },
+    "options": {
+      "tr": [
+        "Klay Thompson",
+        "Draymond Green",
+        "Stephen Curry",
+        "Andre Iguodala"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/2016_NBA_Finals"
+  },
+  {
+    "id": "ch2-s3-q3",
+    "sport": "basketball",
+    "question": {
+      "tr": "LeBron James'in ünlü blokladığı oyuncu kimdi?"
+    },
+    "options": {
+      "tr": [
+        "Andre Iguodala",
+        "Stephen Curry",
+        "Harrison Barnes",
+        "Shaun Livingston"
+      ]
+    },
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/2016_NBA_Finals",
+    "explanation": {
+      "tr": "Blok 1:50 kala, skor 89-89'ken geldi."
+    }
+  },
+  {
+    "id": "ch2-s3-q4",
+    "sport": "basketball",
+    "question": {
+      "tr": "Warriors 2015-16 normal sezonunu kaç galibiyetle bitirdi?"
+    },
+    "options": {
+      "tr": [
+        "67",
+        "70",
+        "72",
+        "73"
+      ]
+    },
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Golden_State_Warriors_season",
+    "explanation": {
+      "tr": "73-9 ile NBA normal sezon rekoru."
+    }
+  },
+  {
+    "id": "ch3-s1-q1",
+    "sport": "formula1",
+    "question": {
+      "tr": "F1 Dünya Şampiyonası'nın ilk yarışı hangi pistte koşuldu?"
+    },
+    "options": {
+      "tr": [
+        "Monza",
+        "Monaco",
+        "Silverstone",
+        "Spa-Francorchamps"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/1950_British_Grand_Prix",
+    "explanation": {
+      "tr": "13 Mayıs 1950, İngiltere Grand Prix'si."
+    }
+  },
+  {
+    "id": "ch3-s1-q2",
+    "sport": "formula1",
+    "question": {
+      "tr": "Formula 1'in ilk dünya şampiyonu kimdir?"
+    },
+    "options": {
+      "tr": [
+        "Juan Manuel Fangio",
+        "Giuseppe Farina",
+        "Alberto Ascari",
+        "Luigi Fagioli"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/1950_Formula_One_season"
+  },
+  {
+    "id": "ch3-s1-q3",
+    "sport": "formula1",
+    "question": {
+      "tr": "1950'deki ilk yarışta podyumun tamamını hangi marka aldı?"
+    },
+    "options": {
+      "tr": [
+        "Ferrari",
+        "Maserati",
+        "Alfa Romeo",
+        "Mercedes"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/1950_British_Grand_Prix"
+  },
+  {
+    "id": "ch3-s1-q4",
+    "sport": "formula1",
+    "question": {
+      "tr": "İlk F1 yarışını tribünden izleyen hükümdar kimdi?"
+    },
+    "options": {
+      "tr": [
+        "Kral V. George",
+        "Kral VI. George",
+        "Kraliçe II. Elizabeth",
+        "Kral VIII. Edward"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/1950_British_Grand_Prix"
+  },
+  {
+    "id": "ch3-s2-q1",
+    "sport": "formula1",
+    "question": {
+      "tr": "Senna Donington 1993'ün ilk turunda kaç pilotu geçti?"
+    },
+    "options": {
+      "tr": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/1993_European_Grand_Prix",
+    "explanation": {
+      "tr": "Schumacher, Wendlinger, Hill ve Prost."
+    }
+  },
+  {
+    "id": "ch3-s2-q2",
+    "sport": "formula1",
+    "question": {
+      "tr": "Senna 1993'te hangi takımla yarışıyordu?"
+    },
+    "options": {
+      "tr": [
+        "Williams",
+        "McLaren",
+        "Benetton",
+        "Ferrari"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/1993_European_Grand_Prix"
+  },
+  {
+    "id": "ch3-s2-q3",
+    "sport": "formula1",
+    "question": {
+      "tr": "Donington 1993'te ikinci gelen pilot kimdi?"
+    },
+    "options": {
+      "tr": [
+        "Alain Prost",
+        "Michael Schumacher",
+        "Damon Hill",
+        "Rubens Barrichello"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/1993_European_Grand_Prix",
+    "explanation": {
+      "tr": "Hill, Senna'nın bir tur gerisinde kaldı."
+    }
+  },
+  {
+    "id": "ch3-s3-q1",
+    "sport": "formula1",
+    "question": {
+      "tr": "Hamilton 2008 şampiyonluğunu kaç puan farkla kazandı?"
+    },
+    "options": {
+      "tr": [
+        "1",
+        "2",
+        "5",
+        "7"
+      ]
+    },
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/2008_Brazilian_Grand_Prix",
+    "explanation": {
+      "tr": "Hamilton 98, Massa 97 puan."
+    }
+  },
+  {
+    "id": "ch3-s3-q2",
+    "sport": "formula1",
+    "question": {
+      "tr": "Hamilton son turda kimi geçerek beşinci oldu?"
+    },
+    "options": {
+      "tr": [
+        "Sebastian Vettel",
+        "Timo Glock",
+        "Nick Heidfeld",
+        "Jarno Trulli"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/2008_Brazilian_Grand_Prix"
+  },
+  {
+    "id": "ch3-s3-q3",
+    "sport": "formula1",
+    "question": {
+      "tr": "2008 Brezilya Grand Prix'sini kim kazandı?"
+    },
+    "options": {
+      "tr": [
+        "Lewis Hamilton",
+        "Fernando Alonso",
+        "Kimi Räikkönen",
+        "Felipe Massa"
+      ]
+    },
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/2008_Brazilian_Grand_Prix"
+  },
+  {
+    "id": "ch3-s3-q4",
+    "sport": "formula1",
+    "question": {
+      "tr": "Interlagos pisti hangi şehirdedir?"
+    },
+    "options": {
+      "tr": [
+        "Rio de Janeiro",
+        "São Paulo",
+        "Buenos Aires",
+        "Brasília"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Interlagos_Circuit"
+  },
+  {
+    "id": "ch4-s1-q1",
+    "sport": "tennis",
+    "question": {
+      "tr": "Wimbledon 2008 finalinin beşinci seti kaç kaç bitti?"
+    },
+    "options": {
+      "tr": [
+        "7-5",
+        "8-6",
+        "9-7",
+        "10-8"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/2008_Wimbledon_Championships_%E2%80%93_Men%27s_singles_final"
+  },
+  {
+    "id": "ch4-s1-q2",
+    "sport": "tennis",
+    "question": {
+      "tr": "Federer 2008 finaline kadar Wimbledon'ı kaç yıl üst üste kazanmıştı?"
+    },
+    "options": {
+      "tr": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/2008_Wimbledon_Championships_%E2%80%93_Men%27s_singles_final",
+    "explanation": {
+      "tr": "2003-2007 arası beş kez üst üste."
+    }
+  },
+  {
+    "id": "ch4-s1-q3",
+    "sport": "tennis",
+    "question": {
+      "tr": "2008 Wimbledon finali yaklaşık ne kadar sürdü?"
+    },
+    "options": {
+      "tr": [
+        "3 sa 30 dk",
+        "4 sa 15 dk",
+        "4 sa 48 dk",
+        "5 sa 30 dk"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/2008_Wimbledon_Championships_%E2%80%93_Men%27s_singles_final"
+  },
+  {
+    "id": "ch4-s1-q4",
+    "sport": "tennis",
+    "question": {
+      "tr": "Wimbledon finalleri hangi kortta oynanır?"
+    },
+    "options": {
+      "tr": [
+        "Court 1",
+        "Centre Court",
+        "Court 18",
+        "No. 2 Court"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Centre_Court"
+  },
+  {
+    "id": "ch4-s2-q1",
+    "sport": "tennis",
+    "question": {
+      "tr": "Isner–Mahut maçı toplam ne kadar sürdü?"
+    },
+    "options": {
+      "tr": [
+        "7 sa 2 dk",
+        "9 sa 30 dk",
+        "11 sa 5 dk",
+        "13 sa 40 dk"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Isner%E2%80%93Mahut_match_at_the_2010_Wimbledon_Championships"
+  },
+  {
+    "id": "ch4-s2-q2",
+    "sport": "tennis",
+    "question": {
+      "tr": "Isner–Mahut maçının beşinci seti kaç kaç bitti?"
+    },
+    "options": {
+      "tr": [
+        "59-57",
+        "70-68",
+        "68-66",
+        "47-45"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Isner%E2%80%93Mahut_match_at_the_2010_Wimbledon_Championships"
+  },
+  {
+    "id": "ch4-s2-q3",
+    "sport": "tennis",
+    "question": {
+      "tr": "Wimbledon'ın skor tabelası hangi skorda dondu?"
+    },
+    "options": {
+      "tr": [
+        "39-39",
+        "47-47",
+        "59-59",
+        "64-64"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Isner%E2%80%93Mahut_match_at_the_2010_Wimbledon_Championships"
+  },
+  {
+    "id": "ch4-s2-q4",
+    "sport": "tennis",
+    "question": {
+      "tr": "Nicolas Mahut hangi ülkenin oyuncusudur?"
+    },
+    "options": {
+      "tr": [
+        "Belçika",
+        "İsviçre",
+        "Fransa",
+        "Kanada"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Isner%E2%80%93Mahut_match_at_the_2010_Wimbledon_Championships"
+  },
+  {
+    "id": "ch4-s3-q1",
+    "sport": "tennis",
+    "question": {
+      "tr": "Federer 2019 finalinde kaç şampiyonluk puanı kaçırdı?"
+    },
+    "options": {
+      "tr": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/2019_Wimbledon_Championships_%E2%80%93_Men%27s_singles_final",
+    "explanation": {
+      "tr": "Beşinci sette 8-7, kendi servisinde."
+    }
+  },
+  {
+    "id": "ch4-s3-q2",
+    "sport": "tennis",
+    "question": {
+      "tr": "2019 finalinin beşinci set tie-break'i hangi skorda oynandı?"
+    },
+    "options": {
+      "tr": [
+        "6-6",
+        "10-10",
+        "12-12",
+        "15-15"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/2019_Wimbledon_Championships_%E2%80%93_Men%27s_singles_final"
+  },
+  {
+    "id": "ch4-s3-q3",
+    "sport": "tennis",
+    "question": {
+      "tr": "Wimbledon 2019 erkekler finalini kim kazandı?"
+    },
+    "options": {
+      "tr": [
+        "Roger Federer",
+        "Rafael Nadal",
+        "Novak Djokovic",
+        "Andy Murray"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/2019_Wimbledon_Championships_%E2%80%93_Men%27s_singles_final"
+  },
+  {
+    "id": "ch4-s3-q4",
+    "sport": "tennis",
+    "question": {
+      "tr": "2019 Wimbledon finali ne kadar sürdü?"
+    },
+    "options": {
+      "tr": [
+        "3 sa 45 dk",
+        "4 sa 20 dk",
+        "4 sa 57 dk",
+        "5 sa 30 dk"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/2019_Wimbledon_Championships_%E2%80%93_Men%27s_singles_final",
+    "explanation": {
+      "tr": "Wimbledon tarihinin en uzun finali."
+    }
+  },
+  {
+    "id": "fb-wc-1930",
+    "sport": "football",
+    "question": {
+      "tr": "İlk Dünya Kupası'nı hangi ülke kazandı?"
+    },
+    "options": {
+      "tr": [
+        "Brezilya",
+        "İtalya",
+        "Uruguay",
+        "Arjantin"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup",
+    "explanation": {
+      "tr": "1930'da ev sahibi Uruguay, finalde Arjantin'i 4-2 yendi."
+    },
+    "difficulty": "rookie"
+  },
+  {
+    "id": "fb-wc-most",
+    "sport": "football",
+    "question": {
+      "tr": "Dünya Kupası'nı en çok kazanan ülke hangisi?"
+    },
+    "options": {
+      "tr": [
+        "Almanya",
+        "İtalya",
+        "Brezilya",
+        "Arjantin"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/FIFA_World_Cup",
+    "explanation": {
+      "tr": "Brezilya beş kez kazandı."
+    },
+    "difficulty": "rookie"
+  },
+  {
+    "id": "fb-wc-2022",
+    "sport": "football",
+    "question": {
+      "tr": "2022 Dünya Kupası'nı hangi ülke kazandı?"
+    },
+    "options": {
+      "tr": [
+        "Fransa",
+        "Arjantin",
+        "Hırvatistan",
+        "Fas"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_final",
+    "explanation": {
+      "tr": "Finalde Fransa ile 3-3, penaltılarda 4-2."
+    },
+    "difficulty": "rookie"
+  },
+  {
+    "id": "fb-wc-pele",
+    "sport": "football",
+    "question": {
+      "tr": "Pelé kaç kez Dünya Kupası kazandı?"
+    },
+    "options": {
+      "tr": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Pel%C3%A9",
+    "explanation": {
+      "tr": "1958, 1962 ve 1970."
+    },
+    "difficulty": "pro"
+  },
+  {
+    "id": "fb-wc-2014",
+    "sport": "football",
+    "question": {
+      "tr": "2014 Dünya Kupası finalinde galibiyet golünü kim attı?"
+    },
+    "options": {
+      "tr": [
+        "Thomas Müller",
+        "Miroslav Klose",
+        "Mario Götze",
+        "André Schürrle"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_final",
+    "explanation": {
+      "tr": "113. dakikada, Maracanã'da."
+    },
+    "difficulty": "pro"
+  },
+  {
+    "id": "fb-tr-2002",
+    "sport": "football",
+    "question": {
+      "tr": "Türkiye 2002 Dünya Kupası'nı kaçıncı sırada bitirdi?"
+    },
+    "options": {
+      "tr": [
+        "Dördüncü",
+        "Üçüncü",
+        "İkinci",
+        "Çeyrek finalist"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup",
+    "explanation": {
+      "tr": "Üçüncülük maçında Güney Kore'yi 3-2 yendi."
+    },
+    "difficulty": "rookie"
+  },
+  {
+    "id": "fb-tr-hakan",
+    "sport": "football",
+    "question": {
+      "tr": "Dünya Kupası tarihinin en hızlı golü kime ait?"
+    },
+    "options": {
+      "tr": [
+        "Hakan Şükür",
+        "Clint Dempsey",
+        "Bryan Robson",
+        "Václav Mašek"
+      ]
+    },
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Hakan_%C5%9E%C3%BCk%C3%BCr",
+    "explanation": {
+      "tr": "2002'de Güney Kore'ye 11. saniyede."
+    },
+    "difficulty": "pro"
+  },
+  {
+    "id": "fb-gs-2000",
+    "sport": "football",
+    "question": {
+      "tr": "Galatasaray 2000 UEFA Kupası finalinde hangi takımı yendi?"
+    },
+    "options": {
+      "tr": [
+        "Leeds United",
+        "Arsenal",
+        "Real Madrid",
+        "Parma"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/2000_UEFA_Cup_final",
+    "explanation": {
+      "tr": "Kopenhag'da 0-0, penaltılarda 4-1."
+    },
+    "difficulty": "rookie"
+  },
+  {
+    "id": "fb-euro-2008-tr",
+    "sport": "football",
+    "question": {
+      "tr": "Türkiye EURO 2008'de hangi turda elendi?"
+    },
+    "options": {
+      "tr": [
+        "Grup aşaması",
+        "Çeyrek final",
+        "Yarı final",
+        "Final"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2008",
+    "explanation": {
+      "tr": "Yarı finalde Almanya'ya 3-2 yenildi."
+    },
+    "difficulty": "pro"
+  },
+  {
+    "id": "fb-euro-2008",
+    "sport": "football",
+    "question": {
+      "tr": "EURO 2008'i hangi ülke kazandı?"
+    },
+    "options": {
+      "tr": [
+        "Almanya",
+        "İspanya",
+        "Rusya",
+        "Hollanda"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2008_final",
+    "difficulty": "rookie"
+  },
+  {
+    "id": "fb-pl-first",
+    "sport": "football",
+    "question": {
+      "tr": "Premier Lig'in ilk şampiyonu (1992-93) hangi takım?"
+    },
+    "options": {
+      "tr": [
+        "Arsenal",
+        "Blackburn Rovers",
+        "Manchester United",
+        "Liverpool"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/1992%E2%80%9393_Premier_League",
+    "difficulty": "pro"
+  },
+  {
+    "id": "fb-messi-bdo",
+    "sport": "football",
+    "question": {
+      "tr": "Lionel Messi kaç kez Ballon d'Or kazandı?"
+    },
+    "options": {
+      "tr": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    },
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Lionel_Messi",
+    "explanation": {
+      "tr": "Sonuncusu 2023'te."
+    },
+    "difficulty": "pro"
+  },
+  {
+    "id": "fb-ucl-top",
+    "sport": "football",
+    "question": {
+      "tr": "Şampiyonlar Ligi tarihinin en golcü oyuncusu kim?"
+    },
+    "options": {
+      "tr": [
+        "Lionel Messi",
+        "Cristiano Ronaldo",
+        "Robert Lewandowski",
+        "Karim Benzema"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/List_of_UEFA_Champions_League_top_scorers",
+    "difficulty": "rookie"
+  },
+  {
+    "id": "fb-maracana",
+    "sport": "football",
+    "question": {
+      "tr": "Maracanã Stadyumu hangi şehirdedir?"
+    },
+    "options": {
+      "tr": [
+        "São Paulo",
+        "Buenos Aires",
+        "Rio de Janeiro",
+        "Montevideo"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Maracan%C3%A3_Stadium",
+    "difficulty": "rookie"
+  },
+  {
+    "id": "fb-azteca",
+    "sport": "football",
+    "question": {
+      "tr": "1970 Dünya Kupası finali hangi stadyumda oynandı?"
+    },
+    "options": {
+      "tr": [
+        "Estadio Azteca",
+        "Wembley",
+        "Maracanã",
+        "Santiago Bernabéu"
+      ]
+    },
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_final",
+    "explanation": {
+      "tr": "Brezilya İtalya'yı 4-1 yendi."
+    },
+    "difficulty": "pro"
+  },
+  {
+    "id": "fb-penalty",
+    "sport": "football",
+    "question": {
+      "tr": "Futbolda penaltı noktası kaleye yaklaşık kaç metredir?"
+    },
+    "options": {
+      "tr": [
+        "9 metre",
+        "11 metre",
+        "13 metre",
+        "16,5 metre"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)",
+    "explanation": {
+      "tr": "12 yarda, yaklaşık 11 metre."
+    },
+    "difficulty": "rookie"
+  },
+  {
+    "id": "fb-invincibles-coach",
+    "sport": "football",
+    "question": {
+      "tr": "Arsenal'in yenilmez 2003-04 takımının teknik direktörü kimdi?"
+    },
+    "options": {
+      "tr": [
+        "George Graham",
+        "Arsène Wenger",
+        "Mikel Arteta",
+        "Bruce Rioch"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/The_Invincibles_(football)",
+    "difficulty": "rookie"
+  },
+  {
+    "id": "fb-barca-2009",
+    "sport": "football",
+    "question": {
+      "tr": "Barcelona 2009 Şampiyonlar Ligi finalinde kimi yendi?"
+    },
+    "options": {
+      "tr": [
+        "Chelsea",
+        "Manchester United",
+        "Arsenal",
+        "Bayern Münih"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/2009_UEFA_Champions_League_final",
+    "explanation": {
+      "tr": "Roma'da 2-0; goller Eto'o ve Messi'den."
+    },
+    "difficulty": "pro"
+  },
+  {
+    "id": "fb-zidane-2006",
+    "sport": "football",
+    "question": {
+      "tr": "Zidane 2006 Dünya Kupası finalinde hangi rakibe kafa attı?"
+    },
+    "options": {
+      "tr": [
+        "Fabio Cannavaro",
+        "Marco Materazzi",
+        "Gennaro Gattuso",
+        "Andrea Pirlo"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_final",
+    "explanation": {
+      "tr": "Uzatmada kırmızı kart gördü."
+    },
+    "difficulty": "pro"
+  },
+  {
+    "id": "fb-maldini-club",
+    "sport": "football",
+    "question": {
+      "tr": "Paolo Maldini tüm kariyerini hangi kulüpte geçirdi?"
+    },
+    "options": {
+      "tr": [
+        "Inter",
+        "Juventus",
+        "AC Milan",
+        "Roma"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Paolo_Maldini",
+    "difficulty": "rookie"
+  },
+  {
+    "id": "bb-jordan-titles",
+    "sport": "basketball",
+    "question": {
+      "tr": "Michael Jordan kaç NBA şampiyonluğu kazandı?"
+    },
+    "options": {
+      "tr": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Michael_Jordan",
+    "difficulty": "rookie"
+  },
+  {
+    "id": "bb-kareem-mvp",
+    "sport": "basketball",
+    "question": {
+      "tr": "En çok NBA MVP ödülü kazanan oyuncu kim?"
+    },
+    "options": {
+      "tr": [
+        "Michael Jordan",
+        "LeBron James",
+        "Kareem Abdul-Jabbar",
+        "Bill Russell"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/NBA_Most_Valuable_Player_Award",
+    "explanation": {
+      "tr": "Altı kez."
+    },
+    "difficulty": "pro"
+  },
+  {
+    "id": "bb-kobe-81",
+    "sport": "basketball",
+    "question": {
+      "tr": "Kobe Bryant 2006'da tek maçta kaç sayı attı?"
+    },
+    "options": {
+      "tr": [
+        "62",
+        "71",
+        "81",
+        "100"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Kobe_Bryant%27s_81-point_game",
+    "explanation": {
+      "tr": "Toronto Raptors'a karşı."
+    },
+    "difficulty": "pro"
+  },
+  {
+    "id": "bb-five",
+    "sport": "basketball",
+    "question": {
+      "tr": "Basketbolda bir takım sahada kaç oyuncuyla oynar?"
+    },
+    "options": {
+      "tr": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Basketball",
+    "difficulty": "rookie"
+  },
+  {
+    "id": "bb-tr-2010",
+    "sport": "basketball",
+    "question": {
+      "tr": "Türkiye 2010 Dünya Şampiyonası finalinde kime yenildi?"
+    },
+    "options": {
+      "tr": [
+        "Sırbistan",
+        "İspanya",
+        "Litvanya",
+        "ABD"
+      ]
+    },
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/2010_FIBA_World_Championship",
+    "explanation": {
+      "tr": "İstanbul'da 81-64."
+    },
+    "difficulty": "pro"
+  },
+  {
+    "id": "bb-tr-2001",
+    "sport": "basketball",
+    "question": {
+      "tr": "12 Dev Adam EuroBasket 2001'de hangi madalyayı aldı?"
+    },
+    "options": {
+      "tr": [
+        "Altın",
+        "Gümüş",
+        "Bronz",
+        "Madalya alamadı"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/EuroBasket_2001",
+    "explanation": {
+      "tr": "İstanbul'daki finalde Yugoslavya'ya yenildi."
+    },
+    "difficulty": "rookie"
+  },
+  {
+    "id": "bb-hido-mip",
+    "sport": "basketball",
+    "question": {
+      "tr": "Hidayet Türkoğlu 2008'de hangi NBA ödülünü kazandı?"
+    },
+    "options": {
+      "tr": [
+        "Yılın Çaylağı",
+        "En Çok Gelişen Oyuncu",
+        "Altıncı Adam",
+        "Yılın Savunmacısı"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Hedo_T%C3%BCrko%C4%9Flu",
+    "explanation": {
+      "tr": "Orlando Magic formasıyla."
+    },
+    "difficulty": "pro"
+  },
+  {
+    "id": "bb-okur-2004",
+    "sport": "basketball",
+    "question": {
+      "tr": "Mehmet Okur 2004'te hangi takımla NBA şampiyonu oldu?"
+    },
+    "options": {
+      "tr": [
+        "Utah Jazz",
+        "Detroit Pistons",
+        "San Antonio Spurs",
+        "LA Lakers"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Mehmet_Okur",
+    "difficulty": "pro"
+  },
+  {
+    "id": "bb-efes-2021",
+    "sport": "basketball",
+    "question": {
+      "tr": "Anadolu Efes 2021 EuroLeague finalinde hangi takımı yendi?"
+    },
+    "options": {
+      "tr": [
+        "Real Madrid",
+        "CSKA Moskova",
+        "Barcelona",
+        "Olympiakos"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/2021_EuroLeague_Final_Four",
+    "explanation": {
+      "tr": "Köln'deki Final Four'da."
+    },
+    "difficulty": "pro"
+  },
+  {
+    "id": "bb-celtics-8",
+    "sport": "basketball",
+    "question": {
+      "tr": "Boston Celtics 1959-1966 arasında üst üste kaç şampiyonluk kazandı?"
+    },
+    "options": {
+      "tr": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    },
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Boston_Celtics",
+    "explanation": {
+      "tr": "Bill Russell ve Red Auerbach dönemi."
+    },
+    "difficulty": "legend"
+  },
+  {
+    "id": "bb-curry-402",
+    "sport": "basketball",
+    "question": {
+      "tr": "Stephen Curry 2015-16'da tek sezonda kaç üçlük attı?"
+    },
+    "options": {
+      "tr": [
+        "286",
+        "324",
+        "402",
+        "450"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Stephen_Curry",
+    "explanation": {
+      "tr": "NBA rekoru."
+    },
+    "difficulty": "legend"
+  },
+  {
+    "id": "bb-dream-team",
+    "sport": "basketball",
+    "question": {
+      "tr": "\"Rüya Takım\" hangi olimpiyatlarda yarıştı?"
+    },
+    "options": {
+      "tr": [
+        "Seul 1988",
+        "Barselona 1992",
+        "Atlanta 1996",
+        "Sidney 2000"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/1992_United_States_men%27s_Olympic_basketball_team",
+    "difficulty": "rookie"
+  },
+  {
+    "id": "f1-most-titles",
+    "sport": "formula1",
+    "question": {
+      "tr": "En çok F1 dünya şampiyonluğunu hangi iki pilot paylaşır?"
+    },
+    "options": {
+      "tr": [
+        "Senna ve Prost",
+        "Schumacher ve Hamilton",
+        "Fangio ve Vettel",
+        "Lauda ve Piquet"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers%27_Champions",
+    "explanation": {
+      "tr": "İkisi de yedişer kez."
+    },
+    "difficulty": "rookie"
+  },
+  {
+    "id": "f1-senna-titles",
+    "sport": "formula1",
+    "question": {
+      "tr": "Ayrton Senna kaç kez dünya şampiyonu oldu?"
+    },
+    "options": {
+      "tr": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Ayrton_Senna",
+    "explanation": {
+      "tr": "1988, 1990 ve 1991."
+    },
+    "difficulty": "pro"
+  },
+  {
+    "id": "f1-fangio",
+    "sport": "formula1",
+    "question": {
+      "tr": "Juan Manuel Fangio kaç kez dünya şampiyonu oldu?"
+    },
+    "options": {
+      "tr": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Juan_Manuel_Fangio",
+    "difficulty": "pro"
+  },
+  {
+    "id": "f1-istanbul-park",
+    "sport": "formula1",
+    "question": {
+      "tr": "Türkiye Grand Prix'sini üç kez üst üste kim kazandı?"
+    },
+    "options": {
+      "tr": [
+        "Kimi Räikkönen",
+        "Felipe Massa",
+        "Lewis Hamilton",
+        "Fernando Alonso"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Turkish_Grand_Prix",
+    "explanation": {
+      "tr": "2006, 2007 ve 2008."
+    },
+    "difficulty": "pro"
+  },
+  {
+    "id": "f1-verstappen-young",
+    "sport": "formula1",
+    "question": {
+      "tr": "F1'in en genç yarış galibi kimdir?"
+    },
+    "options": {
+      "tr": [
+        "Sebastian Vettel",
+        "Max Verstappen",
+        "Charles Leclerc",
+        "Lando Norris"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Max_Verstappen",
+    "explanation": {
+      "tr": "2016 İspanya Grand Prix'si, 18 yaşında."
+    },
+    "difficulty": "rookie"
+  },
+  {
+    "id": "f1-alonso",
+    "sport": "formula1",
+    "question": {
+      "tr": "Fernando Alonso dünya şampiyonluklarını hangi takımla kazandı?"
+    },
+    "options": {
+      "tr": [
+        "Ferrari",
+        "McLaren",
+        "Renault",
+        "Aston Martin"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Fernando_Alonso",
+    "explanation": {
+      "tr": "2005 ve 2006."
+    },
+    "difficulty": "pro"
+  },
+  {
+    "id": "f1-lauda-half",
+    "sport": "formula1",
+    "question": {
+      "tr": "Niki Lauda 1984 şampiyonluğunu ne farkla kazandı?"
+    },
+    "options": {
+      "tr": [
+        "Yarım puan",
+        "1 puan",
+        "3 puan",
+        "10 puan"
+      ]
+    },
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/1984_Formula_One_World_Championship",
+    "explanation": {
+      "tr": "Lauda 72, Prost 71,5."
+    },
+    "difficulty": "legend"
+  },
+  {
+    "id": "f1-hamilton-100",
+    "sport": "formula1",
+    "question": {
+      "tr": "100 F1 yarışı kazanan ilk pilot kim?"
+    },
+    "options": {
+      "tr": [
+        "Michael Schumacher",
+        "Lewis Hamilton",
+        "Max Verstappen",
+        "Sebastian Vettel"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Lewis_Hamilton",
+    "explanation": {
+      "tr": "2021 Rusya Grand Prix'si."
+    },
+    "difficulty": "rookie"
+  },
+  {
+    "id": "f1-suzuka-1989",
+    "sport": "formula1",
+    "question": {
+      "tr": "1989 Suzuka'da çarpışan McLaren takım arkadaşları kimlerdi?"
+    },
+    "options": {
+      "tr": [
+        "Senna ve Prost",
+        "Lauda ve Prost",
+        "Hakkinen ve Coulthard",
+        "Hamilton ve Alonso"
+      ]
+    },
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/1989_Japanese_Grand_Prix",
+    "difficulty": "pro"
+  },
+  {
+    "id": "f1-vettel",
+    "sport": "formula1",
+    "question": {
+      "tr": "Sebastian Vettel dört şampiyonluğunu hangi takımla kazandı?"
+    },
+    "options": {
+      "tr": [
+        "Ferrari",
+        "Toro Rosso",
+        "Red Bull",
+        "Aston Martin"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Sebastian_Vettel",
+    "explanation": {
+      "tr": "2010-2013 arası üst üste."
+    },
+    "difficulty": "rookie"
+  },
+  {
+    "id": "tn-nadal-rg",
+    "sport": "tennis",
+    "question": {
+      "tr": "Rafael Nadal Roland Garros'u kaç kez kazandı?"
+    },
+    "options": {
+      "tr": [
+        "10",
+        "12",
+        "13",
+        "14"
+      ]
+    },
+    "answer": 3,
+    "source": "https://en.wikipedia.org/wiki/Rafael_Nadal",
+    "explanation": {
+      "tr": "Rekor; sonuncusu 2022."
+    },
+    "difficulty": "pro"
+  },
+  {
+    "id": "tn-djokovic-gs",
+    "sport": "tennis",
+    "question": {
+      "tr": "En çok Grand Slam tekler şampiyonluğu olan erkek tenisçi kim?"
+    },
+    "options": {
+      "tr": [
+        "Roger Federer",
+        "Rafael Nadal",
+        "Novak Djokovic",
+        "Pete Sampras"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Novak_Djokovic",
+    "explanation": {
+      "tr": "24 Grand Slam."
+    },
+    "difficulty": "rookie"
+  },
+  {
+    "id": "tn-serena",
+    "sport": "tennis",
+    "question": {
+      "tr": "Serena Williams kaç Grand Slam tekler şampiyonluğu kazandı?"
+    },
+    "options": {
+      "tr": [
+        "18",
+        "20",
+        "23",
+        "24"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Serena_Williams",
+    "difficulty": "pro"
+  },
+  {
+    "id": "tn-graf-golden",
+    "sport": "tennis",
+    "question": {
+      "tr": "1988'de \"Altın Slam\"ı tamamlayan tenisçi kim?"
+    },
+    "options": {
+      "tr": [
+        "Martina Navratilova",
+        "Steffi Graf",
+        "Monica Seles",
+        "Chris Evert"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Steffi_Graf",
+    "explanation": {
+      "tr": "Dört Grand Slam ve Seul olimpiyat altını."
+    },
+    "difficulty": "pro"
+  },
+  {
+    "id": "tn-becker",
+    "sport": "tennis",
+    "question": {
+      "tr": "Wimbledon'ı kazanan en genç erkek tenisçi kim?"
+    },
+    "options": {
+      "tr": [
+        "Boris Becker",
+        "Björn Borg",
+        "Michael Chang",
+        "Pete Sampras"
+      ]
+    },
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Boris_Becker",
+    "explanation": {
+      "tr": "1985'te 17 yaşında."
+    },
+    "difficulty": "pro"
+  },
+  {
+    "id": "tn-usopen",
+    "sport": "tennis",
+    "question": {
+      "tr": "ABD Açık hangi şehirde oynanır?"
+    },
+    "options": {
+      "tr": [
+        "Los Angeles",
+        "New York",
+        "Miami",
+        "Chicago"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/US_Open_(tennis)",
+    "difficulty": "rookie"
+  },
+  {
+    "id": "tn-ao",
+    "sport": "tennis",
+    "question": {
+      "tr": "Avustralya Açık hangi şehirde oynanır?"
+    },
+    "options": {
+      "tr": [
+        "Sidney",
+        "Melbourne",
+        "Brisbane",
+        "Perth"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Australian_Open",
+    "difficulty": "rookie"
+  },
+  {
+    "id": "tn-love",
+    "sport": "tennis",
+    "question": {
+      "tr": "Tenis skorunda \"love\" neyi ifade eder?"
+    },
+    "options": {
+      "tr": [
+        "Sıfır",
+        "Beraberlik",
+        "Avantaj",
+        "Set puanı"
+      ]
+    },
+    "answer": 0,
+    "source": "https://en.wikipedia.org/wiki/Tennis_scoring_system",
+    "difficulty": "rookie"
+  },
+  {
+    "id": "tn-federer-wim",
+    "sport": "tennis",
+    "question": {
+      "tr": "Roger Federer Wimbledon'ı kaç kez kazandı?"
+    },
+    "options": {
+      "tr": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Roger_Federer",
+    "explanation": {
+      "tr": "Erkekler rekoru."
+    },
+    "difficulty": "rookie"
+  },
+  {
+    "id": "tn-slams",
+    "sport": "tennis",
+    "question": {
+      "tr": "Kaç Grand Slam turnuvası vardır?"
+    },
+    "options": {
+      "tr": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Grand_Slam_(tennis)",
+    "explanation": {
+      "tr": "Avustralya, Roland Garros, Wimbledon, ABD Açık."
+    },
+    "difficulty": "rookie"
+  },
+  {
+    "id": "vb-inventor",
+    "sport": "volleyball",
+    "question": {
+      "tr": "Voleybolu 1895'te kim icat etti?"
+    },
+    "options": {
+      "tr": [
+        "James Naismith",
+        "William G. Morgan",
+        "Walter Camp",
+        "Pierre de Coubertin"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/William_G._Morgan",
+    "explanation": {
+      "tr": "ABD, Holyoke (Massachusetts)."
+    },
+    "difficulty": "pro"
+  },
+  {
+    "id": "vb-fifth-set",
+    "sport": "volleyball",
+    "question": {
+      "tr": "Voleybolda beşinci (karar) seti kaç sayıda biter?"
+    },
+    "options": {
+      "tr": [
+        "11",
+        "15",
+        "21",
+        "25"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Volleyball",
+    "explanation": {
+      "tr": "İki sayı fark şartıyla."
+    },
+    "difficulty": "rookie"
+  },
+  {
+    "id": "vb-best-of",
+    "sport": "volleyball",
+    "question": {
+      "tr": "Voleybol maçını kazanmak için kaç set almak gerekir?"
+    },
+    "options": {
+      "tr": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Volleyball",
+    "explanation": {
+      "tr": "Beş setin üçü."
+    },
+    "difficulty": "rookie"
+  },
+  {
+    "id": "vb-net-men",
+    "sport": "volleyball",
+    "question": {
+      "tr": "Erkekler voleybolunda file yüksekliği kaç metredir?"
+    },
+    "options": {
+      "tr": [
+        "2,24 m",
+        "2,35 m",
+        "2,43 m",
+        "2,50 m"
+      ]
+    },
+    "answer": 2,
+    "source": "https://en.wikipedia.org/wiki/Volleyball",
+    "explanation": {
+      "tr": "Kadınlarda 2,24 m."
+    },
+    "difficulty": "pro"
+  },
+  {
+    "id": "vb-touches",
+    "sport": "volleyball",
+    "question": {
+      "tr": "Bir takım topu rakibe göndermeden en fazla kaç kez dokunabilir?"
+    },
+    "options": {
+      "tr": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "answer": 1,
+    "source": "https://en.wikipedia.org/wiki/Volleyball",
+    "explanation": {
+      "tr": "Blok dokunuşu sayılmaz."
+    },
+    "difficulty": "rookie"
   }
 ]

@@ -98,13 +98,16 @@
       }
     ],
     "bonus_question_ids": [
-      "ucl3",
-      "pl1"
-    ],
-    "final_question_ids": [
-      "ucl1",
       "ucl2",
       "ucl3"
+    ],
+    "final_question_ids": [
+      "ch1-s1-q1",
+      "ch1-s1-q2",
+      "ch1-s2-q1",
+      "ch1-s2-q2",
+      "ch1-s3-q1",
+      "ch1-s3-q2"
     ]
   },
   {
@@ -126,20 +129,25 @@
         },
         "year": "1998",
         "summary": {
-          "tr": "NBA Finalleri 6. maç, Salt Lake City (Delta Center): Michael Jordan, Karl Malone'dan topu çalıp Bryon Russell'ın üzerinden son 5,2 saniyede şutu atar; Chicago Bulls 87-86 kazanır ve altıncı şampiyonluğuna ulaşır."
+          "tr": "1998 NBA Finalleri'nin 6. maçında Michael Jordan önce Karl Malone'dan topu çalıyor, sonra son 5,2 saniyede Bryon Russell'ın üzerinden attığı şutla Chicago Bulls'a altıncı şampiyonluğu getiriyor."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+            "[[time:14 Haziran 1998]], Salt Lake City'deki [[name:Delta Center|Utah Jazz'in sahası]]. NBA Finalleri'nin altıncı maçında [[name:Chicago Bulls]] seride 3-2 önde, ama [[name:Utah Jazz]] kendi seyircisi önünde kupayı vermeye hiç niyetli değil. [[name:John Stockton]]'ın üçlüğüyle Jazz, son dakikaya [[score:86-83|Jazz üç sayı öndeydi]] önde giriyor.",
+            "[[name:Michael Jordan]] hızlı bir turnikeyle farkı bire indiriyor. Utah'ın hücumunda [[name:Karl Malone]] topu pivot bölgesinde aldığı anda Jordan arkadan uzanıp [[record:topu çalıyor|Seriyi belirleyen top çalma]]. Bulls'un son hücumunda saat akarken Jordan, [[name:Bryon Russell]]'ın karşısında sağa-sola bir hareketle şut mesafesini açıyor. Sırt ağrısıyla boğuşan [[name:Scottie Pippen]] sahada kalmaya çalışırken yük tamamen Jordan'ın omuzlarında.",
+            "[[time:5,2 saniye kala]] bıraktığı şut ağları buluyor: [[score:87-86]]. Utah'ın son hücumunda Stockton'ın üçlüğü yan çıkıyor. Maçı 45 sayıyla bitiren Jordan, [[name:Phil Jackson]]'ın Bulls'una [[record:sekiz yılda altıncı şampiyonluğu|1991-93 ve 1996-98: iki kez üst üste üç kupa]] getiriyor ve altıncı kez Finaller MVP'si seçiliyor. Bu şut, Jordan'ın Bulls formasıyla attığı son sayı olarak tarihe geçiyor."
           ]
         },
         "image_ids": [],
         "branch_question_ids": [
-          "nba1",
-          "nba2",
-          "bb1"
+          "ch2-s1-q1",
+          "ch2-s1-q2",
+          "ch2-s1-q3",
+          "ch2-s1-q4"
         ],
-        "draft": true
+        "sources": [
+          "https://en.wikipedia.org/wiki/1998_NBA_Finals"
+        ]
       },
       {
         "id": "ch2-s2",
@@ -149,20 +157,25 @@
         },
         "year": "1962",
         "summary": {
-          "tr": "2 Mart 1962, Hershey (Pennsylvania): Philadelphia Warriors'ın yıldızı Wilt Chamberlain, New York Knicks'e karşı tek maçta 100 sayı atar; Warriors 169-147 kazanır."
+          "tr": "2 Mart 1962'de Hershey'de Philadelphia Warriors'ın pivotu Wilt Chamberlain, New York Knicks'e karşı tek maçta 100 sayı atıyor; Warriors 169-147 kazanıyor ve rekor bugüne kadar kırılamıyor."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+            "[[time:2 Mart 1962]], Pennsylvania'nın Hershey kasabasındaki [[name:Hersheypark Arena]]. [[name:Philadelphia Warriors]], [[name:New York Knicks]]'i ağırlıyor. Warriors'ın 2,16 metrelik pivotu [[name:Wilt Chamberlain]] o sezon maç başına 50'nin üzerinde sayı ortalaması tutturuyor; Knicks'in pivotu [[name:Darrall Imhoff]] ise ilk dakikalardan çaresiz.",
+            "Chamberlain ilk yarıyı [[score:41 sayıyla|İlk yarı sonunda 41 sayı]] kapatıyor, üçüncü çeyrekte 28 sayı daha ekleyip [[score:69 sayıya|Üç çeyrek sonunda]] ulaşıyor. Serbest atışta zayıf bilinen bir oyuncu ama o gece 32 atışın 28'ini içeri gönderiyor; sahadan ise 63 denemenin 36'sı isabetli.",
+            "Son çeyrekte takım arkadaşları topu hep ona veriyor; [[name:Guy Rodgers]] maçı 20 asistle bitiriyor. [[time:46 saniye kala]] gelen smaçla 100. sayı geliyor ve seyirci sahaya doluyor. Warriors maçı [[score:169-147]] kazanıyor. Maçın görüntü kaydı yok; yalnızca dördüncü çeyreğin radyo yayını kaydı kalmış. [[record:Tek maçta 100 sayı]] rekoru hâlâ yerinde duruyor."
           ]
         },
         "image_ids": [],
         "branch_question_ids": [
-          "nba2",
-          "bb1",
-          "nba1"
+          "ch2-s2-q1",
+          "ch2-s2-q2",
+          "ch2-s2-q3",
+          "ch2-s2-q4"
         ],
-        "draft": true
+        "sources": [
+          "https://en.wikipedia.org/wiki/Wilt_Chamberlain%27s_100-point_game"
+        ]
       },
       {
         "id": "ch2-s3",
@@ -172,30 +185,38 @@
         },
         "year": "2016",
         "summary": {
-          "tr": "2016 NBA Finalleri: 73 galibiyetli Golden State Warriors karşısında seride 1-3 geriye düşen Cleveland Cavaliers, Oracle Arena'daki 7. maçı 93-89 kazanır; LeBron James'in Andre Iguodala'yı bloku ve Kyrie Irving'in Stephen Curry üzerinden üçlüğü."
+          "tr": "2016 NBA Finalleri'nde 73 galibiyetli Golden State Warriors'a 1-3 yenik düşen Cleveland Cavaliers, Oracle Arena'daki 7. maçı LeBron James'in bloku ve Kyrie Irving'in üçlüğüyle 93-89 kazanıyor."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+            "[[time:19 Haziran 2016]], Oakland'daki [[name:Oracle Arena]]. [[name:Golden State Warriors]] normal sezonu [[record:73 galibiyetle|NBA rekoru: 73-9]] bitirmiş ve Finaller'de [[name:Cleveland Cavaliers]]'a karşı 3-1 öne geçmişti. [[name:LeBron James]]'in Cavs'i art arda iki maç kazanıp seriyi yedinci maça taşıyor; Finaller tarihinde 1-3 geriden dönen takım yok. Seri 3-1'deyken beşinci maçta Warriors'ın [[name:Draymond Green]]'i cezalıydı; LeBron ve Irving o gece 41'er sayı attı.",
+            "Son dakikalarda skor 89-89'da kilitleniyor. Hızlı hücumda [[name:Andre Iguodala]]'nın turnikesini LeBron arkadan koşarak tahtaya çiviliyor: [[record:\"The Block\"|Finaller tarihinin en ünlü bloklarından]], [[time:1:50 kala]].",
+            "[[time:53 saniye kala]] [[name:Kyrie Irving]], [[name:Stephen Curry]]'nin üzerinden üçlüğü atıyor ve Cavs öne geçiyor. Maç [[score:93-89]] bitiyor. 27 sayı, 11 ribaund ve 11 asistle triple-double yapan LeBron oybirliğiyle Finaller MVP'si. [[name:Tyronn Lue]]'nun takımı Cleveland'ın 52 yıllık kupa hasretine son veriyor. LeBron seri boyunca iki takımın da sayı, ribaund, asist, top çalma ve blok liderliğini tek başına üstleniyor."
           ]
         },
         "image_ids": [],
         "branch_question_ids": [
-          "bb1",
-          "nba1",
-          "nba2"
+          "ch2-s3-q1",
+          "ch2-s3-q2",
+          "ch2-s3-q3",
+          "ch2-s3-q4"
         ],
-        "draft": true
+        "sources": [
+          "https://en.wikipedia.org/wiki/2016_NBA_Finals"
+        ]
       }
     ],
     "bonus_question_ids": [
-      "nba1",
-      "nba2"
+      "bb1",
+      "bb-jordan-titles"
     ],
     "final_question_ids": [
-      "nba1",
-      "nba2",
-      "bb1"
+      "ch2-s1-q1",
+      "ch2-s1-q2",
+      "ch2-s2-q1",
+      "ch2-s2-q2",
+      "ch2-s3-q1",
+      "ch2-s3-q2"
     ]
   },
   {
@@ -217,20 +238,26 @@
         },
         "year": "1950",
         "summary": {
-          "tr": "13 Mayıs 1950, Silverstone: Formula 1 Dünya Şampiyonası'nın ilk yarışı. Alfa Romeo'yla Giuseppe Farina kazanır ve sezon sonunda ilk dünya şampiyonu olur."
+          "tr": "13 Mayıs 1950'de Silverstone'da Formula 1 Dünya Şampiyonası'nın ilk yarışı koşuluyor. Alfa Romeo'yla Giuseppe Farina kazanıyor ve sezon sonunda Fangio'yu geçerek ilk dünya şampiyonu oluyor."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+            "[[time:13 Mayıs 1950]], İngiltere'de eski bir hava üssünden dönüştürülen [[name:Silverstone]] pisti. Formula 1 Dünya Şampiyonası'nın ilk yarışı koşuluyor ve tribünde Kral [[name:VI. George]] var. Grid'in önünde [[name:Alfa Romeo]]'nun 158 modelleri sıralanmış; savaş öncesinden kalma bu süperşarjlı otomobiller rakiplerinden belirgin biçimde hızlı.",
+            "Yarışı [[name:Giuseppe Farina]] kazanıyor; takım arkadaşı [[name:Luigi Fagioli]] ikinci, yine bir Alfa Romeo kullanan [[name:Reg Parnell]] üçüncü. İtalyan markası ilk yarışta podyumun tamamını alıyor; Alfa'nın yıldızı [[name:Juan Manuel Fangio]] ise motor arızasıyla yarışı bitiremiyor. Pole pozisyonundan başlayan Farina, yarışın en hızlı turunu da atıyor.",
+            "Sezon boyunca Alfa'lı üç pilot şampiyonluğu paylaşamıyor. Monza'daki son yarışta Fangio'nun otomobili yine arıza yapıyor ve Farina [[score:30 puanla|Fangio 27, Fagioli 24 puan]] Formula 1 tarihinin [[record:ilk dünya şampiyonu]] oluyor. Farina o gün 43 yaşında; Formula 1'in şampiyonluk tablosu onun adıyla açılıyor."
           ]
         },
         "image_ids": [],
         "branch_question_ids": [
-          "f11",
-          "f12",
-          "f13"
+          "ch3-s1-q1",
+          "ch3-s1-q2",
+          "ch3-s1-q3",
+          "ch3-s1-q4"
         ],
-        "draft": true
+        "sources": [
+          "https://en.wikipedia.org/wiki/1950_British_Grand_Prix",
+          "https://en.wikipedia.org/wiki/1950_Formula_One_season"
+        ]
       },
       {
         "id": "ch3-s2",
@@ -240,20 +267,24 @@
         },
         "year": "1993",
         "summary": {
-          "tr": "1993 Avrupa Grand Prix'si, ıslak Donington Park: dördüncü sıradan başlayan Ayrton Senna, ilk turun sonunda liderliğe yükselir ve yarışı kazanır."
+          "tr": "11 Nisan 1993'te ıslak Donington Park'ta Ayrton Senna, dördüncü sıradan başladığı yarışta ilk turun sonunda liderliğe yükseliyor ve Avrupa Grand Prix'sini Damon Hill'i bir tur geride bırakarak kazanıyor."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+            "[[time:11 Nisan 1993]], İngiltere'deki [[name:Donington Park]]. Avrupa Grand Prix'si yağmur altında başlıyor. [[name:McLaren]]'ın Ford motorlu otomobili, [[name:Williams]]'ın Renault motorlu araçlarından belirgin biçimde yavaş; [[name:Ayrton Senna]] yarışa dördüncü sıradan başlıyor. Pole pozisyonunda Williams'tan Prost, yanında takım arkadaşı Hill var.",
+            "İlk virajda bir sıra kaybeden Senna, ıslak pistte tek tek atağa kalkıyor: önce [[name:Michael Schumacher]], sonra [[name:Karl Wendlinger]], ardından [[name:Damon Hill]] ve son olarak [[name:Alain Prost]]. [[time:İlk turun sonunda|Açılış turu]] lider o. Bu tur, Formula 1 tarihinin [[record:en büyük açılış turu|Islak pistte dört pilotu bir turda geçti]] olarak anılıyor.",
+            "Pist bir kuruyup bir ıslanıyor, pilotlar lastik değiştirmek için defalarca pite giriyor. Senna hataları en aza indiriyor ve yarışı kazanıyor; ikinci gelen Hill'i [[score:bir tur|Hill ikinci, bir tur geride]] geride bırakıyor, Prost ise üçüncü sıraya kadar düşüyor. Yarışın ardından Senna'nın açılış turu, ıslak zeminde ustalığın ölçüsü olarak anılıyor."
           ]
         },
         "image_ids": [],
         "branch_question_ids": [
-          "f12",
-          "f13",
-          "f11"
+          "ch3-s2-q1",
+          "ch3-s2-q2",
+          "ch3-s2-q3"
         ],
-        "draft": true
+        "sources": [
+          "https://en.wikipedia.org/wiki/1993_European_Grand_Prix"
+        ]
       },
       {
         "id": "ch3-s3",
@@ -263,30 +294,38 @@
         },
         "year": "2008",
         "summary": {
-          "tr": "2008 Brezilya Grand Prix'si, Interlagos: Felipe Massa yarışı kazanır; Lewis Hamilton son turun son virajlarında Timo Glock'u geçip beşinci olur ve şampiyonluğu bir puan farkla alır."
+          "tr": "2008 Brezilya Grand Prix'sinde Felipe Massa yarışı kazanıyor ve birkaç saniyeliğine şampiyon görünüyor; Lewis Hamilton son turun sonunda Timo Glock'u geçip beşinci oluyor ve şampiyonluğu bir puan farkla alıyor."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+            "[[time:2 Kasım 2008]], São Paulo'daki [[name:Interlagos]]. Sezonun son yarışına [[name:McLaren]]'ın pilotu [[name:Lewis Hamilton]] 94, [[name:Ferrari]]'nin pilotu [[name:Felipe Massa]] 87 puanla giriyor. Massa kazansa bile Hamilton'ın beşinci olması şampiyonluğa yetiyor. Hamilton bir yıl önce aynı pistte, son yarışta şampiyonluğu [[name:Kimi Räikkönen]]'e bir puanla kaptırmıştı.",
+            "Massa ev sahibi seyircisinin önünde yarışı baştan sona kontrol ediyor. Son turlarda yağmur bastırıyor; Hamilton altıncı sıraya düşüyor. Massa damalı bayrağı gördüğünde Ferrari garajı şampiyonluk kutlamasına başlıyor.",
+            "Ama son turda kuru pist lastikleriyle kalan [[name:Timo Glock]] ıslak zeminde yavaşlamıştır. Hamilton [[time:son turun son virajlarında]] Glock'u geçiyor ve beşinci sıraya yükseliyor. Sezon [[score:98-97]] bitiyor: Hamilton bir puan farkla, o güne kadarki [[record:en genç dünya şampiyonu|23 yaşında]] oluyor. Massa kürsüde, ev sahibi seyircisinin önünde gözyaşlarını tutamıyor. Hamilton aynı zamanda Formula 1 tarihinin ilk siyahi dünya şampiyonu."
           ]
         },
         "image_ids": [],
         "branch_question_ids": [
-          "f13",
-          "f11",
-          "f12"
+          "ch3-s3-q1",
+          "ch3-s3-q2",
+          "ch3-s3-q3",
+          "ch3-s3-q4"
         ],
-        "draft": true
+        "sources": [
+          "https://en.wikipedia.org/wiki/2008_Brazilian_Grand_Prix"
+        ]
       }
     ],
     "bonus_question_ids": [
-      "f11",
-      "f12"
+      "f1-most-titles",
+      "f1-senna-titles"
     ],
     "final_question_ids": [
-      "f11",
-      "f12",
-      "f13"
+      "ch3-s1-q1",
+      "ch3-s1-q2",
+      "ch3-s2-q1",
+      "ch3-s2-q2",
+      "ch3-s3-q1",
+      "ch3-s3-q2"
     ]
   },
   {
@@ -308,20 +347,25 @@
         },
         "year": "2008",
         "summary": {
-          "tr": "Wimbledon 2008 finali: Rafael Nadal, Roger Federer'i 6-4, 6-4, 6-7, 6-7, 9-7 yener; yağmur aralarıyla süren maç alacakaranlıkta biter."
+          "tr": "Wimbledon 2008 finalinde Rafael Nadal, beş yıldır kaybetmeyen Roger Federer'i 4 saat 48 dakikalık maçta 9-7 biten beşinci sette yeniyor; maç yağmur aralarından sonra alacakaranlıkta bitiyor."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+            "[[time:6 Temmuz 2008]], Londra'daki [[name:Centre Court]]. [[name:Roger Federer]] art arda beşinci Wimbledon'ını kazanmış ve çimde 65 maçtır yenilmiyor. Karşısında son iki finali ona kaybeden [[name:Rafael Nadal]] var. Yağmur yüzünden maç geç başlıyor.",
+            "Nadal ilk iki seti [[score:6-4, 6-4]] alıyor. Federer üçüncü ve dördüncü setleri tie-break'lerde kazanıyor; dördüncü setin tie-break'inde iki şampiyonluk puanını kurtarıyor. İkinci yağmur arası seyirciyi tribünlerde bekletiyor.",
+            "Beşinci sette tie-break yok. Işık azaldıkça iki oyuncu da servisini koruyor; Nadal 15. oyunda servis kırıyor ve maçı [[score:9-7]] bitiriyor. [[record:4 saat 48 dakika|O güne kadarki en uzun Wimbledon finali]] süren maç neredeyse karanlıkta tamamlanıyor. 22 yaşındaki Nadal ilk Wimbledon şampiyonluğunu kazanıyor; [[name:John McEnroe]] maçı \"gördüğüm en iyi maç\" diye anlatıyor. Bir ay önce Roland Garros'u da kazanan Nadal, aynı yıl iki turnuvayı alan [[name:Björn Borg]]'dan (1980) sonraki ilk erkek tenisçi oluyor."
           ]
         },
         "image_ids": [],
         "branch_question_ids": [
-          "t1",
-          "t2",
-          "t3"
+          "ch4-s1-q1",
+          "ch4-s1-q2",
+          "ch4-s1-q3",
+          "ch4-s1-q4"
         ],
-        "draft": true
+        "sources": [
+          "https://en.wikipedia.org/wiki/2008_Wimbledon_Championships_%E2%80%93_Men%27s_singles_final"
+        ]
       },
       {
         "id": "ch4-s2",
@@ -331,20 +375,25 @@
         },
         "year": "2010",
         "summary": {
-          "tr": "Wimbledon 2010 ilk tur, 18 numaralı kort: John Isner ile Nicolas Mahut üç güne yayılan 11 saat 5 dakikalık maç oynar; beşinci set 70-68 biter."
+          "tr": "Wimbledon 2010'un ilk turunda John Isner ile Nicolas Mahut, 18 numaralı kortta üç güne yayılan 11 saat 5 dakikalık maç oynuyor; beşinci set 70-68 bitiyor ve tenis tarihinin en uzun maçı yazılıyor."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+            "[[time:22 Haziran 2010]], Wimbledon'ın [[name:Court 18]]'i. Amerikalı [[name:John Isner]] ile Fransız [[name:Nicolas Mahut]]'nun ilk tur maçı akşam başlıyor ve dört set sonra karanlık yüzünden yarıda kalıyor. O yıllarda Wimbledon'da beşinci sette tie-break yok: biri iki oyun fark yapana kadar maç sürüyor.",
+            "İkinci gün sadece beşinci set oynanıyor ve kimse servis kıramıyor. Elektronik skor tabelası [[score:47-47]]'de donuyor, çünkü bu kadar oyunu göstermek için programlanmamış. Gün yine karanlıkla [[score:59-59]]'da bitiyor.",
+            "Üçüncü gün, toplam [[time:11 saat 5 dakika]] sonra Isner nihayet servis kırıyor ve beşinci seti [[score:70-68]] kazanıyor. Maçta [[record:216 ace|Isner 113, Mahut 103]] atılıyor. İki oyuncu ve hakem [[name:Mohamed Lahyani]] maç sonunda ödüllendiriliyor; kortun yanına bir anıt plaket konuyor. Maçtan yorgun düşen Isner, ikinci turda [[name:Thiemo de Bakker]]'e çok kısa sürede yenilip turnuvaya veda ediyor."
           ]
         },
         "image_ids": [],
         "branch_question_ids": [
-          "t2",
-          "t3",
-          "t1"
+          "ch4-s2-q1",
+          "ch4-s2-q2",
+          "ch4-s2-q3",
+          "ch4-s2-q4"
         ],
-        "draft": true
+        "sources": [
+          "https://en.wikipedia.org/wiki/Isner%E2%80%93Mahut_match_at_the_2010_Wimbledon_Championships"
+        ]
       },
       {
         "id": "ch4-s3",
@@ -354,30 +403,38 @@
         },
         "year": "2019",
         "summary": {
-          "tr": "Wimbledon 2019 finali: Roger Federer beşinci sette 8-7'de iki şampiyonluk puanı yakalar; Novak Djokovic iki puanı da kurtarır ve 12-12'deki tie-break'le 13-12 kazanır."
+          "tr": "Wimbledon 2019 finalinde Roger Federer beşinci sette iki şampiyonluk puanı yakalıyor; Novak Djokovic ikisini de kurtarıyor ve 12-12'de oynanan tarihin ilk final tie-break'iyle 4 saat 57 dakikalık maçı kazanıyor."
         },
         "paragraphs": {
           "tr": [
-            "Bu hikaye içerik üretimi aşamasında (Faz 1) yazılacak. Format: kısa özet, 120–180 kelimelik vurgulu metin, [[record:2–3 gerçek fotoğraf]] ve 3–4 dallanan soru."
+            "[[time:14 Temmuz 2019]], Londra'daki [[name:Centre Court]]. Son şampiyon [[name:Novak Djokovic]], 37 yaşındaki [[name:Roger Federer]]'le karşı karşıya. Tribünlerin büyük çoğunluğu Federer'in dokuzuncu Wimbledon'ını görmek istiyor. Federer bir gün önce yarı finalde [[name:Rafael Nadal]]'ı yenmişti.",
+            "Djokovic birinci ve üçüncü setleri tie-break'lerde alıyor; Federer ikinci ve dördüncü setleri kazanıyor. Beşinci sette Federer [[score:8-7]] öne geçiyor ve kendi servisinde iki şampiyonluk puanı yakalıyor. Djokovic ikisini de kurtarıyor ve oyunu kazanıyor.",
+            "Wimbledon o yıl beşinci sete 12-12'de tie-break kuralı getirmişti. Skor [[time:12-12'ye|Beşinci setin 24. oyunu]] geldiğinde finallerde ilk kez tie-break oynanıyor; Djokovic onu 7-3 alıp maçı [[score:13-12]] bitiriyor. [[record:4 saat 57 dakika|En uzun Wimbledon finali]] süren karşılaşma, Djokovic'e beşinci Wimbledon'ını getiriyor. Djokovic maçtaki üç tie-break'in üçünü de kazanıyor; Federer toplamda daha fazla puan almasına rağmen kupayı kaçırıyor. Zafer, Djokovic'in 16. Grand Slam şampiyonluğu oluyor."
           ]
         },
         "image_ids": [],
         "branch_question_ids": [
-          "t3",
-          "t1",
-          "t2"
+          "ch4-s3-q1",
+          "ch4-s3-q2",
+          "ch4-s3-q3",
+          "ch4-s3-q4"
         ],
-        "draft": true
+        "sources": [
+          "https://en.wikipedia.org/wiki/2019_Wimbledon_Championships_%E2%80%93_Men%27s_singles_final"
+        ]
       }
     ],
     "bonus_question_ids": [
-      "t1",
-      "t2"
+      "tn-djokovic-gs",
+      "tn-serena"
     ],
     "final_question_ids": [
-      "t1",
-      "t2",
-      "t3"
+      "ch4-s1-q1",
+      "ch4-s1-q2",
+      "ch4-s2-q1",
+      "ch4-s2-q2",
+      "ch4-s3-q1",
+      "ch4-s3-q2"
     ]
   },
   {
@@ -468,7 +525,12 @@
     "final_question_ids": [
       "v1",
       "v2",
-      "v3"
+      "v3",
+      "vb-inventor",
+      "vb-fifth-set",
+      "vb-best-of",
+      "vb-net-men",
+      "vb-touches"
     ]
   },
   {
@@ -553,16 +615,16 @@
       }
     ],
     "bonus_question_ids": [
-      "ucl1",
-      "ucl2"
+      "fb-gs-2000",
+      "fb-euro-2008-tr"
     ],
     "final_question_ids": [
       "ucl1",
       "ucl2",
       "ucl3",
       "pl1",
-      "pl2",
-      "ll1"
+      "fb-tr-2002",
+      "fb-tr-hakan"
     ]
   },
   {
@@ -647,13 +709,16 @@
       }
     ],
     "bonus_question_ids": [
-      "nba1",
-      "nba2"
+      "bb-curry-402",
+      "bb-dream-team"
     ],
     "final_question_ids": [
       "nba1",
       "nba2",
-      "bb1"
+      "bb1",
+      "bb-okur-2004",
+      "bb-efes-2021",
+      "bb-celtics-8"
     ]
   },
   {
@@ -738,13 +803,16 @@
       }
     ],
     "bonus_question_ids": [
-      "f11",
-      "f12"
+      "f1-senna-titles",
+      "f1-fangio"
     ],
     "final_question_ids": [
       "f11",
       "f12",
-      "f13"
+      "f13",
+      "f1-suzuka-1989",
+      "f1-vettel",
+      "f1-most-titles"
     ]
   },
   {
@@ -829,13 +897,16 @@
       }
     ],
     "bonus_question_ids": [
-      "t1",
-      "t2"
+      "tn-serena",
+      "tn-graf-golden"
     ],
     "final_question_ids": [
       "t1",
       "t2",
-      "t3"
+      "t3",
+      "tn-slams",
+      "tn-nadal-rg",
+      "tn-djokovic-gs"
     ]
   },
   {
@@ -920,16 +991,20 @@
       }
     ],
     "bonus_question_ids": [
-      "ucl1",
-      "ucl2"
+      "fb-penalty",
+      "fb-invincibles-coach"
     ],
     "final_question_ids": [
       "ucl1",
       "ucl2",
       "ucl3",
       "pl1",
-      "pl2",
-      "ll1"
+      "fb-euro-2008",
+      "fb-pl-first",
+      "fb-messi-bdo",
+      "fb-ucl-top",
+      "fb-maracana",
+      "fb-azteca"
     ]
   },
   {
@@ -1014,13 +1089,16 @@
       }
     ],
     "bonus_question_ids": [
-      "nba1",
-      "nba2"
+      "bb-kobe-81",
+      "bb-five"
     ],
     "final_question_ids": [
       "nba1",
       "nba2",
-      "bb1"
+      "bb1",
+      "bb-dream-team",
+      "bb-jordan-titles",
+      "bb-kareem-mvp"
     ]
   },
   {
@@ -1105,13 +1183,16 @@
       }
     ],
     "bonus_question_ids": [
-      "v1",
-      "v2"
+      "vb-inventor",
+      "vb-fifth-set"
     ],
     "final_question_ids": [
       "v1",
       "v2",
-      "v3"
+      "v3",
+      "vb-best-of",
+      "vb-net-men",
+      "vb-touches"
     ]
   },
   {
@@ -1196,13 +1277,16 @@
       }
     ],
     "bonus_question_ids": [
-      "f11",
-      "f12"
+      "f1-lauda-half",
+      "f1-hamilton-100"
     ],
     "final_question_ids": [
       "f11",
       "f12",
-      "f13"
+      "f13",
+      "f1-istanbul-park",
+      "f1-verstappen-young",
+      "f1-alonso"
     ]
   },
   {
@@ -1287,16 +1371,16 @@
       }
     ],
     "bonus_question_ids": [
-      "ucl1",
-      "ucl2"
+      "fb-penalty",
+      "fb-invincibles-coach"
     ],
     "final_question_ids": [
       "ucl1",
       "ucl2",
       "ucl3",
       "pl1",
-      "pl2",
-      "ll1"
+      "fb-maracana",
+      "fb-azteca"
     ]
   },
   {
@@ -1383,16 +1467,20 @@
       }
     ],
     "bonus_question_ids": [
-      "ucl1",
-      "ucl2"
+      "nba1",
+      "nba2"
     ],
     "final_question_ids": [
       "ucl1",
       "ucl2",
       "ucl3",
       "pl1",
-      "pl2",
-      "ll1"
+      "fb-azteca",
+      "fb-penalty",
+      "fb-invincibles-coach",
+      "fb-barca-2009",
+      "fb-zidane-2006",
+      "fb-maldini-club"
     ]
   }
 ]

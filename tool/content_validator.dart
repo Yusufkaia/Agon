@@ -66,7 +66,9 @@ class ContentReport {
 
 ContentReport validateContentDir(String root) {
   String read(String p) => File('$root/$p').readAsStringSync();
+  final casesFile = File('$root/content_src/guess/cases.json');
   return validateContent(
+    guessCasesJson: casesFile.existsSync() ? casesFile.readAsStringSync() : null,
     chaptersJson: read('assets/content/chapters.json'),
     questionsJson: read('assets/content/questions.json'),
     quizzesJson: read('assets/content/quizzes.json'),
@@ -80,6 +82,7 @@ ContentReport validateContent({
   required String questionsJson,
   required String quizzesJson,
   required String imagesJson,
+  String? guessCasesJson,
   bool Function(String path)? fileExists,
 }) {
   final r = ContentReport();
@@ -333,6 +336,55 @@ ContentReport validateContent({
     }
   }
   if (trending != 1) r.error('quizzes: exactly one hero must be "trending" (has $trending)');
+
+  // ---------------------------------------------------------------- guess cases
+  // Server-side only (content_src/guess, never bundled). docs/content-plan.md § 4.
+  if (guessCasesJson != null) {
+    final ids = <String>{};
+    final perSport = <String, int>{};
+    for (final raw in jsonDecode(guessCasesJson) as List) {
+      final c = raw as Map<String, dynamic>;
+      final id = c['id'] as String? ?? '';
+      final where = 'guess $id';
+      if (!idPattern.hasMatch(id)) r.error('$where: bad id');
+      if (!ids.add(id)) r.error('$where: duplicate id');
+      if ((c['display_name'] as String? ?? '').isEmpty) r.error('$where: missing display_name');
+      if (!sports.contains(c['sport'])) r.error('$where: unknown sport ${c['sport']}');
+      perSport[c['sport'] as String? ?? '?'] = (perSport[c['sport']] ?? 0) + 1;
+      if (!difficulties.contains(c['difficulty'])) r.error('$where: unknown difficulty');
+      final born = c['birth_year'];
+      if (born is! int || born < 1880 || born > 2015) r.error('$where: implausible birth_year');
+      if (c['active'] is! bool) r.error('$where.active: must be true/false');
+      if ((c['era'] as String? ?? '').isEmpty) r.error('$where: missing era');
+      if ((c['nationality'] as String? ?? '').isEmpty) r.error('$where: missing nationality');
+      for (final cl in (c['clubs'] as List? ?? const [])) {
+        final m = cl as Map<String, dynamic>;
+        if (m['from'] is int && m['to'] is int && (m['from'] as int) > (m['to'] as int)) {
+          r.error('$where: club ${m['club']} ends before it starts');
+        }
+      }
+      text(c['result_summary'], '$where.result_summary', max: maxExplanation);
+      final srcs = (c['sources'] as List? ?? const []);
+      if (srcs.isEmpty) r.error('$where: needs sources');
+      for (final u in srcs) {
+        urls(u, '$where.sources');
+      }
+      final img = c['image_id'];
+      if (img != null && !images.contains(img)) r.error('$where: unknown image $img');
+      if (img == null) r.warn('$where: no licensed portrait yet (result card shows initials)');
+      // The reporter must never reveal the name: aliases must not leak into facts.
+      final name = (c['display_name'] as String).toLowerCase();
+      final facts = ((c['fun_facts'] as Map?)?[sourceLanguage] as List? ?? const []).cast<String>();
+      for (final f in facts) {
+        if (f.toLowerCase().contains(name.split(' ').last)) {
+          r.error('$where: fun fact reveals the name ("$f")');
+        }
+      }
+    }
+    for (final s in sports) {
+      if ((perSport[s] ?? 0) < 8) r.warn('guess: ${perSport[s] ?? 0} case(s) for $s (target ≥ 8)');
+    }
+  }
 
   return r;
 }
