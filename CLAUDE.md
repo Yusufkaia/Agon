@@ -9,6 +9,7 @@ Oyunlaştırılmış spor bilgi yarışması — iOS için Flutter. Kullanıcıy
 - [docs/image-plan.md](docs/image-plan.md) — gerçek fotoğraflar: kabul edilen lisanslar, kişilik hakkı kuralları, atıf, toplama hattı
 - [docs/experience-plan.md](docs/experience-plan.md) — Arena okuma akışı, arka planlar, efektler, görsel teslimi (D1–D5)
 - [docs/guess-backend.md](docs/guess-backend.md) — AI muhabir sunucu sözleşmesi, 4 koruma katmanı, tek soru kuralı
+- [docs/ai-analysis-plan.md](docs/ai-analysis-plan.md) — **AI Analiz**: kullanıcı videosundan teknik rapor (Gemini + cihazda Apple Vision), fazlar A0–A6
 
 ## Nerede kaldık (2026-11-18)
 - D1–D5 ve Faz 0 tamam. **Karar (2026-11-18): her branştan 30 hikaye = 150** (en ünlü/unutulmaz anlar), 50 bölüm × 3 hikaye, 10 sezon; liste `docs/story-roster.md`. Fotoğraf önceliği: **sporcu > an > mekân > manzara**.
@@ -16,7 +17,7 @@ Oyunlaştırılmış spor bilgi yarışması — iOS için Flutter. Kullanıcıy
 - Fotoğraf: ağ yalnız kullanıcının terminalinde çalışır (sandbox Wikimedia'yı engelliyor); `run_in_terminal` ile `python3 tool/images.py auto`. Seçimleri `tool/images/review.md`'den kullanıcı kontrol eder. 253 foto bağlı (150 hikayenin 145'i, 139'unda kapak sporcu); otomatik seçimi her zaman göz kontrolünden geçir, yanlışları `tool/images/rejected.json`'a ekle. Paket ~53 MB → yayından önce CDN/istek üzerine indirme kararı gerekir.
 - Doğrulama: `python3 tool/wiki.py check|extract` (terminalde); hikaye yazmadan önce kaynak metnini indir, olguları karşılaştır. Hakan Şükür içerikte yer almaz (kullanıcı kararı).
 - Şu an **Pro sürüm** inşa ediliyor: `Entitlements.devUnlockAll = true`. Görsel/UI testlerini kullanıcı yapar.
-- Sıradaki: Sezon 3 (Bölüm 11–15). Hikaye akışı: `content_src/stories/sN_chX.json` yaz → `python3 tool/apply_stories.py <dosya>`; kaynaklar `tool/wiki.py extract|raw @liste` (raw = skor tabloları). Fotoğraf: `images.py auto --story a,b,c` → göz kontrolü → `images.py review`. Karar: fotoğraflar Faz 4'te On-Demand Resources'a taşınacak.
+- **Yön değişikliği (2026-11-18):** Arena içerik üretimi Sezon 2 sonunda **durduruldu** (30/150). Sıradaki iş: Trivia'yı tamamla + Tahmin'i Trivia'ya taşı, alt barda Tahmin yerine **AI Analiz** (plan: docs/ai-analysis-plan.md, A0 kararları kullanıcıda). İçeriğe dönüldüğünde: Sezon 3 (Bölüm 11–15). Hikaye akışı: `content_src/stories/sN_chX.json` yaz → `python3 tool/apply_stories.py <dosya>`; kaynaklar `tool/wiki.py extract|raw @liste` (raw = skor tabloları). Fotoğraf: `images.py auto --story a,b,c` → göz kontrolü → `images.py review`. Karar: fotoğraflar Faz 4'te On-Demand Resources'a taşınacak.
 
 ## Proje bilgisi
 - Flutter 3.50 (Homebrew), yalnızca iOS. Material importu `package:material_ui/material_ui.dart` (`flutter/material.dart` değil).

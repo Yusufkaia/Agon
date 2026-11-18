@@ -26,6 +26,7 @@ formatta hazırlanacağını tanımlar. İlgili dokümanlar:
 | 9 | **Hikaye sayısı** | **Her branştan 30 hikaye = 150.** Yalnız en ünlü ve en unutulmaz anlar; liste: [story-roster.md](story-roster.md). 50 bölüm × 3 hikaye, 10 sezon (her sezonda her branştan bir bölüm, branş sırası döner). |
 | 10 | **Fotoğraf önceliği** | Her hikayede sırayla: **1) o anın sporcusu · 2) anın kendisi (aksiyon) · 3) stadyum/mekân · 4) manzara.** Kapak = sporcu veya an. |
 | 11 | **Fotoğraf dağıtımı** | **Apple On-Demand Resources** (2026-11-18): önizleme pakette, fotoğraflar bölüm etiketiyle istek üzerine iner; sunucu yok. Uygulaması Faz 4'te ([image-plan.md](image-plan.md) § 5). |
+| 12 | **Tahmin → Trivia, yeni sekme AI Analiz** | 2026-11-18: Tahmin Trivia'nın en üst bölümü olur; alt barın 3. sekmesi video ile teknik analiz (Gemini). Plan: [ai-analysis-plan.md](ai-analysis-plan.md). |
 
 ## 1. Yayın hedefleri (özet)
 

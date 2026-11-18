@@ -49,6 +49,7 @@ Her hikaye: kaynakla doğrulanmış metin (kişi/mekân/dakika/skor) + 3–4 dal
 - [x] Hafta 0: iskelet — 50 bölüm / 150 hikaye planlı, yapı ve fotoğraf listesi (420 kayıt) hazır
 - [x] Sezon 1 tamam (Bölüm 1–5, 15 hikaye); 253 fotoğraf indirildi, elle denetlendi ve bağlandı (145/150 hikaye)
 - [x] Sezon 2 tamam (Bölüm 6–10, 15 hikaye, 60 dallanma sorusu); 265 fotoğraf bağlı
+- ⏸ 2026-11-18: içerik üretimine ara — öncelik Trivia + AI Analiz ([ai-analysis-plan.md](ai-analysis-plan.md), fazlar A0–A6, ≈5–6 hafta)
 - [~] Hafta 1: Bölüm 1–4 yayında (12 hikaye); 121 soru; 10 paket; 9 Tahmin kartı
 - [ ] Hafta 2–9: haftada ~15–17 hikaye (branş başına ~3) + ~70 soru + ~50 fotoğraf; sezon sezon (Sezon 2 → 10)
 - [ ] Hafta 10: Tahmin dosyaları 9 → 60, kalan sorular (hedef ≥ 600 bankada + hikaye soruları), paketler 40
