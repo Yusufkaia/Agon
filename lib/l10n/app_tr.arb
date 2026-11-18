@@ -1,0 +1,369 @@
+{
+  "@@locale": "tr",
+  "tabArena": "Arena",
+  "tabTrivia": "Trivia",
+  "tabGuess": "Tahmin",
+  "tabProfile": "Profil",
+  "statStreak": "Seri",
+  "statDaily": "Günlük Görev",
+  "statStars": "Yıldız",
+  "proButton": "Agon Pro",
+  "proActive": "Pro ✓",
+  "dailyTitle": "Günlük Görevler",
+  "dailySubtitle": "Görevleri tamamla, serini koru.",
+  "dailyTask1": "Bir hikaye oku",
+  "dailyTask2": "Bir trivia tamamla",
+  "dailyTask3": "Muhabire soru sor",
+  "sportFootball": "Futbol",
+  "sportBasketball": "Basketbol",
+  "sportFormula1": "Formula 1",
+  "sportTennis": "Tenis",
+  "sportVolleyball": "Voleybol",
+  "arenaSettings": "Arena Ayarları",
+  "sportsSection": "Branşlar",
+  "arenaSportsHint": "İlgilenmediğin branşları kapat; o bölümler yolculuktan çıkar. Karışık bölümler, branşlarından biri açıksa görünür.",
+  "atLeastOneSport": "En az bir branş seçili kalmalı.",
+  "showCompleted": "Tamamlanan bölümleri göster",
+  "haptics": "Haptik geri bildirim",
+  "seasonLabel": "Sezon {n}",
+  "@seasonLabel": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "chapterLabel": "Bölüm {n}",
+  "@chapterLabel": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "startHere": "Buradan başla",
+  "continueHere": "Devam et",
+  "finalMatch": "Final Maçı",
+  "seasonFinal": "Sezon Finali",
+  "finishPrevious": "Önce önceki etabı tamamla.",
+  "chapterLocked": "Bu bölüm, önceki bölümün finaliyle açılır.",
+  "bonusQuestion": "Bonus Soru",
+  "chaptersDone": "{n} bölüm tamamlandı",
+  "@chaptersDone": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "seasonProgress": "{done}/{total} bölüm",
+  "@seasonProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "journeyEnd": "Yeni bölümler yolda…",
+  "locked": "Kilitli",
+  "stageLabel": "ETAP {n} · {year}",
+  "@stageLabel": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "close": "Kapat",
+  "listenAnalysis": "Sesli Dinle\nDetaylı Analiz",
+  "comingSoonAudio": "Sesli anlatım yakında.",
+  "draftContent": "TASLAK İÇERİK",
+  "questionOf": "Soru {i}/{total}",
+  "@questionOf": {
+    "placeholders": {
+      "i": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "next": "Devam",
+  "seeResults": "Sonuçları Gör",
+  "correctOf": "{c} / {t} doğru",
+  "@correctOf": {
+    "placeholders": {
+      "c": {
+        "type": "int"
+      },
+      "t": {
+        "type": "int"
+      }
+    }
+  },
+  "perfect": "Kusursuz! Tüm yıldızlar senin.",
+  "mistakesAdded": "Hataların \"Telafi Et\" listesine eklendi.",
+  "ok": "Tamam",
+  "trending": "🔥 GÜNDEM",
+  "playNow": "Hemen Oyna",
+  "quickActions": "Hızlı Aksiyonlar",
+  "fixMistakes": "Hatalarını\nTelafi Et",
+  "fixMistakesTitle": "Hatalarını Telafi Et",
+  "quizHistory": "Quiz\nGeçmişi",
+  "quizHistoryTitle": "Quiz Geçmişi",
+  "quizCount": "{n} quiz",
+  "@quizCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "forYou": "Sana Özel",
+  "categories": "Kategoriler",
+  "noContent": "Bu branşta henüz içerik yok.",
+  "noMistakes": "Telafi edilecek hatan yok. 👏",
+  "historyEmpty": "Henüz quiz oynamadın. İlk quizini oyna, geçmişin burada görünsün.",
+  "accuracyBySport": "Branş bazında doğruluk",
+  "questionsCounter": "{used}/{max} Soru",
+  "@questionsCounter": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "countdown": "{d}g {h}s",
+  "@countdown": {
+    "placeholders": {
+      "d": {
+        "type": "String"
+      },
+      "h": {
+        "type": "String"
+      }
+    }
+  },
+  "renewing": "Yenileniyor",
+  "reporterName": "Muhabir Deniz",
+  "mysteryCase": "Gizemli Sporcu • Dosya #{n}",
+  "@mysteryCase": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "reporterIntro": "Dosya masamda. Branş, dönem, takım, milliyet, pozisyon, kupa ya da istatistik sor; Evet/Hayır/Kısmen diye yanıtlarım. Her mesajda tek soru!",
+  "askHint": "Muhabire sor...",
+  "outOfQuestionsHint": "Soru hakkın bitti",
+  "outOfQuestions": "Soru hakkın bitti. Artık tahminini gönder.",
+  "submitGuess": "Tahmini Gönder",
+  "wrongGuess": "\"{name}\" değil. Tekrar dene.",
+  "@wrongGuess": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "caseSolved": "DOSYA ÇÖZÜLDÜ",
+  "newTrainingCase": "Antrenman: Yeni Dosya",
+  "pickerTitle": "Tahminin kim?",
+  "pickerHint": "Sporcu ara...",
+  "pickerEmpty": "Listeden bir sporcu seç.",
+  "onlyFirstQuestion": "Her mesajda tek soru: yalnızca ilk soruna bakıyorum → \"{q}\"",
+  "@onlyFirstQuestion": {
+    "placeholders": {
+      "q": {
+        "type": "String"
+      }
+    }
+  },
+  "reporterUnavailable": "Muhabire ulaşılamadı. Hakkın yanmadı, tekrar dene.",
+  "guessSettings": "Tahmin Ayarları",
+  "guessSportsHint": "Gizemli sporcular seçtiğin branşlardan rastgele gelir. Bir ya da birden fazla branş seçebilirsin.",
+  "guessAppliedNow": "Yeni dosya seçtiğin branşlardan açıldı.",
+  "guessAppliesNext": "Değişiklik bir sonraki dosyada geçerli olacak.",
+  "save": "Kaydet",
+  "selectAll": "Tümünü seç",
+  "guardEmpty": "Bir soru yazmalısın.",
+  "guardTooLong": "Soru en fazla {max} karakter olabilir.",
+  "@guardTooLong": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "guardTooManyWords": "Soruyu kısalt: en fazla {max} kelime.",
+  "@guardTooManyWords": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "guardCooldown": "Muhabir not alıyor, birkaç saniye bekle.",
+  "guardProfanity": "Muhabir bu üsluba yanıt vermiyor, lütfen sportif bir soru sor.",
+  "guardManipulation": "Muhabir isim, harf veya hece ipucu vermez. Branş, dönem, takım, milliyet, pozisyon, kupa ya da istatistik sor.",
+  "streakDays": "🔥 {n} günlük seri",
+  "@streakDays": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "levelXp": "Lvl. {l} · {x}/{max} XP",
+  "@levelXp": {
+    "placeholders": {
+      "l": {
+        "type": "int"
+      },
+      "x": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "levelShort": "Lvl {l}",
+  "@levelShort": {
+    "placeholders": {
+      "l": {
+        "type": "int"
+      }
+    }
+  },
+  "createAccount": "Hesap\nOluştur",
+  "accountSoon": "Hesap oluşturma yakında.",
+  "giftTitle": "Hediye Premium & Ödüller Kazan",
+  "giftSubtitle": "Hesap oluştur, ilerlemeni kaydet.",
+  "progressTitle": "İlerleme & İstatistikler",
+  "statCorrect": "Doğru Cevap",
+  "statLongest": "En Uzun Seri",
+  "statEvents": "Etkinlik Çözme",
+  "statPurchases": "Mağaza Alımları",
+  "favouriteSports": "Favori Branşlar",
+  "settingsTitle": "Ayarlar",
+  "language": "Dil",
+  "imageCredits": "Görsel Kaynakları",
+  "imageCreditsSubtitle": "Uygulamadaki fotoğrafların yazar ve lisans bilgileri",
+  "photo": "Foto",
+  "author": "Yazar",
+  "license": "Lisans",
+  "source": "Kaynak",
+  "modifiedNote": "Görsel kırpılmış / düzenlenmiştir.",
+  "linkCopied": "Bağlantı kopyalandı.",
+  "copyLink": "Bağlantıyı kopyala",
+  "imageCreditsIntro": "Agon'daki gerçek fotoğraflar, ticari kullanıma izin veren açık lisanslarla (Creative Commons, kamu malı) kullanılır. Fotoğraflar sporcuların Agon'u desteklediği anlamına gelmez.",
+  "shopTitle": "Mağaza",
+  "shopSubtitle": "Kazandığın yıldızları güçlendiricilere çevir.",
+  "itemStreakFreeze": "Seri Dondurma",
+  "itemStreakFreezeDesc": "Bir günü kaçırsan da serin bozulmaz.",
+  "itemStreakRepair": "Seri Tamiri",
+  "itemStreakRepairDesc": "Kopan seriyi geri getirir.",
+  "itemDoubleXp": "2x XP Artırıcı",
+  "itemDoubleXpDesc": "30 dakika boyunca çift XP.",
+  "itemFiftyFifty": "Joker: %50",
+  "itemFiftyFiftyDesc": "Trivia sorusunda iki yanlış şıkkı eler.",
+  "itemSkip": "Joker: Pas",
+  "itemSkipDesc": "Bir soruyu cezasız geçer.",
+  "proBadge": "AGON PRO",
+  "paywallTitle": "Sahanın tamamını aç",
+  "perkAnalysis": "Sesli Dinle & Detaylı Analiz",
+  "perkAnalysisDesc": "Arena hikayelerini dinle, derinlemesine incele.",
+  "perkGuess": "Tahmin: 10 Soru Hakkı",
+  "perkGuessDesc": "Her dosyada 10 soru, beklemesiz tahmin.",
+  "perkArchive": "Dosya Arşivi & Antrenman",
+  "perkArchiveDesc": "Geçmiş dosyalar ve sınırsız yeni dosya.",
+  "perkUnlimited": "Sınırsız Quiz & 1,5× Yıldız",
+  "perkUnlimitedDesc": "Günlük paket sınırı yok, tüm hataların ve geçmişin.",
+  "tryPro": "Pro'yu Dene",
+  "disablePro": "Pro'yu kapat (geliştirici)",
+  "paywallNote": "Satın alma akışı henüz bağlanmadı — test anahtarı.",
+  "devUnlockedNote": "Geliştirme modu: şu an tüm Pro özellikleri açık.",
+  "cancel": "İptal",
+  "continueToQuestions": "Devam et",
+  "readDetailed": "Detaylı oku",
+  "readConfirmTitle": "Detaylı okumayı aç?",
+  "readConfirmMessage": "1 anahtar harcanacak. Bakiyen: {keys} 🔑",
+  "@readConfirmMessage": {
+    "placeholders": {
+      "keys": {
+        "type": "int"
+      }
+    }
+  },
+  "unlock": "Aç",
+  "noKeysTitle": "Anahtarın yok",
+  "noKeysMessage": "Etap sorularını bitirerek, bonus sorularla ya da günlük görevlerle anahtar kazan. Agon Pro'da detaylı okuma sınırsız.",
+  "goPro": "Agon Pro'ya bak",
+  "branchesProgress": "{done}/{total} soru cevaplandı",
+  "@branchesProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "toQuestions": "Sorulara geç",
+  "correctAnswer": "Doğru!",
+  "wrongAnswer": "Yanlış — doğrusu: {answer}",
+  "@wrongAnswer": {
+    "placeholders": {
+      "answer": {
+        "type": "String"
+      }
+    }
+  },
+  "branchQuestion": "Etap Sorusu",
+  "stageComplete": "Etap tamamlandı! +1 🔑",
+  "finalUnlocked": "Final açıldı!",
+  "openStoryFirst": "Önce hikaye kartını aç.",
+  "finalNeedsStages": "Final için 3 etabı tamamla · {done}/3",
+  "@finalNeedsStages": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      }
+    }
+  },
+  "chapterComplete": "Bölüm Tamamlandı",
+  "seasonCup": "Sezon {n} Kupası",
+  "@seasonCup": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "seasonCupSub": "Sezonun tüm bölümlerini bitirdin.",
+  "levelUp": "Seviye {n}!",
+  "@levelUp": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "levelUpSub": "Yeni rozetler ve ödüller seni bekliyor.",
+  "proActivated": "Agon Pro aktif!",
+  "keysLabel": "Anahtar",
+  "bonusKey": "Bonus soru: +1 🔑"
+}

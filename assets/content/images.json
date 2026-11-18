@@ -1,0 +1,33 @@
+[
+ {
+  "id": "istanbul-ataturk-olympic-stadium",
+  "title": "Istanbul Atatürk Olympic Stadium 1.jpg",
+  "author": "Валерий Дед",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Istanbul_Atat%C3%BCrk_Olympic_Stadium_1.jpg",
+  "modified": false,
+  "width": 960,
+  "height": 552,
+  "variants": {
+   "480": "assets/images/photos/istanbul-ataturk-olympic-stadium_w480.webp",
+   "828": "assets/images/photos/istanbul-ataturk-olympic-stadium_w828.webp"
+  },
+  "preview": "UklGRnwAAABXRUJQVlA4IHAAAAAQBACdASoUAAwAPtFUpEuoJKOhsAgBABoJYwCdAB7HTE//CIb7aiM4AAD2pfhTpvzthDG973RP4XHyXI99fW9WfWumCF3AVx+A/NWcqcyl6WvkazrvE2svabr27BS17rAbzKpfUyKlvX2FD8kVYAAA"
+ },
+ {
+  "id": "paolo-maldini",
+  "title": "Paolo Maldini press conference in Tehran (cropped).jpg",
+  "author": "Foad Ashtari",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Paolo_Maldini_press_conference_in_Tehran_(cropped).jpg",
+  "modified": false,
+  "width": 367,
+  "height": 477,
+  "variants": {
+   "367": "assets/images/photos/paolo-maldini_w480.webp"
+  },
+  "preview": "UklGRvoAAABXRUJQVlA4IO4AAAAwBgCdASoUABoAPtFUpU2oJCOiMBgIAQAaCUAWI+ZejelKm3aOqp/ZL5D5yFAgA/MGHjl8K9mGALQAAP7r7OggRGOT445ZdPDIfyboFv3NLEuCF5wdTm/fXnRf4RPlB/Krn4voJ3bNjB9kVdD3dAIaHNpnfgY6O2Y+MAGa3jexU2/CZE9LC5WRPw0XshGNRF4p3yj/VuEFFtfM8TWCKlWF0fldT1+bEnfr5gT8dS6zkkx0l50mHAR9ERkKz6ERe64tL2YOkWsFdF/EnMI6OGwHeerYIz1G7rZnV6JMEfH38PMORcctKI8+PrXZo8AA"
+ }
+]

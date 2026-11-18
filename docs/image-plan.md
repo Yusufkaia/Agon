@@ -1,0 +1,95 @@
+# Görsel Planı — Gerçek Fotoğraflar
+
+Son güncelleme: 2026-11-16 · Durum: **kararlaştırıldı, uygulama başladı**
+
+Karar: Uygulamada maçların, sporcuların ve tarihi anların **gerçek fotoğrafları**
+kullanılacak. Yalnızca **ticari kullanıma ve değiştirmeye (kırpma, yeniden
+boyutlandırma) izin veren**, bize yasak koymayan lisanslar kabul edilir.
+
+## 1. Kabul edilen lisanslar
+
+| Lisans | Durum | Yükümlülük |
+|---|---|---|
+| Public Domain / PD-Mark / CC0 | ✅ | Yok (yine de kaynak gösterilir) |
+| CC BY (2.0 / 2.5 / 3.0 / 4.0) | ✅ | Yazar + lisans + kaynak bağlantısı + "kırpıldı" notu |
+| CC BY-SA (2.0 – 4.0) | ✅ | CC BY ile aynı; **değiştirilmiş görsel** de BY-SA ile paylaşılır (uygulamanın kendisi değil) |
+| ABD federal hükümeti eserleri (PD-USGov) | ✅ | Yok |
+| Unsplash / Pexels lisansı | ✅ (nadiren işe yarar) | Yok; gerçek sporcu çok az bulunur |
+| CC BY-NC (ticari olmayan) | ❌ | Abonelikli uygulama = ticari |
+| CC BY-ND (türetme yok) | ❌ | Kırpma bile türetme sayılabilir |
+| "Fair use", lisansı belirsiz, sosyal medya görseli | ❌ | — |
+| Getty / Imago / AP / Reuters | 💰 Opsiyonel | Ücretli; yalnızca Commons'ta bulunmayan çok kritik anlar için |
+
+Kaynak öncelik sırası: **Wikimedia Commons → Flickr (CC BY / CC0 / resmi kurum hesapları) → Openverse aramaları → ücretli ajans (son çare)**.
+
+## 2. Hukuki sınırlar (lisanstan bağımsız)
+
+1. **Kişilik hakkı:** Lisans fotoğrafçının telif hakkını çözer, sporcunun görüntü hakkını değil.
+   Commons'taki "personality rights" uyarısı bunu söyler. Kurallarımız:
+   - Fotoğraf yalnızca **bilgi/editoryal bağlamda** kullanılır (hikaye, sonuç kartı, soru açıklaması).
+   - Sporcunun Agon'u **desteklediği izlenimi** verilmez: App Store ekran görüntüsü, reklam,
+     bildirim görseli, uygulama ikonu ve paywall'da **tanınabilir sporcu fotoğrafı yok**.
+   - Pro satış ekranında sporcu fotoğrafı yok.
+2. **Marka:** Fotoğrafta tesadüfen görünen arma/logo sorun değil; arma veya logoya **odaklanan kırpma** yapılmaz, logo tek başına grafik olarak kullanılmaz.
+3. **Guess kuralı:** Sporcu fotoğrafı yalnızca **doğru tahminden sonra** sonuç kartında gösterilir (oyun öncesi ifşa yok).
+4. **Hassas içerik:** sakatlık anı, kavga, yas/anma fotoğrafları kullanılmaz.
+
+## 3. Uygulama içi atıf (zorunlu)
+
+- Her fotoğrafın altında küçük bir **ⓘ** düğmesi: dokununca yazar, lisans, kaynak, "kırpıldı" bilgisi açılır.
+- Ayarlar → **Görsel Kaynakları** ekranı: uygulamadaki tüm fotoğrafların listesi ve lisans bağlantıları.
+- Atıf metni şablonu: `Foto: {yazar} · {lisans} · Wikimedia Commons (kırpıldı)`.
+
+Kodda: `lib/data/image_credits.dart` (`CreditedImage` modeli + kayıt defteri),
+`lib/core/widgets/credited_photo.dart` (ⓘ düğmeli görsel), `lib/features/settings/image_credits_screen.dart`.
+
+## 4. Her görselin kaydı (manifest)
+
+`assets/content/images.json` (şimdilik `lib/data/image_credits.dart` içinde):
+
+```json
+{
+  "id": "maldini-portrait",
+  "asset": "assets/images/commons/paolo_maldini.jpg",
+  "title": "Paolo Maldini press conference in Tehran (cropped).jpg",
+  "author": "Foad Ashtari",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Paolo_Maldini_press_conference_in_Tehran_(cropped).jpg",
+  "modified": false,
+  "subjects": ["athlete:paolo-maldini"],
+  "usage": ["guess-result"]
+}
+```
+
+Lisansı manifestte olmayan hiçbir görsel uygulamaya giremez (doğrulama betiği bunu kontrol eder).
+
+## 5. Toplama hattı (otomasyon)
+
+1. **Arama:** `tool/commons_fetch.py "<arama>"` → Commons API (`generator=search`, `prop=imageinfo`, `iiprop=url|extmetadata|size`).
+2. **Lisans süzgeci:** `extmetadata.LicenseShortName` beyaz listede değilse otomatik ret. `Artist`, `LicenseUrl`, `AttributionRequired` alanları manifeste yazılır.
+3. **İnsan kontrolü:** doğru kişi/an mı, kalite yeterli mi, hassas içerik var mı, logo odağı var mı.
+4. **İşleme:** kırp (gerekirse) → WebP, uzun kenar 1200 px, ~120–200 KB. Kırpıldıysa `modified: true`.
+5. **Depolama:** yayın günü uygulama paketine gömülü (`assets/images/`); içerik büyüyünce kendi CDN'imize taşınır. **Wikimedia'ya canlı hotlink yapılmaz.**
+6. **Doğrulama:** `tool/validate_content.dart` — her içerik görseli manifestte var mı, lisans beyaz listede mi.
+
+## 6. Görsel ihtiyaç listesi (yayın günü)
+
+| Kullanım yeri | Adet | Tür |
+|---|---|---|
+| Arena hikayeleri (hikaye başı kapak) | ~45 (15 bölüm × 3) | maç/an/stadyum fotoğrafı |
+| Arena bölüm afişleri | 15 | stadyum, pist, kort, salon |
+| Guess sonuç kartı | 30 + 10 antrenman | sporcu portresi |
+| Trivia paket kapakları | 40 (paylaşılabilir: ~20 özgün) | stadyum/saha/aksiyon |
+| Gündem kartları | 8 | olay/turnuva atmosferi |
+| **Toplam** | **~140** | ~20–25 MB (WebP) |
+
+Commons'ta bulunamayan bir an için sıra: aynı maç/turnuvanın başka bir fotoğrafı → stadyum/mekan
+fotoğrafı → branş fotoğrafı. Yine yoksa ücretli ajans değerlendirilir.
+
+## 7. Uygulamaya giren ilk örnekler
+
+| Dosya | Yazar | Lisans | Kullanım |
+|---|---|---|---|
+| `istanbul_ataturk_olympic_stadium.jpg` | Валерий Дед | CC BY 3.0 | Arena · İstanbul Mucizesi |
+| `paolo_maldini.jpg` | Foad Ashtari | CC BY 4.0 | Guess sonuç kartı (sahte dosya #14) |
