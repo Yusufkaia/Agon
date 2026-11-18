@@ -892,7 +892,7 @@
     "answer": 2,
     "source": "https://en.wikipedia.org/wiki/1993_European_Grand_Prix",
     "explanation": {
-      "tr": "Hill, Senna'nın bir tur gerisinde kaldı."
+      "tr": "Hill ikinci, Prost üçüncü bitirdi."
     }
   },
   {
@@ -1304,27 +1304,6 @@
       "tr": "Üçüncülük maçında Güney Kore'yi 3-2 yendi."
     },
     "difficulty": "rookie"
-  },
-  {
-    "id": "fb-tr-hakan",
-    "sport": "football",
-    "question": {
-      "tr": "Dünya Kupası tarihinin en hızlı golü kime ait?"
-    },
-    "options": {
-      "tr": [
-        "Hakan Şükür",
-        "Clint Dempsey",
-        "Bryan Robson",
-        "Václav Mašek"
-      ]
-    },
-    "answer": 0,
-    "source": "https://en.wikipedia.org/wiki/Hakan_%C5%9E%C3%BCk%C3%BCr",
-    "explanation": {
-      "tr": "2002'de Güney Kore'ye 11. saniyede."
-    },
-    "difficulty": "pro"
   },
   {
     "id": "fb-gs-2000",

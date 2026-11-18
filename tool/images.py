@@ -5,6 +5,9 @@ Commands
   search "<query>" [--limit N]      List Wikimedia Commons candidates with license info.
   fetch "<File:Title.jpg>" --id ID  Download a ~2000px source if the license is whitelisted
                                     and record attribution in tool/images/sources.json.
+  auto [--story ch1-s1] [--dry]   Fully automatic: for every photo in wanted.json pick the best
+                                    license-checked Commons candidate, download it, build the
+                                    variants and attach it to the story (writes review.md).
   wanted [--story ch1-s1]           For each photo in tool/images/wanted.json (athletes,
                                     venues, moments per story) list licensed candidates.
   build                             Produce responsive WebP variants (480/828/1290 px),
@@ -51,11 +54,20 @@ ALLOWED = {
 
 def _download(url: str) -> bytes:
     # curl honours the system proxy setup more reliably than urllib here.
-    out = subprocess.run(
-        ["curl", "-sfL", "--max-time", "60", "-A", UA, url],
-        check=True, capture_output=True,
-    )
-    return out.stdout
+    # Wikimedia rate-limits and drops connections now and then: retry with backoff.
+    import time
+    last: Exception | None = None
+    for attempt in range(5):
+        try:
+            out = subprocess.run(
+                ["curl", "-sfL", "--max-time", "60", "-A", UA, url],
+                check=True, capture_output=True,
+            )
+            return out.stdout
+        except subprocess.CalledProcessError as e:
+            last = e
+            time.sleep(2 ** attempt)
+    raise RuntimeError(f"download failed after retries: {url[:120]}") from last
 
 
 def _get(params: dict) -> dict:
@@ -179,6 +191,215 @@ def cmd_build() -> None:
 
 
 WANTED_JSON = ROOT / "tool" / "images" / "wanted.json"
+REVIEW_MD = ROOT / "tool" / "images" / "review.md"
+CHAPTERS_JSON = ROOT / "assets" / "content" / "chapters.json"
+
+BAD_WORDS = ("via", "vista", "aerial", "skysat", "street", "road", "villino", "logo", "signature", "stamp", "caricature", "statue", "mural", "jersey", "shirt",
+             "card", "flag", "map", "plan", "poster", "ticket", "coin", "banknote", "autograph",
+             "drawing", "painting", "cartoon", "lego", "figure", "doll", "grave", "tomb")
+STOP = {"the", "of", "de", "la", "stadium", "stadyumu", "arena", "circuit", "park", "center", "centre",
+        "court", "2008", "2016", "2019", "2023", "2024", "2021", "1950", "pole", "coach", "mercedes",
+        "ferrari", "liverpool", "bulls", "cavaliers", "wimbledon", "real", "madrid", "atletico",
+        "arsenal", "barcelona", "united", "manchester", "scoreboard", "volleyball", "women", "s",
+        "national", "team", "turkey", "rio", "dream"}
+
+
+def _fold(t: str) -> str:
+    import unicodedata
+    t = t.lower().replace("ı", "i")
+    return "".join(c for c in unicodedata.normalize("NFKD", t) if not unicodedata.combining(c))
+
+
+def _tokens(q: str) -> list[str]:
+    return [t for t in re.split(r"[^a-z0-9]+", _fold(q)) if t and t not in STOP and not t.isdigit()]
+
+
+def _score(w: dict, title: str, meta: dict) -> float:
+    """Higher is better; negative = reject."""
+    name = _fold(title.removeprefix("File:"))
+    if any(b in re.split(r"[^a-z0-9]+", name) for b in BAD_WORDS):
+        return -1
+    if not _allowed(meta["license"]) or not meta["author"]:
+        return -1
+    width, height = meta.get("width") or 0, meta.get("height") or 0
+    if width < 1000 or meta.get("mime") not in ("image/jpeg",):
+        return -1
+    toks = _tokens(w["query"])
+    hit = sum(1 for t in toks if t in name)
+    need = 1 if len(toks) <= 1 else min(2, len(toks))
+    if hit < need:
+        return -1
+    score = hit * 10 + min(width, 4000) / 400
+    if w["kind"] == "athlete":
+        # portraits / action shots: prefer portrait-ish or square crops
+        if height >= width * 0.9:
+            score += 3
+        if any(k in name for k in ("cropped", "portrait", "headshot")):
+            score += 2
+    else:
+        if width > height:
+            score += 3
+    if "cc by" in meta["license"].lower():
+        score += 0.5
+    return score
+
+
+WIKI_API = "https://en.wikipedia.org/w/api.php"
+
+
+def _wiki_get(params: dict) -> dict:
+    url = WIKI_API + "?" + urllib.parse.urlencode({**params, "format": "json"})
+    return json.loads(_download(url))
+
+
+def _article_images(article: str, w: dict) -> list[tuple[float, str, dict]]:
+    """Licensed photos shown in a specific Wikipedia article (lead image first, then gallery)."""
+    import time
+    out: list[tuple[float, str, dict]] = []
+    time.sleep(0.3)
+    pages = _wiki_get({"action": "query", "prop": "pageimages|images", "piprop": "name", "imlimit": 60,
+                       "titles": article, "redirects": 1}).get("query", {}).get("pages", {})
+    names: list[str] = []
+    for p in pages.values():
+        if p.get("pageimage"):
+            names.append("File:" + p["pageimage"])
+        names += [i["title"] for i in p.get("images", [])]
+    seen = set()
+    for n in names:
+        if n in seen or not n.lower().endswith((".jpg", ".jpeg")):
+            continue
+        seen.add(n)
+        low = _fold(n)
+        if any(b in re.split(r"[^a-z0-9]+", low) for b in BAD_WORDS) or "commons-logo" in low:
+            continue
+        time.sleep(0.25)
+        data = _get({"action": "query", "titles": n, "prop": "imageinfo", "iiprop": "extmetadata|size|mime"})
+        for page in data.get("query", {}).get("pages", {}).values():
+            if "imageinfo" not in page:
+                continue
+            meta = _meta(page["imageinfo"][0])
+            meta["mime"] = page["imageinfo"][0].get("mime")
+            if _allowed(meta["license"]) and meta["author"] and (meta["width"] or 0) >= 1000 and meta["mime"] == "image/jpeg":
+                lead = 100.0 if n == names[0] else 50.0
+                out.append((lead + min(meta["width"], 4000) / 1000, page["title"], meta))
+        if len(out) >= 4:
+            break
+    out.sort(key=lambda x: -x[0])
+    return out
+
+
+def _lead_candidate(w: dict) -> tuple[float, str, dict] | None:
+    """The main photo of the Wikipedia article about the subject: guaranteed to show the
+    right person/venue. Only used when it lives on Commons under an allowed license."""
+    import time
+    if w.get("article"):  # explicit article: no guessing
+        imgs = _article_images(w["article"], w)
+        return imgs[0] if imgs else None
+    time.sleep(0.4)
+    hits = _wiki_get({"action": "query", "list": "search", "srsearch": w["query"], "srlimit": 3}) \
+        .get("query", {}).get("search", [])
+    toks = _tokens(w["query"])
+    for h in hits:
+        title = h["title"]
+        name = _fold(title)
+        need = 1 if len(toks) <= 1 else min(2, len(toks))
+        if sum(1 for t in toks if t in name) < need:
+            continue
+        time.sleep(0.3)
+        pages = _wiki_get({"action": "query", "prop": "pageimages", "piprop": "name",
+                           "titles": title, "redirects": 1}).get("query", {}).get("pages", {})
+        for p in pages.values():
+            img = p.get("pageimage")
+            if not img:
+                continue
+            time.sleep(0.3)
+            data = _get({"action": "query", "titles": "File:" + img, "prop": "imageinfo",
+                         "iiprop": "extmetadata|size|mime"})
+            for page in data.get("query", {}).get("pages", {}).values():
+                if "imageinfo" not in page:
+                    continue  # non-free file hosted on en.wikipedia, not on Commons
+                meta = _meta(page["imageinfo"][0])
+                meta["mime"] = page["imageinfo"][0].get("mime")
+                if (_allowed(meta["license"]) and meta["author"] and (meta["width"] or 0) >= 800
+                        and meta["mime"] == "image/jpeg"):
+                    return (100.0, page["title"], meta)
+    return None
+
+
+def _candidates(w: dict) -> list[tuple[float, str, dict]]:
+    import time
+    time.sleep(0.4)
+    data = _get({
+        "action": "query", "generator": "search", "gsrnamespace": 6, "gsrlimit": 30,
+        "gsrsearch": w["query"], "prop": "imageinfo", "iiprop": "extmetadata|size|mime",
+    })
+    out = []
+    for page in data.get("query", {}).get("pages", {}).values():
+        meta = _meta(page["imageinfo"][0])
+        meta["mime"] = page["imageinfo"][0].get("mime")
+        sc = _score(w, page["title"], meta)
+        if sc >= 0:
+            out.append((sc, page["title"], meta))
+    out.sort(key=lambda x: -x[0])
+    return out
+
+
+def cmd_auto(story: str | None, dry: bool) -> None:
+    wanted = json.loads(WANTED_JSON.read_text())
+    have = {s["id"] for s in _load_sources()}
+    picked: dict[str, tuple[str, dict]] = {}
+    report = ["# Fotoğraf seçimleri (otomatik)", "",
+              "Her satırı kontrol et: yanlış kişi/mekan varsa `assets_src/images/<id>.jpg` ve "
+              "`tool/images/sources.json` kaydını silip `tool/images.py build` çalıştır; id'yi "
+              "`wanted.json`'da başka bir sorguyla değiştir.", "",
+              "| Hikaye | Tür | id | Seçilen dosya | Lisans | Yazar |", "|---|---|---|---|---|---|"]
+    missing = []
+    for w in wanted:
+        if story and w["story"] != story:
+            continue
+        if w["id"] in have:
+            continue
+        if w["id"] in picked:
+            continue
+        try:
+            lead = _lead_candidate(w)
+            cands = [lead] if lead else _candidates(w)
+        except RuntimeError as e:
+            print(f"  ! {w['story']} {w['id']}: {e}")
+            missing.append(w)
+            continue
+        if not cands:
+            missing.append(w)
+            print(f"  ✗ {w['story']} {w['id']}: no licensed candidate for '{w['query']}'")
+            continue
+        score, title, meta = cands[0]
+        picked[w["id"]] = (title, meta)
+        print(f"  ✓ {w['story']} {w['id']} ← {title} [{meta['license']}] score {score:.1f}")
+        how = "makale ana foto" if score >= 100 else "arama"
+        report.append(f"| {w['story']} | {w['kind']} | {w['id']} | {title.removeprefix('File:')} ({how}) | "
+                      f"{meta['license']} | {meta['author'][:40]} |")
+        if not dry:
+            cmd_fetch(title, w["id"], False)
+    if missing:
+        report += ["", "## Bulunamayanlar (elle ara: `python3 tool/images.py search \"…\"`)", ""]
+        report += [f"- {m['story']} · {m['id']} · sorgu: {m['query']}" for m in missing]
+    if dry:
+        print("\n(dry run — nothing downloaded)")
+        return
+    # attach to stories: venue/moment first (cover), then athletes
+    chapters = json.loads(CHAPTERS_JSON.read_text())
+    stages = {st["id"]: st for c in chapters for st in c["stages"]}
+    have_now = {s["id"] for s in _load_sources()}
+    for kind_order in (("venue", "moment"), ("athlete",)):
+        for w in wanted:
+            if w["kind"] in kind_order and w["id"] in have_now and w["story"] in stages:
+                ids = stages[w["story"]].setdefault("image_ids", [])
+                if w["id"] not in ids:
+                    ids.append(w["id"])
+    CHAPTERS_JSON.write_text(json.dumps(chapters, ensure_ascii=False, indent=2) + "\n")
+    REVIEW_MD.write_text("\n".join(report) + "\n")
+    cmd_build()
+    print(f"\nreview → {REVIEW_MD.relative_to(ROOT)}")
 
 
 def cmd_wanted(story: str | None) -> None:
@@ -201,10 +422,13 @@ def main() -> None:
     f = sub.add_parser("fetch"); f.add_argument("title"); f.add_argument("--id", required=True)
     f.add_argument("--modified", action="store_true")
     wa = sub.add_parser("wanted"); wa.add_argument("--story")
+    au = sub.add_parser("auto"); au.add_argument("--story"); au.add_argument("--dry", action="store_true")
     sub.add_parser("build")
     a = ap.parse_args()
     if a.cmd == "search":
         cmd_search(a.query, a.limit)
+    elif a.cmd == "auto":
+        cmd_auto(a.story, a.dry)
     elif a.cmd == "wanted":
         cmd_wanted(a.story)
     elif a.cmd == "fetch":

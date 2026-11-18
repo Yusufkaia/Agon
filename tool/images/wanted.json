@@ -21,13 +21,15 @@
   "story": "ch1-s1",
   "id": "xabi-alonso",
   "kind": "athlete",
-  "query": "Xabi Alonso Liverpool"
+  "query": "Xabi Alonso Liverpool",
+  "article": "Xabi Alonso"
  },
  {
   "story": "ch1-s2",
   "id": "camp-nou",
   "kind": "venue",
-  "query": "Camp Nou stadium"
+  "query": "Camp Nou stadium",
+  "article": "Camp Nou"
  },
  {
   "story": "ch1-s2",
@@ -45,37 +47,43 @@
   "story": "ch1-s2",
   "id": "david-beckham",
   "kind": "athlete",
-  "query": "David Beckham Manchester United"
+  "query": "David Beckham Manchester United",
+  "article": "David Beckham"
  },
  {
   "story": "ch1-s3",
   "id": "estadio-da-luz",
   "kind": "venue",
-  "query": "Estádio da Luz"
+  "query": "Estádio da Luz",
+  "article": "Estádio da Luz"
  },
  {
   "story": "ch1-s3",
   "id": "sergio-ramos",
   "kind": "athlete",
-  "query": "Sergio Ramos Real Madrid"
+  "query": "Sergio Ramos",
+  "article": "Sergio Ramos"
  },
  {
   "story": "ch1-s3",
   "id": "gareth-bale",
   "kind": "athlete",
-  "query": "Gareth Bale Real Madrid"
+  "query": "Gareth Bale Real Madrid",
+  "article": "Gareth Bale"
  },
  {
   "story": "ch1-s3",
   "id": "diego-godin",
   "kind": "athlete",
-  "query": "Diego Godín Atlético"
+  "query": "Diego Godín Atlético",
+  "article": "Diego Godín"
  },
  {
   "story": "ch2-s1",
   "id": "delta-center-salt-lake-city",
   "kind": "venue",
-  "query": "Delta Center Salt Lake City"
+  "query": "Delta Center Salt Lake City",
+  "article": "Delta Center"
  },
  {
   "story": "ch2-s1",
@@ -87,7 +95,8 @@
   "story": "ch2-s2",
   "id": "hersheypark-arena",
   "kind": "venue",
-  "query": "Hersheypark Arena"
+  "query": "Hersheypark Arena",
+  "article": "Giant Center (Hershey, Pennsylvania)"
  },
  {
   "story": "ch2-s2",
@@ -99,7 +108,8 @@
   "story": "ch2-s3",
   "id": "oracle-arena",
   "kind": "venue",
-  "query": "Oracle Arena"
+  "query": "Oracle Arena",
+  "article": "Oakland Arena"
  },
  {
   "story": "ch2-s3",
@@ -117,7 +127,8 @@
   "story": "ch3-s1",
   "id": "silverstone-circuit",
   "kind": "venue",
-  "query": "Silverstone Circuit"
+  "query": "Silverstone Circuit",
+  "article": "Silverstone Circuit"
  },
  {
   "story": "ch3-s1",
@@ -129,7 +140,8 @@
   "story": "ch3-s2",
   "id": "donington-park",
   "kind": "venue",
-  "query": "Donington Park"
+  "query": "Donington Park",
+  "article": "Donington Park"
  },
  {
   "story": "ch3-s2",
@@ -141,13 +153,15 @@
   "story": "ch3-s3",
   "id": "aut-dromo-jose-carlos-pace",
   "kind": "venue",
-  "query": "Autódromo José Carlos Pace"
+  "query": "Autódromo José Carlos Pace",
+  "article": "Interlagos Circuit"
  },
  {
   "story": "ch3-s3",
   "id": "lewis-hamilton-2008",
   "kind": "athlete",
-  "query": "Lewis Hamilton 2008"
+  "query": "Lewis Hamilton 2008",
+  "article": "Lewis Hamilton"
  },
  {
   "story": "ch3-s3",
@@ -159,7 +173,8 @@
   "story": "ch4-s1",
   "id": "wimbledon-centre-court",
   "kind": "venue",
-  "query": "Wimbledon Centre Court"
+  "query": "Wimbledon Centre Court",
+  "article": "Centre Court"
  },
  {
   "story": "ch4-s1",
@@ -177,7 +192,8 @@
   "story": "ch4-s2",
   "id": "isner-mahut-scoreboard",
   "kind": "moment",
-  "query": "Isner Mahut scoreboard"
+  "query": "Isner Mahut scoreboard",
+  "article": "Isner–Mahut match at the 2010 Wimbledon Championships"
  },
  {
   "story": "ch4-s2",
@@ -195,7 +211,8 @@
   "story": "ch4-s3",
   "id": "wimbledon-centre-court",
   "kind": "venue",
-  "query": "Wimbledon Centre Court"
+  "query": "Wimbledon Centre Court",
+  "article": "Centre Court"
  },
  {
   "story": "ch4-s3",
@@ -231,7 +248,8 @@
   "story": "ch5-s3",
   "id": "south-paris-arena",
   "kind": "venue",
-  "query": "South Paris Arena"
+  "query": "South Paris Arena",
+  "article": "Paris Expo Porte de Versailles"
  },
  {
   "story": "ch5-s3",
@@ -243,7 +261,8 @@
   "story": "ch6-s1",
   "id": "parken-stadium-copenhagen",
   "kind": "venue",
-  "query": "Parken Stadium Copenhagen"
+  "query": "Parken Stadium Copenhagen",
+  "article": "Parken Stadium"
  },
  {
   "story": "ch6-s1",
@@ -261,13 +280,8 @@
   "story": "ch6-s2",
   "id": "daegu-stadium",
   "kind": "venue",
-  "query": "Daegu Stadium"
- },
- {
-  "story": "ch6-s2",
-  "id": "hakan-sukur",
-  "kind": "athlete",
-  "query": "Hakan Şükür"
+  "query": "Daegu Stadium",
+  "article": "Daegu Stadium"
  },
  {
   "story": "ch6-s3",
@@ -297,7 +311,8 @@
   "story": "ch7-s2",
   "id": "sinan-erdem-dome",
   "kind": "venue",
-  "query": "Sinan Erdem Dome"
+  "query": "Sinan Erdem Dome",
+  "article": "Sinan Erdem Dome"
  },
  {
   "story": "ch7-s2",
@@ -327,7 +342,8 @@
   "story": "ch8-s1",
   "id": "suzuka-circuit",
   "kind": "venue",
-  "query": "Suzuka Circuit"
+  "query": "Suzuka Circuit",
+  "article": "Suzuka International Racing Course"
  },
  {
   "story": "ch8-s1",
@@ -351,7 +367,8 @@
   "story": "ch8-s3",
   "id": "istanbul-park",
   "kind": "venue",
-  "query": "Istanbul Park"
+  "query": "Istanbul Park",
+  "article": "Istanbul Park"
  },
  {
   "story": "ch8-s3",
@@ -369,7 +386,8 @@
   "story": "ch9-s2",
   "id": "court-philippe-chatrier",
   "kind": "venue",
-  "query": "Court Philippe-Chatrier"
+  "query": "Court Philippe-Chatrier",
+  "article": "Court Philippe-Chatrier"
  },
  {
   "story": "ch9-s2",
@@ -387,13 +405,15 @@
   "story": "ch10-s1",
   "id": "estadio-centenario",
   "kind": "venue",
-  "query": "Estadio Centenario"
+  "query": "Estadio Centenario",
+  "article": "Estadio Centenario"
  },
  {
   "story": "ch10-s2",
   "id": "estadio-azteca",
   "kind": "venue",
-  "query": "Estadio Azteca"
+  "query": "Estadio Azteca",
+  "article": "Estadio Azteca"
  },
  {
   "story": "ch10-s2",
@@ -405,7 +425,8 @@
   "story": "ch10-s3",
   "id": "maracana",
   "kind": "venue",
-  "query": "Maracanã"
+  "query": "Maracanã",
+  "article": "Maracanã Stadium"
  },
  {
   "story": "ch10-s3",
@@ -429,7 +450,8 @@
   "story": "ch11-s3",
   "id": "oracle-arena",
   "kind": "venue",
-  "query": "Oracle Arena"
+  "query": "Oracle Arena",
+  "article": "Oakland Arena"
  },
  {
   "story": "ch11-s3",
@@ -459,7 +481,8 @@
   "story": "ch13-s1",
   "id": "sochi-autodrom",
   "kind": "venue",
-  "query": "Sochi Autodrom"
+  "query": "Sochi Autodrom",
+  "article": "Sochi Autodrom"
  },
  {
   "story": "ch13-s1",
@@ -471,7 +494,8 @@
   "story": "ch13-s2",
   "id": "circuit-de-barcelona-catalunya",
   "kind": "venue",
-  "query": "Circuit de Barcelona-Catalunya"
+  "query": "Circuit de Barcelona-Catalunya",
+  "article": "Circuit de Barcelona-Catalunya"
  },
  {
   "story": "ch13-s2",
@@ -483,7 +507,8 @@
   "story": "ch13-s3",
   "id": "monza-circuit",
   "kind": "venue",
-  "query": "Monza circuit"
+  "query": "Monza circuit",
+  "article": "Monza Circuit"
  },
  {
   "story": "ch13-s3",
@@ -495,7 +520,8 @@
   "story": "ch14-s1",
   "id": "highbury-stadium",
   "kind": "venue",
-  "query": "Highbury stadium"
+  "query": "Highbury stadium",
+  "article": "Highbury"
  },
  {
   "story": "ch14-s1",
@@ -507,7 +533,8 @@
   "story": "ch14-s2",
   "id": "stadio-olimpico-rome",
   "kind": "venue",
-  "query": "Stadio Olimpico Rome"
+  "query": "Stadio Olimpico Rome",
+  "article": "Stadio Olimpico"
  },
  {
   "story": "ch14-s2",
@@ -525,7 +552,8 @@
   "story": "ch14-s3",
   "id": "bayarena",
   "kind": "venue",
-  "query": "BayArena"
+  "query": "BayArena",
+  "article": "BayArena"
  },
  {
   "story": "ch14-s3",
@@ -537,7 +565,8 @@
   "story": "ch15-s1",
   "id": "maracana",
   "kind": "venue",
-  "query": "Maracanã"
+  "query": "Maracanã",
+  "article": "Maracanã Stadium"
  },
  {
   "story": "ch15-s1",
@@ -562,5 +591,17 @@
   "id": "paola-egonu",
   "kind": "athlete",
   "query": "Paola Egonu"
+ },
+ {
+  "story": "ch6-s2",
+  "id": "rustu-recber",
+  "kind": "athlete",
+  "query": "Rüştü Reçber"
+ },
+ {
+  "story": "ch6-s2",
+  "id": "ilhan-mansiz",
+  "kind": "athlete",
+  "query": "İlhan Mansız"
  }
 ]

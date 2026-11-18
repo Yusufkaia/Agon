@@ -78,7 +78,7 @@ Her hikaye gerçek bir olay; kişi, mekân, tarih ve skor bellidir. Ayrıntılı
 | 3 | 1 | F1 | Pistin Efsaneleri | Silverstone 1950 (1950) · Senna, Donington 1993 (1993) · Interlagos 2008 (2008) |
 | 4 | 1 | Tenis | Uzun Maçlar | Karanlıkta Wimbledon 2008 (2008) · Isner–Mahut: 11 Saat (2010) · Wimbledon 2019 Finali (2019) |
 | 5 | 1 | Voleybol | Filenin Sultanları | EuroVolley 2023 Zaferi (2023) · Milletler Ligi 2023 (2023) · Paris 2024 Yarı Finali (2024) |
-| 6 | 2 | Futbol | Türk Futbolunun Zirveleri | Kopenhag 2000 (2000) · Hakan Şükür'ün 11 Saniyesi (2002) · EURO 2008 Geri Dönüşleri (2008) |
+| 6 | 2 | Futbol | Türk Futbolunun Zirveleri | Kopenhag 2000 (2000) · Daegu 2002: Üçüncülük (2002) · EURO 2008 Geri Dönüşleri (2008) |
 | 7 | 2 | Basketbol | 12 Dev Adam | EuroBasket 2001 Gümüşü (2001) · Kerem'in Son Saniyesi (2010) · Efes'in Avrupa Tacı (2021) |
 | 8 | 2 | F1 | Büyük Rekabetler | Suzuka 1989 (1989) · Lauda'nın Yarım Puanı (1984) · Massa'nın İstanbul Parkı (2006) |
 | 9 | 2 | Tenis | Grand Slam Rekorları | Graf'ın Altın Slamı (1988) · Nadal: 14 Roland Garros (2022) · 17 Yaşında Becker (1985) |

@@ -106,22 +106,6 @@ class MockReporterService implements ReporterService {
       ],
     ),
     _MockAthlete(
-      name: 'Hakan Şükür',
-      sport: SportType.football,
-      countries: ['turk', 'turkiye'],
-      summary: 'UEFA Kupası şampiyonu golcü, Dünya Kupası\'nın en hızlı golünün sahibi.',
-      rules: [
-        (['uefa kupasi', 'uefa'], _y, '2000\'de bu kupayı kaldıran kadronun golcüsüydü.'),
-        (['sampiyonlar ligi', 'devler ligi'], _n, 'o kupayı kazanamadı.'),
-        (['hizli gol', 'en hizli'], _y, 'Dünya Kupası tarihinin en hızlı golü onun.'),
-        (['dunya kupasi'], _p, '2002\'de üçüncülük yaşadı.'),
-        (['forvet', 'santrfor', 'golcu'], _y, 'ceza sahasının adamıydı.'),
-        (['defans', 'kaleci', 'bek'], _n, 'görevi gol atmaktı.'),
-        (['gol krali'], _y, 'ligde birçok kez gol krallığı yaşadı.'),
-        (["italya'da", 'italyada', 'serie a'], _p, 'kariyerinde İtalya\'da da forma giydi.'),
-      ],
-    ),
-    _MockAthlete(
       name: 'Michael Jordan',
       sport: SportType.basketball,
       countries: ['abd', 'amerika', 'amerikan'],
