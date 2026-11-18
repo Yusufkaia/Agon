@@ -156,7 +156,8 @@
         "image_ids": [],
         "branch_question_ids": [
           "nba2",
-          "bb1"
+          "bb1",
+          "nba1"
         ],
         "draft": true
       },
@@ -177,7 +178,9 @@
         },
         "image_ids": [],
         "branch_question_ids": [
-          "bb1"
+          "bb1",
+          "nba1",
+          "nba2"
         ],
         "draft": true
       }
@@ -244,7 +247,8 @@
         "image_ids": [],
         "branch_question_ids": [
           "f12",
-          "f13"
+          "f13",
+          "f11"
         ],
         "draft": true
       },
@@ -265,7 +269,9 @@
         },
         "image_ids": [],
         "branch_question_ids": [
-          "f13"
+          "f13",
+          "f11",
+          "f12"
         ],
         "draft": true
       }
@@ -332,7 +338,8 @@
         "image_ids": [],
         "branch_question_ids": [
           "t2",
-          "t3"
+          "t3",
+          "t1"
         ],
         "draft": true
       },
@@ -353,7 +360,9 @@
         },
         "image_ids": [],
         "branch_question_ids": [
-          "t3"
+          "t3",
+          "t1",
+          "t2"
         ],
         "draft": true
       }
@@ -420,7 +429,8 @@
         "image_ids": [],
         "branch_question_ids": [
           "v2",
-          "v3"
+          "v3",
+          "v1"
         ],
         "draft": true
       },
@@ -441,7 +451,9 @@
         },
         "image_ids": [],
         "branch_question_ids": [
-          "v3"
+          "v3",
+          "v1",
+          "v2"
         ],
         "draft": true
       }
@@ -602,7 +614,8 @@
         "image_ids": [],
         "branch_question_ids": [
           "nba2",
-          "bb1"
+          "bb1",
+          "nba1"
         ],
         "draft": true
       },
@@ -623,7 +636,9 @@
         },
         "image_ids": [],
         "branch_question_ids": [
-          "bb1"
+          "bb1",
+          "nba1",
+          "nba2"
         ],
         "draft": true
       }
@@ -690,7 +705,8 @@
         "image_ids": [],
         "branch_question_ids": [
           "f12",
-          "f13"
+          "f13",
+          "f11"
         ],
         "draft": true
       },
@@ -711,7 +727,9 @@
         },
         "image_ids": [],
         "branch_question_ids": [
-          "f13"
+          "f13",
+          "f11",
+          "f12"
         ],
         "draft": true
       }
@@ -778,7 +796,8 @@
         "image_ids": [],
         "branch_question_ids": [
           "t2",
-          "t3"
+          "t3",
+          "t1"
         ],
         "draft": true
       },
@@ -799,7 +818,9 @@
         },
         "image_ids": [],
         "branch_question_ids": [
-          "t3"
+          "t3",
+          "t1",
+          "t2"
         ],
         "draft": true
       }
@@ -960,7 +981,8 @@
         "image_ids": [],
         "branch_question_ids": [
           "nba2",
-          "bb1"
+          "bb1",
+          "nba1"
         ],
         "draft": true
       },
@@ -981,7 +1003,9 @@
         },
         "image_ids": [],
         "branch_question_ids": [
-          "bb1"
+          "bb1",
+          "nba1",
+          "nba2"
         ],
         "draft": true
       }
@@ -1048,7 +1072,8 @@
         "image_ids": [],
         "branch_question_ids": [
           "v2",
-          "v3"
+          "v3",
+          "v1"
         ],
         "draft": true
       },
@@ -1069,7 +1094,9 @@
         },
         "image_ids": [],
         "branch_question_ids": [
-          "v3"
+          "v3",
+          "v1",
+          "v2"
         ],
         "draft": true
       }
@@ -1136,7 +1163,8 @@
         "image_ids": [],
         "branch_question_ids": [
           "f12",
-          "f13"
+          "f13",
+          "f11"
         ],
         "draft": true
       },
@@ -1157,7 +1185,9 @@
         },
         "image_ids": [],
         "branch_question_ids": [
-          "f13"
+          "f13",
+          "f11",
+          "f12"
         ],
         "draft": true
       }
