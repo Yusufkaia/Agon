@@ -44,7 +44,7 @@ QUERIES: dict[str, list[str]] = {
     "move-free-throw": ["basketball free throw", "free throw shooting basketball"],
     "move-jump-shot": ["basketball jump shot", "jumpshot basketball"],
     "move-layup": ["basketball layup", "lay-up basketball"],
-    "move-rebound": ["basketball rebound", "rebounding basketball"],
+    "move-rebound": ["basketball players jumping for rebound", "basketball rebound under the basket", "college basketball rebound"],
     "move-tennis-serve": ["tennis serve", "tennis player serving"],
     "move-forehand": ["tennis forehand", "forehand tennis player"],
     "move-backhand": ["tennis backhand", "two-handed backhand tennis"],
