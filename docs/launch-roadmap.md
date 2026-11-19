@@ -59,13 +59,13 @@ Her hikaye: kaynakla doğrulanmış metin (kişi/mekân/dakika/skor) + 3–4 dal
 
 ### Faz 2 — Görsel ve deneyim (≈ 3 hafta, Faz 1 ile paralel)
 - [ ] Uygulama ikonu, açılış ekranı, muhabir illüstrasyonları, silüetler, avatarlar, rozetler
-- [ ] Gerçek fotoğrafların ekranlara yerleşimi (hikaye kapağı, bölüm afişi, paket kapağı, Guess sonucu)
+- [~] Gerçek fotoğrafların ekranlara yerleşimi — **2026-11-19:** paket kapakları, branş/hareket kartları, kategori çipleri, Gizemli Sporcu ✅ (image-plan.md § 6c); kalan: bölüm afişleri, Guess sonuç kartı portreleri, AI Analiz arka planı
 - [ ] Karşılama akışı (3 ekran + dil + branş)
 - [ ] Sezon afişleri, sezon kupası, bölüm kilidi animasyonları
 - [ ] Günlük görev sistemi (havuz, gün dönümü, seri, Seri Dondurma/Tamiri etkisi)
 - [ ] Jokerler (%50, Pas) ve 2x XP süresi
-- [ ] Rozet ekranı, avatar seçimi, Trivia araması
-- [ ] DE metin taşma testi, iPhone SE, erişilebilirlik, haptik/animasyon cilası
+- [ ] Rozet ekranı, avatar seçimi (Trivia araması ✅ 2026-11-18)
+- [~] DE metin taşma testi, iPhone SE, erişilebilirlik, haptik/animasyon cilası — fotoğraflı kartlar için test var (`photo_cards_test.dart`)
 
 ### Faz 3 — AI muhabir sunucusu (≈ 1,5 hafta)
 - [ ] [guess-backend.md](guess-backend.md) sözleşmesi: 4 koruma katmanı + tek soru kuralı
