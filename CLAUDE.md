@@ -27,6 +27,7 @@ Oyunlaştırılmış spor bilgi yarışması — iOS için Flutter. Kullanıcıy
 - İçerik: `lib/data/content.dart` (`Content.chapters/heroes/forYou/question(id)`), JSON'u düzenledikten sonra `dart run tool/validate_content.dart`. Testlerde `loadBundledContent()` (`test/helpers.dart`).
 - Branşlar: `SportType` enum (`lib/data/models.dart`). Arena ve Guess filtreleri bunun üzerine kurulu.
 - Alt bar: Swift platform görünümü (`ios/Runner/AppDelegate.swift`, `UIGlassEffect`) ↔ `lib/core/widgets/liquid_glass.dart`.
+- Arayüz fotoğrafları (Trivia paketleri, branş/hareket kartları, Gizemli Sporcu): `tool/ui_photos.py sheets|pick|crop` → göz kontrolü → `tool/ui_crops.py` ile kırpma önizlemesi (image-plan.md § 6c). Kartlar `PhotoTile`/`PhotoGrid` (`lib/core/widgets/photo_tile.dart`).
 - Fotoğraflar: `python3 tool/images.py search|fetch|build` → `assets/images/photos/` (WebP varyantları) + `assets/content/images.json` (main'de `ImageCredits.load()`). Ekranda `AgonImage` / `CreditedPhoto`; asla `Image.asset` ile ham fotoğraf. Kaynaklar `assets_src/images/` (pakete girmez). Commons'a erişim sandbox'ta engellenebilir.
 - Arka planlar: `SceneBackground` / `ScrollScene` / `TacticBackground(set:)` (`lib/core/scene/`). Yeni ekran = uygun `FigureSet`.
 - Efektler: `lib/core/fx/` (`FxBurst`, `FxFly` + `FxTargets`, `TrophyOverlay` sıralı, `ProWave`, `StampIn`, `ShakeX`, `RollingNumber`, `IgniteOnIncrease`). Her efekt `Fx.reduced(context)`'e uyar.

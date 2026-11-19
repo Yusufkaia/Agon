@@ -283,7 +283,8 @@ void main() {
       await tester.pumpAndSettle();
       await tester.tap(find.text('AI Analiz'));
       await tester.pumpAndSettle();
-      await _reveal(tester, find.text('Frikik'), find.byType(AnalysisScreen));
+      await tester.tap(find.text('Futbol').last);
+      await tester.pumpAndSettle();
       await tester.tap(find.text('Frikik'));
       await tester.pumpAndSettle();
       expect(find.byType(SkillScreen), findsOneWidget);

@@ -59,8 +59,15 @@ void main() {
     await _pumpApp(tester);
     await tester.tap(find.text('AI Analiz'));
     await tester.pumpAndSettle();
-    expect(find.text('Frikik'), findsOneWidget);
-    expect(find.text('Serbest atış'), findsOneWidget);
+    for (final s in ['Futbol', 'Basketbol', 'Tenis', 'Voleybol']) {
+      expect(find.text(s), findsWidgets);
+    }
+    // Sport → its own page of moves, each on a photo card.
+    await tester.tap(find.text('Futbol').last);
+    await tester.pumpAndSettle();
+    for (final m in ['Frikik', 'Penaltı', 'Uzaktan şut', 'Kafa vuruşu', 'Orta']) {
+      expect(find.text(m), findsOneWidget);
+    }
     expect(find.text('Formula 1'), findsNothing);
   });
 }

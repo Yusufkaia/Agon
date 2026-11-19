@@ -153,7 +153,8 @@
      "de": "Du suchst den drallfreien Flatterball — der Treffpunkt ist alles."
     }
    }
-  ]
+  ],
+  "image": "move-free-kick"
  },
  {
   "id": "football.penalty",
@@ -309,7 +310,8 @@
      "de": "Du neigst zu mutigen, weichen Lupfern."
     }
    }
-  ]
+  ],
+  "image": "move-penalty"
  },
  {
   "id": "football.long_shot",
@@ -454,7 +456,8 @@
      "de": "Du nimmst den Ball gern direkt."
     }
    }
-  ]
+  ],
+  "image": "move-long-shot"
  },
  {
   "id": "football.header",
@@ -599,7 +602,8 @@
      "de": "Höhe und Weite zuerst."
     }
    }
-  ]
+  ],
+  "image": "move-header"
  },
  {
   "id": "football.cross",
@@ -744,7 +748,8 @@
      "de": "Du flankst, bevor die Abwehr steht."
     }
    }
-  ]
+  ],
+  "image": "move-cross"
  },
  {
   "id": "basketball.free_throw",
@@ -900,6 +905,11 @@
      "de": "Flacher Bogen — wenig Fehlertoleranz."
     }
    }
+  ],
+  "image": "move-free-throw",
+  "image_focus": [
+   -0.75,
+   0.0
   ]
  },
  {
@@ -1056,7 +1066,8 @@
      "de": "Du wirfst direkt nach dem Fangen."
     }
    }
-  ]
+  ],
+  "image": "move-jump-shot"
  },
  {
   "id": "basketball.layup",
@@ -1201,7 +1212,8 @@
      "de": "Du schließt trotz Kontakt ab."
     }
    }
-  ]
+  ],
+  "image": "move-layup"
  },
  {
   "id": "basketball.rebound",
@@ -1346,7 +1358,8 @@
      "de": "Du sicherst ihn mit beiden Händen."
     }
    }
-  ]
+  ],
+  "image": "move-rebound"
  },
  {
   "id": "tennis.serve",
@@ -1502,7 +1515,8 @@
      "de": "Präzision statt Tempo — T und Ecken."
     }
    }
-  ]
+  ],
+  "image": "move-tennis-serve"
  },
  {
   "id": "tennis.forehand",
@@ -1647,7 +1661,8 @@
      "de": "Du nutzt das Tempo des Gegners."
     }
    }
-  ]
+  ],
+  "image": "move-forehand"
  },
  {
   "id": "tennis.backhand",
@@ -1792,7 +1807,8 @@
      "de": "Mutige Schläge die Linie entlang."
     }
    }
-  ]
+  ],
+  "image": "move-backhand"
  },
  {
   "id": "volleyball.serve",
@@ -1937,7 +1953,8 @@
      "de": "In die Lücken, auf den schwachen Annahmespieler."
     }
    }
-  ]
+  ],
+  "image": "move-volley-serve"
  },
  {
   "id": "volleyball.spike",
@@ -2093,7 +2110,8 @@
      "de": "Kurzes Tempo mit dem Zuspieler."
     }
    }
-  ]
+  ],
+  "image": "move-spike"
  },
  {
   "id": "volleyball.dig",
@@ -2238,7 +2256,8 @@
      "de": "Du bist früh in Position."
     }
    }
-  ]
+  ],
+  "image": "move-dig"
  },
  {
   "id": "volleyball.set",
@@ -2383,6 +2402,7 @@
      "de": "Zuspiel im Sprung, täuscht den Block."
     }
    }
-  ]
+  ],
+  "image": "move-set"
  }
 ]

@@ -237,5 +237,8 @@
   "analysisRejectNotThisMove": "The move in the video doesn't look like a {move}; it didn't count.",
   "analysisRejectUnsafe": "This video can't be analysed; it didn't count.",
   "analysisRejectUnclear": "The video is too dark or blurry to judge; it didn't count. Film somewhere brighter.",
-  "analysisNoticed": "What we noticed"
+  "analysisNoticed": "What we noticed",
+  "analysisChooseSport": "Choose a sport",
+  "analysisChooseMove": "Choose a move",
+  "analysisMovesCount": "{n} moves"
 }

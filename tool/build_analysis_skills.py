@@ -247,8 +247,28 @@ SKILLS = [
                    prof("jump", t("Sıçramalı pas", "Jump set", "Sprungzuspiel"), t("Havada pas, bloğu yanıltır.", "Set in the air to fool the block.", "Zuspiel im Sprung, täuscht den Block."))]),
 ]
 
+# Card photo per move (ImageCredits id; chosen by eye with tool/ui_photos.py).
+IMAGES = {
+    "football.free_kick": "move-free-kick", "football.penalty": "move-penalty",
+    "football.long_shot": "move-long-shot", "football.header": "move-header", "football.cross": "move-cross",
+    "basketball.free_throw": "move-free-throw", "basketball.jump_shot": "move-jump-shot",
+    "basketball.layup": "move-layup", "basketball.rebound": "move-rebound",
+    "tennis.serve": "move-tennis-serve", "tennis.forehand": "move-forehand", "tennis.backhand": "move-backhand",
+    "volleyball.serve": "move-volley-serve", "volleyball.spike": "move-spike",
+    "volleyball.dig": "move-dig", "volleyball.set": "move-set",
+}
+
+# Where the subject sits in the photo (Flutter Alignment x, y in -1..1) so the card crop keeps it.
+FOCUS: dict[str, list[float]] = {
+    "basketball.free_throw": [-0.75, 0.0],  # shooter stands at the left of the frame
+}
+
 if __name__ == "__main__":
     for s in SKILLS:
+        s["image"] = IMAGES[s["id"]]
+        if s["id"] in FOCUS:
+            s["image_focus"] = FOCUS[s["id"]]
         assert abs(sum(p["weight"] for p in s["phases"]) - 1) < 1e-9, s["id"]
     OUT.write_text(json.dumps(SKILLS, ensure_ascii=False, indent=1) + "\n")
+    (OUT.parent.parent.parent / "server" / "analysis_skills.json").write_text(json.dumps(SKILLS, ensure_ascii=False, indent=1) + "\n")
     print(f"{len(SKILLS)} skills → {OUT.relative_to(OUT.parent.parent.parent)}")

@@ -237,5 +237,8 @@
   "analysisRejectNotThisMove": "Die Bewegung im Video sieht nicht nach {move} aus; es wurde nicht gezählt.",
   "analysisRejectUnsafe": "Dieses Video kann nicht analysiert werden; es wurde nicht gezählt.",
   "analysisRejectUnclear": "Das Video ist zu dunkel oder unscharf; es wurde nicht gezählt. Filme an einem helleren Ort.",
-  "analysisNoticed": "Was uns auffiel"
+  "analysisNoticed": "Was uns auffiel",
+  "analysisChooseSport": "Sportart wählen",
+  "analysisChooseMove": "Technik wählen",
+  "analysisMovesCount": "{n} Techniken"
 }

@@ -108,6 +108,21 @@ sporcu portresi + mekân yeterli sayılır. Bu boşluğu kapatmanın yolları: F
 yalnızca en ikonik ~30–40 an için.
 Ağ açıkken: `python3 tool/images.py auto` → `tool/images/review.md` (seçimleri kontrol et) → `dart run tool/validate_content.dart`.
 
+## 6c. Arayüz fotoğrafları (2026-11-19)
+
+Hikâye dışındaki kartlar da gerçek fotoğrafla: Trivia paketleri (`quizzes.json` → `image`, gerekirse `image_focus`),
+kategori çipleri ve AI Analiz branş kartları (`sport-<branş>`), 16 hareket kartı (`analysis_skills.json` → `image`,
+`image_focus`), Gizemli Sporcu kartı (`mystery-interview`).
+
+- Seçim **göz ile**: `python3 tool/ui_photos.py sheets [id…]` numaralı aday sayfaları üretir (yalnız § 1 lisansları) →
+  bakılıp `pick id=N` (başka sayfadan: `id=diğerId:N`) → `python3 tool/images.py build`.
+- Kırpma kontrolü: `python3 tool/ui_crops.py` → `tool/cache/ui/crops.jpg` (her fotoğraf kartının oranında ve odağında).
+- **Gizemli Sporcu fotoğrafında yüz yok:** muhabir mikrofonu ve iki gövde görünür; kaynak `CROPS` ile üstten kırpılır
+  (`modified: true`, atıfta "kırpıldı"). Kart her dosyada aynı ve sporcunun kimliğine ipucu vermez; futbol sahası arka
+  planı yalnız kullanıcı isteğiyle seçildi.
+- Reddedilenler (`rejected.json`): ör. "Türk sporunun zirveleri" için çıkan *Letonya'nın Türkiye'yi eleyip kutladığı* kare.
+- Test: `test/photo_cards_test.dart` — her kartın fotoğrafı kayıtlı/atıflı; küçük ekran ve büyük yazıda taşma yok.
+
 ## 7. Uygulamaya giren ilk örnekler
 
 | Dosya | Yazar | Lisans | Kullanım |

@@ -139,6 +139,11 @@ class _ContentData {
         starReward: j['stars'] as int,
         colors: [for (final h in j['colors'] as List) _color(h as String)],
         icon: _icon(j['icon'] as String?, s),
+        imageId: j['image'] as String?,
+        imageFocus: switch (j['image_focus']) {
+          [final num x, final num y] => Alignment(x.toDouble(), y.toDouble()),
+          _ => Alignment.center,
+        },
         questions: qs(j['question_ids']),
       );
     }

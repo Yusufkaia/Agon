@@ -126,7 +126,9 @@ class _StatChip extends StatelessWidget {
     return FrostedPill(
       onTap: onTap,
       padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 4),
-      child: Column(
+      child: MediaQuery.withClampedTextScaling(
+        maxScaleFactor: 1.1,
+        child: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
           Text(label,
@@ -147,6 +149,7 @@ class _StatChip extends StatelessWidget {
             Text('$emoji $value',
                 style: const TextStyle(fontSize: 15, height: 1.25, fontWeight: FontWeight.w800)),
         ],
+      ),
       ),
     );
   }

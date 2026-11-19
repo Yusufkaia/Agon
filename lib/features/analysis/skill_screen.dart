@@ -13,6 +13,7 @@ import '../../core/scene/scene_background.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/widgets/app_toast.dart';
+import '../../core/widgets/photo_tile.dart';
 import '../../data/analysis_models.dart';
 import '../../state/analysis_state.dart';
 import '../../state/entitlements.dart';
@@ -143,6 +144,17 @@ class _SkillScreenState extends ConsumerState<SkillScreen> {
           padding: EdgeInsets.fromLTRB(16, safe.top + 6, 16, safe.bottom + 24),
           children: [
             AnalysisHeader(title: skill.title, subtitle: '${skill.sport.emoji} ${skill.sport.label(l)}'),
+            const SizedBox(height: 12),
+            SizedBox(
+              height: 190,
+              child: PhotoTile(
+                imageId: skill.imageId,
+                alignment: skill.imageFocus,
+                fallback: [skill.sport.color, AppColors.surface],
+                scrim: 0.35,
+                child: const SizedBox.shrink(),
+              ),
+            ),
             const SizedBox(height: 16),
             _Card(
               icon: Icons.videocam_outlined,

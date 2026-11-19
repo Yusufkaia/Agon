@@ -7,6 +7,7 @@ import '../../core/scene/scene_background.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/widgets/layout.dart';
+import '../../core/widgets/photo_tile.dart';
 import '../../data/analysis_models.dart';
 import '../../data/models.dart';
 import '../../state/analysis_state.dart';
@@ -14,7 +15,7 @@ import '../../state/entitlements.dart';
 import '../pro/paywall_sheet.dart';
 import 'analysis_ui.dart';
 import 'report_screen.dart';
-import 'skill_screen.dart';
+import 'sport_moves_screen.dart';
 
 /// AI Analiz tab: sport → move, plus past reports.
 class AnalysisScreen extends ConsumerWidget {
@@ -52,12 +53,13 @@ class AnalysisScreen extends ConsumerWidget {
           const SizedBox(height: 4),
           Text(l.analysisSubtitle, style: AppText.caption),
           const SizedBox(height: 18),
-          Text(l.analysisChoose, style: AppText.section),
+          Text(l.analysisChooseSport, style: AppText.section),
           const SizedBox(height: 10),
-          for (final sport in AnalysisCatalog.sports) ...[
-            _SportCard(sport: sport),
-            const SizedBox(height: 12),
-          ],
+          PhotoGrid(
+            aspectRatio: 0.92,
+            children: [for (final sport in AnalysisCatalog.sports) _SportTile(sport: sport)],
+          ),
+          const SizedBox(height: 12),
           const SizedBox(height: 8),
           Text(l.analysisHistory, style: AppText.section),
           const SizedBox(height: 10),
@@ -100,59 +102,46 @@ class AnalysisScreen extends ConsumerWidget {
   }
 }
 
-class _SportCard extends StatelessWidget {
-  const _SportCard({required this.sport});
+/// A sport on its photo; opens the page with that sport's moves.
+class _SportTile extends StatelessWidget {
+  const _SportTile({required this.sport});
   final SportType sport;
 
   @override
   Widget build(BuildContext context) {
     final l = context.l10n;
-    final skills = AnalysisCatalog.forSport(sport);
-    return Container(
-      padding: const EdgeInsets.fromLTRB(14, 12, 14, 14),
-      decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(20),
-        border: Border.all(color: AppColors.stroke),
-        gradient: LinearGradient(
-          begin: Alignment.topLeft,
-          end: Alignment.bottomRight,
-          colors: [sport.color.withValues(alpha: 0.32), AppColors.surface],
+    final n = AnalysisCatalog.forSport(sport).length;
+    return Semantics(
+      button: true,
+      label: sport.label(l),
+      child: PhotoTile(
+        imageId: AnalysisCatalog.sportPhoto(sport),
+        fallback: [sport.color, AppColors.surface],
+        onTap: () => Navigator.of(context).push(IosUi.page(SportMovesScreen(sport: sport))),
+        child: Padding(
+          padding: const EdgeInsets.all(12),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            mainAxisAlignment: MainAxisAlignment.end,
+            children: [
+              CircleAvatar(
+                radius: 15,
+                backgroundColor: sport.color,
+                child: Icon(sport.icon, size: 18, color: Colors.white),
+              ),
+              const SizedBox(height: 8),
+              FittedBox(
+                fit: BoxFit.scaleDown,
+                alignment: Alignment.centerLeft,
+                child: Text(sport.label(l), style: AppText.cardTitle.copyWith(fontSize: 20, shadows: photoTextShadow)),
+              ),
+              Text(l.analysisMovesCount(n),
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: const TextStyle(fontSize: 13, color: Colors.white70, fontWeight: FontWeight.w600)),
+            ],
+          ),
         ),
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Row(
-            children: [
-              Icon(sport.icon, color: Colors.white, size: 22),
-              const SizedBox(width: 8),
-              Text(sport.label(l), style: AppText.cardTitle),
-            ],
-          ),
-          const SizedBox(height: 10),
-          Wrap(
-            spacing: 8,
-            runSpacing: 8,
-            children: [
-              for (final s in skills)
-                Semantics(
-                  button: true,
-                  child: GestureDetector(
-                    onTap: () => Navigator.of(context).push(IosUi.page(SkillScreen(skillId: s.id))),
-                    child: Container(
-                      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 9),
-                      decoration: BoxDecoration(
-                        color: Colors.black.withValues(alpha: 0.35),
-                        borderRadius: BorderRadius.circular(16),
-                        border: Border.all(color: AppColors.stroke),
-                      ),
-                      child: Text(s.title, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 15)),
-                    ),
-                  ),
-                ),
-            ],
-          ),
-        ],
       ),
     );
   }

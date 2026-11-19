@@ -960,7 +960,9 @@ class _FinalNode extends StatelessWidget {
                 size: 18,
                 color: done ? AppColors.goldLight : AppColors.textSecondary,
               ),
+              // Part of the badge graphic: fixed size so it always fits the circle.
               Text(context.l10n.finalBadge,
+                  textScaler: TextScaler.noScaling,
                   style: TextStyle(
                       fontSize: seasonFinale ? 24 : 21,
                       fontWeight: FontWeight.w900,

@@ -1,6 +1,7 @@
 import 'dart:convert';
 
 import 'package:flutter/services.dart';
+import 'package:flutter/widgets.dart' show Alignment;
 
 import 'content.dart';
 import 'models.dart';
@@ -56,10 +57,18 @@ class AnalysisSkill {
     required this.phases,
     required this.metrics,
     required this.profiles,
+    this.imageId,
+    this.imageFocus = Alignment.center,
   });
 
   final String id;
   final SportType sport;
+
+  /// Card photo (ImageCredits id).
+  final String? imageId;
+
+  /// Where the subject sits in the photo, so the card crop keeps it.
+  final Alignment imageFocus;
   final String title;
   final int minSeconds;
   final int maxSeconds;
@@ -75,6 +84,11 @@ class AnalysisSkill {
   static AnalysisSkill fromJson(Map<String, dynamic> j) => AnalysisSkill(
         id: j['id'] as String,
         sport: SportType.values.byName(j['sport'] as String),
+        imageId: j['image'] as String?,
+        imageFocus: switch (j['image_focus']) {
+          [final num x, final num y] => Alignment(x.toDouble(), y.toDouble()),
+          _ => Alignment.center,
+        },
         title: _tx(j['title']),
         minSeconds: j['min'] as int,
         maxSeconds: j['max'] as int,
@@ -124,6 +138,9 @@ abstract final class AnalysisCatalog {
     }
     return _skills;
   }
+
+  /// Tile photo for a sport (ImageCredits id).
+  static String sportPhoto(SportType s) => 'sport-${s.name}';
 
   static List<AnalysisSkill> forSport(SportType s) => skills.where((k) => k.sport == s).toList();
   static AnalysisSkill? byId(String id) => skills.where((k) => k.id == id).firstOrNull;

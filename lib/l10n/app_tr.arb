@@ -528,5 +528,15 @@
   },
   "analysisRejectUnsafe": "Bu video analiz edilemez; hakkın düşmedi.",
   "analysisRejectUnclear": "Görüntü değerlendirmek için fazla karanlık ya da bulanık; hakkın düşmedi. Daha aydınlık bir yerde çek.",
-  "analysisNoticed": "Fark ettiklerimiz"
+  "analysisNoticed": "Fark ettiklerimiz",
+  "analysisChooseSport": "Branş seç",
+  "analysisChooseMove": "Hareket seç",
+  "analysisMovesCount": "{n} hareket",
+  "@analysisMovesCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  }
 }

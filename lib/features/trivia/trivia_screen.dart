@@ -7,7 +7,11 @@ import '../../core/l10n.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/widgets/app_toast.dart';
+import '../../core/widgets/agon_image.dart';
 import '../../core/widgets/layout.dart';
+import '../../core/widgets/photo_tile.dart';
+import '../../data/analysis_models.dart';
+import '../../data/image_credits.dart';
 import '../../data/content.dart';
 import '../../data/models.dart';
 import '../../state/entitlements.dart';
@@ -114,9 +118,13 @@ class _TriviaScreenState extends ConsumerState<TriviaScreen> {
                     }),
                     child: CircleAvatar(
                       radius: 20,
-                      backgroundColor: _searching ? AppColors.gold : AppColors.surface,
-                      child: Icon(_searching ? Icons.close_rounded : Icons.search,
-                          color: _searching ? Colors.black : AppColors.goldLight),
+                      backgroundColor: _searching
+                          ? AppColors.gold
+                          : AppColors.surface,
+                      child: Icon(
+                        _searching ? Icons.close_rounded : Icons.search,
+                        color: _searching ? Colors.black : AppColors.goldLight,
+                      ),
                     ),
                   ),
                 ),
@@ -133,7 +141,10 @@ class _TriviaScreenState extends ConsumerState<TriviaScreen> {
                 textInputAction: TextInputAction.search,
                 decoration: InputDecoration(
                   hintText: l.searchQuizzes,
-                  prefixIcon: const Icon(Icons.search, color: AppColors.textSecondary),
+                  prefixIcon: const Icon(
+                    Icons.search,
+                    color: AppColors.textSecondary,
+                  ),
                   filled: true,
                   fillColor: AppColors.surface,
                   border: OutlineInputBorder(
@@ -157,7 +168,8 @@ class _TriviaScreenState extends ConsumerState<TriviaScreen> {
                     padding: const EdgeInsets.fromLTRB(16, 8, 16, 0),
                     itemCount: _searchResults.length,
                     separatorBuilder: (_, _) => const SizedBox(width: 12),
-                    itemBuilder: (_, i) => _QuizCard(quiz: _searchResults[i], onTap: _play),
+                    itemBuilder: (_, i) =>
+                        _QuizCard(quiz: _searchResults[i], onTap: _play),
                   ),
                 ),
           ],
@@ -169,7 +181,7 @@ class _TriviaScreenState extends ConsumerState<TriviaScreen> {
           ),
           _sectionTitle(l.trending),
           SizedBox(
-            height: 172,
+            height: 184,
             child: PageView.builder(
               controller: _heroCtrl,
               itemCount: Content.heroes.length,
@@ -244,7 +256,7 @@ class _TriviaScreenState extends ConsumerState<TriviaScreen> {
           ),
           _sectionTitle(l.categories),
           SizedBox(
-            height: 42,
+            height: 50,
             child: ListView.separated(
               scrollDirection: Axis.horizontal,
               padding: const EdgeInsets.symmetric(horizontal: 16),
@@ -257,20 +269,29 @@ class _TriviaScreenState extends ConsumerState<TriviaScreen> {
                   onTap: () =>
                       setState(() => _sportFilter = selected ? null : s),
                   child: Container(
-                    padding: const EdgeInsets.symmetric(horizontal: 16),
+                    padding: const EdgeInsets.fromLTRB(4, 4, 14, 4),
                     alignment: Alignment.center,
                     decoration: BoxDecoration(
                       color: selected ? AppColors.gold : AppColors.surface,
-                      borderRadius: BorderRadius.circular(21),
+                      borderRadius: BorderRadius.circular(25),
                       border: Border.all(color: AppColors.stroke),
                     ),
-                    child: Text(
-                      '${s.label(l)} ${s.emoji}',
-                      style: TextStyle(
-                        fontSize: 16,
-                        fontWeight: FontWeight.w600,
-                        color: selected ? Colors.black : AppColors.textPrimary,
-                      ),
+                    child: Row(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        _SportAvatar(sport: s),
+                        const SizedBox(width: 8),
+                        Text(
+                          s.label(l),
+                          style: TextStyle(
+                            fontSize: 16,
+                            fontWeight: FontWeight.w600,
+                            color: selected
+                                ? Colors.black
+                                : AppColors.textPrimary,
+                          ),
+                        ),
+                      ],
                     ),
                   ),
                 );
@@ -293,6 +314,9 @@ class _TriviaScreenState extends ConsumerState<TriviaScreen> {
 class _MysteryAthleteCard extends ConsumerWidget {
   const _MysteryAthleteCard();
 
+  static const _mysteryPhoto = 'mystery-interview';
+  static const _mysteryCrop = Alignment(-0.4, 0); // both people sit left of centre
+
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final l = context.l10n;
@@ -303,85 +327,116 @@ class _MysteryAthleteCard extends ConsumerWidget {
     return Semantics(
       button: true,
       label: '${l.mysteryAthlete}. ${l.mysteryAthleteSub}',
-      child: GestureDetector(
-        onTap: () => Navigator.of(context).push(IosUi.page(const GuessScreen())),
-        child: Container(
-          constraints: const BoxConstraints(minHeight: 158),
-          clipBehavior: Clip.antiAlias,
-          decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(24),
-            border: Border.all(color: AppColors.gold.withValues(alpha: 0.55), width: 1.2),
-            gradient: const LinearGradient(
-              begin: Alignment.topLeft,
-              end: Alignment.bottomRight,
-              colors: [Color(0xFF2B2416), Color(0xFF16161A), Color(0xFF0E0E10)],
-            ),
-          ),
-          child: Stack(
-            children: [
-              // Hidden athlete: a silhouette with a question mark, no likeness.
-              Positioned(
-                right: -10,
-                bottom: -18,
-                child: Icon(Icons.person_rounded, size: 170, color: Colors.white.withValues(alpha: 0.07)),
-              ),
-              Positioned(
-                right: 46,
-                top: 26,
-                child: Text('?',
-                    style: TextStyle(
-                        fontSize: 64, fontWeight: FontWeight.w900, color: AppColors.goldLight.withValues(alpha: 0.85))),
-              ),
-              Padding(
-                padding: const EdgeInsets.all(16),
-                child: Column(
-                  mainAxisSize: MainAxisSize.min,
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Row(
-                      children: [
-                        const Icon(Icons.record_voice_over_outlined, size: 18, color: AppColors.goldLight),
-                        const SizedBox(width: 6),
-                        Text(
-                          g.gameCase == null ? '#—' : '#${g.gameCase!.caseNumber}',
-                          style: const TextStyle(color: AppColors.goldLight, fontWeight: FontWeight.w800, fontSize: 13),
-                        ),
-                      ],
-                    ),
-                    const SizedBox(height: 6),
-                    Text(l.mysteryAthlete,
-                        style: const TextStyle(fontSize: 26, fontWeight: FontWeight.w900, height: 1.05)),
-                    const SizedBox(height: 4),
-                    SizedBox(
-                      width: 210,
-                      child: Text(l.mysteryAthleteSub, maxLines: 2, style: AppText.caption),
-                    ),
-                    const SizedBox(height: 14),
-                    Row(
-                      children: [
-                        Container(
-                          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 9),
-                          decoration: BoxDecoration(
-                            color: AppColors.proYellow,
-                            borderRadius: BorderRadius.circular(14),
+      child: SizedBox(
+        height: 184,
+        child: PhotoTile(
+          imageId: _mysteryPhoto,
+          // Crop so neither face is visible: no likeness, and the card stays a mystery.
+          alignment: _mysteryCrop,
+          fallback: const [Color(0xFF2B2416), Color(0xFF0E0E10)],
+          borderRadius: 24,
+          scrim: 0.85,
+          border: AppColors.gold.withValues(alpha: 0.55),
+          onTap: () =>
+              Navigator.of(context).push(IosUi.page(const GuessScreen())),
+          child: LayoutBuilder(
+            builder: (context, c) => Padding(
+              padding: const EdgeInsets.all(16),
+              // Large text sizes scale the block down instead of overflowing.
+              child: FittedBox(
+                fit: BoxFit.scaleDown,
+                alignment: Alignment.bottomLeft,
+                child: SizedBox(
+                  width: c.maxWidth - 32,
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Row(
+                        children: [
+                          const Icon(
+                            Icons.record_voice_over_outlined,
+                            size: 18,
+                            color: AppColors.goldLight,
                           ),
-                          child: Text(l.mysteryPlay,
-                              style: const TextStyle(color: Colors.black, fontWeight: FontWeight.w800, fontSize: 15)),
-                        ),
-                        const SizedBox(width: 10),
-                        Text(
-                          solved ? '✓ ${l.mysterySolved}' : l.mysteryQuestionsLeft(left),
-                          style: TextStyle(
-                            fontWeight: FontWeight.w700,
-                            color: solved ? AppColors.success : AppColors.textSecondary,
+                          const SizedBox(width: 6),
+                          Text(
+                            g.gameCase == null
+                                ? '#—'
+                                : '#${g.gameCase!.caseNumber}',
+                            style: const TextStyle(
+                              color: AppColors.goldLight,
+                              fontWeight: FontWeight.w800,
+                              fontSize: 13,
+                              shadows: photoTextShadow,
+                            ),
                           ),
+                        ],
+                      ),
+                      const SizedBox(height: 18),
+                      Text(
+                        l.mysteryAthlete,
+                        style: const TextStyle(
+                          fontSize: 26,
+                          fontWeight: FontWeight.w900,
+                          height: 1.05,
+                          shadows: photoTextShadow,
                         ),
-                      ],
-                    ),
-                  ],
+                      ),
+                      const SizedBox(height: 4),
+                      Text(
+                        l.mysteryAthleteSub,
+                        maxLines: 2,
+                        style: AppText.caption.copyWith(
+                          color: Colors.white.withValues(alpha: 0.85),
+                          shadows: photoTextShadow,
+                        ),
+                      ),
+                      const SizedBox(height: 14),
+                      Row(
+                        children: [
+                          Container(
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 16,
+                              vertical: 9,
+                            ),
+                            decoration: BoxDecoration(
+                              color: AppColors.proYellow,
+                              borderRadius: BorderRadius.circular(14),
+                            ),
+                            child: Text(
+                              l.mysteryPlay,
+                              style: const TextStyle(
+                                color: Colors.black,
+                                fontWeight: FontWeight.w800,
+                                fontSize: 15,
+                              ),
+                            ),
+                          ),
+                          const SizedBox(width: 10),
+                          Flexible(
+                            child: Text(
+                              solved
+                                  ? '✓ ${l.mysterySolved}'
+                                  : l.mysteryQuestionsLeft(left),
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                              style: TextStyle(
+                                fontWeight: FontWeight.w700,
+                                shadows: photoTextShadow,
+                                color: solved
+                                    ? AppColors.success
+                                    : Colors.white,
+                              ),
+                            ),
+                          ),
+                        ],
+                      ),
+                    ],
+                  ),
                 ),
               ),
-            ],
+            ),
           ),
         ),
       ),
@@ -396,28 +451,25 @@ class _HeroCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Container(
-      clipBehavior: Clip.antiAlias,
-      decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(22),
-        border: Border.all(color: AppColors.stroke),
-        gradient: LinearGradient(
-          begin: Alignment.topLeft,
-          end: Alignment.bottomRight,
-          colors: quiz.colors,
-        ),
-      ),
+    return PhotoTile(
+      imageId: quiz.imageId,
+      alignment: quiz.imageFocus,
+      fallback: quiz.colors,
+      borderRadius: 22,
+      scrim: 0.8,
+      onTap: () => onPlay(quiz),
       child: Stack(
         children: [
-          Positioned(
-            right: -6,
-            top: 6,
-            child: Icon(
-              quiz.icon,
-              size: 120,
-              color: Colors.white.withValues(alpha: 0.22),
+          if (ImageCredits.byId(quiz.imageId) == null)
+            Positioned(
+              right: -6,
+              top: 6,
+              child: Icon(
+                quiz.icon,
+                size: 120,
+                color: Colors.white.withValues(alpha: 0.22),
+              ),
             ),
-          ),
           Padding(
             padding: const EdgeInsets.all(14),
             child: Column(
@@ -429,7 +481,7 @@ class _HeroCard extends StatelessWidget {
                     vertical: 4,
                   ),
                   decoration: BoxDecoration(
-                    color: Colors.black45,
+                    color: Colors.black54,
                     borderRadius: BorderRadius.circular(10),
                   ),
                   child: Text(
@@ -441,20 +493,19 @@ class _HeroCard extends StatelessWidget {
                     ),
                   ),
                 ),
-                const SizedBox(height: 6),
-                SizedBox(
-                  width: 230,
-                  child: Text(
-                    quiz.title,
-                    maxLines: 2,
-                    style: const TextStyle(
-                      fontSize: 23,
-                      fontWeight: FontWeight.w800,
-                      height: 1.1,
-                    ),
+                const Spacer(),
+                Text(
+                  quiz.title,
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
+                  style: const TextStyle(
+                    fontSize: 23,
+                    fontWeight: FontWeight.w800,
+                    height: 1.1,
+                    shadows: photoTextShadow,
                   ),
                 ),
-                const Spacer(),
+                const SizedBox(height: 10),
                 SizedBox(
                   width: double.infinity,
                   height: 42,
@@ -519,8 +570,12 @@ class _ActionCard extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   mainAxisSize: MainAxisSize.min,
                   children: [
-                    Text(title, style: AppText.cardTitle.copyWith(fontSize: 19)),
-                    if (subtitle != null) Text(subtitle!, style: AppText.caption),
+                    Text(
+                      title,
+                      style: AppText.cardTitle.copyWith(fontSize: 19),
+                    ),
+                    if (subtitle != null)
+                      Text(subtitle!, style: AppText.caption),
                   ],
                 ),
               ),
@@ -563,75 +618,67 @@ class _QuizCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final d = quiz.difficulty;
-    return GestureDetector(
-      onTap: () => onTap(quiz),
-      child: Container(
-        width: 190,
-        clipBehavior: Clip.antiAlias,
-        decoration: BoxDecoration(
-          borderRadius: BorderRadius.circular(18),
-          border: Border.all(color: AppColors.stroke),
-          gradient: LinearGradient(
-            begin: Alignment.topCenter,
-            end: Alignment.bottomCenter,
-            colors: quiz.colors,
-          ),
-        ),
+    return SizedBox(
+      width: 190,
+      child: PhotoTile(
+        imageId: quiz.imageId,
+        alignment: quiz.imageFocus,
+        fallback: quiz.colors,
+        borderRadius: 18,
+        onTap: () => onTap(quiz),
         child: Stack(
           children: [
-            Positioned(
-              right: 8,
-              bottom: 36,
-              child: Icon(
-                quiz.icon,
-                size: 64,
-                color: Colors.white.withValues(alpha: 0.3),
+            if (ImageCredits.byId(quiz.imageId) == null)
+              Positioned(
+                right: 8,
+                bottom: 36,
+                child: Icon(
+                  quiz.icon,
+                  size: 64,
+                  color: Colors.white.withValues(alpha: 0.3),
+                ),
               ),
-            ),
             Padding(
               padding: const EdgeInsets.all(12),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Row(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Expanded(
-                        child: Text(
-                          quiz.title,
-                          maxLines: 3,
-                          style: AppText.cardTitle,
-                        ),
+                  Container(
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 8,
+                      vertical: 3,
+                    ),
+                    decoration: BoxDecoration(
+                      color: Colors.black.withValues(alpha: 0.55),
+                      borderRadius: BorderRadius.circular(10),
+                      border: Border.all(color: d.color.withValues(alpha: 0.8)),
+                    ),
+                    child: Text(
+                      d.label,
+                      style: TextStyle(
+                        color: d.color,
+                        fontWeight: FontWeight.w700,
+                        fontSize: 12,
                       ),
-                      Container(
-                        padding: const EdgeInsets.symmetric(
-                          horizontal: 8,
-                          vertical: 3,
-                        ),
-                        decoration: BoxDecoration(
-                          color: d.color.withValues(alpha: 0.2),
-                          borderRadius: BorderRadius.circular(10),
-                          border: Border.all(
-                            color: d.color.withValues(alpha: 0.7),
-                          ),
-                        ),
-                        child: Text(
-                          d.label,
-                          style: TextStyle(
-                            color: d.color,
-                            fontWeight: FontWeight.w700,
-                            fontSize: 12,
-                          ),
-                        ),
-                      ),
-                    ],
+                    ),
                   ),
                   const Spacer(),
+                  Text(
+                    quiz.title,
+                    maxLines: 2,
+                    overflow: TextOverflow.ellipsis,
+                    style: AppText.cardTitle.copyWith(
+                      height: 1.12,
+                      shadows: photoTextShadow,
+                    ),
+                  ),
+                  const SizedBox(height: 4),
                   Text(
                     '⭐ ${quiz.starReward}',
                     style: const TextStyle(
                       fontWeight: FontWeight.w800,
-                      fontSize: 16,
+                      fontSize: 15,
+                      shadows: photoTextShadow,
                     ),
                   ),
                 ],
@@ -639,6 +686,35 @@ class _QuizCard extends StatelessWidget {
             ),
           ],
         ),
+      ),
+    );
+  }
+}
+
+/// Round sport photo in a category chip (decorative; the photo's credit is in
+/// Settings → Image credits and on the sport's own tile).
+class _SportAvatar extends StatelessWidget {
+  const _SportAvatar({required this.sport});
+  final SportType sport;
+
+  @override
+  Widget build(BuildContext context) {
+    final credit = ImageCredits.byId(AnalysisCatalog.sportPhoto(sport));
+    return ClipOval(
+      child: SizedBox(
+        width: 40,
+        height: 40,
+        child: credit == null
+            ? ColoredBox(
+                color: sport.color,
+                child: Center(
+                  child: Text(
+                    sport.emoji,
+                    style: const TextStyle(fontSize: 18),
+                  ),
+                ),
+              )
+            : AgonImage(credit: credit),
       ),
     );
   }

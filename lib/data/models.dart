@@ -60,11 +60,19 @@ class Quiz {
     required this.colors,
     required this.icon,
     required this.questions,
+    this.imageId,
+    this.imageFocus = Alignment.center,
   });
 
   final String id;
   final String title;
   final SportType sport;
+
+  /// Background photo (ImageCredits id) that stands for the pack's theme.
+  final String? imageId;
+
+  /// Where the subject sits in that photo, so the card crop keeps it.
+  final Alignment imageFocus;
   final Difficulty difficulty;
   final int starReward;
   final List<Color> colors;
