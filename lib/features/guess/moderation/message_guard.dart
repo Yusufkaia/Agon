@@ -5,7 +5,7 @@
 /// `docs/guess-backend.md`.
 library;
 
-enum GuardVerdict { ok, empty, tooLong, tooManyWords, cooldown, profanity, manipulation }
+enum GuardVerdict { ok, empty, tooLong, tooManyWords, cooldown, profanity, manipulation, gibberish }
 
 class GuardResult {
   const GuardResult(this.verdict, {this.cleaned = ''});
@@ -157,6 +157,34 @@ class MessageGuard {
     return _manipulation.any((r) => r.hasMatch(folded));
   }
 
+  static final _keyboardRows = ['qwertyuiop', 'asdfghjkl', 'zxcvbnm'];
+  static const _vowels = {'a', 'e', 'i', 'o', 'u', 'y'};
+
+  /// Keyboard mash / noise ("asdfgh", "qqqqq", "12345") that never reaches the
+  /// reporter — no tokens spent. Mirrors server/agon_guess/guard.py `is_gibberish`;
+  /// deliberately conservative so real questions are never caught.
+  static bool isGibberish(String text) {
+    final raw = normalize(text);
+    if (RegExp(r'\bf1\b').hasMatch(raw.toLowerCase())) return false;
+    final alpha = RegExp(r'\p{L}', unicode: true).allMatches(raw).length;
+    final realWords = RegExp(r'\p{L}{2,}', unicode: true)
+        .allMatches(raw)
+        .where((m) => _fold(m[0]!).split('').any(_vowels.contains));
+    if (alpha < 2 || realWords.isEmpty) return true;
+    final folded = _fold(raw);
+    final letters = folded.replaceAll(RegExp(r'[^a-z]'), '');
+    final longWords = folded.split(RegExp(r'[^a-z]+')).where((w) => w.length >= 4).toList();
+    final noVowel = longWords.where((w) => !w.split('').any(_vowels.contains)).length;
+    if (longWords.isNotEmpty && noVowel >= (longWords.length / 2).clamp(1, 99)) return true;
+    if (RegExp(r'(.)\1{4,}').hasMatch(letters)) return true;
+    for (final row in _keyboardRows) {
+      for (var i = 0; i + 5 <= row.length; i++) {
+        if (letters.contains(row.substring(i, i + 5))) return true;
+      }
+    }
+    return letters.length >= 8 && letters.split('').toSet().length <= 2;
+  }
+
   /// Validates without recording a send.
   GuardResult check(String raw, {DateTime? now}) {
     final text = normalize(raw);
@@ -178,6 +206,9 @@ class MessageGuard {
     }
     if (isManipulation(text)) {
       return const GuardResult(GuardVerdict.manipulation);
+    }
+    if (isGibberish(text)) {
+      return const GuardResult(GuardVerdict.gibberish);
     }
     return GuardResult(GuardVerdict.ok, cleaned: text);
   }

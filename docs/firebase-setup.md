@@ -82,7 +82,7 @@ FUNCTIONS_DISCOVERY_TIMEOUT=60 firebase deploy --only functions,firestore:rules,
 | Parametre | Önerilen | Not |
 |---|---|---|
 | `GEMINI_MODEL` | güncel **Flash** modeli (2026-11-23: `gemini-3.8-flash`) | Ücretsiz plandaki analizler. Vertex AI → Model Garden'da güncel adı kontrol et (kodda varsayılan `gemini-2.5-flash`) |
-| `GEMINI_MODEL_PRO` | güncel **Pro** modeli (2026-11-23: `gemini-3.1-pro-preview`) | Agon Pro analizleri (varsayılan `gemini-2.5-pro`) |
+| `GEMINI_MODEL_PRO` | güncel **Pro** modeli (2026-11-23: `gemini-3.8-flash` — laboratuvarda hata listesiyle Pro kadar ayrıntı, 1/4 maliyet; kullanıcı kararı) | Agon Pro analizleri (varsayılan `gemini-2.5-pro`) |
 | `GEMINI_LOCATION` | `global` | Model o bölgede yoksa `europe-west4` vb. |
 | `GEMINI_VIDEO_FPS` | `5` | Hızlı hareketler için saniyede 5 kare; boş = model varsayılanı (1 fps) |
 | `DEV_UNLOCK_ALL` | `true` | Herkes Pro sayılır (uygulamadaki `devUnlockAll` gibi). Faz 4'te `false` |

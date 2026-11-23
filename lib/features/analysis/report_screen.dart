@@ -2,6 +2,7 @@ import 'dart:io';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:printing/printing.dart';
 import 'package:video_player/video_player.dart';
 
 import '../../core/ios_ui.dart';
@@ -15,6 +16,7 @@ import '../../state/entitlements.dart';
 import '../pro/paywall_sheet.dart';
 import 'analysis_ui.dart';
 import 'pose/pose_track.dart';
+import 'report_pdf.dart';
 import 'skill_screen.dart';
 
 /// The report. Free tier: score, hook, profile and the top fix; Pro: the
@@ -34,6 +36,7 @@ class _ReportScreenState extends ConsumerState<ReportScreen> {
   VideoPlayerController? _video;
   PoseTrack? _pose;
   bool _skeleton = true;
+  bool _exporting = false;
 
   @override
   void initState() {
@@ -93,6 +96,26 @@ class _ReportScreenState extends ConsumerState<ReportScreen> {
     if (mounted) Navigator.of(context).pop();
   }
 
+  /// Coach report → A4 PDF → iOS share sheet (Files, AirDrop, Mail, Print…).
+  Future<void> _exportPdf(AnalysisReport r, {required bool full, Rect? origin}) async {
+    if (_exporting) return;
+    final l = context.l10n;
+    setState(() => _exporting = true);
+    try {
+      final bytes = await ReportPdf.build(report: r, l: l, fonts: await ReportPdfFonts.load(), full: full);
+      await Printing.sharePdf(bytes: bytes, filename: ReportPdf.fileName(r), bounds: origin);
+    } on Object {
+      if (mounted) await IosUi.alert(context, title: l.analysisPdfError, primaryLabel: l.ok);
+    } finally {
+      if (mounted) setState(() => _exporting = false);
+    }
+  }
+
+  static Rect? _originOf(BuildContext context) {
+    final box = context.findRenderObject();
+    return box is RenderBox && box.hasSize ? box.localToGlobal(Offset.zero) & box.size : null;
+  }
+
   @override
   Widget build(BuildContext context) {
     final l = context.l10n;
@@ -118,16 +141,34 @@ class _ReportScreenState extends ConsumerState<ReportScreen> {
             AnalysisHeader(
               title: skill?.title ?? r.skillId,
               subtitle: skill == null ? null : '${skill.sport.emoji} ${skill.sport.label(l)}',
-              trailing: Semantics(
-                button: true,
-                label: l.analysisDelete,
-                child: GestureDetector(
-                  onTap: () => _delete(r),
-                  child: const Padding(
-                    padding: EdgeInsets.all(8),
-                    child: Icon(Icons.delete_outline_rounded, color: AppColors.textSecondary),
+              trailing: Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Builder(
+                    builder: (b) => Semantics(
+                      button: true,
+                      label: l.analysisExportPdf,
+                      child: GestureDetector(
+                        onTap: () => _exportPdf(r, full: full, origin: _originOf(b)),
+                        child: const Padding(
+                          padding: EdgeInsets.all(8),
+                          child: Icon(Icons.ios_share_rounded, color: AppColors.textSecondary),
+                        ),
+                      ),
+                    ),
                   ),
-                ),
+                  Semantics(
+                    button: true,
+                    label: l.analysisDelete,
+                    child: GestureDetector(
+                      onTap: () => _delete(r),
+                      child: const Padding(
+                        padding: EdgeInsets.all(8),
+                        child: Icon(Icons.delete_outline_rounded, color: AppColors.textSecondary),
+                      ),
+                    ),
+                  ),
+                ],
               ),
             ),
             if (r.sample) ...[
@@ -294,6 +335,24 @@ class _ReportScreenState extends ConsumerState<ReportScreen> {
               _LockedCard(onTap: () => PaywallSheet.show(context)),
             ],
             const SizedBox(height: 18),
+            Builder(
+              builder: (b) => SizedBox(
+                height: 52,
+                child: FilledButton.icon(
+                  style: FilledButton.styleFrom(
+                    backgroundColor: AppColors.gold,
+                    foregroundColor: Colors.black,
+                    shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+                  ),
+                  onPressed: _exporting ? null : () => _exportPdf(r, full: full, origin: _originOf(b)),
+                  icon: _exporting
+                      ? const SizedBox(width: 18, height: 18, child: CircularProgressIndicator(strokeWidth: 2))
+                      : const Icon(Icons.picture_as_pdf_rounded),
+                  label: Text(l.analysisExportPdf, style: const TextStyle(fontWeight: FontWeight.w800)),
+                ),
+              ),
+            ),
+            const SizedBox(height: 10),
             if (skill != null)
               SizedBox(
                 height: 52,

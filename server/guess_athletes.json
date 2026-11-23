@@ -1,0 +1,214 @@
+{
+  "_note": "Mystery Athlete dossiers — SERVER ONLY, never bundled in the app (docs/guess-backend.md). Facts are English; the reporter answers in the user's language. G2 expands this to 60 sourced dossiers (verified=true after comparison with the source text).",
+  "athletes": [
+    {
+      "id": "paolo-maldini",
+      "name": "Paolo Maldini",
+      "aliases": ["Maldini", "Il Capitano"],
+      "sport": "football",
+      "gender": "male",
+      "country": "Italy",
+      "born": 1968,
+      "retired": 2009,
+      "position": "defender (left-back, centre-back)",
+      "teams": ["AC Milan (whole career, 1985-2009)", "Italy national team"],
+      "facts": [
+        "Spent his entire professional career at AC Milan (one-club man), long-time captain.",
+        "Won the European Cup / Champions League 5 times (1989, 1990, 1994, 2003, 2007).",
+        "Won Serie A 7 times.",
+        "Reached the 1994 World Cup final with Italy and lost on penalties to Brazil; never won the World Cup.",
+        "Runner-up at Euro 2000 with Italy.",
+        "Finished on the Ballon d'Or podium but never won it.",
+        "Son of Cesare Maldini, also an AC Milan captain."
+      ],
+      "summary": {
+        "tr": "Tüm kariyerini AC Milan'da geçiren, 5 kez Avrupa şampiyonu efsane savunmacı.",
+        "en": "One-club legend at AC Milan and five-time European champion defender.",
+        "de": "Vereinslegende des AC Mailand und fünfmaliger Europapokalsieger in der Abwehr."
+      },
+      "image": "paolo-maldini",
+      "verified": false
+    },
+    {
+      "id": "michael-jordan",
+      "name": "Michael Jordan",
+      "aliases": ["Jordan", "MJ", "Air Jordan", "His Airness"],
+      "sport": "basketball",
+      "gender": "male",
+      "country": "USA",
+      "born": 1963,
+      "retired": 2003,
+      "position": "shooting guard",
+      "teams": ["Chicago Bulls (1984-1993, 1995-1998)", "Washington Wizards (2001-2003)", "USA national team"],
+      "facts": [
+        "Won 6 NBA championships with the Chicago Bulls (1991-93, 1996-98), Finals MVP each time.",
+        "5-time NBA regular-season MVP.",
+        "Olympic gold medals in 1984 and 1992 (Dream Team).",
+        "Retired in 1993 and played minor-league baseball before returning to the NBA in 1995.",
+        "10 NBA scoring titles."
+      ],
+      "summary": {
+        "tr": "Chicago Bulls ile 6 NBA şampiyonluğu ve 6 final MVP'si kazanan efsane.",
+        "en": "Six NBA titles and six Finals MVPs with the Chicago Bulls.",
+        "de": "Sechs NBA-Titel und sechs Finals-MVPs mit den Chicago Bulls."
+      },
+      "verified": false
+    },
+    {
+      "id": "hidayet-turkoglu",
+      "name": "Hidayet Türkoğlu",
+      "aliases": ["Hedo", "Hedo Türkoğlu", "Türkoğlu", "Turkoglu"],
+      "sport": "basketball",
+      "gender": "male",
+      "country": "Turkey",
+      "born": 1979,
+      "retired": 2015,
+      "position": "small forward / point forward",
+      "teams": ["Efes Pilsen", "Sacramento Kings", "San Antonio Spurs", "Orlando Magic", "Toronto Raptors", "Phoenix Suns", "LA Clippers", "Turkey national team"],
+      "facts": [
+        "Played 15 NBA seasons; NBA Most Improved Player in 2008 with the Orlando Magic.",
+        "Reached the 2009 NBA Finals with Orlando, lost to the Lakers; never won an NBA title.",
+        "Led Turkey to the silver medal at the 2010 FIBA World Championship in Istanbul.",
+        "Tall forward (about 2.08 m) who often handled the ball as a playmaker."
+      ],
+      "summary": {
+        "tr": "NBA'in 'En Çok Gelişen Oyuncusu', 2010'da 12 Dev Adam'ı finale taşıyan lider.",
+        "en": "NBA Most Improved Player who led Turkey to the 2010 World Championship final.",
+        "de": "NBA Most Improved Player, führte die Türkei 2010 ins WM-Finale."
+      },
+      "verified": false
+    },
+    {
+      "id": "michael-schumacher",
+      "name": "Michael Schumacher",
+      "aliases": ["Schumacher", "Schumi"],
+      "sport": "formula1",
+      "gender": "male",
+      "country": "Germany",
+      "born": 1969,
+      "retired": 2012,
+      "position": "driver",
+      "teams": ["Jordan (1991)", "Benetton (1991-1995)", "Ferrari (1996-2006)", "Mercedes (2010-2012)"],
+      "facts": [
+        "7-time Formula One World Champion (1994, 1995 with Benetton; 2000-2004 with Ferrari).",
+        "91 Grand Prix wins.",
+        "Five consecutive titles with Ferrari from 2000 to 2004.",
+        "Came out of retirement to drive for Mercedes from 2010 to 2012.",
+        "Never drove for McLaren, Williams or Red Bull."
+      ],
+      "summary": {
+        "tr": "7 kez Formula 1 dünya şampiyonu; Ferrari ile üst üste 5 şampiyonluk.",
+        "en": "Seven-time Formula One World Champion, five in a row with Ferrari.",
+        "de": "Siebenmaliger Formel-1-Weltmeister, fünf Titel in Folge mit Ferrari."
+      },
+      "verified": false
+    },
+    {
+      "id": "sebastian-vettel",
+      "name": "Sebastian Vettel",
+      "aliases": ["Vettel", "Seb"],
+      "sport": "formula1",
+      "gender": "male",
+      "country": "Germany",
+      "born": 1987,
+      "retired": 2022,
+      "position": "driver",
+      "teams": ["BMW Sauber (2007)", "Toro Rosso (2007-2008)", "Red Bull (2009-2014)", "Ferrari (2015-2020)", "Aston Martin (2021-2022)"],
+      "facts": [
+        "4 consecutive Formula One World Championships with Red Bull (2010-2013).",
+        "Youngest World Champion at the time of his first title (2010).",
+        "Won his first Grand Prix at Monza 2008 with Toro Rosso.",
+        "Drove for Ferrari from 2015 to 2020 without winning the title.",
+        "Never drove for Mercedes or McLaren."
+      ],
+      "summary": {
+        "tr": "Red Bull ile üst üste 4 dünya şampiyonluğu kazanan pilot.",
+        "en": "Four consecutive World Championships with Red Bull.",
+        "de": "Vier WM-Titel in Folge mit Red Bull."
+      },
+      "verified": false
+    },
+    {
+      "id": "roger-federer",
+      "name": "Roger Federer",
+      "aliases": ["Federer", "FedEx"],
+      "sport": "tennis",
+      "gender": "male",
+      "country": "Switzerland",
+      "born": 1981,
+      "retired": 2022,
+      "position": "right-handed, one-handed backhand",
+      "teams": ["Switzerland (Davis Cup winner 2014)"],
+      "facts": [
+        "20 Grand Slam singles titles.",
+        "Won Wimbledon 8 times (record in the men's game).",
+        "Won Roland Garros once (2009).",
+        "Olympic gold in doubles (2008, with Stan Wawrinka) and silver in singles (2012); no singles gold.",
+        "Spent 237 consecutive weeks as world No. 1.",
+        "Right-handed, famous one-handed backhand."
+      ],
+      "summary": {
+        "tr": "20 Grand Slam ve 8 Wimbledon şampiyonluğu olan İsviçreli efsane.",
+        "en": "Swiss great with 20 Grand Slam titles and 8 Wimbledon crowns.",
+        "de": "Schweizer Legende mit 20 Grand-Slam-Titeln und 8 Wimbledon-Siegen."
+      },
+      "verified": false
+    },
+    {
+      "id": "serena-williams",
+      "name": "Serena Williams",
+      "aliases": ["Serena", "Williams"],
+      "sport": "tennis",
+      "gender": "female",
+      "country": "USA",
+      "born": 1981,
+      "retired": 2022,
+      "position": "right-handed",
+      "teams": ["USA"],
+      "facts": [
+        "23 Grand Slam singles titles (Open Era record at her retirement).",
+        "Won Wimbledon singles 7 times.",
+        "4 Olympic gold medals (singles 2012; doubles 2000, 2008, 2012 with her sister Venus).",
+        "Won 14 Grand Slam doubles titles with her sister Venus.",
+        "Won the 2017 Australian Open while pregnant."
+      ],
+      "summary": {
+        "tr": "23 Grand Slam tekli şampiyonluğu olan Amerikalı efsane.",
+        "en": "American great with 23 Grand Slam singles titles.",
+        "de": "US-Legende mit 23 Grand-Slam-Einzeltiteln."
+      },
+      "verified": false
+    },
+    {
+      "id": "giba",
+      "name": "Giba",
+      "aliases": ["Gilberto Amauri de Godoy Filho", "Gilberto Godoy"],
+      "sport": "volleyball",
+      "gender": "male",
+      "country": "Brazil",
+      "born": 1976,
+      "retired": 2014,
+      "position": "outside hitter",
+      "teams": ["Brazil national team", "clubs in Brazil, Italy, Russia and Argentina"],
+      "facts": [
+        "Olympic gold medal with Brazil at Athens 2004; silver in 2008 and 2012.",
+        "World champion with Brazil in 2002, 2006 and 2010.",
+        "Outside hitter, captain and symbol of Brazil's golden generation.",
+        "MVP of the 2004 Olympic tournament."
+      ],
+      "summary": {
+        "tr": "Brezilya'yı 2004'te olimpiyat altınına taşıyan efsane smaçör.",
+        "en": "Outside hitter who led Brazil to Olympic gold in 2004.",
+        "de": "Außenangreifer, führte Brasilien 2004 zu Olympia-Gold."
+      },
+      "verified": false
+    }
+  ],
+  "decoys": {
+    "football": ["Franco Baresi", "Andrea Pirlo", "Xavi Hernández", "Zinedine Zidane", "Ronaldinho", "Thierry Henry", "Steven Gerrard", "Kaká", "Rüştü Reçber", "Gianluigi Buffon", "Cafu", "Alessandro Nesta"],
+    "basketball": ["Kobe Bryant", "Tim Duncan", "Mehmet Okur", "Dirk Nowitzki", "Pau Gasol", "Magic Johnson"],
+    "formula1": ["Ayrton Senna", "Alain Prost", "Fernando Alonso", "Kimi Räikkönen", "Mika Häkkinen"],
+    "tennis": ["Rafael Nadal", "Novak Djokovic", "Steffi Graf", "Andre Agassi", "Venus Williams"],
+    "volleyball": ["Karch Kiraly", "Lang Ping", "Sergey Tetyukhin", "Natalya Goncharova"]
+  }
+}

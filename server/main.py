@@ -147,3 +147,92 @@ def analyze_video(req: https_fn.CallableRequest) -> dict:
             "rejected": https_fn.FunctionsErrorCode.FAILED_PRECONDITION,
         }.get(e.code, https_fn.FunctionsErrorCode.INTERNAL)
         raise https_fn.HttpsError(code, e.message, {"reason": e.reason} if e.reason else None) from None
+
+
+# ---------------------------------------------------------------- Mystery Athlete (Faz 3)
+
+from datetime import datetime, timezone  # noqa: E402
+
+from agon_guess import service as guess  # noqa: E402
+
+GUESS_MODEL = StringParam("GUESS_MODEL", default="gemini-3.8-flash",
+                          description="Gemini model for the Mystery Athlete reporter")
+
+
+class _FirestoreGuessStore:
+    """One document per user: guess/{uid} (closed to clients by firestore.rules)."""
+
+    def __init__(self) -> None:
+        self.db = firestore.client()
+
+    def load(self, uid: str) -> dict | None:
+        snap = self.db.collection("guess").document(uid).get()
+        return snap.to_dict() if snap.exists else None
+
+    def save(self, uid: str, doc: dict) -> None:
+        self.db.collection("guess").document(uid).set(doc)
+
+
+def _reporter_generate(system: str, user: str, schema: dict) -> str:
+    model = GUESS_MODEL.value
+    started = time.monotonic()
+    resp = _gemini().models.generate_content(
+        model=model,
+        contents=[types.Content(role="user", parts=[types.Part(text=user)])],
+        config=types.GenerateContentConfig(
+            system_instruction=system,
+            response_mime_type="application/json",
+            response_json_schema=schema,
+            temperature=0.3,
+            max_output_tokens=1024,
+        ),
+    )
+    _log_usage(model, resp, time.monotonic() - started)
+    return resp.text or ""
+
+
+_GUESS_CODES = {
+    "invalid": https_fn.FunctionsErrorCode.INVALID_ARGUMENT,
+    "no_case": https_fn.FunctionsErrorCode.NOT_FOUND,
+    "limit": https_fn.FunctionsErrorCode.RESOURCE_EXHAUSTED,
+    "rate": https_fn.FunctionsErrorCode.RESOURCE_EXHAUSTED,
+    "daily": https_fn.FunctionsErrorCode.RESOURCE_EXHAUSTED,
+    "solved": https_fn.FunctionsErrorCode.FAILED_PRECONDITION,
+}
+
+
+def _guess_call(req: https_fn.CallableRequest, fn) -> dict:
+    if req.auth is None:
+        raise https_fn.HttpsError(https_fn.FunctionsErrorCode.UNAUTHENTICATED, "sign-in required")
+    payload = req.data if isinstance(req.data, dict) else {}
+    try:
+        return fn(req.auth.uid, payload, datetime.now(timezone.utc))
+    except guess.GuessError as e:
+        raise https_fn.HttpsError(_GUESS_CODES.get(e.code, https_fn.FunctionsErrorCode.INTERNAL), e.message,
+                                  {"reason": e.code}) from None
+
+
+_GUESS_OPTS = dict(region=REGION, enforce_app_check=True, memory=options.MemoryOption.MB_256,
+                   timeout_sec=30, max_instances=20)
+
+
+@https_fn.on_call(**_GUESS_OPTS)
+def guess_case(req: https_fn.CallableRequest) -> dict:
+    return _guess_call(req, lambda uid, p, now: guess.open_case(
+        uid, p, store=_FirestoreGuessStore(), is_pro=_is_pro(uid), now=now))
+
+
+@https_fn.on_call(**_GUESS_OPTS)
+def guess_ask(req: https_fn.CallableRequest) -> dict:
+    return _guess_call(req, lambda uid, p, now: guess.ask(
+        uid, p, store=_FirestoreGuessStore(), is_pro=_is_pro(uid), now=now, generate=_reporter_generate))
+
+
+@https_fn.on_call(**_GUESS_OPTS)
+def guess_submit(req: https_fn.CallableRequest) -> dict:
+    return _guess_call(req, lambda uid, p, now: guess.submit(uid, p, store=_FirestoreGuessStore(), now=now))
+
+
+@https_fn.on_call(**_GUESS_OPTS)
+def guess_search(req: https_fn.CallableRequest) -> dict:
+    return _guess_call(req, lambda uid, p, now: guess.search(p))

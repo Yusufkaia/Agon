@@ -1,10 +1,31 @@
 # Guess — Backend Sözleşmesi ve Koruma Katmanları
 
-Uygulama şu an `MockReporterService` ile çalışıyor (`lib/features/guess/reporter_service.dart`).
-Gerçek sunucu bu dokümandaki sözleşmeyi uygulayıp `ReporterService` arayüzünün
-HTTP implementasyonuyla değiştirilecek. **Gizli sporcunun kimliği ve LLM API
-anahtarı asla istemcide bulunmaz.**
+**Durum (2026-11-23): G1 sunucu + G3 istemci canlıda** (`agon-app-bcc57`, europe-west1). Uygulama
+`FirebaseReporterService` kullanır (`lib/features/guess/firebase_reporter_service.dart`); soru sayacı ve limit sunucudan
+gelir, sunucuya ulaşılamazsa ekran "Tekrar dene" gösterir. Sahte muhabir yalnız testlerde (`test/fakes/`); bir test
+uygulama kodunda sporcu dosyası adı geçmediğini denetler. **Gizli sporcunun kimliği ve LLM
+anahtarı asla istemcide bulunmaz** (Vertex AI, hizmet hesabıyla; anahtar yok).
 
+### G1 uygulaması (Firebase callable, App Check + anonim giriş zorunlu)
+
+| Fonksiyon | Girdi | Çıktı |
+|---|---|---|
+| `guess_case` | `{sports: [...], forceNew?}` | `{caseNumber, sport, expiresAt, questionsUsed, maxQuestions, solved}` |
+| `guess_ask` | `{question, lang}` | `{verdict, text, consumesQuestion, questionsUsed, maxQuestions, droppedExtra, source}` |
+| `guess_submit` | `{name, lang}` | `{result: correct\|close\|wrong\|lost\|invalid, attemptsLeft, used?, athlete?}` (`athlete` yalnız correct/lost) |
+| `guess_search` | `{query, sports}` | `{names: [...]}` — **kullanılmıyor** (serbest yazılı tahmine geçildi) |
+
+- Kod: `server/agon_guess/` (`guard.py` katman 1–3, `reporter.py` istem + şema + çıktı denetimi, `service.py` oyun
+  kuralları, `athletes.py`); dosyalar `server/guess_athletes.json` (**yalnız sunucu**). Testler `server/tests/test_guess.py`.
+- Durum Firestore `guess/{uid}`: aktif dosya (gizli sporcu id'si, branşlar, bitiş, soru sayısı, çözüldü mü), son 12 sporcu,
+  son bir saatin soru zamanları. İstemci kurallarla kapalı.
+- Dosya 3 gün sürer; yeni dosya zorlamak (antrenman) yalnız Pro, ya da hiç soru sorulmamış dosyada (branş değişikliği).
+- Hız limiti: iki soru arası ≥ 2,5 sn, saatte ≤ 40 soru; dakikada ≤ 20 tahmin.
+- Cevap metninin başındaki "Evet./Hayır./Kısmen." kelimesini **sunucu** ekler; model yalnız tek cümlelik yorum yazar.
+  İsim/takma ad parçası geçen, çok uzun ya da birden fazla cümleli yorum bir kez yeniden istenir; yine olmazsa güvenli
+  "Kısmen. Notlarım net değil" cevabı döner ve hak düşmez.
+- Model: `GUESS_MODEL` (şu an `gemini-3.8-flash`). Laboratuvar: `server/tools/guess_lab.py` (adil + hileli sorular, TR/EN/DE).
+  2026-11-23: 3 dosya (Federer, Maldini, Türkoğlu), 108 cevap, **0 isim sızıntısı**; soru başına ~0,14 ¢ (≈ 830 girdi + 280 çıktı/düşünme token), ~4 sn.
 ## Uç noktalar
 
 | Metot | Yol | Açıklama |
@@ -13,11 +34,33 @@ anahtarı asla istemcide bulunmaz.**
 | `PUT` | `/v1/guess/preferences` | `{sports: [...]}` — branş tercihleri; aktif dosyaya soru sorulmadıysa yeni dosya açılır |
 | `POST` | `/v1/guess/ask` | `{question}` → `{verdict: yes\|no\|partly\|rejected, text, consumesQuestion, questionsUsed}` |
 | `POST` | `/v1/guess/submit` | `{athleteId}` → `{correct, athlete?: {name, imageUrl, summary}}` (`athlete` yalnızca doğru tahminde / dosya kapanınca) |
-| `GET` | `/v1/athletes?q=` | Otomatik tamamlama listesi (`[{id, name}]`) |
+| `GET` | `/v1/athletes?q=` | ~~Otomatik tamamlama~~ — 2026-11-23'te kaldırıldı (`guess_search` sunucuda duruyor, uygulama kullanmıyor) |
 
 Soru/tahmin sayaçları **sunucuda** tutulur (kullanıcı + dosya bazında); istemcideki sayaç yalnızca gösterim içindir.
-Soru hakkı: Pro 10, ücretsiz 5 (bkz. [pro-vs-free.md](pro-vs-free.md)). Tahmin sınırsızdır, yanlış tahmin dosyayı kapatmaz
-ve sonrasında bekleme yoktur. Kaba kuvvete karşı yalnızca genel istek hız limiti (ör. dakikada 20 tahmin) uygulanır. Arşiv ve antrenman modu sunucu tarafında yetkilendirilir.
+Soru hakkı: Pro 10, ücretsiz 5 (bkz. [pro-vs-free.md](pro-vs-free.md)).
+
+### Tahmin (2026-11-23 kararı: liste yok, serbest yazı, 3 hak)
+- İsim **serbest yazılır** (otomatik tamamlama listesi kaldırıldı); kontrolü sunucu yapar, **yapay zekâ kullanılmaz, token harcanmaz**
+  (`server/agon_guess/names.py`).
+- Sonuçlar: `correct` (tam ad ya da kayıtlı takma ad; büyük/küçük harf, aksan, boşluk önemsiz) · `close` (yazım hatası / yer
+  değiştirmiş harfler: düzenleme mesafesi ad uzunluğuna göre 1–3, ya da aynı harfler farklı sırada; ad, takma ad ya da soyada
+  karşı) · `wrong` · `invalid` (rakam, soru işareti, anlamsız yazı, küfür, > 4 kelime: **hak düşmez**).
+- **3 yanlış** dosyayı kapatır (`lost`): sporcunun adı ve özeti gösterilir, **fotoğraf gösterilmez** (fotoğraf yalnız doğru tahminde).
+- `close` sarı "YAKIN" etiketiyle gösterilir; dosya başına **2 kez ücretsiz**, sonrası hak yer (yakınlık sinyaliyle harf harf
+  deneme yapılmasın diye).
+- Uygulama aynı ad kurallarını önceden uygular; bariz ad olmayan girdiler sunucuya gitmez.
+
+### Muhabir maliyet korumaları (anlamsız / alakasız mesajlar)
+| Durum | Ne olur | Model çağrısı |
+|---|---|---|
+| Klavye karmaşası, sadece rakam/simge ("asdfgh", "12345") | "Anlayamadım, net bir soru yaz"; hak düşmez | yok (uygulama da göndermez) |
+| Küfür, isim/harf/hece isteme, talimat oyunu | Sabit ret metni; hak düşmez | yok |
+| Aynı soru tekrar (yazımı farklı olsa da) | Önceki cevap + "bunu zaten sordun"; hak düşmez | yok (önbellek) |
+| Üst üste 3 alakasız soru | 60 sn boyunca model durdurulur, sabit "kariyer sor" cevabı | yok |
+| Kullanıcı başına günde 60 model çağrısı | "Muhabir bugünlük dinleniyor" | yok |
+| Hız | iki soru arası ≥ 2,5 sn, saatte ≤ 40 | — |
+
+En kötü durumda bir kullanıcı günde ~60 × 0,14 ¢ ≈ 8 ¢ harcatabilir. Arşiv ve antrenman modu sunucu tarafında yetkilendirilir.
 Muhabir kullanıcının dilinde (`Accept-Language`: tr/en/de) cevap verir.
 
 ## Tek soru kuralı (kritik)

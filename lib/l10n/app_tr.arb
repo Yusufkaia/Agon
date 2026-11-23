@@ -538,5 +538,41 @@
         "type": "int"
       }
     }
-  }
+  },
+  "analysisExportPdf": "PDF olarak dışa aktar",
+  "analysisPdfTitle": "AI Koç Raporu",
+  "analysisPdfFooter": "Agon AI Analiz ile oluşturuldu.",
+  "analysisPdfError": "PDF oluşturulamadı. Tekrar dene.",
+  "guessSlowDown": "Muhabir yetişemiyor; birkaç saniye bekleyip tekrar sor. Hakkın yanmadı.",
+  "guessOffline": "Muhabire şu an ulaşılamıyor. İnternet bağlantını kontrol edip tekrar dene.",
+  "guessRetry": "Tekrar dene",
+  "guessSheetTitle": "Gizemli sporcu kim?",
+  "guessSheetHint": "Ad ve soyad yaz",
+  "guessAttemptsLeft": "{n} tahmin hakkın var",
+  "@guessAttemptsLeft": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "guessCloseBadge": "YAKIN",
+  "guessWrongBadge": "YANLIŞ",
+  "guessCloseFree": "Çok yakın! Yazımı kontrol et — hakkın gitmedi.",
+  "guessCloseUsed": "Yakındı ama bu sefer hakkın gitti. Yazıma dikkat!",
+  "guessWrongLeft": "Değil. {n} hakkın kaldı.",
+  "@guessWrongLeft": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "guessInvalidName": "Bu bir sporcu adına benzemiyor; ad ve soyad yaz. Hakkın gitmedi.",
+  "guessLostStamp": "DOSYA KAPANDI",
+  "guessLostBody": "3 tahmin hakkın bitti. Gizemli sporcu buydu:",
+  "guessAlreadyAsked": "Bunu zaten sordun; cevabı tekrarlıyorum, hakkın gitmedi.",
+  "guessDailyLimit": "Muhabir bugünlük yeterince konuştu; yarın devam edelim.",
+  "guardGibberish": "Bunu anlayamadım; net bir kariyer sorusu yaz.",
+  "guessReporterTyping": "Muhabir yazıyor…"
 }

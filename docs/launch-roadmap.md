@@ -68,12 +68,12 @@ Her hikaye: kaynakla doğrulanmış metin (kişi/mekân/dakika/skor) + 3–4 dal
 - [~] DE metin taşma testi, iPhone SE, erişilebilirlik, haptik/animasyon cilası — fotoğraflı kartlar için test var (`photo_cards_test.dart`)
 
 ### Faz 3 — AI muhabir sunucusu (≈ 1,5 hafta)
-- [ ] [guess-backend.md](guess-backend.md) sözleşmesi: 4 koruma katmanı + tek soru kuralı
-- [ ] Kullanıcı başına branş filtreli rastgele dosya seçimi, 3 günlük döngü
-- [ ] Soru sayaçlarının sunucuda tutulması; anonim cihaz kimliği
-- [ ] Muhabirin 3 dilde cevap vermesi (kullanıcının dili)
-- [ ] `ReporterService` HTTP implementasyonu; sahte sporcu verisinin uygulamadan çıkarılması
-- [ ] Kötüye kullanım testi (küfür, harf, injection, çoklu soru, kapsam dışı) — her dilde ≥ 100 örnek
+- [x] [guess-backend.md](guess-backend.md) sözleşmesi: 4 koruma katmanı + tek soru kuralı — **G1 canlıda 2026-11-23** (`server/agon_guess/`)
+- [x] Kullanıcı başına branş filtreli rastgele dosya seçimi, 3 günlük döngü
+- [x] Soru sayaçlarının sunucuda tutulması; anonim cihaz kimliği (Firebase anonim giriş)
+- [x] Muhabirin 3 dilde cevap vermesi (kullanıcının dili)
+- [x] `ReporterService` Firebase implementasyonu (G3); sahte sporcu verisinin uygulamadan çıkarılması — 2026-11-23
+- [~] Kötüye kullanım testi (küfür, harf, injection, çoklu soru, kapsam dışı) — her dilde ≥ 100 örnek (`server/tools/guess_lab.py`; ilk turlar 108 cevap, 0 sızıntı)
 
 ### Faz 4 — Satın alma, kısıtlamalar, hesap, bildirim (≈ 1 hafta)
 - [ ] Agon Pro aboneliği (StoreKit 2 / RevenueCat): aylık + yıllık + deneme

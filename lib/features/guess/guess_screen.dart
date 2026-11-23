@@ -19,6 +19,7 @@ import '../../core/widgets/shimmer_effect.dart';
 import '../../data/image_credits.dart';
 import '../../state/entitlements.dart';
 import 'guess_controller.dart';
+import 'reporter_service.dart';
 import 'guess_settings_sheet.dart';
 import 'moderation/message_guard.dart';
 
@@ -35,10 +36,26 @@ class _GuessScreenState extends ConsumerState<GuessScreen> {
   final _scroll = ScrollController();
   final _focus = FocusNode();
   Timer? _ticker;
+  Timer? _introTimer;
+
+  /// The reporter "types" the opening line on every visit (feels like a live chat).
+  bool _introTyped = false;
+
+  /// Messages already on screen when the page opened are shown as-is; newer
+  /// reporter answers type themselves out.
+  late final int _seenMessages = ref.read(guessProvider).messages.length;
 
   @override
   void initState() {
     super.initState();
+    _seenMessages; // fix the count before anything new arrives
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      final reduced = Fx.reduced(context);
+      _introTimer = Timer(Duration(milliseconds: reduced ? 0 : 1100 + math.Random().nextInt(600)), () {
+        if (mounted) setState(() => _introTyped = true);
+      });
+    });
     // Refreshes the case countdown chip.
     _ticker = Timer.periodic(const Duration(seconds: 1), (_) {
       if (mounted) setState(() {});
@@ -48,6 +65,7 @@ class _GuessScreenState extends ConsumerState<GuessScreen> {
   @override
   void dispose() {
     _ticker?.cancel();
+    _introTimer?.cancel();
     _input.dispose();
     _scroll.dispose();
     _focus.dispose();
@@ -62,6 +80,11 @@ class _GuessScreenState extends ConsumerState<GuessScreen> {
       color: isError ? AppColors.warning : AppColors.goldLight,
       isError: isError,
     );
+  }
+
+  /// Keeps the newest line in view while the reporter types.
+  void _followTyping() {
+    if (_scroll.hasClients) _scroll.jumpTo(_scroll.position.maxScrollExtent);
   }
 
   void _scrollToEnd() {
@@ -90,21 +113,23 @@ class _GuessScreenState extends ConsumerState<GuessScreen> {
       AskBlock.cooldown => l.guardCooldown,
       AskBlock.profanity => l.guardProfanity,
       AskBlock.manipulation => l.guardManipulation,
+      AskBlock.gibberish => l.guardGibberish,
     });
   }
 
   Future<void> _openGuessSheet() async {
     _focus.unfocus();
-    final name = await showModalBottomSheet<String>(
+    // The sheet submits by itself and stays open for close/wrong guesses;
+    // it returns the final result (correct / lost) when the case ends.
+    final result = await showModalBottomSheet<GuessResult>(
       context: context,
       isScrollControlled: true,
-      builder: (_) => const _AthletePickerSheet(),
+      backgroundColor: AppColors.surface,
+      builder: (_) => const _GuessSheet(),
     );
-    if (name == null || !mounted) return;
+    if (result == null || !mounted) return;
     final l = context.l10n;
-    final ok = await ref.read(guessProvider.notifier).submitGuess(name);
-    if (!mounted) return;
-    if (ok) {
+    if (result == GuessResult.correct) {
       CelebrationOverlay.show(context);
       AppHud.show(
         context,
@@ -133,7 +158,7 @@ class _GuessScreenState extends ConsumerState<GuessScreen> {
     final s = ref.watch(guessProvider);
     final ctrl = ref.read(guessProvider.notifier);
     final ent = ref.watch(entitlementsProvider);
-    final maxQ = ent.guessQuestionsPerCase;
+    final maxQ = ctrl.maxQuestions; // the server's limit once the case is loaded
     ref.listen(guessProvider.select((v) => v.messages.length), (_, _) => _scrollToEnd());
 
     // Opened as a page from Trivia (no top status bar / tab bar here).
@@ -207,26 +232,34 @@ class _GuessScreenState extends ConsumerState<GuessScreen> {
             const SizedBox(height: 8),
           ],
           Expanded(
-            child: s.status == GuessStatus.won
+            child: s.status == GuessStatus.unavailable
+                ? _Unavailable(onRetry: ctrl.retry)
+                : s.status == GuessStatus.won || s.status == GuessStatus.lost
                 ? _ResultCard(
                     name: s.revealedName ?? '',
                     summary: s.revealedSummary,
-                    credit: ImageCredits.byId(s.revealedImageId),
+                    credit: s.status == GuessStatus.won ? ImageCredits.byId(s.revealedImageId) : null,
+                    lost: s.status == GuessStatus.lost,
                     onTraining: ent.guessTraining ? ctrl.newTrainingCase : null,
                   )
                 : ListView.builder(
                     controller: _scroll,
                     padding: const EdgeInsets.symmetric(vertical: 4),
-                    itemCount: s.messages.length + (s.sending ? 1 : 0) + 1,
+                    itemCount: _introTyped ? s.messages.length + (s.sending ? 1 : 0) + 1 : 1,
                     itemBuilder: (_, i) {
                       if (i == 0) {
-                        return _Bubble(ChatMessage(ChatRole.reporter, l.reporterIntro));
+                        return _introTyped
+                            ? _Bubble(ChatMessage(ChatRole.reporter, l.reporterIntro),
+                                key: const ValueKey('intro'), typewriter: true, onGrow: _followTyping)
+                            : const _TypingBubble();
                       }
                       final idx = i - 1;
-                      if (idx >= s.messages.length) {
-                        return const _Bubble(ChatMessage(ChatRole.reporter, '…'));
-                      }
-                      return _Bubble(s.messages[idx]);
+                      if (idx >= s.messages.length) return const _TypingBubble();
+                      final m = s.messages[idx];
+                      return _Bubble(m,
+                          key: ValueKey('m$idx'),
+                          typewriter: m.role == ChatRole.reporter && idx >= _seenMessages,
+                          onGrow: _followTyping);
                     },
                   ),
           ),
@@ -235,7 +268,7 @@ class _GuessScreenState extends ConsumerState<GuessScreen> {
             _InputBar(
               controller: _input,
               focusNode: _focus,
-              enabled: !outOfQuestions && !s.sending,
+              enabled: _introTyped && !outOfQuestions && !s.sending,
               hint: outOfQuestions ? l.outOfQuestionsHint : l.askHint,
               onSend: _send,
             ),
@@ -400,8 +433,12 @@ class _CaseBanner extends StatelessWidget {
 }
 
 class _Bubble extends StatelessWidget {
-  const _Bubble(this.message);
+  const _Bubble(this.message, {super.key, this.typewriter = false, this.onGrow});
   final ChatMessage message;
+
+  /// Type the text out letter by letter (new reporter lines only).
+  final bool typewriter;
+  final VoidCallback? onGrow;
 
   @override
   Widget build(BuildContext context) {
@@ -411,6 +448,9 @@ class _Bubble extends StatelessWidget {
         SystemNote.onlyFirstQuestion => l.onlyFirstQuestion(message.text),
         SystemNote.wrongGuess => l.wrongGuess(message.text),
         SystemNote.reporterUnavailable => l.reporterUnavailable,
+        SystemNote.slowDown => l.guessSlowDown,
+        SystemNote.alreadyAsked => l.guessAlreadyAsked,
+        SystemNote.dailyLimit => l.guessDailyLimit,
         null => message.text,
       };
       return Padding(
@@ -437,7 +477,139 @@ class _Bubble extends StatelessWidget {
           ),
           border: user ? Border.all(color: AppColors.gold, width: 1.4) : null,
         ),
-        child: Text(message.text, style: const TextStyle(fontSize: 17, height: 1.25)),
+        child: typewriter
+            ? _Typewriter(message.text, style: const TextStyle(fontSize: 17, height: 1.25), onGrow: onGrow)
+            : Text(message.text, style: const TextStyle(fontSize: 17, height: 1.25)),
+      ),
+    );
+  }
+}
+
+/// Reveals text like someone typing: ~45 characters a second, at most ~1.6 s for
+/// long answers. Plays once per widget (keyed by message), instant with reduced motion.
+class _Typewriter extends StatefulWidget {
+  const _Typewriter(this.text, {required this.style, this.onGrow});
+  final String text;
+  final TextStyle style;
+  final VoidCallback? onGrow;
+
+  @override
+  State<_Typewriter> createState() => _TypewriterState();
+}
+
+class _TypewriterState extends State<_Typewriter> with SingleTickerProviderStateMixin {
+  late final AnimationController _c;
+  int _shown = 0;
+
+  @override
+  void initState() {
+    super.initState();
+    final ms = (widget.text.length * 22).clamp(250, 1600);
+    _c = AnimationController(vsync: this, duration: Duration(milliseconds: ms))
+      ..addListener(() {
+        final n = (widget.text.length * _c.value).ceil();
+        if (n != _shown) {
+          setState(() => _shown = n);
+          WidgetsBinding.instance.addPostFrameCallback((_) => widget.onGrow?.call());
+        }
+      });
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      if (Fx.reduced(context)) {
+        _c.value = 1;
+      } else {
+        _c.forward();
+      }
+    });
+  }
+
+  @override
+  void dispose() {
+    _c.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) => Stack(
+        children: [
+          // Full text, invisible, reserves the final size so the bubble doesn't jump.
+          Opacity(opacity: 0, child: Text(widget.text, style: widget.style)),
+          Text(widget.text.substring(0, _shown.clamp(0, widget.text.length)), style: widget.style),
+        ],
+      );
+}
+
+/// "Reporter is typing…" with three bouncing dots (static with reduced motion).
+class _TypingBubble extends StatefulWidget {
+  const _TypingBubble();
+
+  @override
+  State<_TypingBubble> createState() => _TypingBubbleState();
+}
+
+class _TypingBubbleState extends State<_TypingBubble> with SingleTickerProviderStateMixin {
+  late final AnimationController _c =
+      AnimationController(vsync: this, duration: const Duration(milliseconds: 1100))..repeat();
+
+  @override
+  void dispose() {
+    _c.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final reduced = Fx.reduced(context);
+    return Semantics(
+      liveRegion: true,
+      label: context.l10n.guessReporterTyping,
+      child: Align(
+        alignment: Alignment.centerLeft,
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Container(
+              margin: const EdgeInsets.only(top: 5),
+              padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 15),
+              decoration: const BoxDecoration(
+                color: Color(0xFF3A3A40),
+                borderRadius: BorderRadius.only(
+                  topLeft: Radius.circular(20),
+                  topRight: Radius.circular(20),
+                  bottomLeft: Radius.circular(6),
+                  bottomRight: Radius.circular(20),
+                ),
+              ),
+              child: AnimatedBuilder(
+                animation: _c,
+                builder: (_, _) => Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    for (var i = 0; i < 3; i++)
+                      Transform.translate(
+                        offset: Offset(0, reduced ? 0 : -3 * math.sin(((_c.value - i * 0.18) % 1) * math.pi).clamp(0, 1)),
+                        child: Container(
+                          width: 8,
+                          height: 8,
+                          margin: EdgeInsets.only(right: i < 2 ? 5 : 0),
+                          decoration: BoxDecoration(
+                            color: AppColors.textSecondary.withValues(
+                                alpha: reduced ? 0.8 : 0.45 + 0.55 * math.sin(((_c.value - i * 0.18) % 1) * math.pi).clamp(0, 1)),
+                            shape: BoxShape.circle,
+                          ),
+                        ),
+                      ),
+                  ],
+                ),
+              ),
+            ),
+            Padding(
+              padding: const EdgeInsets.fromLTRB(6, 4, 0, 5),
+              child: Text(context.l10n.guessReporterTyping,
+                  style: const TextStyle(fontSize: 12, color: AppColors.textMuted, fontStyle: FontStyle.italic)),
+            ),
+          ],
+        ),
       ),
     );
   }
@@ -534,8 +706,11 @@ class _InputBar extends StatelessWidget {
 
 /// Shown only after a correct guess — the first time the identity appears.
 class _ResultCard extends StatelessWidget {
-  const _ResultCard({required this.name, this.summary, this.credit, this.onTraining});
+  const _ResultCard({required this.name, this.summary, this.credit, this.onTraining, this.lost = false});
   final String name;
+
+  /// Three wrong guesses: grey "case closed" stamp, no photo, no celebration.
+  final bool lost;
   final String? summary;
   final ImageCredit? credit;
   final VoidCallback? onTraining;
@@ -547,16 +722,16 @@ class _ResultCard extends StatelessWidget {
         name.split(' ').where((p) => p.isNotEmpty).map((p) => p[0]).take(2).join();
     return SingleChildScrollView(
       child: ShimmerGlow(
-        color: AppColors.goldLight,
+        color: lost ? AppColors.textMuted : AppColors.goldLight,
         child: Container(
           padding: const EdgeInsets.all(20),
           decoration: BoxDecoration(
             color: AppColors.surface,
             borderRadius: BorderRadius.circular(24),
-            border: Border.all(color: AppColors.gold, width: 1.6),
+            border: Border.all(color: lost ? AppColors.stroke : AppColors.gold, width: 1.6),
             boxShadow: [
               BoxShadow(
-                color: AppColors.gold.withValues(alpha: 0.2),
+                color: (lost ? Colors.black : AppColors.gold).withValues(alpha: 0.2),
                 blurRadius: 28,
                 spreadRadius: 2,
               ),
@@ -571,12 +746,12 @@ class _ResultCard extends StatelessWidget {
                   padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
                   decoration: BoxDecoration(
                     borderRadius: BorderRadius.circular(8),
-                    border: Border.all(color: AppColors.danger, width: 3),
+                    border: Border.all(color: lost ? AppColors.textSecondary : AppColors.danger, width: 3),
                   ),
                   child: Text(
-                    l.caseSolved.toUpperCase(),
-                    style: const TextStyle(
-                      color: AppColors.danger,
+                    lost ? l.guessLostStamp : l.caseSolved.toUpperCase(),
+                    style: TextStyle(
+                      color: lost ? AppColors.textSecondary : AppColors.danger,
                       fontWeight: FontWeight.w900,
                       letterSpacing: 2.0,
                       fontSize: 18,
@@ -588,7 +763,7 @@ class _ResultCard extends StatelessWidget {
               Stack(
                 alignment: Alignment.center,
                 children: [
-                  if (!Fx.reduced(context))
+                  if (!Fx.reduced(context) && !lost)
                     const RepaintBoundary(
                       child: SunburstRays(size: 240, color: AppColors.gold, rayCount: 16),
                     ),
@@ -616,6 +791,10 @@ class _ResultCard extends StatelessWidget {
                 ],
               ),
               const SizedBox(height: 18),
+            if (lost) ...[
+              Text(l.guessLostBody, textAlign: TextAlign.center, style: const TextStyle(color: AppColors.textSecondary)),
+              const SizedBox(height: 6),
+            ],
             Text(name,
                 textAlign: TextAlign.center,
                 style: const TextStyle(fontSize: 26, fontWeight: FontWeight.w800)),
@@ -646,67 +825,231 @@ class _ResultCard extends StatelessWidget {
 }
 }
 
-/// Guess is picked from an autocomplete list — never free text.
-class _AthletePickerSheet extends ConsumerStatefulWidget {
-  const _AthletePickerSheet();
+/// The guess: a typed name, checked on the server without AI. Three wrong names
+/// close the case; a near miss (typo, swapped letters) shows yellow "close" and is
+/// free twice. Stays open after close/wrong; pops with the final result.
+class _GuessSheet extends ConsumerStatefulWidget {
+  const _GuessSheet();
 
   @override
-  ConsumerState<_AthletePickerSheet> createState() => _AthletePickerSheetState();
+  ConsumerState<_GuessSheet> createState() => _GuessSheetState();
 }
 
-class _AthletePickerSheetState extends ConsumerState<_AthletePickerSheet> {
-  List<String> _results = const [];
+class _GuessSheetState extends ConsumerState<_GuessSheet> {
+  final _input = TextEditingController();
+  bool _busy = false;
 
-  Future<void> _search(String q) async {
-    final r = await ref.read(guessProvider.notifier).search(q);
-    if (mounted) setState(() => _results = r);
+  /// Last feedback line and its colour.
+  (String, Color)? _feedback;
+
+  @override
+  void dispose() {
+    _input.dispose();
+    super.dispose();
+  }
+
+  /// Same rules as the server (server/agon_guess/names.py), so obvious non-names
+  /// never leave the phone: 2+ letters, no digits or "?", ≤ 40 chars, ≤ 4 words.
+  static bool _looksLikeName(String t) {
+    final s = MessageGuard.normalize(t);
+    if (RegExp(r'\p{L}', unicode: true).allMatches(s).length < 2) return false;
+    if (s.length > 40 || s.split(' ').length > 4) return false;
+    if (RegExp(r"[^\p{L}\s'’\-.]", unicode: true).hasMatch(s)) return false;
+    return !MessageGuard.containsProfanity(s) && !MessageGuard.isGibberish(s);
+  }
+
+  Future<void> _submit() async {
+    final l = context.l10n;
+    final name = MessageGuard.normalize(_input.text);
+    if (_busy || name.isEmpty) return;
+    if (!_looksLikeName(name)) {
+      Haptics.medium();
+      setState(() => _feedback = (l.guessInvalidName, AppColors.textSecondary));
+      return;
+    }
+    setState(() => _busy = true);
+    final out = await ref.read(guessProvider.notifier).submitGuess(name);
+    if (!mounted) return;
+    setState(() => _busy = false);
+    if (out == null) {
+      setState(() => _feedback = (l.reporterUnavailable, AppColors.textSecondary));
+      return;
+    }
+    switch (out.result) {
+      case GuessResult.correct || GuessResult.lost:
+        Navigator.of(context).pop(out.result);
+      case GuessResult.close:
+        Haptics.medium();
+        setState(() => _feedback = (out.attemptUsed ? l.guessCloseUsed : l.guessCloseFree, AppColors.proYellow));
+      case GuessResult.wrong:
+        Haptics.heavy();
+        _input.clear();
+        setState(() => _feedback = (l.guessWrongLeft(out.attemptsLeft ?? 0), AppColors.danger));
+      case GuessResult.invalid:
+        setState(() => _feedback = (l.guessInvalidName, AppColors.textSecondary));
+    }
   }
 
   @override
   Widget build(BuildContext context) {
     final l = context.l10n;
+    final s = ref.watch(guessProvider);
+    final left = s.attemptsLeft.clamp(0, GuessController.attempts);
     return Padding(
-      padding: EdgeInsets.fromLTRB(20, 0, 20, MediaQuery.viewInsetsOf(context).bottom + 16),
-      child: SizedBox(
-        height: 380,
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Text(l.pickerTitle, style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w800)),
-            const SizedBox(height: 12),
-            TextField(
-              autofocus: true,
-              maxLength: 40,
-              onChanged: _search,
-              keyboardAppearance: Brightness.dark,
-              cursorColor: AppColors.gold,
-              decoration: InputDecoration(
-                hintText: l.pickerHint,
-                counterText: '',
-                prefixIcon: const Icon(Icons.search),
-                filled: true,
-                fillColor: AppColors.surfaceHigh,
-                border: OutlineInputBorder(
-                  borderRadius: BorderRadius.circular(16),
-                  borderSide: BorderSide.none,
+      padding: EdgeInsets.fromLTRB(20, 18, 20, MediaQuery.viewInsetsOf(context).bottom + 20),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(l.guessSheetTitle, style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w800)),
+          const SizedBox(height: 10),
+          // Attempts: gold = left, grey = used.
+          Row(
+            children: [
+              for (var i = 0; i < GuessController.attempts; i++)
+                Padding(
+                  padding: const EdgeInsets.only(right: 6),
+                  child: Icon(
+                    i < left ? Icons.circle : Icons.circle_outlined,
+                    size: 14,
+                    color: i < left ? AppColors.gold : AppColors.textMuted,
+                  ),
                 ),
-              ),
+              const SizedBox(width: 4),
+              Text(l.guessAttemptsLeft(left), style: const TextStyle(color: AppColors.textSecondary)),
+            ],
+          ),
+          if (s.guesses.isNotEmpty) ...[
+            const SizedBox(height: 12),
+            Wrap(
+              spacing: 8,
+              runSpacing: 8,
+              children: [for (final (name, r) in s.guesses) _GuessChip(name: name, result: r)],
             ),
-            const SizedBox(height: 8),
-            Expanded(
-              child: _results.isEmpty
-                  ? Center(
-                      child: Text(l.pickerEmpty,
-                          style: const TextStyle(color: AppColors.textMuted)))
-                  : ListView.builder(
-                      itemCount: _results.length,
-                      itemBuilder: (_, i) => ListTile(
-                        contentPadding: EdgeInsets.zero,
-                        leading: const Icon(Icons.person_outline, color: AppColors.goldLight),
-                        title: Text(_results[i]),
-                        onTap: () => Navigator.pop(context, _results[i]),
-                      ),
-                    ),
+          ],
+          const SizedBox(height: 14),
+          TextField(
+            controller: _input,
+            autofocus: true,
+            maxLength: 40,
+            enabled: !_busy,
+            autocorrect: false,
+            enableSuggestions: false,
+            textCapitalization: TextCapitalization.words,
+            textInputAction: TextInputAction.done,
+            keyboardAppearance: Brightness.dark,
+            cursorColor: AppColors.gold,
+            onSubmitted: (_) => _submit(),
+            onChanged: (_) {
+              if (_feedback != null) setState(() => _feedback = null);
+            },
+            decoration: InputDecoration(
+              hintText: l.guessSheetHint,
+              counterText: '',
+              prefixIcon: const Icon(Icons.person_search_rounded),
+              filled: true,
+              fillColor: AppColors.surfaceHigh,
+              border: OutlineInputBorder(borderRadius: BorderRadius.circular(16), borderSide: BorderSide.none),
+            ),
+          ),
+          AnimatedSize(
+            duration: const Duration(milliseconds: 180),
+            child: _feedback == null
+                ? const SizedBox(height: 10)
+                : Padding(
+                    padding: const EdgeInsets.fromLTRB(4, 10, 4, 4),
+                    child: Text(_feedback!.$1,
+                        style: TextStyle(color: _feedback!.$2, fontWeight: FontWeight.w700)),
+                  ),
+          ),
+          const SizedBox(height: 8),
+          SizedBox(
+            width: double.infinity,
+            height: 52,
+            child: FilledButton(
+              style: FilledButton.styleFrom(
+                backgroundColor: AppColors.gold,
+                foregroundColor: Colors.black,
+                shape: const StadiumBorder(),
+              ),
+              onPressed: _busy || left == 0 ? null : _submit,
+              child: _busy
+                  ? const SizedBox(width: 20, height: 20, child: CircularProgressIndicator(strokeWidth: 2))
+                  : Text(l.submitGuess, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800)),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// A previous guess: yellow "close", red "wrong".
+class _GuessChip extends StatelessWidget {
+  const _GuessChip({required this.name, required this.result});
+  final String name;
+  final GuessResult result;
+
+  @override
+  Widget build(BuildContext context) {
+    final l = context.l10n;
+    final close = result == GuessResult.close;
+    final color = close ? AppColors.proYellow : AppColors.danger;
+    return Container(
+      padding: const EdgeInsets.fromLTRB(10, 6, 6, 6),
+      decoration: BoxDecoration(
+        color: color.withValues(alpha: 0.12),
+        borderRadius: BorderRadius.circular(12),
+        border: Border.all(color: color.withValues(alpha: 0.7)),
+      ),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Flexible(
+            child: Text(name,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: TextStyle(color: color, fontWeight: FontWeight.w700, decoration: close ? null : TextDecoration.lineThrough)),
+          ),
+          const SizedBox(width: 6),
+          Container(
+            padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+            decoration: BoxDecoration(color: color, borderRadius: BorderRadius.circular(6)),
+            child: Text(close ? l.guessCloseBadge : l.guessWrongBadge,
+                style: const TextStyle(color: Colors.black, fontSize: 10, fontWeight: FontWeight.w900, letterSpacing: 0.8)),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// The server could not be reached (offline, or Firebase not configured).
+class _Unavailable extends StatelessWidget {
+  const _Unavailable({required this.onRetry});
+  final Future<void> Function() onRetry;
+
+  @override
+  Widget build(BuildContext context) {
+    final l = context.l10n;
+    return Center(
+      child: Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 24),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            const Icon(Icons.wifi_off_rounded, size: 44, color: AppColors.textSecondary),
+            const SizedBox(height: 14),
+            Text(l.guessOffline, textAlign: TextAlign.center, style: AppText.body),
+            const SizedBox(height: 18),
+            OutlinedButton(
+              style: OutlinedButton.styleFrom(
+                foregroundColor: AppColors.goldLight,
+                side: const BorderSide(color: AppColors.gold, width: 1.4),
+                shape: const StadiumBorder(),
+              ),
+              onPressed: onRetry,
+              child: Text(l.guessRetry, style: const TextStyle(fontWeight: FontWeight.w800)),
             ),
           ],
         ),

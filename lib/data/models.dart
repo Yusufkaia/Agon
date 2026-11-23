@@ -159,11 +159,35 @@ class GuessCase {
     required this.caseNumber,
     required this.sport,
     required this.expiresAt,
+    this.questionsUsed = 0,
+    this.maxQuestions,
+    this.solved = false,
+    this.lost = false,
+    this.attemptsLeft,
+    this.revealedName,
+    this.revealedSummary,
+    this.revealedImageId,
   });
 
   final int caseNumber;
+
+  /// Known to the app but never shown before a correct guess (it is a clue to ask for).
   final SportType sport;
   final DateTime expiresAt;
+
+  /// Server-side counters (the server is authoritative; the app only displays them).
+  final int questionsUsed;
+  final int? maxQuestions;
+
+  /// Reopened after a correct guess (or after three wrong ones: [lost]) — the identity comes with it.
+  final bool solved;
+  final bool lost;
+
+  /// Name guesses left (server count), if known.
+  final int? attemptsLeft;
+  final String? revealedName;
+  final String? revealedSummary;
+  final String? revealedImageId;
 }
 
 /// A finished quiz, for "Quiz Geçmişi".

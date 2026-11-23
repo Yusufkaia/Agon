@@ -7,6 +7,8 @@ import 'package:agon/features/guess/moderation/message_guard.dart';
 import 'package:agon/features/guess/reporter_service.dart';
 import 'package:flutter_test/flutter_test.dart';
 
+import 'fakes/mock_reporter_service.dart';
+
 void main() {
   GuardVerdict v(String s) => MessageGuard().check(s).verdict;
 
@@ -169,5 +171,15 @@ void main() {
       expect(c.variantFor(700), endsWith('_w828.webp'));
       expect(c.variantFor(5000), endsWith('_w828.webp')); // largest available
     });
+  });
+
+  test('keyboard mash never reaches the reporter, real questions do', () {
+    for (final q in ['asdfgh', 'qqqqqqq', '12345', 'xkcd', 'ababababab', '!!!']) {
+      expect(MessageGuard.isGibberish(q), isTrue, reason: q);
+    }
+    for (final q in ['Futbolcu mu?', 'F1?', "1990'da mı?", 'NBA?', 'Hat er die Champions League gewonnen?',
+        'Did he win Wimbledon?', 'Brezilyalı mı?', '7 kez mi?']) {
+      expect(MessageGuard.isGibberish(q), isFalse, reason: q);
+    }
   });
 }

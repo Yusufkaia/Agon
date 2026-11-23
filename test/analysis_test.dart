@@ -253,6 +253,8 @@ void main() {
       expect(find.text('Ölçümler'), findsOneWidget);
       expect(find.text('Videondan ölçüldü'), findsOneWidget);
       expect(find.text('Tam rapor Agon Pro\'da'), findsNothing);
+      await tester.scrollUntilVisible(find.text('PDF olarak dışa aktar'), 300, scrollable: _scroller(find.byType(ReportScreen)));
+      expect(find.text('PDF olarak dışa aktar'), findsOneWidget);
     });
 
     testWidgets('Free sees score, hook, one fix and the Pro lock', (tester) async {

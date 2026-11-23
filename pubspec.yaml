@@ -49,6 +49,8 @@ dependencies:
   firebase_app_check: ^0.5.2
   firebase_storage: ^14.1.0
   cloud_functions: ^7.1.0
+  pdf: ^3.13.1
+  printing: ^5.15.1
 
 dev_dependencies:
   flutter_test:
@@ -70,6 +72,8 @@ flutter:
   assets:
     - assets/images/photos/
     - assets/content/
+    - assets/fonts/NotoSans-Regular.ttf
+    - assets/fonts/NotoSans-Bold.ttf
 
   # The following line ensures that the Material Icons font is
   # included with your application, so that you can use the icons in
