@@ -59,7 +59,16 @@ class _TriviaScreenState extends ConsumerState<TriviaScreen> {
     title: quiz.title,
     questions: quiz.questions,
     starReward: quiz.starReward,
+    imageId: quiz.imageId,
   );
+
+  /// Same pack for everyone all day; changes at midnight.
+  static Quiz? dailyQuiz(DateTime now) {
+    final all = {for (final q in [...Content.heroes, ...Content.forYou]) q.id: q}.values.toList();
+    if (all.isEmpty) return null;
+    final day = DateTime(now.year, now.month, now.day).difference(DateTime(2026)).inDays;
+    return all[day % all.length];
+  }
 
   void _reviewMistakes() {
     final qs = ref.read(mistakesProvider.notifier).questions;
@@ -90,6 +99,7 @@ class _TriviaScreenState extends ConsumerState<TriviaScreen> {
     final forYou = Content.forYou
         .where((q) => _sportFilter == null || q.sport == _sportFilter)
         .toList();
+    final daily = dailyQuiz(DateTime.now());
 
     return ScrollScene(
       // Question marks → scoreboards → answer cards as you scroll (D2).
@@ -213,23 +223,33 @@ class _TriviaScreenState extends ConsumerState<TriviaScreen> {
             padding: const EdgeInsets.symmetric(horizontal: 16),
             child: Row(
               children: [
+                if (daily != null) ...[
+                  Expanded(
+                    child: _ActionCard(
+                      title: l.dailyQuiz,
+                      subtitle: l.quizStars(daily.starReward),
+                      icon: Icons.today_rounded,
+                      highlight: true,
+                      onTap: () => _play(daily),
+                    ),
+                  ),
+                  const SizedBox(width: 10),
+                ],
                 Expanded(
                   child: _ActionCard(
                     title: l.fixMistakes,
+                    subtitle: l.mistakesCount(mistakes),
                     icon: Icons.assignment_late_outlined,
-                    badge: '$mistakes',
                     onTap: _reviewMistakes,
                   ),
                 ),
-                const SizedBox(width: 12),
+                const SizedBox(width: 10),
                 Expanded(
                   child: _ActionCard(
                     title: l.quizHistory,
                     subtitle: l.quizCount(played),
                     icon: Icons.history_rounded,
-                    onTap: () =>
-                        Navigator.of(context)
-                            .push(IosUi.page(const QuizHistoryScreen())),
+                    onTap: () => Navigator.of(context).push(IosUi.page(const QuizHistoryScreen())),
                   ),
                 ),
               ],
@@ -485,7 +505,9 @@ class _HeroCard extends StatelessWidget {
                     borderRadius: BorderRadius.circular(10),
                   ),
                   child: Text(
-                    context.l10n.trending,
+                    '${context.l10n.quizQuestions(quiz.questions.length)} · ${context.l10n.quizReward(quiz.starReward)}',
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
                     style: const TextStyle(
                       color: AppColors.goldLight,
                       fontWeight: FontWeight.w800,
@@ -538,72 +560,46 @@ class _ActionCard extends StatelessWidget {
     required this.icon,
     required this.onTap,
     this.subtitle,
-    this.badge,
+    this.highlight = false,
   });
 
   final String title;
   final String? subtitle;
   final IconData icon;
-  final String? badge;
+  final bool highlight;
   final VoidCallback onTap;
 
   @override
   Widget build(BuildContext context) {
-    return GestureDetector(
-      onTap: onTap,
-      child: Container(
-        height: 96,
-        padding: const EdgeInsets.all(14),
-        decoration: BoxDecoration(
-          color: AppColors.surface,
-          borderRadius: BorderRadius.circular(18),
-          border: Border.all(color: AppColors.stroke),
-        ),
-        child: Row(
-          children: [
-            Expanded(
-              // Scales down instead of overflowing (long DE labels, large text).
-              child: FittedBox(
+    return Semantics(
+      button: true,
+      label: [title, ?subtitle].join(', '),
+      child: GestureDetector(
+        onTap: onTap,
+        child: Container(
+          height: 92,
+          padding: const EdgeInsets.fromLTRB(11, 12, 8, 10),
+          decoration: BoxDecoration(
+            color: highlight ? AppColors.gold.withValues(alpha: 0.14) : AppColors.surface,
+            borderRadius: BorderRadius.circular(18),
+            border: Border.all(color: highlight ? AppColors.gold.withValues(alpha: 0.7) : AppColors.stroke),
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Icon(icon, size: 22, color: AppColors.goldLight),
+              const Spacer(),
+              // Shrinks rather than truncating ("Günün Quizi", long German labels).
+              FittedBox(
                 fit: BoxFit.scaleDown,
                 alignment: Alignment.centerLeft,
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    Text(
-                      title,
-                      style: AppText.cardTitle.copyWith(fontSize: 19),
-                    ),
-                    if (subtitle != null)
-                      Text(subtitle!, style: AppText.caption),
-                  ],
-                ),
+                child: Text(title, maxLines: 1, style: AppText.cardTitle.copyWith(fontSize: 15)),
               ),
-            ),
-            Stack(
-              clipBehavior: Clip.none,
-              children: [
-                Icon(icon, size: 40, color: AppColors.goldLight),
-                if (badge != null)
-                  Positioned(
-                    right: -8,
-                    top: -10,
-                    child: CircleAvatar(
-                      radius: 11,
-                      backgroundColor: AppColors.surfaceHigh,
-                      child: Text(
-                        badge!,
-                        style: const TextStyle(
-                          fontSize: 12,
-                          fontWeight: FontWeight.w800,
-                          color: AppColors.textPrimary,
-                        ),
-                      ),
-                    ),
-                  ),
-              ],
-            ),
-          ],
+              if (subtitle != null)
+                Text(subtitle!,
+                    maxLines: 1, overflow: TextOverflow.ellipsis, style: AppText.caption.copyWith(fontSize: 12)),
+            ],
+          ),
         ),
       ),
     );
@@ -674,10 +670,13 @@ class _QuizCard extends StatelessWidget {
                   ),
                   const SizedBox(height: 4),
                   Text(
-                    '⭐ ${quiz.starReward}',
+                    '${context.l10n.quizReward(quiz.starReward)} · ${context.l10n.quizQuestions(quiz.questions.length)}',
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
                     style: const TextStyle(
-                      fontWeight: FontWeight.w800,
-                      fontSize: 15,
+                      fontWeight: FontWeight.w700,
+                      fontSize: 13,
+                      color: AppColors.goldLight,
                       shadows: photoTextShadow,
                     ),
                   ),

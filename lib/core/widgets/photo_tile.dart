@@ -15,7 +15,7 @@ class PhotoTile extends StatelessWidget {
     required this.imageId,
     required this.fallback,
     required this.child,
-    this.alignment = Alignment.center,
+    this.alignment,
     this.borderRadius = 20,
     this.scrim = 0.72,
     this.onTap,
@@ -28,7 +28,9 @@ class PhotoTile extends StatelessWidget {
   /// Gradient colours used when there is no photo (and tinted over the scrim).
   final List<Color> fallback;
   final Widget child;
-  final Alignment alignment;
+
+  /// Defaults to the photo's own focus.
+  final Alignment? alignment;
   final double borderRadius;
 
   /// Strength of the bottom scrim (0–1).
@@ -48,12 +50,16 @@ class PhotoTile extends StatelessWidget {
         clipBehavior: Clip.antiAlias,
         decoration: BoxDecoration(
           borderRadius: BorderRadius.circular(borderRadius),
-          border: Border.all(color: border ?? AppColors.stroke),
-          gradient: LinearGradient(
-            begin: Alignment.topLeft,
-            end: Alignment.bottomRight,
-            colors: fallback.length >= 2 ? fallback : [...fallback, AppColors.surface],
-          ),
+          // A quiet hairline; the photo carries the colour (no coloured rims).
+          border: Border.all(color: border ?? const Color(0x1FFFFFFF), width: 0.8),
+          color: credit == null ? null : AppColors.surface,
+          gradient: credit != null
+              ? null
+              : LinearGradient(
+                  begin: Alignment.topLeft,
+                  end: Alignment.bottomRight,
+                  colors: fallback.length >= 2 ? fallback : [...fallback, AppColors.surface],
+                ),
         ),
         child: Stack(
           fit: StackFit.expand,
@@ -120,23 +126,28 @@ class PhotoGrid extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final rows = <Widget>[];
-    for (var i = 0; i < children.length; i += columns) {
-      if (i > 0) rows.add(SizedBox(height: spacing));
-      rows.add(Row(
-        children: [
-          for (var c = 0; c < columns; c++) ...[
-            if (c > 0) SizedBox(width: spacing),
-            Expanded(
-              child: AspectRatio(
-                aspectRatio: aspectRatio,
-                child: i + c < children.length ? children[i + c] : const SizedBox.shrink(),
-              ),
-            ),
-          ],
-        ],
-      ));
-    }
-    return Column(children: rows);
+    return LayoutBuilder(builder: (context, c) {
+      final tileW = (c.maxWidth - spacing * (columns - 1)) / columns;
+      final tileH = tileW / aspectRatio;
+      final rows = <Widget>[];
+      for (var i = 0; i < children.length; i += columns) {
+        if (i > 0) rows.add(SizedBox(height: spacing));
+        final inRow = (children.length - i).clamp(0, columns);
+        rows.add(SizedBox(
+          height: tileH,
+          // A short last row stretches its tiles, so the grid never ends with a hole.
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              for (var k = 0; k < inRow; k++) ...[
+                if (k > 0) SizedBox(width: spacing),
+                Expanded(child: children[i + k]),
+              ],
+            ],
+          ),
+        ));
+      }
+      return Column(children: rows);
+    });
   }
 }

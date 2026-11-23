@@ -58,7 +58,7 @@ class AnalysisSkill {
     required this.metrics,
     required this.profiles,
     this.imageId,
-    this.imageFocus = Alignment.center,
+    this.imageFocus,
   });
 
   final String id;
@@ -68,7 +68,8 @@ class AnalysisSkill {
   final String? imageId;
 
   /// Where the subject sits in the photo, so the card crop keeps it.
-  final Alignment imageFocus;
+  /// Crop focus for this card; null = the photo's own focus.
+  final Alignment? imageFocus;
   final String title;
   final int minSeconds;
   final int maxSeconds;
@@ -87,7 +88,7 @@ class AnalysisSkill {
         imageId: j['image'] as String?,
         imageFocus: switch (j['image_focus']) {
           [final num x, final num y] => Alignment(x.toDouble(), y.toDouble()),
-          _ => Alignment.center,
+          _ => null,
         },
         title: _tx(j['title']),
         minSeconds: j['min'] as int,

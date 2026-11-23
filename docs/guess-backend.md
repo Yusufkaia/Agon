@@ -19,6 +19,11 @@ anahtarı asla istemcide bulunmaz** (Vertex AI, hizmet hesabıyla; anahtar yok).
   kuralları, `athletes.py`); dosyalar `server/guess_athletes.json` (**yalnız sunucu**). Testler `server/tests/test_guess.py`.
 - Durum Firestore `guess/{uid}`: aktif dosya (gizli sporcu id'si, branşlar, bitiş, soru sayısı, çözüldü mü), son 12 sporcu,
   son bir saatin soru zamanları. İstemci kurallarla kapalı.
+- `guess_case` sohbeti de döndürür: `history` (cevaplanan son 30 soru–cevap; reddedilenler tekrar gösterilmez) ve `named`
+  (yazılan isimler + close/wrong). Sayfa yeniden açılınca sohbet ve sarı/kırmızı isim çipleri geri gelir, yeniden "yazılmaz".
+- Dosyalar (G2): 60 ünlü sporcu, branş başına 12 (+ Maldini). Üretim `server/tools/dossiers_g2.py`, kaynak denetimi
+  `server/tools/check_dossiers.py` (önce `python3 tool/wiki.py extract @tool/cache/guess60.txt`). Aynı adı paylaşanlarda
+  (Serena/Venus Williams, Cristiano Ronaldo/Ronaldo Nazário) ortak kelime tek başına yalnız "yakın" sayılır.
 - Dosya 3 gün sürer; yeni dosya zorlamak (antrenman) yalnız Pro, ya da hiç soru sorulmamış dosyada (branş değişikliği).
 - Hız limiti: iki soru arası ≥ 2,5 sn, saatte ≤ 40 soru; dakikada ≤ 20 tahmin.
 - Cevap metninin başındaki "Evet./Hayır./Kısmen." kelimesini **sunucu** ekler; model yalnız tek cümlelik yorum yazar.

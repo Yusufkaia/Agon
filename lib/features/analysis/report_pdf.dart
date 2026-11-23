@@ -239,7 +239,7 @@ abstract final class ReportPdf {
                     children: [
                       pw.Expanded(
                         child: pw.Text(
-                          '${spec.title}  ·  %${(spec.weight * 100).round()}',
+                          '${spec.title}  ·  ${NumberFormat.percentPattern(l.localeName).format(spec.weight)}',
                           style: pw.TextStyle(fontSize: 11.5, fontWeight: pw.FontWeight.bold),
                         ),
                       ),

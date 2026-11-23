@@ -21,7 +21,7 @@ class TopStatusBar extends ConsumerWidget {
     return SizedBox(
       height: Chrome.topBarHeight,
       child: Padding(
-        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
+        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 7),
         child: Row(
           children: [
             // Scales down instead of overflowing (long German labels, SE).
@@ -125,7 +125,7 @@ class _StatChip extends StatelessWidget {
   Widget build(BuildContext context) {
     return FrostedPill(
       onTap: onTap,
-      padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 4),
+      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 3),
       child: MediaQuery.withClampedTextScaling(
         maxScaleFactor: 1.1,
         child: Column(
@@ -133,21 +133,21 @@ class _StatChip extends StatelessWidget {
         children: [
           Text(label,
               maxLines: 1,
-              style: const TextStyle(fontSize: 11.5, height: 1.2, color: AppColors.textPrimary)),
+              style: const TextStyle(fontSize: 10.5, height: 1.2, color: AppColors.textSecondary)),
           if (rolling != null)
             Row(
               mainAxisSize: MainAxisSize.min,
               children: [
-                Text('$emoji ', style: const TextStyle(fontSize: 15, height: 1.25)),
+                Text('$emoji ', style: const TextStyle(fontSize: 14, height: 1.2)),
                 RollingNumber(
                   value: rolling!,
-                  style: const TextStyle(fontSize: 15, height: 1.25, fontWeight: FontWeight.w800),
+                  style: const TextStyle(fontSize: 14, height: 1.2, fontWeight: FontWeight.w800),
                 ),
               ],
             )
           else
             Text('$emoji $value',
-                style: const TextStyle(fontSize: 15, height: 1.25, fontWeight: FontWeight.w800)),
+                style: const TextStyle(fontSize: 14, height: 1.2, fontWeight: FontWeight.w800)),
         ],
       ),
       ),
@@ -167,14 +167,14 @@ class _ProButton extends StatelessWidget {
     return GestureDetector(
       onTap: onTap,
       child: Container(
-        height: 46,
-        padding: const EdgeInsets.symmetric(horizontal: 18),
+        height: 40,
+        padding: const EdgeInsets.symmetric(horizontal: 16),
         alignment: Alignment.center,
         decoration: BoxDecoration(
           color: AppColors.proYellow,
-          borderRadius: BorderRadius.circular(23),
+          borderRadius: BorderRadius.circular(20),
           boxShadow: [
-            BoxShadow(color: AppColors.proYellow.withValues(alpha: 0.35), blurRadius: 14),
+            BoxShadow(color: AppColors.proYellow.withValues(alpha: 0.35), blurRadius: 10),
           ],
         ),
         child: Text(
@@ -182,7 +182,7 @@ class _ProButton extends StatelessWidget {
           style: const TextStyle(
             color: Colors.black,
             fontWeight: FontWeight.w800,
-            fontSize: 16,
+            fontSize: 15,
           ),
         ),
       ),

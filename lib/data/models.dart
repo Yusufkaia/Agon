@@ -167,6 +167,8 @@ class GuessCase {
     this.revealedName,
     this.revealedSummary,
     this.revealedImageId,
+    this.history = const [],
+    this.named = const [],
   });
 
   final int caseNumber;
@@ -188,6 +190,12 @@ class GuessCase {
   final String? revealedName;
   final String? revealedSummary;
   final String? revealedImageId;
+
+  /// The chat so far (question, answer), so a reopened page shows it again.
+  final List<(String, String)> history;
+
+  /// Names typed so far with their server verdict ('close' / 'wrong').
+  final List<(String, String)> named;
 }
 
 /// A finished quiz, for "Quiz Geçmişi".

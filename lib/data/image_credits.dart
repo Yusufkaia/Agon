@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import 'package:flutter/painting.dart';
 import 'package:flutter/services.dart';
 
 /// A licensed photo plus its responsive variants. Every real photo in the
@@ -18,6 +19,8 @@ class ImageCredit {
     required this.variants,
     required this.preview,
     this.modified = false,
+    this.focusX,
+    this.focusY,
   });
 
   final String id;
@@ -41,6 +44,14 @@ class ImageCredit {
   final Uint8List preview;
 
   double get aspectRatio => width / height;
+
+  /// Where to keep the crop when the frame is a different shape (−1…1, from
+  /// `"focus": [x, y]` in tool/images/sources.json). Without one, portrait
+  /// photos keep their upper part — that is where faces are — and others stay centred.
+  final double? focusX;
+  final double? focusY;
+
+  Alignment get focus => Alignment(focusX ?? 0, focusY ?? (height > width * 1.05 ? -0.55 : 0));
 
   /// Largest available variant (credits list, tests).
   String get asset => variants[variants.keys.reduce((a, b) => a > b ? a : b)]!;
@@ -70,6 +81,8 @@ class ImageCredit {
             int.parse(e.key): e.value as String,
         },
         preview: base64Decode(j['preview'] as String),
+        focusX: (j['focus'] as List?)?.elementAtOrNull(0)?.toDouble(),
+        focusY: (j['focus'] as List?)?.elementAtOrNull(1)?.toDouble(),
       );
 }
 

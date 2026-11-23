@@ -25,26 +25,6 @@ class SportMovesScreen extends StatelessWidget {
         padding: EdgeInsets.fromLTRB(16, safe.top + 6, 16, safe.bottom + 24),
         children: [
           AnalysisHeader(title: sport.label(l), subtitle: l.analysisChooseMove),
-          const SizedBox(height: 12),
-          SizedBox(
-            height: 150,
-            child: PhotoTile(
-              imageId: AnalysisCatalog.sportPhoto(sport),
-              fallback: [sport.color, AppColors.surface],
-              child: Padding(
-                padding: const EdgeInsets.all(14),
-                child: Align(
-                  alignment: Alignment.bottomLeft,
-                  child: Text(
-                    l.analysisSubtitle,
-                    maxLines: 2,
-                    overflow: TextOverflow.ellipsis,
-                    style: AppText.body.copyWith(fontWeight: FontWeight.w700, shadows: photoTextShadow),
-                  ),
-                ),
-              ),
-            ),
-          ),
           const SizedBox(height: 16),
           PhotoGrid(
             aspectRatio: 0.82,

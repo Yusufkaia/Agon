@@ -16,14 +16,15 @@ class CreditedPhoto extends StatelessWidget {
     this.height,
     this.borderRadius = 20,
     this.fit = BoxFit.cover,
-    this.alignment = Alignment.center,
+    this.alignment,
   });
 
   final ImageCredit credit;
   final double? height;
   final double borderRadius;
   final BoxFit fit;
-  final Alignment alignment;
+  /// Defaults to the photo's own focus ([ImageCredit.focus]).
+  final Alignment? alignment;
 
   @override
   Widget build(BuildContext context) {

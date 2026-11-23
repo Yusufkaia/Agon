@@ -1,6 +1,7 @@
 import 'dart:io';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:intl/intl.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:printing/printing.dart';
 import 'package:video_player/video_player.dart';
@@ -526,7 +527,7 @@ class _PhaseRow extends StatelessWidget {
           Row(
             children: [
               Expanded(
-                child: Text('$title · ${(weight * 100).round()}%', style: AppText.cardTitle.copyWith(fontSize: 16)),
+                child: Text('$title · ${NumberFormat.percentPattern(Localizations.localeOf(context).toString()).format(weight)}', style: AppText.cardTitle.copyWith(fontSize: 16)),
               ),
               AnalysisChip(text: context.verdictLabel(result.verdict), color: c),
               const SizedBox(width: 6),

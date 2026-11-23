@@ -111,12 +111,12 @@
   "perfect": "Kusursuz! Tüm yıldızlar senin.",
   "mistakesAdded": "Hataların \"Telafi Et\" listesine eklendi.",
   "ok": "Tamam",
-  "trending": "🔥 GÜNDEM",
+  "trending": "🔥 Gündem",
   "playNow": "Hemen Oyna",
-  "quickActions": "Hızlı Aksiyonlar",
-  "fixMistakes": "Hatalarını\nTelafi Et",
+  "quickActions": "Hızlı erişim",
+  "fixMistakes": "Hatalarım",
   "fixMistakesTitle": "Hatalarını Telafi Et",
-  "quizHistory": "Quiz\nGeçmişi",
+  "quizHistory": "Geçmiş",
   "quizHistoryTitle": "Quiz Geçmişi",
   "quizCount": "{n} quiz",
   "@quizCount": {
@@ -251,7 +251,7 @@
   "accountSoon": "Hesap oluşturma yakında.",
   "giftTitle": "Hediye Premium & Ödüller Kazan",
   "giftSubtitle": "Hesap oluştur, ilerlemeni kaydet.",
-  "progressTitle": "İlerleme & İstatistikler",
+  "progressTitle": "İstatistikler",
   "statCorrect": "Doğru Cevap",
   "statLongest": "En Uzun Seri",
   "statEvents": "Etkinlik Çözme",
@@ -396,7 +396,7 @@
   },
   "analysisChoose": "Branş ve hareket seç",
   "analysisHistory": "Geçmiş analizler",
-  "analysisNoHistory": "Henüz analiz yok. İlk videonu yükle!",
+  "analysisNoHistory": "Bir branş ve hareket seç, videonu yükle; ilk koç raporun burada görünür.",
   "analysisHistoryLocked": "Daha eski analizler Agon Pro'da",
   "analysisGuideTitle": "Nasıl çekmeli?",
   "analysisPhasesTitle": "Neleri inceleyeceğiz?",
@@ -574,5 +574,112 @@
   "guessAlreadyAsked": "Bunu zaten sordun; cevabı tekrarlıyorum, hakkın gitmedi.",
   "guessDailyLimit": "Muhabir bugünlük yeterince konuştu; yarın devam edelim.",
   "guardGibberish": "Bunu anlayamadım; net bir kariyer sorusu yaz.",
-  "guessReporterTyping": "Muhabir yazıyor…"
+  "guessReporterTyping": "Muhabir yazıyor…",
+  "analysisNoHistoryTitle": "Henüz analiz yok",
+  "profileEditName": "İsmini değiştir",
+  "profileNameHint": "Oyuncu adı",
+  "profileSave": "Kaydet",
+  "profileChooseAvatar": "Avatarını seç",
+  "profileEditHint": "Düzenlemek için dokun",
+  "statAccuracy": "Doğru oranı",
+  "statQuizzes": "Biten quiz",
+  "statArena": "Arena hikâyeleri",
+  "statCases": "Çözülen dosya",
+  "statAnalyses": "AI Analiz",
+  "statBestScore": "en iyi {score}",
+  "@statBestScore": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      }
+    }
+  },
+  "badgesTitle": "Rozetler",
+  "badgesProgress": "{n}/{total} açıldı",
+  "@badgesProgress": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "badgeFirstQuiz": "İlk quiz",
+  "badgeFirstQuizDesc": "İlk quizini bitir",
+  "badgeSharp": "Keskin göz",
+  "badgeSharpDesc": "100 doğru cevap ver",
+  "badgeStreak": "7 gün seri",
+  "badgeStreakDesc": "7 gün üst üste oyna",
+  "badgeCase": "Dosya kapandı",
+  "badgeCaseDesc": "Bir Gizemli Sporcu dosyasını çöz",
+  "badgeAnalysis": "Kamera önünde",
+  "badgeAnalysisDesc": "İlk AI Analizini yap",
+  "badgeElite": "Usta teknik",
+  "badgeEliteDesc": "Bir analizde 85+ puan al",
+  "badgeSeason": "Sezon şampiyonu",
+  "badgeSeasonDesc": "Arena'da Sezon 1'i bitir",
+  "badgeLevel": "Seviye 10",
+  "badgeLevelDesc": "10. seviyeye ulaş",
+  "dailyQuiz": "Günün Quizi",
+  "mistakesCount": "{n} soru",
+  "@mistakesCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "quizQuestions": "{n} soru",
+  "@quizQuestions": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "quizReward": "+{n} ⭐ ödül",
+  "@quizReward": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "quizCorrectFeedback": "Doğru!",
+  "quizWrongFeedback": "Doğru cevap: {answer}",
+  "@quizWrongFeedback": {
+    "placeholders": {
+      "answer": {
+        "type": "String"
+      }
+    }
+  },
+  "quizWrongTitle": "Olmadı",
+  "quizEarned": "Kazandıkların",
+  "quizXp": "+{n} XP",
+  "@quizXp": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "quizStars": "+{n} ⭐",
+  "@quizStars": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "quizAccuracy": "{pct} isabet",
+  "@quizAccuracy": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  }
 }

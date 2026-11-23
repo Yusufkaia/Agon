@@ -7,7 +7,7 @@ abstract final class AppColors {
   static const surfaceHigh = Color(0xFF26262B);
   static const stroke = Color(0x33FFFFFF);
   static const grid = Color(0x14FFFFFF);
-  static const doodle = Color(0x1FFFFFFF);
+  static const doodle = Color(0x14FFFFFF);
 
   static const gold = Color(0xFFD9A93B);
   static const goldLight = Color(0xFFF3CF6A);

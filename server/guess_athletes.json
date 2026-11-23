@@ -1,214 +1,2213 @@
 {
-  "_note": "Mystery Athlete dossiers — SERVER ONLY, never bundled in the app (docs/guess-backend.md). Facts are English; the reporter answers in the user's language. G2 expands this to 60 sourced dossiers (verified=true after comparison with the source text).",
-  "athletes": [
-    {
-      "id": "paolo-maldini",
-      "name": "Paolo Maldini",
-      "aliases": ["Maldini", "Il Capitano"],
-      "sport": "football",
-      "gender": "male",
-      "country": "Italy",
-      "born": 1968,
-      "retired": 2009,
-      "position": "defender (left-back, centre-back)",
-      "teams": ["AC Milan (whole career, 1985-2009)", "Italy national team"],
-      "facts": [
-        "Spent his entire professional career at AC Milan (one-club man), long-time captain.",
-        "Won the European Cup / Champions League 5 times (1989, 1990, 1994, 2003, 2007).",
-        "Won Serie A 7 times.",
-        "Reached the 1994 World Cup final with Italy and lost on penalties to Brazil; never won the World Cup.",
-        "Runner-up at Euro 2000 with Italy.",
-        "Finished on the Ballon d'Or podium but never won it.",
-        "Son of Cesare Maldini, also an AC Milan captain."
-      ],
-      "summary": {
-        "tr": "Tüm kariyerini AC Milan'da geçiren, 5 kez Avrupa şampiyonu efsane savunmacı.",
-        "en": "One-club legend at AC Milan and five-time European champion defender.",
-        "de": "Vereinslegende des AC Mailand und fünfmaliger Europapokalsieger in der Abwehr."
-      },
-      "image": "paolo-maldini",
-      "verified": false
-    },
-    {
-      "id": "michael-jordan",
-      "name": "Michael Jordan",
-      "aliases": ["Jordan", "MJ", "Air Jordan", "His Airness"],
-      "sport": "basketball",
-      "gender": "male",
-      "country": "USA",
-      "born": 1963,
-      "retired": 2003,
-      "position": "shooting guard",
-      "teams": ["Chicago Bulls (1984-1993, 1995-1998)", "Washington Wizards (2001-2003)", "USA national team"],
-      "facts": [
-        "Won 6 NBA championships with the Chicago Bulls (1991-93, 1996-98), Finals MVP each time.",
-        "5-time NBA regular-season MVP.",
-        "Olympic gold medals in 1984 and 1992 (Dream Team).",
-        "Retired in 1993 and played minor-league baseball before returning to the NBA in 1995.",
-        "10 NBA scoring titles."
-      ],
-      "summary": {
-        "tr": "Chicago Bulls ile 6 NBA şampiyonluğu ve 6 final MVP'si kazanan efsane.",
-        "en": "Six NBA titles and six Finals MVPs with the Chicago Bulls.",
-        "de": "Sechs NBA-Titel und sechs Finals-MVPs mit den Chicago Bulls."
-      },
-      "verified": false
-    },
-    {
-      "id": "hidayet-turkoglu",
-      "name": "Hidayet Türkoğlu",
-      "aliases": ["Hedo", "Hedo Türkoğlu", "Türkoğlu", "Turkoglu"],
-      "sport": "basketball",
-      "gender": "male",
-      "country": "Turkey",
-      "born": 1979,
-      "retired": 2015,
-      "position": "small forward / point forward",
-      "teams": ["Efes Pilsen", "Sacramento Kings", "San Antonio Spurs", "Orlando Magic", "Toronto Raptors", "Phoenix Suns", "LA Clippers", "Turkey national team"],
-      "facts": [
-        "Played 15 NBA seasons; NBA Most Improved Player in 2008 with the Orlando Magic.",
-        "Reached the 2009 NBA Finals with Orlando, lost to the Lakers; never won an NBA title.",
-        "Led Turkey to the silver medal at the 2010 FIBA World Championship in Istanbul.",
-        "Tall forward (about 2.08 m) who often handled the ball as a playmaker."
-      ],
-      "summary": {
-        "tr": "NBA'in 'En Çok Gelişen Oyuncusu', 2010'da 12 Dev Adam'ı finale taşıyan lider.",
-        "en": "NBA Most Improved Player who led Turkey to the 2010 World Championship final.",
-        "de": "NBA Most Improved Player, führte die Türkei 2010 ins WM-Finale."
-      },
-      "verified": false
-    },
-    {
-      "id": "michael-schumacher",
-      "name": "Michael Schumacher",
-      "aliases": ["Schumacher", "Schumi"],
-      "sport": "formula1",
-      "gender": "male",
-      "country": "Germany",
-      "born": 1969,
-      "retired": 2012,
-      "position": "driver",
-      "teams": ["Jordan (1991)", "Benetton (1991-1995)", "Ferrari (1996-2006)", "Mercedes (2010-2012)"],
-      "facts": [
-        "7-time Formula One World Champion (1994, 1995 with Benetton; 2000-2004 with Ferrari).",
-        "91 Grand Prix wins.",
-        "Five consecutive titles with Ferrari from 2000 to 2004.",
-        "Came out of retirement to drive for Mercedes from 2010 to 2012.",
-        "Never drove for McLaren, Williams or Red Bull."
-      ],
-      "summary": {
-        "tr": "7 kez Formula 1 dünya şampiyonu; Ferrari ile üst üste 5 şampiyonluk.",
-        "en": "Seven-time Formula One World Champion, five in a row with Ferrari.",
-        "de": "Siebenmaliger Formel-1-Weltmeister, fünf Titel in Folge mit Ferrari."
-      },
-      "verified": false
-    },
-    {
-      "id": "sebastian-vettel",
-      "name": "Sebastian Vettel",
-      "aliases": ["Vettel", "Seb"],
-      "sport": "formula1",
-      "gender": "male",
-      "country": "Germany",
-      "born": 1987,
-      "retired": 2022,
-      "position": "driver",
-      "teams": ["BMW Sauber (2007)", "Toro Rosso (2007-2008)", "Red Bull (2009-2014)", "Ferrari (2015-2020)", "Aston Martin (2021-2022)"],
-      "facts": [
-        "4 consecutive Formula One World Championships with Red Bull (2010-2013).",
-        "Youngest World Champion at the time of his first title (2010).",
-        "Won his first Grand Prix at Monza 2008 with Toro Rosso.",
-        "Drove for Ferrari from 2015 to 2020 without winning the title.",
-        "Never drove for Mercedes or McLaren."
-      ],
-      "summary": {
-        "tr": "Red Bull ile üst üste 4 dünya şampiyonluğu kazanan pilot.",
-        "en": "Four consecutive World Championships with Red Bull.",
-        "de": "Vier WM-Titel in Folge mit Red Bull."
-      },
-      "verified": false
-    },
-    {
-      "id": "roger-federer",
-      "name": "Roger Federer",
-      "aliases": ["Federer", "FedEx"],
-      "sport": "tennis",
-      "gender": "male",
-      "country": "Switzerland",
-      "born": 1981,
-      "retired": 2022,
-      "position": "right-handed, one-handed backhand",
-      "teams": ["Switzerland (Davis Cup winner 2014)"],
-      "facts": [
-        "20 Grand Slam singles titles.",
-        "Won Wimbledon 8 times (record in the men's game).",
-        "Won Roland Garros once (2009).",
-        "Olympic gold in doubles (2008, with Stan Wawrinka) and silver in singles (2012); no singles gold.",
-        "Spent 237 consecutive weeks as world No. 1.",
-        "Right-handed, famous one-handed backhand."
-      ],
-      "summary": {
-        "tr": "20 Grand Slam ve 8 Wimbledon şampiyonluğu olan İsviçreli efsane.",
-        "en": "Swiss great with 20 Grand Slam titles and 8 Wimbledon crowns.",
-        "de": "Schweizer Legende mit 20 Grand-Slam-Titeln und 8 Wimbledon-Siegen."
-      },
-      "verified": false
-    },
-    {
-      "id": "serena-williams",
-      "name": "Serena Williams",
-      "aliases": ["Serena", "Williams"],
-      "sport": "tennis",
-      "gender": "female",
-      "country": "USA",
-      "born": 1981,
-      "retired": 2022,
-      "position": "right-handed",
-      "teams": ["USA"],
-      "facts": [
-        "23 Grand Slam singles titles (Open Era record at her retirement).",
-        "Won Wimbledon singles 7 times.",
-        "4 Olympic gold medals (singles 2012; doubles 2000, 2008, 2012 with her sister Venus).",
-        "Won 14 Grand Slam doubles titles with her sister Venus.",
-        "Won the 2017 Australian Open while pregnant."
-      ],
-      "summary": {
-        "tr": "23 Grand Slam tekli şampiyonluğu olan Amerikalı efsane.",
-        "en": "American great with 23 Grand Slam singles titles.",
-        "de": "US-Legende mit 23 Grand-Slam-Einzeltiteln."
-      },
-      "verified": false
-    },
-    {
-      "id": "giba",
-      "name": "Giba",
-      "aliases": ["Gilberto Amauri de Godoy Filho", "Gilberto Godoy"],
-      "sport": "volleyball",
-      "gender": "male",
-      "country": "Brazil",
-      "born": 1976,
-      "retired": 2014,
-      "position": "outside hitter",
-      "teams": ["Brazil national team", "clubs in Brazil, Italy, Russia and Argentina"],
-      "facts": [
-        "Olympic gold medal with Brazil at Athens 2004; silver in 2008 and 2012.",
-        "World champion with Brazil in 2002, 2006 and 2010.",
-        "Outside hitter, captain and symbol of Brazil's golden generation.",
-        "MVP of the 2004 Olympic tournament."
-      ],
-      "summary": {
-        "tr": "Brezilya'yı 2004'te olimpiyat altınına taşıyan efsane smaçör.",
-        "en": "Outside hitter who led Brazil to Olympic gold in 2004.",
-        "de": "Außenangreifer, führte Brasilien 2004 zu Olympia-Gold."
-      },
-      "verified": false
-    }
-  ],
-  "decoys": {
-    "football": ["Franco Baresi", "Andrea Pirlo", "Xavi Hernández", "Zinedine Zidane", "Ronaldinho", "Thierry Henry", "Steven Gerrard", "Kaká", "Rüştü Reçber", "Gianluigi Buffon", "Cafu", "Alessandro Nesta"],
-    "basketball": ["Kobe Bryant", "Tim Duncan", "Mehmet Okur", "Dirk Nowitzki", "Pau Gasol", "Magic Johnson"],
-    "formula1": ["Ayrton Senna", "Alain Prost", "Fernando Alonso", "Kimi Räikkönen", "Mika Häkkinen"],
-    "tennis": ["Rafael Nadal", "Novak Djokovic", "Steffi Graf", "Andre Agassi", "Venus Williams"],
-    "volleyball": ["Karch Kiraly", "Lang Ping", "Sergey Tetyukhin", "Natalya Goncharova"]
+ "_note": "Mystery Athlete dossiers (G2): the most recognisable athletes, 12 per sport, facts written from the Wikipedia article in 'source' and checked by server/tools/check_dossiers.py. Server only — never ship in the app. No Hakan Şükür.",
+ "athletes": [
+  {
+   "id": "paolo-maldini",
+   "name": "Paolo Maldini",
+   "aliases": [
+    "Maldini",
+    "Il Capitano"
+   ],
+   "sport": "football",
+   "gender": "male",
+   "country": "Italy",
+   "born": 1968,
+   "retired": 2009,
+   "position": "defender (left-back, centre-back)",
+   "teams": [
+    "AC Milan (whole career, 1985-2009)",
+    "Italy national team"
+   ],
+   "facts": [
+    "Spent his entire professional career at AC Milan (one-club man), long-time captain.",
+    "Won the European Cup / Champions League 5 times (1989, 1990, 1994, 2003, 2007).",
+    "Won Serie A 7 times.",
+    "Reached the 1994 World Cup final with Italy and lost on penalties to Brazil; never won the World Cup.",
+    "Runner-up at Euro 2000 with Italy.",
+    "Finished on the Ballon d'Or podium but never won it.",
+    "Son of Cesare Maldini, also an AC Milan captain."
+   ],
+   "summary": {
+    "tr": "Tüm kariyerini AC Milan'da geçiren, 5 kez Avrupa şampiyonu efsane savunmacı.",
+    "en": "One-club legend at AC Milan and five-time European champion defender.",
+    "de": "Vereinslegende des AC Mailand und fünfmaliger Europapokalsieger in der Abwehr."
+   },
+   "image": "paolo-maldini",
+   "verified": true
+  },
+  {
+   "id": "lionel-messi",
+   "name": "Lionel Messi",
+   "aliases": [
+    "Messi",
+    "Leo Messi",
+    "Lionel Andrés Messi"
+   ],
+   "sport": "football",
+   "gender": "male",
+   "country": "Argentina",
+   "born": 1987,
+   "retired": null,
+   "position": "forward",
+   "teams": [
+    "Barcelona (2004-2021)",
+    "Paris Saint-Germain (2021-2023)",
+    "Inter Miami (2023-)",
+    "Argentina national team"
+   ],
+   "facts": [
+    "Won a record eight Ballons d'Or.",
+    "Came through Barcelona's La Masia academy and became the club's all-time top scorer.",
+    "Captained Argentina to the 2022 FIFA World Cup title in Qatar.",
+    "Won the Copa América with Argentina in 2021.",
+    "Moved to Major League Soccer with Inter Miami in 2023."
+   ],
+   "summary": {
+    "tr": "Sekiz Ballon d'Or'lu Arjantinli; 2022'de Dünya Kupası'nı kaldıran kaptan.",
+    "en": "Eight-time Ballon d'Or winner who captained Argentina to the 2022 World Cup.",
+    "de": "Achtfacher Ballon-d'Or-Gewinner, Kapitän des argentinischen WM-Siegers 2022."
+   },
+   "image": "lionel-messi",
+   "source": "Lionel Messi",
+   "verified": true
+  },
+  {
+   "id": "cristiano-ronaldo",
+   "name": "Cristiano Ronaldo",
+   "aliases": [
+    "CR7",
+    "Cristiano",
+    "Cristiano Ronaldo dos Santos Aveiro"
+   ],
+   "sport": "football",
+   "gender": "male",
+   "country": "Portugal",
+   "born": 1985,
+   "retired": null,
+   "position": "forward",
+   "teams": [
+    "Sporting CP (2002-2003)",
+    "Manchester United (2003-2009, 2021-2022)",
+    "Real Madrid (2009-2018)",
+    "Juventus (2018-2021)",
+    "Al-Nassr (2023-)",
+    "Portugal national team"
+   ],
+   "facts": [
+    "Won five Ballons d'Or.",
+    "Won five UEFA Champions League titles (one with Manchester United, four with Real Madrid).",
+    "Captained Portugal to the UEFA European Championship title in 2016.",
+    "The only player to score 100 goals for four different clubs.",
+    "Nicknamed CR7; moved to Saudi club Al-Nassr in 2023."
+   ],
+   "summary": {
+    "tr": "Beş Ballon d'Or ve beş Şampiyonlar Ligi'ne sahip Portekizli golcü; lakabı CR7.",
+    "en": "Portuguese forward with five Ballons d'Or and five Champions League titles — CR7.",
+    "de": "Portugiesischer Stürmer mit fünf Ballons d'Or und fünf Champions-League-Titeln – CR7."
+   },
+   "image": "cristiano-ronaldo",
+   "source": "Cristiano Ronaldo",
+   "verified": true
+  },
+  {
+   "id": "pele",
+   "name": "Pelé",
+   "aliases": [
+    "Pele",
+    "Edson Arantes do Nascimento",
+    "O Rei"
+   ],
+   "sport": "football",
+   "gender": "male",
+   "country": "Brazil",
+   "born": 1940,
+   "retired": 1977,
+   "position": "forward",
+   "teams": [
+    "Santos (1956-1974)",
+    "New York Cosmos (1975-1977)",
+    "Brazil national team"
+   ],
+   "facts": [
+    "The only player to win three FIFA World Cups (1958, 1962, 1970).",
+    "Won the 1958 World Cup at 17, the youngest player ever to win it.",
+    "Santos' all-time top scorer with 643 goals in 659 games.",
+    "Nicknamed 'O Rei' (the King) after the 1958 World Cup.",
+    "Named Athlete of the Century by the International Olympic Committee in 1999.",
+    "Died in 2022."
+   ],
+   "summary": {
+    "tr": "Üç Dünya Kupası kazanan tek futbolcu; Brezilya'nın 'Kral'ı.",
+    "en": "The only footballer with three World Cups — Brazil's 'King'.",
+    "de": "Der einzige Fußballer mit drei WM-Titeln – Brasiliens „König“."
+   },
+   "image": "pele",
+   "source": "Pelé",
+   "verified": true
+  },
+  {
+   "id": "diego-maradona",
+   "name": "Diego Maradona",
+   "aliases": [
+    "Maradona",
+    "Diego Armando Maradona",
+    "El Pibe de Oro"
+   ],
+   "sport": "football",
+   "gender": "male",
+   "country": "Argentina",
+   "born": 1960,
+   "retired": 1997,
+   "position": "attacking midfielder",
+   "teams": [
+    "Argentinos Juniors (1976-1981)",
+    "Boca Juniors (1981-1982, 1995-1997)",
+    "Barcelona (1982-1984)",
+    "Napoli (1984-1991)",
+    "Sevilla",
+    "Newell's Old Boys",
+    "Argentina national team"
+   ],
+   "facts": [
+    "Captained Argentina to the 1986 FIFA World Cup title.",
+    "Led Napoli to its first two Serie A titles, in 1987 and 1990.",
+    "Moved to Barcelona in 1982 and Napoli in 1984 for world-record transfer fees.",
+    "Named joint FIFA Player of the Century with Pelé in 2000.",
+    "Nicknamed 'El Pibe de Oro' (the Golden Boy); died in 2020."
+   ],
+   "summary": {
+    "tr": "1986 Dünya Kupası'nın kaptanı, Napoli'yi iki kez şampiyon yapan Arjantinli efsane.",
+    "en": "Argentina's 1986 World Cup captain who made Napoli champions twice.",
+    "de": "Argentiniens Kapitän beim WM-Titel 1986, der Neapel zweimal zum Meister machte."
+   },
+   "image": "diego-maradona",
+   "source": "Diego Maradona",
+   "verified": true
+  },
+  {
+   "id": "zinedine-zidane",
+   "name": "Zinedine Zidane",
+   "aliases": [
+    "Zidane",
+    "Zizou",
+    "Zinedine Yazid Zidane"
+   ],
+   "sport": "football",
+   "gender": "male",
+   "country": "France",
+   "born": 1972,
+   "retired": 2006,
+   "position": "attacking midfielder",
+   "teams": [
+    "Cannes (1989-1992)",
+    "Bordeaux (1992-1996)",
+    "Juventus (1996-2001)",
+    "Real Madrid (2001-2006)",
+    "France national team"
+   ],
+   "facts": [
+    "Won the 1998 FIFA World Cup with France, scoring twice in the final.",
+    "Won the 1998 Ballon d'Or.",
+    "Joined Real Madrid in 2001 for a then world-record fee.",
+    "Scored a left-foot volley in the 2002 Champions League final.",
+    "Coached Real Madrid in two spells between 2016 and 2021.",
+    "Nicknamed 'Zizou'."
+   ],
+   "summary": {
+    "tr": "1998 Dünya Kupası finalinde iki gol atan Fransız oyun kurucu; lakabı Zizou.",
+    "en": "French playmaker who scored twice in the 1998 World Cup final — 'Zizou'.",
+    "de": "Französischer Spielmacher mit zwei Toren im WM-Finale 1998 – „Zizou“."
+   },
+   "image": "zinedine-zidane",
+   "source": "Zinedine Zidane",
+   "verified": true
+  },
+  {
+   "id": "ronaldinho",
+   "name": "Ronaldinho",
+   "aliases": [
+    "Ronaldinho Gaúcho",
+    "Ronaldinho Gaucho",
+    "Ronaldo de Assis Moreira",
+    "Dinho"
+   ],
+   "sport": "football",
+   "gender": "male",
+   "country": "Brazil",
+   "born": 1980,
+   "retired": 2018,
+   "position": "attacking midfielder",
+   "teams": [
+    "Grêmio (1998-2001)",
+    "Paris Saint-Germain (2001-2003)",
+    "Barcelona (2003-2008)",
+    "AC Milan (2008-2011)",
+    "Flamengo",
+    "Atlético Mineiro",
+    "Brazil national team"
+   ],
+   "facts": [
+    "Won the 2002 FIFA World Cup with Brazil.",
+    "Won the 2005 Ballon d'Or with Barcelona.",
+    "Won the Champions League with Barcelona in 2006.",
+    "Received a standing ovation from Real Madrid fans at the Bernabéu after scoring twice in a 3-0 Clásico.",
+    "Nicknamed 'O Bruxo' (the Wizard) for his tricks and free kicks.",
+    "Retired in 2018 but came out of retirement in 2026 to sign for Italian club Ravenna."
+   ],
+   "summary": {
+    "tr": "Barcelona'da Ballon d'Or kazanan, gülüşü ve çalımlarıyla tanınan Brezilyalı sihirbaz.",
+    "en": "Brazilian wizard of tricks and smiles who won the Ballon d'Or at Barcelona.",
+    "de": "Brasilianischer Zauberer der Tricks, Ballon-d'Or-Sieger beim FC Barcelona."
+   },
+   "image": null,
+   "source": "Ronaldinho",
+   "verified": true
+  },
+  {
+   "id": "neymar",
+   "name": "Neymar",
+   "aliases": [
+    "Neymar Jr",
+    "Neymar Júnior",
+    "Neymar da Silva Santos Júnior"
+   ],
+   "sport": "football",
+   "gender": "male",
+   "country": "Brazil",
+   "born": 1992,
+   "retired": null,
+   "position": "forward",
+   "teams": [
+    "Santos (2009-2013, 2025-)",
+    "Barcelona (2013-2017)",
+    "Paris Saint-Germain (2017-2023)",
+    "Al-Hilal (2023-2025)",
+    "Brazil national team"
+   ],
+   "facts": [
+    "Brazil national team's all-time top goalscorer.",
+    "Led Santos to the Copa Libertadores title in 2011.",
+    "Formed the 'MSN' attack with Messi and Suárez at Barcelona, winning the treble in 2014-15.",
+    "Joined Paris Saint-Germain in 2017 for a world-record €222 million fee.",
+    "Won Olympic gold with Brazil at Rio 2016."
+   ],
+   "summary": {
+    "tr": "Brezilya milli takımının en golcüsü; Barcelona'da MSN üçlüsünün parçası.",
+    "en": "Brazil's all-time top scorer and part of Barcelona's MSN trio.",
+    "de": "Brasiliens Rekordtorschütze und Teil von Barcelonas MSN-Sturm."
+   },
+   "image": "neymar",
+   "source": "Neymar",
+   "verified": true
+  },
+  {
+   "id": "kylian-mbappe",
+   "name": "Kylian Mbappé",
+   "aliases": [
+    "Mbappé",
+    "Mbappe",
+    "Kylian Mbappe",
+    "Kylian Mbappé Lottin"
+   ],
+   "sport": "football",
+   "gender": "male",
+   "country": "France",
+   "born": 1998,
+   "retired": null,
+   "position": "forward",
+   "teams": [
+    "Monaco (2015-2018)",
+    "Paris Saint-Germain (2017-2024)",
+    "Real Madrid (2024-)",
+    "France national team"
+   ],
+   "facts": [
+    "Won the 2018 FIFA World Cup with France at 19, scoring in the final.",
+    "Scored a hat-trick in the 2022 World Cup final, which France lost on penalties.",
+    "Paris Saint-Germain's all-time top goalscorer.",
+    "Won the Ligue 1 title with Monaco in 2016-17.",
+    "Joined Real Madrid in 2024; captains France."
+   ],
+   "summary": {
+    "tr": "19 yaşında dünya şampiyonu olan, 2022 finalinde hat-trick yapan Fransız golcü.",
+    "en": "French forward, world champion at 19, hat-trick scorer in the 2022 final.",
+    "de": "Französischer Stürmer, mit 19 Weltmeister, Hattrick im WM-Finale 2022."
+   },
+   "image": "kylian-mbappe",
+   "source": "Kylian Mbappé",
+   "verified": true
+  },
+  {
+   "id": "david-beckham",
+   "name": "David Beckham",
+   "aliases": [
+    "Beckham",
+    "Becks",
+    "David Robert Joseph Beckham"
+   ],
+   "sport": "football",
+   "gender": "male",
+   "country": "England",
+   "born": 1975,
+   "retired": 2013,
+   "position": "right midfielder",
+   "teams": [
+    "Manchester United (1992-2003)",
+    "Real Madrid (2003-2007)",
+    "LA Galaxy (2007-2012)",
+    "AC Milan (loan)",
+    "Paris Saint-Germain (2013)",
+    "England national team"
+   ],
+   "facts": [
+    "Won the 1999 treble with Manchester United.",
+    "Famous for his free kicks and crossing.",
+    "Captained England.",
+    "Moved to LA Galaxy in 2007, a landmark transfer for Major League Soccer.",
+    "Co-owner of MLS club Inter Miami."
+   ],
+   "summary": {
+    "tr": "Frikikleri ve ortalarıyla ünlü İngiliz kaptan; 1999'da Manchester United ile üçleme.",
+    "en": "England captain famed for free kicks and crosses; 1999 treble with Manchester United.",
+    "de": "Englands Kapitän, berühmt für Freistöße und Flanken; Triple 1999 mit Manchester United."
+   },
+   "image": "david-beckham",
+   "source": "David Beckham",
+   "verified": true
+  },
+  {
+   "id": "zlatan-ibrahimovic",
+   "name": "Zlatan Ibrahimović",
+   "aliases": [
+    "Zlatan",
+    "Ibrahimović",
+    "Ibrahimovic",
+    "Ibra",
+    "Zlatan Ibrahimovic"
+   ],
+   "sport": "football",
+   "gender": "male",
+   "country": "Sweden",
+   "born": 1981,
+   "retired": 2023,
+   "position": "striker",
+   "teams": [
+    "Malmö FF (1999-2001)",
+    "Ajax (2001-2004)",
+    "Juventus (2004-2006)",
+    "Inter Milan (2006-2009)",
+    "Barcelona (2009-2011)",
+    "AC Milan (2010-2012, 2020-2023)",
+    "Paris Saint-Germain (2012-2016)",
+    "Manchester United (2016-2018)",
+    "LA Galaxy (2018-2019)",
+    "Sweden national team"
+   ],
+   "facts": [
+    "Sweden national team's all-time top goalscorer.",
+    "Won league titles in four countries: Netherlands, Italy, Spain and France.",
+    "Scored a famous overhead kick from about 30 metres against England in 2012, winning the Puskás Award.",
+    "Played for Juventus, Inter, Barcelona, AC Milan, PSG and Manchester United.",
+    "Retired in 2023 at AC Milan."
+   ],
+   "summary": {
+    "tr": "İsveç'in en golcüsü; dört ülkede lig şampiyonu olan karizmatik forvet.",
+    "en": "Sweden's record scorer and league champion in four countries.",
+    "de": "Schwedens Rekordtorschütze, Meister in vier Ländern."
+   },
+   "image": null,
+   "source": "Zlatan Ibrahimović",
+   "verified": true
+  },
+  {
+   "id": "gianluigi-buffon",
+   "name": "Gianluigi Buffon",
+   "aliases": [
+    "Buffon",
+    "Gigi Buffon",
+    "Gigi"
+   ],
+   "sport": "football",
+   "gender": "male",
+   "country": "Italy",
+   "born": 1978,
+   "retired": 2023,
+   "position": "goalkeeper",
+   "teams": [
+    "Parma (1995-2001, 2021-2023)",
+    "Juventus (2001-2018, 2019-2021)",
+    "Paris Saint-Germain (2018-2019)",
+    "Italy national team"
+   ],
+   "facts": [
+    "Won the 2006 FIFA World Cup with Italy.",
+    "Joined Juventus from Parma in 2001 for a world-record fee for a goalkeeper.",
+    "Stayed at Juventus after the club's 2006 relegation to Serie B.",
+    "Italy's most-capped player.",
+    "Retired in 2023 at Parma, where his career began."
+   ],
+   "summary": {
+    "tr": "2006'da dünya şampiyonu olan İtalyan kaleci; Juventus efsanesi.",
+    "en": "Italian goalkeeper, 2006 world champion and Juventus legend.",
+    "de": "Italienischer Torwart, Weltmeister 2006 und Juventus-Legende."
+   },
+   "image": "gianluigi-buffon",
+   "source": "Gianluigi Buffon",
+   "verified": true
+  },
+  {
+   "id": "ronaldo-nazario",
+   "name": "Ronaldo Nazário",
+   "aliases": [
+    "Ronaldo Nazario",
+    "R9",
+    "O Fenômeno",
+    "Ronaldo Luís Nazário de Lima",
+    "Il Fenomeno",
+    "Nazário Ronaldo"
+   ],
+   "sport": "football",
+   "gender": "male",
+   "country": "Brazil",
+   "born": 1976,
+   "retired": 2011,
+   "position": "striker",
+   "teams": [
+    "Cruzeiro (1993-1994)",
+    "PSV (1994-1996)",
+    "Barcelona (1996-1997)",
+    "Inter Milan (1997-2002)",
+    "Real Madrid (2002-2007)",
+    "AC Milan (2007-2008)",
+    "Corinthians (2009-2011)",
+    "Brazil national team"
+   ],
+   "facts": [
+    "Won the 2002 FIFA World Cup, scoring twice in the final and winning the Golden Boot.",
+    "Was the youngest member of Brazil's 1994 World Cup-winning squad, at 17.",
+    "Won the 1997 Ballon d'Or at 21, still the youngest winner.",
+    "Named FIFA World Player of the Year three times.",
+    "Nicknamed 'O Fenômeno' (the Phenomenon) and R9; had serious knee injuries."
+   ],
+   "summary": {
+    "tr": "'Fenomen' lakaplı Brezilyalı golcü; 2002 finalinde iki gol, en genç Ballon d'Or.",
+    "en": "'The Phenomenon': two goals in the 2002 final, youngest Ballon d'Or winner.",
+    "de": "„Das Phänomen“: zwei Tore im WM-Finale 2002, jüngster Ballon-d'Or-Sieger."
+   },
+   "image": null,
+   "source": "Ronaldo (Brazilian footballer)",
+   "verified": true
+  },
+  {
+   "id": "michael-jordan",
+   "name": "Michael Jordan",
+   "aliases": [
+    "Jordan",
+    "MJ",
+    "Air Jordan",
+    "His Airness"
+   ],
+   "sport": "basketball",
+   "gender": "male",
+   "country": "USA",
+   "born": 1963,
+   "retired": 2003,
+   "position": "shooting guard",
+   "teams": [
+    "Chicago Bulls (1984-1993, 1995-1998)",
+    "Washington Wizards (2001-2003)",
+    "USA national team"
+   ],
+   "facts": [
+    "Won 6 NBA championships with the Chicago Bulls (1991-93, 1996-98), Finals MVP each time.",
+    "5-time NBA regular-season MVP.",
+    "Olympic gold medals in 1984 and 1992 (Dream Team).",
+    "Retired in 1993 and played minor-league baseball before returning to the NBA in 1995.",
+    "10 NBA scoring titles."
+   ],
+   "summary": {
+    "tr": "Chicago Bulls ile 6 NBA şampiyonluğu ve 6 final MVP'si kazanan efsane.",
+    "en": "Six NBA titles and six Finals MVPs with the Chicago Bulls.",
+    "de": "Sechs NBA-Titel und sechs Finals-MVPs mit den Chicago Bulls."
+   },
+   "image": "michael-jordan",
+   "source": "Michael Jordan",
+   "verified": true
+  },
+  {
+   "id": "lebron-james",
+   "name": "LeBron James",
+   "aliases": [
+    "LeBron",
+    "King James",
+    "LBJ",
+    "Lebron James"
+   ],
+   "sport": "basketball",
+   "gender": "male",
+   "country": "USA",
+   "born": 1984,
+   "retired": null,
+   "position": "small forward",
+   "teams": [
+    "Cleveland Cavaliers (2003-2010, 2014-2018)",
+    "Miami Heat (2010-2014)",
+    "Los Angeles Lakers (2018-)",
+    "USA national team"
+   ],
+   "facts": [
+    "Drafted first overall straight out of high school in 2003 by his home-state Cleveland Cavaliers.",
+    "Won NBA titles with Miami (2012, 2013), Cleveland (2016) and the Lakers (2020).",
+    "NBA's all-time leading scorer.",
+    "Led Cleveland back from 3-1 down in the 2016 Finals for the city's first title.",
+    "Nicknamed 'King James'."
+   ],
+   "summary": {
+    "tr": "Üç farklı takımla NBA şampiyonu olan, ligin tüm zamanların en skorer oyuncusu.",
+    "en": "NBA's all-time leading scorer, champion with three different teams.",
+    "de": "Bester Werfer der NBA-Geschichte, Meister mit drei verschiedenen Teams."
+   },
+   "image": "lebron-james",
+   "source": "LeBron James",
+   "verified": true
+  },
+  {
+   "id": "kobe-bryant",
+   "name": "Kobe Bryant",
+   "aliases": [
+    "Kobe",
+    "Black Mamba",
+    "Kobe Bean Bryant"
+   ],
+   "sport": "basketball",
+   "gender": "male",
+   "country": "USA",
+   "born": 1978,
+   "retired": 2016,
+   "position": "shooting guard",
+   "teams": [
+    "Los Angeles Lakers (1996-2016)",
+    "USA national team"
+   ],
+   "facts": [
+    "Spent his whole 20-season NBA career with the Los Angeles Lakers.",
+    "Won five NBA championships.",
+    "Scored 81 points in a game against the Toronto Raptors in 2006, the second-most in NBA history.",
+    "Scored 60 points in his final game in 2016.",
+    "Nicknamed 'Black Mamba'; died in a helicopter crash in 2020."
+   ],
+   "summary": {
+    "tr": "20 sezonunu Lakers'ta geçiren, bir maçta 81 sayı atan 'Black Mamba'.",
+    "en": "The 'Black Mamba': 20 seasons with the Lakers and an 81-point game.",
+    "de": "Die „Black Mamba“: 20 Saisons bei den Lakers und ein 81-Punkte-Spiel."
+   },
+   "image": "kobe-bryant",
+   "source": "Kobe Bryant",
+   "verified": true
+  },
+  {
+   "id": "stephen-curry",
+   "name": "Stephen Curry",
+   "aliases": [
+    "Steph Curry",
+    "Curry",
+    "Steph",
+    "Wardell Stephen Curry"
+   ],
+   "sport": "basketball",
+   "gender": "male",
+   "country": "USA",
+   "born": 1988,
+   "retired": null,
+   "position": "point guard",
+   "teams": [
+    "Golden State Warriors (2009-)",
+    "USA national team"
+   ],
+   "facts": [
+    "Widely regarded as the greatest shooter in basketball history.",
+    "Credited with popularizing the three-point shot across the game.",
+    "Four-time NBA champion with the Golden State Warriors.",
+    "Two-time NBA MVP.",
+    "Won Olympic gold with the USA at the 2024 Paris Games."
+   ],
+   "summary": {
+    "tr": "Üçlük atışı oyunun merkezine taşıyan, dört kez şampiyon Warriors oyun kurucusu.",
+    "en": "Warriors point guard who made the three-pointer central to the game.",
+    "de": "Warriors-Aufbauspieler, der den Dreier ins Zentrum des Spiels rückte."
+   },
+   "image": null,
+   "source": "Stephen Curry",
+   "verified": true
+  },
+  {
+   "id": "shaquille-o-neal",
+   "name": "Shaquille O'Neal",
+   "aliases": [
+    "Shaq",
+    "Shaquille",
+    "Shaquille O Neal",
+    "Diesel"
+   ],
+   "sport": "basketball",
+   "gender": "male",
+   "country": "USA",
+   "born": 1972,
+   "retired": 2011,
+   "position": "center",
+   "teams": [
+    "Orlando Magic (1992-1996)",
+    "Los Angeles Lakers (1996-2004)",
+    "Miami Heat (2004-2008)",
+    "Phoenix Suns",
+    "Cleveland Cavaliers",
+    "Boston Celtics",
+    "USA national team"
+   ],
+   "facts": [
+    "Won three straight NBA titles with the Lakers (2000-2002), Finals MVP each time.",
+    "Won a fourth title with the Miami Heat in 2006.",
+    "Drafted first overall by the Orlando Magic in 1992.",
+    "Dominant 2.16 m (7 ft 1 in) center known for power dunks.",
+    "Nicknamed 'Shaq'."
+   ],
+   "summary": {
+    "tr": "Lakers ile üst üste üç şampiyonluk kazanan dev pivot 'Shaq'.",
+    "en": "'Shaq': the giant center who won three straight titles with the Lakers.",
+    "de": "„Shaq“: der riesige Center mit drei Titeln in Folge bei den Lakers."
+   },
+   "image": "shaquille-o-neal",
+   "source": "Shaquille O'Neal",
+   "verified": true
+  },
+  {
+   "id": "magic-johnson",
+   "name": "Magic Johnson",
+   "aliases": [
+    "Magic",
+    "Earvin Johnson",
+    "Earvin Magic Johnson"
+   ],
+   "sport": "basketball",
+   "gender": "male",
+   "country": "USA",
+   "born": 1959,
+   "retired": 1996,
+   "position": "point guard",
+   "teams": [
+    "Los Angeles Lakers (1979-1991, 1996)",
+    "USA national team"
+   ],
+   "facts": [
+    "Won five NBA championships with the Los Angeles Lakers in the 1980s.",
+    "Won the 1980 NBA Finals MVP as a rookie, playing center in the deciding game.",
+    "Three-time NBA MVP.",
+    "Announced in 1991 that he was HIV-positive and retired.",
+    "Member of the 1992 Olympic 'Dream Team'; rivalry with Larry Bird defined the 1980s."
+   ],
+   "summary": {
+    "tr": "1980'lerde Lakers'ı beş kez şampiyon yapan 2,06'lık oyun kurucu.",
+    "en": "6 ft 9 in point guard who led the Lakers' 'Showtime' to five titles.",
+    "de": "2,06 m großer Aufbauspieler, führte die Lakers zu fünf Titeln."
+   },
+   "image": "magic-johnson",
+   "source": "Magic Johnson",
+   "verified": true
+  },
+  {
+   "id": "larry-bird",
+   "name": "Larry Bird",
+   "aliases": [
+    "Bird",
+    "Larry Legend",
+    "Larry Joe Bird"
+   ],
+   "sport": "basketball",
+   "gender": "male",
+   "country": "USA",
+   "born": 1956,
+   "retired": 1992,
+   "position": "small forward",
+   "teams": [
+    "Boston Celtics (1979-1992)",
+    "USA national team"
+   ],
+   "facts": [
+    "Spent his whole NBA career with the Boston Celtics.",
+    "Won three NBA championships (1981, 1984, 1986).",
+    "Won three consecutive NBA MVP awards (1984-1986).",
+    "His rivalry with Magic Johnson defined the 1980s.",
+    "Member of the 1992 Olympic 'Dream Team'; nicknamed 'Larry Legend'."
+   ],
+   "summary": {
+    "tr": "Boston Celtics'le üç şampiyonluk ve üst üste üç MVP kazanan 'Larry Legend'.",
+    "en": "'Larry Legend': three titles and three straight MVPs with Boston.",
+    "de": "„Larry Legend“: drei Titel und drei MVPs in Folge mit Boston."
+   },
+   "image": null,
+   "source": "Larry Bird",
+   "verified": true
+  },
+  {
+   "id": "kareem-abdul-jabbar",
+   "name": "Kareem Abdul-Jabbar",
+   "aliases": [
+    "Kareem",
+    "Abdul-Jabbar",
+    "Lew Alcindor",
+    "Kareem Abdul Jabbar"
+   ],
+   "sport": "basketball",
+   "gender": "male",
+   "country": "USA",
+   "born": 1947,
+   "retired": 1989,
+   "position": "center",
+   "teams": [
+    "Milwaukee Bucks (1969-1975)",
+    "Los Angeles Lakers (1975-1989)"
+   ],
+   "facts": [
+    "Won six NBA championships (one with Milwaukee, five with the Lakers).",
+    "Record six NBA MVP awards.",
+    "Famous for the 'skyhook' shot.",
+    "Was the NBA's all-time leading scorer for nearly 39 years.",
+    "Born Lew Alcindor; won three college titles at UCLA."
+   ],
+   "summary": {
+    "tr": "'Skyhook' atışıyla ünlü, rekor altı MVP'li pivot.",
+    "en": "Center of the 'skyhook' with a record six MVP awards.",
+    "de": "Center mit dem „Skyhook“ und Rekord von sechs MVP-Titeln."
+   },
+   "image": "kareem-abdul-jabbar",
+   "source": "Kareem Abdul-Jabbar",
+   "verified": true
+  },
+  {
+   "id": "dirk-nowitzki",
+   "name": "Dirk Nowitzki",
+   "aliases": [
+    "Dirk",
+    "Nowitzki",
+    "Dirk Werner Nowitzki",
+    "Dirkules"
+   ],
+   "sport": "basketball",
+   "gender": "male",
+   "country": "Germany",
+   "born": 1978,
+   "retired": 2019,
+   "position": "power forward",
+   "teams": [
+    "Dallas Mavericks (1998-2019)",
+    "Germany national team"
+   ],
+   "facts": [
+    "Played all 21 of his NBA seasons with the Dallas Mavericks, a league record for one team.",
+    "Led Dallas to the 2011 NBA title and was Finals MVP.",
+    "2007 NBA MVP, the first European to win it.",
+    "Known for his one-legged fadeaway jumper.",
+    "Grew up in Würzburg, Germany."
+   ],
+   "summary": {
+    "tr": "21 sezonu Dallas'ta geçiren, 2011'de şampiyonluk getiren Alman uzun.",
+    "en": "German big man who spent 21 seasons in Dallas and won the 2011 title.",
+    "de": "Deutscher Big Man, 21 Saisons in Dallas, Meister 2011."
+   },
+   "image": "dirk-nowitzki",
+   "source": "Dirk Nowitzki",
+   "verified": true
+  },
+  {
+   "id": "giannis-antetokounmpo",
+   "name": "Giannis Antetokounmpo",
+   "aliases": [
+    "Giannis",
+    "Greek Freak",
+    "Antetokounmpo",
+    "Yannis Antetokounmpo"
+   ],
+   "sport": "basketball",
+   "gender": "male",
+   "country": "Greece",
+   "born": 1994,
+   "retired": null,
+   "position": "power forward",
+   "teams": [
+    "Filathlitikos (2011-2013)",
+    "Milwaukee Bucks (2013-2026)",
+    "Miami Heat (2026-)",
+    "Greece national team"
+   ],
+   "facts": [
+    "Born in Athens to Nigerian parents.",
+    "Drafted 15th overall by the Milwaukee Bucks in 2013.",
+    "Two-time NBA MVP.",
+    "Led Milwaukee to the 2021 NBA title and was Finals MVP.",
+    "Nicknamed the 'Greek Freak'."
+   ],
+   "summary": {
+    "tr": "Atina'da doğan, Bucks'ı 2021'de şampiyon yapan 'Greek Freak'.",
+    "en": "The 'Greek Freak' who led Milwaukee to the 2021 title.",
+    "de": "Der „Greek Freak“, der Milwaukee 2021 zum Titel führte."
+   },
+   "image": null,
+   "source": "Giannis Antetokounmpo",
+   "verified": true
+  },
+  {
+   "id": "tim-duncan",
+   "name": "Tim Duncan",
+   "aliases": [
+    "Duncan",
+    "Big Fundamental",
+    "Timothy Duncan"
+   ],
+   "sport": "basketball",
+   "gender": "male",
+   "country": "USA",
+   "born": 1976,
+   "retired": 2016,
+   "position": "power forward",
+   "teams": [
+    "San Antonio Spurs (1997-2016)"
+   ],
+   "facts": [
+    "Spent his whole 19-season NBA career with the San Antonio Spurs.",
+    "Won five NBA championships and three Finals MVP awards.",
+    "Two-time NBA MVP.",
+    "Nicknamed 'The Big Fundamental'.",
+    "Born in the U.S. Virgin Islands and originally trained as a swimmer."
+   ],
+   "summary": {
+    "tr": "19 sezonunu Spurs'te geçiren, beş şampiyonluklu 'Big Fundamental'.",
+    "en": "'The Big Fundamental': 19 seasons and five titles with the Spurs.",
+    "de": "„The Big Fundamental“: 19 Saisons und fünf Titel mit den Spurs."
+   },
+   "image": "tim-duncan",
+   "source": "Tim Duncan",
+   "verified": true
+  },
+  {
+   "id": "hidayet-turkoglu",
+   "name": "Hidayet Türkoğlu",
+   "aliases": [
+    "Hedo",
+    "Hedo Türkoğlu",
+    "Hedo Turkoglu",
+    "Türkoğlu",
+    "Turkoglu"
+   ],
+   "sport": "basketball",
+   "gender": "male",
+   "country": "Turkey",
+   "born": 1979,
+   "retired": 2015,
+   "position": "small forward",
+   "teams": [
+    "Anadolu Efes",
+    "Sacramento Kings (2000-2003)",
+    "San Antonio Spurs (2003-2004)",
+    "Orlando Magic (2004-2009, 2010-2014)",
+    "Toronto Raptors",
+    "Phoenix Suns",
+    "Los Angeles Clippers",
+    "Turkey national team"
+   ],
+   "facts": [
+    "Won the NBA Most Improved Player award for 2007-08.",
+    "Reached the 2009 NBA Finals with the Orlando Magic.",
+    "Played 15 seasons in the NBA.",
+    "Won silver with Turkey at the 2010 FIBA World Championship in Istanbul.",
+    "President of the Turkish Basketball Federation since 2016."
+   ],
+   "summary": {
+    "tr": "NBA'de 15 sezon oynayan, 2010'da Türkiye'yi dünya ikincisi yapan 'Hedo'.",
+    "en": "'Hedo': 15 NBA seasons and a 2010 World Championship silver with Turkey.",
+    "de": "„Hedo“: 15 NBA-Saisons und WM-Silber 2010 mit der Türkei."
+   },
+   "image": "hidayet-turkoglu",
+   "source": "Hedo Türkoğlu",
+   "verified": true
+  },
+  {
+   "id": "roger-federer",
+   "name": "Roger Federer",
+   "aliases": [
+    "Federer",
+    "Roger",
+    "FedEx",
+    "Fed"
+   ],
+   "sport": "tennis",
+   "gender": "male",
+   "country": "Switzerland",
+   "born": 1981,
+   "retired": 2022,
+   "position": "right-handed, one-handed backhand",
+   "teams": [],
+   "facts": [
+    "Won 20 Grand Slam singles titles.",
+    "Record eight Wimbledon men's singles titles.",
+    "Spent a record 237 consecutive weeks as world No. 1.",
+    "Retired in 2022 at the Laver Cup in London.",
+    "Famous for his one-handed backhand and graceful style."
+   ],
+   "summary": {
+    "tr": "Sekiz Wimbledon ve 20 Grand Slam kazanan zarif İsviçreli.",
+    "en": "Elegant Swiss with eight Wimbledons and 20 Grand Slams.",
+    "de": "Eleganter Schweizer mit acht Wimbledon-Titeln und 20 Grand Slams."
+   },
+   "image": "roger-federer",
+   "source": "Roger Federer",
+   "verified": true
+  },
+  {
+   "id": "rafael-nadal",
+   "name": "Rafael Nadal",
+   "aliases": [
+    "Nadal",
+    "Rafa",
+    "Rafa Nadal",
+    "King of Clay"
+   ],
+   "sport": "tennis",
+   "gender": "male",
+   "country": "Spain",
+   "born": 1986,
+   "retired": 2024,
+   "position": "left-handed",
+   "teams": [],
+   "facts": [
+    "Won a record 14 French Open titles.",
+    "Won 22 Grand Slam singles titles.",
+    "Won 81 consecutive matches on clay, an Open Era record.",
+    "Beat Federer in the 2008 Wimbledon final, often called the greatest match ever.",
+    "Olympic singles gold in 2008; nicknamed the 'King of Clay'."
+   ],
+   "summary": {
+    "tr": "14 Roland Garros'lu 'Toprağın Kralı'; solak İspanyol.",
+    "en": "The left-handed 'King of Clay' with 14 French Open titles.",
+    "de": "Der linkshändige „Sandplatzkönig“ mit 14 French-Open-Titeln."
+   },
+   "image": "rafael-nadal",
+   "source": "Rafael Nadal",
+   "verified": true
+  },
+  {
+   "id": "novak-djokovic",
+   "name": "Novak Djokovic",
+   "aliases": [
+    "Djokovic",
+    "Đoković",
+    "Nole",
+    "Novak Đoković",
+    "Djoker"
+   ],
+   "sport": "tennis",
+   "gender": "male",
+   "country": "Serbia",
+   "born": 1987,
+   "retired": null,
+   "position": "right-handed",
+   "teams": [],
+   "facts": [
+    "Holds the record of 24 Grand Slam singles titles.",
+    "Record ten Australian Open titles.",
+    "Record 428 weeks as world No. 1.",
+    "Won Olympic gold at Paris 2024.",
+    "Won his first major at the 2008 Australian Open."
+   ],
+   "summary": {
+    "tr": "24 Grand Slam ve 10 Avustralya Açık'la rekorların sahibi Sırp.",
+    "en": "Serbian record holder with 24 Grand Slams and 10 Australian Opens.",
+    "de": "Serbischer Rekordhalter mit 24 Grand Slams und 10 Australian-Open-Titeln."
+   },
+   "image": "novak-djokovic",
+   "source": "Novak Djokovic",
+   "verified": true
+  },
+  {
+   "id": "serena-williams",
+   "name": "Serena Williams",
+   "aliases": [
+    "Serena",
+    "Serena Jameka Williams"
+   ],
+   "sport": "tennis",
+   "gender": "female",
+   "country": "USA",
+   "born": 1981,
+   "retired": 2022,
+   "position": "right-handed",
+   "teams": [],
+   "facts": [
+    "Won 23 Grand Slam singles titles, an Open Era record.",
+    "Won four Olympic gold medals (one singles, three doubles with her sister Venus).",
+    "Completed the 'Serena Slam' twice, holding all four majors at once.",
+    "Won the 2017 Australian Open while pregnant.",
+    "Coached by her father Richard Williams; played doubles with her sister."
+   ],
+   "summary": {
+    "tr": "Açık Dönem rekoru 23 Grand Slam'li Amerikalı; kız kardeşiyle de şampiyon.",
+    "en": "American with an Open Era record 23 Grand Slams, also a doubles champion with her sister.",
+    "de": "Amerikanerin mit Open-Era-Rekord von 23 Grand Slams, auch im Doppel mit ihrer Schwester."
+   },
+   "image": "serena-williams",
+   "source": "Serena Williams",
+   "verified": true
+  },
+  {
+   "id": "venus-williams",
+   "name": "Venus Williams",
+   "aliases": [
+    "Venus",
+    "Venus Ebony Starr Williams"
+   ],
+   "sport": "tennis",
+   "gender": "female",
+   "country": "USA",
+   "born": 1980,
+   "retired": null,
+   "position": "right-handed",
+   "teams": [],
+   "facts": [
+    "Won seven Grand Slam singles titles, five of them at Wimbledon.",
+    "Won four Olympic gold medals, three in doubles with her sister Serena.",
+    "Became world No. 1 in 2002, the first African-American woman of the Open Era to do so.",
+    "Campaigned for equal prize money at Wimbledon.",
+    "Older sister of Serena Williams."
+   ],
+   "summary": {
+    "tr": "Beş Wimbledon'lı, eşit ödül için mücadele eden Amerikalı abla.",
+    "en": "American with five Wimbledon titles who fought for equal prize money.",
+    "de": "Amerikanerin mit fünf Wimbledon-Titeln, Kämpferin für gleiches Preisgeld."
+   },
+   "image": "venus-williams",
+   "source": "Venus Williams",
+   "verified": true
+  },
+  {
+   "id": "steffi-graf",
+   "name": "Steffi Graf",
+   "aliases": [
+    "Graf",
+    "Steffi",
+    "Stefanie Graf",
+    "Fräulein Forehand"
+   ],
+   "sport": "tennis",
+   "gender": "female",
+   "country": "Germany",
+   "born": 1969,
+   "retired": 1999,
+   "position": "right-handed",
+   "teams": [],
+   "facts": [
+    "Won 22 Grand Slam singles titles.",
+    "In 1988 won all four majors and Olympic gold: the only 'Golden Slam' in singles.",
+    "Spent a record 377 weeks as world No. 1.",
+    "Famous for her forehand and footwork.",
+    "Married to Andre Agassi."
+   ],
+   "summary": {
+    "tr": "1988'de dört Grand Slam ve olimpiyat altınıyla 'Altın Slam' yapan Alman.",
+    "en": "German who won the 1988 'Golden Slam': all four majors plus Olympic gold.",
+    "de": "Deutsche mit dem „Golden Slam“ 1988: alle vier Majors plus Olympiagold."
+   },
+   "image": "steffi-graf",
+   "source": "Steffi Graf",
+   "verified": true
+  },
+  {
+   "id": "maria-sharapova",
+   "name": "Maria Sharapova",
+   "aliases": [
+    "Sharapova",
+    "Masha",
+    "Maria Yuryevna Sharapova"
+   ],
+   "sport": "tennis",
+   "gender": "female",
+   "country": "Russia",
+   "born": 1987,
+   "retired": 2020,
+   "position": "right-handed",
+   "teams": [],
+   "facts": [
+    "Won Wimbledon in 2004 at 17, beating Serena Williams in the final.",
+    "Won five Grand Slam singles titles, completing the career Grand Slam.",
+    "Became world No. 1 in 2005.",
+    "Moved to Florida as a child to train.",
+    "Received a doping suspension in 2016; retired in 2020."
+   ],
+   "summary": {
+    "tr": "17 yaşında Wimbledon'ı kazanan, kariyer Grand Slam'ini tamamlayan Rus.",
+    "en": "Russian who won Wimbledon at 17 and completed the career Grand Slam.",
+    "de": "Russin, die mit 17 Wimbledon gewann und den Karriere-Grand-Slam schaffte."
+   },
+   "image": null,
+   "source": "Maria Sharapova",
+   "verified": true
+  },
+  {
+   "id": "andre-agassi",
+   "name": "Andre Agassi",
+   "aliases": [
+    "Agassi",
+    "Andre Kirk Agassi"
+   ],
+   "sport": "tennis",
+   "gender": "male",
+   "country": "USA",
+   "born": 1970,
+   "retired": 2006,
+   "position": "right-handed",
+   "teams": [],
+   "facts": [
+    "Won eight Grand Slam singles titles and completed the career Grand Slam.",
+    "Won Olympic gold at Atlanta 1996: a career 'Golden Slam'.",
+    "Famous for his return of serve and his 'image is everything' style; shaved his head in 1995.",
+    "Fell outside the top 100 in 1997 and came back to No. 1.",
+    "Married to Steffi Graf; wrote the memoir 'Open'."
+   ],
+   "summary": {
+    "tr": "Kariyer Altın Slam'ini tamamlayan, servis karşılamasıyla ünlü Amerikalı.",
+    "en": "American with a career Golden Slam, famous for his return of serve.",
+    "de": "Amerikaner mit Karriere-Golden-Slam, berühmt für seinen Return."
+   },
+   "image": "andre-agassi",
+   "source": "Andre Agassi",
+   "verified": true
+  },
+  {
+   "id": "pete-sampras",
+   "name": "Pete Sampras",
+   "aliases": [
+    "Sampras",
+    "Pistol Pete",
+    "Petros Sampras"
+   ],
+   "sport": "tennis",
+   "gender": "male",
+   "country": "USA",
+   "born": 1971,
+   "retired": 2002,
+   "position": "right-handed",
+   "teams": [],
+   "facts": [
+    "Won 14 Grand Slam singles titles, including seven at Wimbledon.",
+    "Finished six straight years as world No. 1 (1993-1998).",
+    "Won his last match at the 2002 US Open final against Andre Agassi.",
+    "Famous for his serve; nicknamed 'Pistol Pete'.",
+    "Never won the French Open."
+   ],
+   "summary": {
+    "tr": "Yedi Wimbledon'lı, servisiyle ünlü 'Pistol Pete'.",
+    "en": "'Pistol Pete': seven Wimbledons and a legendary serve.",
+    "de": "„Pistol Pete“: sieben Wimbledon-Titel und ein legendärer Aufschlag."
+   },
+   "image": "pete-sampras",
+   "source": "Pete Sampras",
+   "verified": true
+  },
+  {
+   "id": "andy-murray",
+   "name": "Andy Murray",
+   "aliases": [
+    "Murray",
+    "Sir Andy Murray",
+    "Andrew Barron Murray"
+   ],
+   "sport": "tennis",
+   "gender": "male",
+   "country": "United Kingdom",
+   "born": 1987,
+   "retired": 2024,
+   "position": "right-handed",
+   "teams": [],
+   "facts": [
+    "Won the 2013 Wimbledon title, the first British man to do so since 1936.",
+    "Won three majors: 2012 US Open, 2013 and 2016 Wimbledon.",
+    "Won two Olympic singles gold medals (2012, 2016).",
+    "Year-end world No. 1 in 2016.",
+    "Scottish; played with a metal hip after 2019 surgery."
+   ],
+   "summary": {
+    "tr": "1936'dan sonra Wimbledon'ı kazanan ilk Britanyalı erkek; iki olimpiyat altını.",
+    "en": "First British man since 1936 to win Wimbledon; two Olympic golds.",
+    "de": "Erster britischer Wimbledon-Sieger seit 1936; zwei Olympiasiege."
+   },
+   "image": "andy-murray",
+   "source": "Andy Murray",
+   "verified": true
+  },
+  {
+   "id": "carlos-alcaraz",
+   "name": "Carlos Alcaraz",
+   "aliases": [
+    "Alcaraz",
+    "Carlitos",
+    "Carlos Alcaraz Garfia"
+   ],
+   "sport": "tennis",
+   "gender": "male",
+   "country": "Spain",
+   "born": 2003,
+   "retired": null,
+   "position": "right-handed",
+   "teams": [],
+   "facts": [
+    "Won his first major at the 2022 US Open.",
+    "Became the youngest man in the Open Era to reach world No. 1, at 19.",
+    "Beat Novak Djokovic in the 2023 Wimbledon final.",
+    "Youngest man to complete the career Grand Slam in singles.",
+    "From El Palmar, Murcia."
+   ],
+   "summary": {
+    "tr": "19 yaşında dünya bir numarası olan, kariyer Grand Slam'inin en genç sahibi İspanyol.",
+    "en": "Spaniard who became world No. 1 at 19 and the youngest career Grand Slam winner.",
+    "de": "Spanier, mit 19 Weltranglistenerster und jüngster Karriere-Grand-Slam-Sieger."
+   },
+   "image": "carlos-alcaraz",
+   "source": "Carlos Alcaraz",
+   "verified": true
+  },
+  {
+   "id": "martina-navratilova",
+   "name": "Martina Navratilova",
+   "aliases": [
+    "Navratilova",
+    "Martina",
+    "Martina Navrátilová"
+   ],
+   "sport": "tennis",
+   "gender": "female",
+   "country": "USA",
+   "born": 1956,
+   "retired": 2006,
+   "position": "left-handed",
+   "teams": [],
+   "facts": [
+    "Won 18 Grand Slam singles titles, including a record nine at Wimbledon.",
+    "Won 59 Grand Slam titles in total, counting doubles and mixed doubles.",
+    "Born in Prague, Czechoslovakia; asked the United States for political asylum in 1975.",
+    "Pioneer of serve-and-volley and fitness training in women's tennis.",
+    "Won her last major, the 2006 US Open mixed doubles, shortly before turning 50."
+   ],
+   "summary": {
+    "tr": "Rekor dokuz Wimbledon'lı solak; Çekoslovakya'dan ABD'ye geçti.",
+    "en": "Left-hander with a record nine Wimbledons; defected from Czechoslovakia.",
+    "de": "Linkshänderin mit Rekord von neun Wimbledon-Titeln; aus der Tschechoslowakei geflohen."
+   },
+   "image": "martina-navratilova",
+   "source": "Martina Navratilova",
+   "verified": true
+  },
+  {
+   "id": "michael-schumacher",
+   "name": "Michael Schumacher",
+   "aliases": [
+    "Schumacher",
+    "Schumi",
+    "Michael Schumi"
+   ],
+   "sport": "formula1",
+   "gender": "male",
+   "country": "Germany",
+   "born": 1969,
+   "retired": 2012,
+   "position": "driver",
+   "teams": [
+    "Jordan (1991)",
+    "Benetton (1991-1995)",
+    "Ferrari (1996-2006)",
+    "Mercedes (2010-2012)"
+   ],
+   "facts": [
+    "Won 7 Formula One World Championships (1994, 1995 with Benetton; 2000-2004 with Ferrari).",
+    "Won five consecutive titles with Ferrari from 2000 to 2004.",
+    "Made his F1 debut with Jordan at the 1991 Belgian Grand Prix.",
+    "Returned to Formula One with Mercedes from 2010 to 2012.",
+    "Suffered a serious brain injury in a skiing accident in 2013."
+   ],
+   "summary": {
+    "tr": "Ferrari ile üst üste beş, toplam yedi dünya şampiyonluğu kazanan Alman.",
+    "en": "German with seven world titles, five in a row with Ferrari.",
+    "de": "Deutscher mit sieben WM-Titeln, fünf davon in Folge mit Ferrari."
+   },
+   "image": "michael-schumacher",
+   "source": "Michael Schumacher",
+   "verified": true
+  },
+  {
+   "id": "lewis-hamilton",
+   "name": "Lewis Hamilton",
+   "aliases": [
+    "Hamilton",
+    "Lewis",
+    "Sir Lewis Hamilton",
+    "LH44"
+   ],
+   "sport": "formula1",
+   "gender": "male",
+   "country": "United Kingdom",
+   "born": 1985,
+   "retired": null,
+   "position": "driver",
+   "teams": [
+    "McLaren (2007-2012)",
+    "Mercedes (2013-2024)",
+    "Ferrari (2025-)"
+   ],
+   "facts": [
+    "Joint-record seven world championships, tied with Michael Schumacher.",
+    "Holds the records for most wins, pole positions and podiums.",
+    "Won his first title with McLaren in 2008.",
+    "Won six titles with Mercedes (2014, 2015, 2017-2020).",
+    "The first black driver in Formula One; moved to Ferrari in 2025."
+   ],
+   "summary": {
+    "tr": "Yedi dünya şampiyonluğuyla rekor ortağı İngiliz; en çok galibiyet rekoru onda.",
+    "en": "British driver with a joint-record seven titles and the most wins.",
+    "de": "Brite mit sieben Titeln (Rekord) und den meisten Siegen."
+   },
+   "image": "lewis-hamilton",
+   "source": "Lewis Hamilton",
+   "verified": true
+  },
+  {
+   "id": "ayrton-senna",
+   "name": "Ayrton Senna",
+   "aliases": [
+    "Senna",
+    "Ayrton",
+    "Ayrton Senna da Silva",
+    "Magic Senna"
+   ],
+   "sport": "formula1",
+   "gender": "male",
+   "country": "Brazil",
+   "born": 1960,
+   "retired": 1994,
+   "position": "driver",
+   "teams": [
+    "Toleman (1984)",
+    "Lotus (1985-1987)",
+    "McLaren (1988-1993)",
+    "Williams (1994)"
+   ],
+   "facts": [
+    "Won three world championships with McLaren (1988, 1990, 1991).",
+    "Famous rivalry with teammate Alain Prost.",
+    "Won the Monaco Grand Prix a record six times.",
+    "A master in the rain; famous first-lap drive at Donington in 1993.",
+    "Died after a crash at the 1994 San Marino Grand Prix at Imola."
+   ],
+   "summary": {
+    "tr": "McLaren ile üç şampiyonluk; Prost ile rekabeti efsane olan Brezilyalı.",
+    "en": "Brazilian three-time champion with McLaren; legendary rival of Prost.",
+    "de": "Brasilianer, dreimal Weltmeister mit McLaren; legendärer Rivale von Prost."
+   },
+   "image": "ayrton-senna",
+   "source": "Ayrton Senna",
+   "verified": true
+  },
+  {
+   "id": "max-verstappen",
+   "name": "Max Verstappen",
+   "aliases": [
+    "Verstappen",
+    "Max",
+    "Mad Max",
+    "Max Emilian Verstappen"
+   ],
+   "sport": "formula1",
+   "gender": "male",
+   "country": "Netherlands",
+   "born": 1997,
+   "retired": null,
+   "position": "driver",
+   "teams": [
+    "Toro Rosso (2015-2016)",
+    "Red Bull Racing (2016-)"
+   ],
+   "facts": [
+    "Won four consecutive world championships with Red Bull (2021-2024).",
+    "Became the youngest driver in F1 history when he debuted at 17 in 2015.",
+    "Became the youngest Grand Prix winner at the 2016 Spanish Grand Prix.",
+    "Son of former F1 driver Jos Verstappen.",
+    "Born in Hasselt, Belgium; races under the Dutch flag."
+   ],
+   "summary": {
+    "tr": "Red Bull ile üst üste dört şampiyonluk; F1'in en genç yarış galibi.",
+    "en": "Four straight titles with Red Bull; youngest Grand Prix winner.",
+    "de": "Vier Titel in Folge mit Red Bull; jüngster Grand-Prix-Sieger."
+   },
+   "image": "max-verstappen",
+   "source": "Max Verstappen",
+   "verified": true
+  },
+  {
+   "id": "sebastian-vettel",
+   "name": "Sebastian Vettel",
+   "aliases": [
+    "Vettel",
+    "Seb",
+    "Sebastian",
+    "Baby Schumi"
+   ],
+   "sport": "formula1",
+   "gender": "male",
+   "country": "Germany",
+   "born": 1987,
+   "retired": 2022,
+   "position": "driver",
+   "teams": [
+    "BMW Sauber (2007)",
+    "Toro Rosso (2007-2008)",
+    "Red Bull (2009-2014)",
+    "Ferrari (2015-2020)",
+    "Aston Martin (2021-2022)"
+   ],
+   "facts": [
+    "Won 4 consecutive Formula One World Championships with Red Bull (2010-2013).",
+    "Became the youngest-ever world champion in 2010.",
+    "Won his first Grand Prix with Toro Rosso at Monza in 2008, in the rain.",
+    "Raced for Ferrari from 2015 to 2020.",
+    "Retired at the end of 2022 with Aston Martin."
+   ],
+   "summary": {
+    "tr": "Red Bull ile üst üste dört dünya şampiyonluğu kazanan Alman pilot.",
+    "en": "German driver with four straight titles for Red Bull.",
+    "de": "Deutscher Fahrer mit vier Titeln in Folge für Red Bull."
+   },
+   "image": "sebastian-vettel",
+   "source": "Sebastian Vettel",
+   "verified": true
+  },
+  {
+   "id": "fernando-alonso",
+   "name": "Fernando Alonso",
+   "aliases": [
+    "Alonso",
+    "Nando",
+    "Fernando Alonso Díaz"
+   ],
+   "sport": "formula1",
+   "gender": "male",
+   "country": "Spain",
+   "born": 1981,
+   "retired": null,
+   "position": "driver",
+   "teams": [
+    "Minardi (2001)",
+    "Renault (2003-2006, 2008-2009)",
+    "McLaren (2007, 2015-2018)",
+    "Ferrari (2010-2014)",
+    "Alpine (2021-2022)",
+    "Aston Martin (2023-)"
+   ],
+   "facts": [
+    "Won two world championships with Renault, in 2005 and 2006.",
+    "Ended Michael Schumacher's run of titles in 2005.",
+    "Two-time winner of the 24 Hours of Le Mans with Toyota.",
+    "Made his F1 debut with Minardi in 2001.",
+    "Born in Oviedo, Asturias."
+   ],
+   "summary": {
+    "tr": "Renault ile 2005 ve 2006'da şampiyon olan, Le Mans'ı da kazanan İspanyol.",
+    "en": "Spaniard, champion with Renault in 2005-06 and a Le Mans winner.",
+    "de": "Spanier, Weltmeister mit Renault 2005/06 und Le-Mans-Sieger."
+   },
+   "image": "fernando-alonso",
+   "source": "Fernando Alonso",
+   "verified": true
+  },
+  {
+   "id": "alain-prost",
+   "name": "Alain Prost",
+   "aliases": [
+    "Prost",
+    "The Professor",
+    "Alain Marie Pascal Prost"
+   ],
+   "sport": "formula1",
+   "gender": "male",
+   "country": "France",
+   "born": 1955,
+   "retired": 1993,
+   "position": "driver",
+   "teams": [
+    "McLaren (1980, 1984-1989)",
+    "Renault (1981-1983)",
+    "Ferrari (1990-1991)",
+    "Williams (1993)"
+   ],
+   "facts": [
+    "Won four world championships (1985, 1986, 1989, 1993).",
+    "Nicknamed 'The Professor' for his calculated driving.",
+    "Bitter rivalry with McLaren teammate Ayrton Senna.",
+    "Won his final title with Williams in 1993 and then retired.",
+    "Later owned his own team, Prost Grand Prix."
+   ],
+   "summary": {
+    "tr": "Dört dünya şampiyonluğu olan 'Profesör'; Senna'nın büyük rakibi.",
+    "en": "'The Professor': four world titles and Senna's great rival.",
+    "de": "„Der Professor“: vier WM-Titel und Sennas großer Rivale."
+   },
+   "image": "alain-prost",
+   "source": "Alain Prost",
+   "verified": true
+  },
+  {
+   "id": "niki-lauda",
+   "name": "Niki Lauda",
+   "aliases": [
+    "Lauda",
+    "Niki",
+    "Andreas Nikolaus Lauda"
+   ],
+   "sport": "formula1",
+   "gender": "male",
+   "country": "Austria",
+   "born": 1949,
+   "retired": 1985,
+   "position": "driver",
+   "teams": [
+    "March (1971-1972)",
+    "BRM (1973)",
+    "Ferrari (1974-1977)",
+    "Brabham (1978-1979)",
+    "McLaren (1982-1985)"
+   ],
+   "facts": [
+    "Won three world championships (1975, 1977 with Ferrari; 1984 with McLaren).",
+    "Was badly burned in a crash at the 1976 German Grand Prix at the Nürburgring.",
+    "Returned to racing just six weeks after the crash.",
+    "His 1976 duel with James Hunt inspired the film 'Rush'.",
+    "Founded the airline Lauda Air; died in 2019."
+   ],
+   "summary": {
+    "tr": "Nürburgring'deki yangından haftalar sonra pistlere dönen üç kez şampiyon Avusturyalı.",
+    "en": "Austrian three-time champion who raced again weeks after his fiery crash.",
+    "de": "Österreicher, dreimal Weltmeister, kurz nach seinem Feuerunfall wieder am Start."
+   },
+   "image": "niki-lauda",
+   "source": "Niki Lauda",
+   "verified": true
+  },
+  {
+   "id": "kimi-raikkonen",
+   "name": "Kimi Räikkönen",
+   "aliases": [
+    "Räikkönen",
+    "Raikkonen",
+    "Kimi",
+    "Iceman",
+    "Kimi Raikkonen"
+   ],
+   "sport": "formula1",
+   "gender": "male",
+   "country": "Finland",
+   "born": 1979,
+   "retired": 2021,
+   "position": "driver",
+   "teams": [
+    "Sauber (2001, 2019-2021)",
+    "McLaren (2002-2006)",
+    "Ferrari (2007-2009, 2014-2018)",
+    "Lotus (2012-2013)"
+   ],
+   "facts": [
+    "Won the 2007 world championship with Ferrari by one point.",
+    "Nicknamed 'The Iceman' for his calm manner.",
+    "Made his F1 debut with Sauber in 2001.",
+    "Took a break from Formula One to compete in the World Rally Championship.",
+    "Retired in 2021 after a record number of Grand Prix starts at the time."
+   ],
+   "summary": {
+    "tr": "2007'de Ferrari ile tek puan farkla şampiyon olan 'Buz Adam'.",
+    "en": "'The Iceman': 2007 champion with Ferrari by a single point.",
+    "de": "„Iceman“: Weltmeister 2007 mit Ferrari, mit einem Punkt Vorsprung."
+   },
+   "image": "kimi-raikkonen",
+   "source": "Kimi Räikkönen",
+   "verified": true
+  },
+  {
+   "id": "mika-hakkinen",
+   "name": "Mika Häkkinen",
+   "aliases": [
+    "Häkkinen",
+    "Hakkinen",
+    "Mika",
+    "Flying Finn",
+    "Mika Hakkinen"
+   ],
+   "sport": "formula1",
+   "gender": "male",
+   "country": "Finland",
+   "born": 1968,
+   "retired": 2001,
+   "position": "driver",
+   "teams": [
+    "Lotus (1991-1992)",
+    "McLaren (1993-2001)"
+   ],
+   "facts": [
+    "Won back-to-back world championships with McLaren in 1998 and 1999.",
+    "Survived a serious crash at the 1995 Australian Grand Prix in Adelaide.",
+    "Main rival of Michael Schumacher in the late 1990s.",
+    "Nicknamed 'The Flying Finn'.",
+    "Retired from Formula One after the 2001 season."
+   ],
+   "summary": {
+    "tr": "McLaren ile 1998-99'da şampiyon olan 'Uçan Fin'; Schumacher'in rakibi.",
+    "en": "'The Flying Finn': McLaren champion in 1998 and 1999.",
+    "de": "„Der fliegende Finne“: McLaren-Weltmeister 1998 und 1999."
+   },
+   "image": "mika-hakkinen",
+   "source": "Mika Häkkinen",
+   "verified": true
+  },
+  {
+   "id": "jenson-button",
+   "name": "Jenson Button",
+   "aliases": [
+    "Button",
+    "JB",
+    "Jenson Alexander Lyons Button"
+   ],
+   "sport": "formula1",
+   "gender": "male",
+   "country": "United Kingdom",
+   "born": 1980,
+   "retired": 2017,
+   "position": "driver",
+   "teams": [
+    "Williams (2000, 2014)",
+    "Benetton/Renault (2001-2002)",
+    "BAR/Honda (2003-2008)",
+    "Brawn GP (2009)",
+    "McLaren (2010-2017)"
+   ],
+   "facts": [
+    "Won the 2009 world championship with the one-year Brawn GP team.",
+    "Won the chaotic 2011 Canadian Grand Prix from last place.",
+    "Made his F1 debut with Williams in 2000 at age 20.",
+    "Known for his smooth driving and skill in changing conditions.",
+    "Raced for McLaren from 2010."
+   ],
+   "summary": {
+    "tr": "2009'da tek sezonluk Brawn GP ile şampiyon olan İngiliz.",
+    "en": "British driver who won the 2009 title with one-season team Brawn GP.",
+    "de": "Brite, Weltmeister 2009 mit dem Einjahresteam Brawn GP."
+   },
+   "image": "jenson-button",
+   "source": "Jenson Button",
+   "verified": true
+  },
+  {
+   "id": "charles-leclerc",
+   "name": "Charles Leclerc",
+   "aliases": [
+    "Leclerc",
+    "Charles",
+    "Charles Marc Hervé Perceval Leclerc"
+   ],
+   "sport": "formula1",
+   "gender": "male",
+   "country": "Monaco",
+   "born": 1997,
+   "retired": null,
+   "position": "driver",
+   "teams": [
+    "Sauber (2018)",
+    "Ferrari (2019-)"
+   ],
+   "facts": [
+    "Born and raised in Monte Carlo, Monaco.",
+    "Won the 2016 GP3 Series and the inaugural FIA Formula 2 Championship in 2017.",
+    "Won the 2019 Italian Grand Prix at Monza for Ferrari.",
+    "Runner-up in the 2022 world championship.",
+    "Won his home Monaco Grand Prix in 2024."
+   ],
+   "summary": {
+    "tr": "Monte Carlo doğumlu Ferrari pilotu; 2024'te Monaco'yu kazandı.",
+    "en": "Monte Carlo-born Ferrari driver who won his home race in 2024.",
+    "de": "In Monte Carlo geborener Ferrari-Fahrer, Heimsieg 2024."
+   },
+   "image": null,
+   "source": "Charles Leclerc",
+   "verified": true
+  },
+  {
+   "id": "giba",
+   "name": "Giba",
+   "aliases": [
+    "Gilberto Godoy Filho",
+    "Gilberto Amauri de Godoy Filho"
+   ],
+   "sport": "volleyball",
+   "gender": "male",
+   "country": "Brazil",
+   "born": 1976,
+   "retired": 2014,
+   "position": "outside hitter",
+   "teams": [
+    "Yahoo! Ferrara",
+    "Iskra Odintsovo",
+    "Brazil national team"
+   ],
+   "facts": [
+    "Olympic gold with Brazil at Athens 2004.",
+    "Olympic silver in 2008 and 2012, captain in London.",
+    "World champion with Brazil in 2002, 2006 and 2010.",
+    "8 World League titles with Brazil.",
+    "Inducted into the International Volleyball Hall of Fame in 2018."
+   ],
+   "summary": {
+    "tr": "Brezilya ile olimpiyat altını ve üç dünya şampiyonluğu kazanan smaçör.",
+    "en": "Outside hitter with Olympic gold and three world titles for Brazil.",
+    "de": "Außenangreifer mit Olympiagold und drei WM-Titeln für Brasilien."
+   },
+   "image": "giba",
+   "source": "Giba",
+   "verified": true
+  },
+  {
+   "id": "karch-kiraly",
+   "name": "Karch Kiraly",
+   "aliases": [
+    "Kiraly",
+    "Karch",
+    "Charles Kiraly",
+    "Charles Frederick Kiraly"
+   ],
+   "sport": "volleyball",
+   "gender": "male",
+   "country": "USA",
+   "born": 1960,
+   "retired": 2007,
+   "position": "outside hitter",
+   "teams": [
+    "UCLA Bruins",
+    "USA national team"
+   ],
+   "facts": [
+    "Won Olympic gold indoors with the USA in 1984 and 1988.",
+    "Won the first Olympic beach volleyball gold in 1996.",
+    "The only player to win Olympic medals in both indoor and beach volleyball.",
+    "Won three national college titles at UCLA.",
+    "Coached the U.S. women's team to Olympic gold at Tokyo 2020."
+   ],
+   "summary": {
+    "tr": "Hem salon hem plaj voleybolunda olimpiyat altını kazanan tek oyuncu.",
+    "en": "The only player with Olympic gold both indoors and on the beach.",
+    "de": "Der einzige Spieler mit Olympiagold in der Halle und am Strand."
+   },
+   "image": "karch-kiraly",
+   "source": "Karch Kiraly",
+   "verified": true
+  },
+  {
+   "id": "earvin-n-gapeth",
+   "name": "Earvin N'Gapeth",
+   "aliases": [
+    "N'Gapeth",
+    "Ngapeth",
+    "Earvin Ngapeth"
+   ],
+   "sport": "volleyball",
+   "gender": "male",
+   "country": "France",
+   "born": 1991,
+   "retired": null,
+   "position": "outside hitter",
+   "teams": [
+    "Tours",
+    "Modena",
+    "Zenit Kazan",
+    "Poitiers",
+    "France national team"
+   ],
+   "facts": [
+    "Two-time Olympic champion with France (2020, 2024).",
+    "Won the European Championship with France in 2015.",
+    "Four-time World League/Nations League winner (2015, 2017, 2022, 2024).",
+    "Known for his creative shots, including behind-the-back plays.",
+    "His father, Éric N'Gapeth, played volleyball for France at the 1988 Olympics and named him after Magic Johnson."
+   ],
+   "summary": {
+    "tr": "Fransa ile iki olimpiyat altını kazanan, yaratıcı vuruşlarıyla ünlü smaçör.",
+    "en": "French outside hitter with two Olympic golds and trick-shot flair.",
+    "de": "Französischer Außenangreifer mit zwei Olympiasiegen und Trickschlägen."
+   },
+   "image": "earvin-ngapeth",
+   "source": "Earvin N'Gapeth",
+   "verified": true
+  },
+  {
+   "id": "wilfredo-leon",
+   "name": "Wilfredo León",
+   "aliases": [
+    "León",
+    "Leon",
+    "Wilfredo Leon",
+    "Wilfredo León Venero"
+   ],
+   "sport": "volleyball",
+   "gender": "male",
+   "country": "Poland",
+   "born": 1993,
+   "retired": null,
+   "position": "outside hitter",
+   "teams": [
+    "Santiago de Cuba",
+    "Zenit Kazan",
+    "Perugia",
+    "Bogdanka LUK Lublin",
+    "Cuba national team",
+    "Poland national team"
+   ],
+   "facts": [
+    "Born in Santiago de Cuba; played for Cuba from 2007 to 2012.",
+    "Led Cuba to silver at the 2010 World Championship as a teenager.",
+    "Later represented Poland.",
+    "Won Olympic silver with Poland at Paris 2024.",
+    "Seen as a leader of Cuba's 'Generation of Miracle'."
+   ],
+   "summary": {
+    "tr": "Küba doğumlu, 2024'te Polonya ile olimpiyat gümüşü alan smaçör.",
+    "en": "Cuban-born outside hitter, Olympic silver with Poland in 2024.",
+    "de": "Kubanischstämmiger Außenangreifer, Olympia-Silber 2024 mit Polen."
+   },
+   "image": null,
+   "source": "Wilfredo León",
+   "verified": true
+  },
+  {
+   "id": "ivan-zaytsev",
+   "name": "Ivan Zaytsev",
+   "aliases": [
+    "Zaytsev",
+    "Zaitsev",
+    "Lo Zar",
+    "Ivan Zaitsev"
+   ],
+   "sport": "volleyball",
+   "gender": "male",
+   "country": "Italy",
+   "born": 1988,
+   "retired": null,
+   "position": "opposite",
+   "teams": [
+    "Perugia",
+    "Dynamo Moscow",
+    "Modena",
+    "Italy national team"
+   ],
+   "facts": [
+    "Former captain of the Italian national team.",
+    "Olympic bronze at London 2012 and silver at Rio 2016.",
+    "Son of Olympic volleyball champion Vyacheslav Zaytsev.",
+    "Born in Italy to a Russian family.",
+    "Nicknamed 'lo Zar' (the Tsar)."
+   ],
+   "summary": {
+    "tr": "İtalya'nın eski kaptanı 'Çar'; Rus kökenli pasör çaprazı.",
+    "en": "'The Tsar': former Italy captain of Russian origin.",
+    "de": "„Der Zar“: ehemaliger italienischer Kapitän russischer Herkunft."
+   },
+   "image": null,
+   "source": "Ivan Zaytsev (volleyball)",
+   "verified": true
+  },
+  {
+   "id": "zhu-ting",
+   "name": "Zhu Ting",
+   "aliases": [
+    "Zhu",
+    "Ting Zhu"
+   ],
+   "sport": "volleyball",
+   "gender": "female",
+   "country": "China",
+   "born": 1994,
+   "retired": null,
+   "position": "outside hitter",
+   "teams": [
+    "Henan",
+    "VakıfBank Istanbul",
+    "Tianjin",
+    "Imoco Volley Conegliano",
+    "China national team"
+   ],
+   "facts": [
+    "Won Olympic gold with China at Rio 2016 and was the tournament MVP.",
+    "Won the World Cup with China in 2015 and 2019.",
+    "Former captain of the Chinese national team.",
+    "Played for VakıfBank in Turkey.",
+    "Grew up in a rural family in Henan Province."
+   ],
+   "summary": {
+    "tr": "Rio 2016'da Çin'e altın ve MVP kazandıran, VakıfBank'ta da oynayan smaçör.",
+    "en": "Chinese outside hitter, Rio 2016 gold and MVP, also played for VakıfBank.",
+    "de": "Chinesische Außenangreiferin, Gold und MVP in Rio 2016, auch bei VakıfBank."
+   },
+   "image": "zhu-ting",
+   "source": "Zhu Ting (volleyball)",
+   "verified": true
+  },
+  {
+   "id": "kim-yeon-koung",
+   "name": "Kim Yeon-koung",
+   "aliases": [
+    "Kim",
+    "Yeon-koung Kim",
+    "Kim Yeon Koung"
+   ],
+   "sport": "volleyball",
+   "gender": "female",
+   "country": "South Korea",
+   "born": 1988,
+   "retired": null,
+   "position": "outside hitter",
+   "teams": [
+    "Heungkuk Life",
+    "JT Marvelous",
+    "Fenerbahçe (2011-2017)",
+    "Shanghai",
+    "Eczacıbaşı VitrA",
+    "South Korea national team"
+   ],
+   "facts": [
+    "Played for Fenerbahçe in Turkey from 2011 to 2017.",
+    "Former captain of the South Korean national team.",
+    "Retired from the national team in 2021.",
+    "Also played in Japan and China.",
+    "Spent 2017-18 in the Chinese league, then joined Eczacıbaşı VitrA in Turkey."
+   ],
+   "summary": {
+    "tr": "Fenerbahçe'de altı sezon oynayan Güney Koreli efsane smaçör.",
+    "en": "South Korean outside hitter who starred for Fenerbahçe.",
+    "de": "Südkoreanische Außenangreiferin, Star bei Fenerbahçe."
+   },
+   "image": null,
+   "source": "Kim Yeon-koung",
+   "verified": true
+  },
+  {
+   "id": "eda-erdem-dundar",
+   "name": "Eda Erdem Dündar",
+   "aliases": [
+    "Eda Erdem",
+    "Eda",
+    "Erdem"
+   ],
+   "sport": "volleyball",
+   "gender": "female",
+   "country": "Turkey",
+   "born": 1987,
+   "retired": null,
+   "position": "middle blocker",
+   "teams": [
+    "Fenerbahçe (2008-)",
+    "Turkey national team"
+   ],
+   "facts": [
+    "Has played for Fenerbahçe since 2008 and captains the club.",
+    "Captain of the Turkish national team ('Filenin Sultanları').",
+    "Won the CEV Champions League with Fenerbahçe in 2011-12.",
+    "Won Best Middle Blocker at the European Championship in 2015, 2017, 2019 and 2021.",
+    "Captained Turkey at the Paris 2024 Olympics, her third Games."
+   ],
+   "summary": {
+    "tr": "2008'den beri Fenerbahçe'de oynayan, Filenin Sultanları'nın kaptan orta oyuncusu.",
+    "en": "Fenerbahçe and Turkey captain, middle blocker since 2008.",
+    "de": "Kapitänin von Fenerbahçe und der Türkei, Mittelblockerin seit 2008."
+   },
+   "image": "eda-erdem-dundar",
+   "source": "Eda Erdem",
+   "verified": true
+  },
+  {
+   "id": "zehra-gunes",
+   "name": "Zehra Güneş",
+   "aliases": [
+    "Zehra",
+    "Güneş",
+    "Zehra Gunes"
+   ],
+   "sport": "volleyball",
+   "gender": "female",
+   "country": "Turkey",
+   "born": 1999,
+   "retired": null,
+   "position": "middle blocker",
+   "teams": [
+    "VakıfBank Istanbul",
+    "Turkey national team"
+   ],
+   "facts": [
+    "Middle blocker for VakıfBank Istanbul.",
+    "Won the 2023 Volleyball Nations League with Turkey.",
+    "Helped Turkey win its first European Championship in 2023.",
+    "Won silver at the first Nations League in 2018.",
+    "Named one of the best middle blockers of the 2023 European Championship."
+   ],
+   "summary": {
+    "tr": "VakıfBank'ın orta oyuncusu; 2023'te Türkiye ile Milletler Ligi ve Avrupa şampiyonu.",
+    "en": "VakıfBank middle blocker; Nations League and European champion with Turkey in 2023.",
+    "de": "Mittelblockerin von VakıfBank; 2023 Nations-League- und Europameisterin mit der Türkei."
+   },
+   "image": "zehra-gunes",
+   "source": "Zehra Güneş",
+   "verified": true
+  },
+  {
+   "id": "lang-ping",
+   "name": "Lang Ping",
+   "aliases": [
+    "Jenny Lang",
+    "Lang",
+    "Iron Hammer"
+   ],
+   "sport": "volleyball",
+   "gender": "female",
+   "country": "China",
+   "born": 1960,
+   "retired": null,
+   "position": "outside hitter",
+   "teams": [
+    "China national team"
+   ],
+   "facts": [
+    "Won Olympic gold as a player in 1984 and was the tournament MVP.",
+    "Coached the U.S. women's team to silver at Beijing 2008.",
+    "Coached China to Olympic gold at Rio 2016.",
+    "First person to win Olympic volleyball gold as both player and coach.",
+    "Nicknamed 'Iron Hammer'; the film 'Leap' tells her story."
+   ],
+   "summary": {
+    "tr": "Hem oyuncu hem antrenör olarak olimpiyat altını kazanan 'Demir Çekiç'.",
+    "en": "'Iron Hammer': Olympic gold as a player and as a coach.",
+    "de": "„Eiserner Hammer“: Olympiagold als Spielerin und als Trainerin."
+   },
+   "image": "lang-ping",
+   "source": "Lang Ping",
+   "verified": true
+  },
+  {
+   "id": "misty-may-treanor",
+   "name": "Misty May-Treanor",
+   "aliases": [
+    "Misty May",
+    "May-Treanor",
+    "Misty"
+   ],
+   "sport": "volleyball",
+   "gender": "female",
+   "country": "USA",
+   "born": 1977,
+   "retired": 2012,
+   "position": "beach volleyball (defender)",
+   "teams": [
+    "Beach pair with Kerri Walsh Jennings"
+   ],
+   "facts": [
+    "Three straight Olympic beach volleyball golds (2004, 2008, 2012) with Kerri Walsh Jennings.",
+    "World champion in 2003, 2005 and 2007.",
+    "Won 112 consecutive matches with her partner in 2007-2008.",
+    "Retired in 2012 after winning gold in London.",
+    "Inducted into the Volleyball Hall of Fame in 2016."
+   ],
+   "summary": {
+    "tr": "Plaj voleybolunda üst üste üç olimpiyat altını kazanan Amerikalı.",
+    "en": "American with three straight Olympic beach volleyball golds.",
+    "de": "Amerikanerin mit drei Olympiasiegen in Folge im Beachvolleyball."
+   },
+   "image": "misty-may-treanor",
+   "source": "Misty May-Treanor",
+   "verified": true
+  },
+  {
+   "id": "kerri-walsh-jennings",
+   "name": "Kerri Walsh Jennings",
+   "aliases": [
+    "Kerri Walsh",
+    "Walsh Jennings",
+    "Kerri"
+   ],
+   "sport": "volleyball",
+   "gender": "female",
+   "country": "USA",
+   "born": 1978,
+   "retired": null,
+   "position": "beach volleyball (blocker)",
+   "teams": [
+    "Beach pair with Misty May-Treanor"
+   ],
+   "facts": [
+    "Three straight Olympic beach volleyball golds (2004, 2008, 2012) with Misty May-Treanor.",
+    "Won Olympic bronze in 2016 with April Ross.",
+    "World champion in 2003, 2005 and 2007.",
+    "Won 135 tournaments, the most of any American beach player.",
+    "Played indoor volleyball at Stanford before switching to the beach."
+   ],
+   "summary": {
+    "tr": "Üç olimpiyat altını ve bir bronzu olan Amerikalı plaj voleybolcusu.",
+    "en": "American beach player with three Olympic golds and a bronze.",
+    "de": "Amerikanische Beachvolleyballerin mit dreimal Gold und einmal Bronze."
+   },
+   "image": null,
+   "source": "Kerri Walsh Jennings",
+   "verified": true
   }
+ ],
+ "decoys": {
+  "football": [
+   "Franco Baresi",
+   "Andrea Pirlo",
+   "Xavi Hernández",
+   "Zinedine Zidane",
+   "Ronaldinho",
+   "Thierry Henry",
+   "Steven Gerrard",
+   "Kaká",
+   "Rüştü Reçber",
+   "Gianluigi Buffon",
+   "Cafu",
+   "Alessandro Nesta"
+  ],
+  "basketball": [
+   "Kobe Bryant",
+   "Tim Duncan",
+   "Mehmet Okur",
+   "Dirk Nowitzki",
+   "Pau Gasol",
+   "Magic Johnson"
+  ],
+  "formula1": [
+   "Ayrton Senna",
+   "Alain Prost",
+   "Fernando Alonso",
+   "Kimi Räikkönen",
+   "Mika Häkkinen"
+  ],
+  "tennis": [
+   "Rafael Nadal",
+   "Novak Djokovic",
+   "Steffi Graf",
+   "Andre Agassi",
+   "Venus Williams"
+  ],
+  "volleyball": [
+   "Karch Kiraly",
+   "Lang Ping",
+   "Sergey Tetyukhin",
+   "Natalya Goncharova"
+  ]
+ }
 }

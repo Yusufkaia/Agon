@@ -202,14 +202,6 @@ class _GuessScreenState extends ConsumerState<GuessScreen> {
                 child: Text(l.mysteryAthlete,
                     maxLines: 1, overflow: TextOverflow.ellipsis, style: AppText.largeTitle),
               ),
-              _Chip(l.questionsCounter(s.questionsUsed, maxQ)),
-              const SizedBox(width: 6),
-              _Chip(
-                s.gameCase == null ? '—' : _countdown(s.gameCase!.expiresAt),
-                icon: Icons.schedule,
-                gold: true,
-              ),
-              const SizedBox(width: 6),
               FrostedPill(
                 padding: const EdgeInsets.all(8),
                 borderRadius: 18,
@@ -219,6 +211,19 @@ class _GuessScreenState extends ConsumerState<GuessScreen> {
                   label: l.guessSettings,
                   child: const Icon(Icons.tune_rounded, size: 20, color: AppColors.goldLight),
                 ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 6),
+          // Counters sit under the title so the title never truncates.
+          Row(
+            children: [
+              _Chip(l.questionsCounter(s.questionsUsed, maxQ)),
+              const SizedBox(width: 6),
+              _Chip(
+                s.gameCase == null ? '—' : _countdown(s.gameCase!.expiresAt),
+                icon: Icons.schedule,
+                gold: true,
               ),
             ],
           ),
@@ -258,7 +263,7 @@ class _GuessScreenState extends ConsumerState<GuessScreen> {
                       final m = s.messages[idx];
                       return _Bubble(m,
                           key: ValueKey('m$idx'),
-                          typewriter: m.role == ChatRole.reporter && idx >= _seenMessages,
+                          typewriter: m.role == ChatRole.reporter && !m.restored && idx >= _seenMessages,
                           onGrow: _followTyping);
                     },
                   ),
@@ -337,99 +342,156 @@ class _CaseBanner extends StatelessWidget {
   Widget build(BuildContext context) {
     final l = context.l10n;
     return Container(
-      height: 150,
-      clipBehavior: Clip.antiAlias,
+      height: 84,
+      padding: const EdgeInsets.symmetric(horizontal: 14),
       decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(22),
+        borderRadius: BorderRadius.circular(20),
         border: Border.all(color: AppColors.stroke),
         gradient: const LinearGradient(
           begin: Alignment.topLeft,
           end: Alignment.bottomRight,
-          colors: [Color(0xFF2A2A30), Color(0xFF151518)],
+          colors: [Color(0xFF26262C), Color(0xFF141417)],
         ),
       ),
-      child: Stack(
+      child: Row(
         children: [
-          // Reporter (placeholder until the custom illustration lands).
-          Positioned(
-            left: 18,
-            top: 16,
+          const ReporterAvatar(size: 58),
+          const SizedBox(width: 12),
+          Expanded(
             child: Column(
+              mainAxisAlignment: MainAxisAlignment.center,
+              crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Container(
-                  width: 84,
-                  height: 84,
-                  decoration: BoxDecoration(
-                    shape: BoxShape.circle,
-                    color: const Color(0xFF3A4252),
-                    border: Border.all(color: AppColors.gold, width: 2),
-                  ),
-                  child: const Stack(
-                    alignment: Alignment.center,
-                    children: [
-                      Icon(Icons.support_agent, size: 58, color: Color(0xFFF1D2B6)),
-                      Positioned(
-                        right: 2,
-                        bottom: 2,
-                        child: CircleAvatar(
-                          radius: 15,
-                          backgroundColor: AppColors.proYellow,
-                          child: Icon(Icons.mic, size: 18, color: Colors.black),
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-                const SizedBox(height: 6),
                 Text(l.reporterName,
-                    style: const TextStyle(fontSize: 13, color: AppColors.textSecondary)),
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800)),
+                const SizedBox(height: 2),
+                Text(
+                  l.mysteryCase('${caseNumber ?? '—'}'),
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: const TextStyle(color: AppColors.goldLight, fontWeight: FontWeight.w700, fontSize: 13),
+                ),
               ],
             ),
           ),
-          Positioned(
-            right: 20,
-            top: 14,
-            bottom: 34,
-            width: 110,
-            child: Container(
-              decoration: BoxDecoration(
-                borderRadius: BorderRadius.circular(14),
-                border: Border.all(color: AppColors.stroke),
-                gradient: RadialGradient(
-                  colors: [AppColors.gold.withValues(alpha: 0.35), Colors.black],
-                ),
-              ),
-              child: Stack(
-                alignment: Alignment.center,
-                children: [
-                  const Icon(Icons.person, size: 92, color: Colors.black),
-                  if (!solved)
-                    const Text('?',
-                        style: TextStyle(
-                            fontSize: 38, fontWeight: FontWeight.w900, color: AppColors.goldLight))
-                  else
-                    const Icon(Icons.check_circle, color: AppColors.success, size: 36),
-                ],
-              ),
+          // The hidden athlete: a silhouette until the case is solved.
+          Container(
+            width: 54,
+            height: 62,
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(12),
+              border: Border.all(color: AppColors.stroke),
+              gradient: RadialGradient(colors: [AppColors.gold.withValues(alpha: 0.3), Colors.black]),
             ),
-          ),
-          Positioned(
-            right: 16,
-            left: 120,
-            bottom: 8,
-            child: Text(
-              l.mysteryCase('${caseNumber ?? '—'}'),
-              textAlign: TextAlign.right,
-              maxLines: 1,
-              overflow: TextOverflow.ellipsis,
-              style: const TextStyle(
-                  color: AppColors.goldLight, fontWeight: FontWeight.w800, fontSize: 15),
+            child: Stack(
+              alignment: Alignment.center,
+              children: [
+                const Positioned(bottom: -6, child: Icon(Icons.person, size: 60, color: Colors.black)),
+                if (solved)
+                  const Icon(Icons.check_circle, color: AppColors.success, size: 26)
+                else
+                  const Text('?',
+                      style: TextStyle(fontSize: 26, fontWeight: FontWeight.w900, color: AppColors.goldLight)),
+              ],
             ),
           ),
         ],
       ),
     );
   }
+}
+
+/// "Muhabir Deniz": a small drawn portrait (blazer, headset mic) instead of a stock icon.
+class ReporterAvatar extends StatelessWidget {
+  const ReporterAvatar({super.key, this.size = 58});
+  final double size;
+
+  @override
+  Widget build(BuildContext context) => Semantics(
+        label: context.l10n.reporterName,
+        image: true,
+        child: SizedBox.square(dimension: size, child: const CustomPaint(painter: _ReporterPainter())),
+      );
+}
+
+class _ReporterPainter extends CustomPainter {
+  const _ReporterPainter();
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final w = size.width;
+    final c = Offset(w / 2, w / 2);
+    final circle = Path()..addOval(Rect.fromCircle(center: c, radius: w / 2));
+    canvas.save();
+    canvas.clipPath(circle);
+    // Studio backdrop.
+    canvas.drawRect(
+      Offset.zero & size,
+      Paint()
+        ..shader = const LinearGradient(
+          begin: Alignment.topCenter,
+          end: Alignment.bottomCenter,
+          colors: [Color(0xFF3C4A63), Color(0xFF1C2230)],
+        ).createShader(Offset.zero & size),
+    );
+    // Blazer + shirt + gold lapel pin.
+    final body = Path()
+      ..moveTo(w * 0.08, w * 1.02)
+      ..quadraticBezierTo(w * 0.12, w * 0.70, w * 0.50, w * 0.68)
+      ..quadraticBezierTo(w * 0.88, w * 0.70, w * 0.92, w * 1.02)
+      ..close();
+    canvas.drawPath(body, Paint()..color = const Color(0xFF15171C));
+    final shirt = Path()
+      ..moveTo(w * 0.40, w * 0.69)
+      ..lineTo(w * 0.50, w * 0.86)
+      ..lineTo(w * 0.60, w * 0.69)
+      ..close();
+    canvas.drawPath(shirt, Paint()..color = const Color(0xFFEDEDED));
+    canvas.drawCircle(Offset(w * 0.30, w * 0.82), w * 0.035, Paint()..color = AppColors.goldLight);
+    // Neck and head.
+    final skin = Paint()..color = const Color(0xFFE9C4A2);
+    canvas.drawRect(Rect.fromLTWH(w * 0.44, w * 0.56, w * 0.12, w * 0.14), skin);
+    canvas.drawOval(Rect.fromCenter(center: Offset(w * 0.5, w * 0.43), width: w * 0.34, height: w * 0.38), skin);
+    // Hair.
+    final hair = Path()
+      ..moveTo(w * 0.32, w * 0.44)
+      ..quadraticBezierTo(w * 0.30, w * 0.20, w * 0.52, w * 0.21)
+      ..quadraticBezierTo(w * 0.72, w * 0.22, w * 0.68, w * 0.44)
+      ..quadraticBezierTo(w * 0.62, w * 0.30, w * 0.46, w * 0.31)
+      ..quadraticBezierTo(w * 0.38, w * 0.33, w * 0.32, w * 0.44)
+      ..close();
+    canvas.drawPath(hair, Paint()..color = const Color(0xFF2B1D14));
+    // Headset: band, ear cup and boom mic.
+    final band = Paint()
+      ..color = const Color(0xFF101114)
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = w * 0.035;
+    canvas.drawArc(Rect.fromCenter(center: Offset(w * 0.5, w * 0.40), width: w * 0.42, height: w * 0.44), 3.4, 2.6,
+        false, band);
+    canvas.drawOval(Rect.fromCenter(center: Offset(w * 0.30, w * 0.45), width: w * 0.08, height: w * 0.12),
+        Paint()..color = const Color(0xFF101114));
+    final boom = Paint()
+      ..color = const Color(0xFF101114)
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = w * 0.025
+      ..strokeCap = StrokeCap.round;
+    canvas.drawLine(Offset(w * 0.31, w * 0.50), Offset(w * 0.43, w * 0.57), boom);
+    canvas.drawCircle(Offset(w * 0.44, w * 0.575), w * 0.03, Paint()..color = AppColors.gold);
+    canvas.restore();
+    canvas.drawCircle(
+      c,
+      w / 2 - 1,
+      Paint()
+        ..color = AppColors.gold
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = 2,
+    );
+  }
+
+  @override
+  bool shouldRepaint(_ReporterPainter oldDelegate) => false;
 }
 
 class _Bubble extends StatelessWidget {
@@ -530,13 +592,9 @@ class _TypewriterState extends State<_Typewriter> with SingleTickerProviderState
   }
 
   @override
-  Widget build(BuildContext context) => Stack(
-        children: [
-          // Full text, invisible, reserves the final size so the bubble doesn't jump.
-          Opacity(opacity: 0, child: Text(widget.text, style: widget.style)),
-          Text(widget.text.substring(0, _shown.clamp(0, widget.text.length)), style: widget.style),
-        ],
-      );
+  // The bubble grows with the text, like a real chat (no empty box up front).
+  Widget build(BuildContext context) =>
+      Text(widget.text.substring(0, _shown.clamp(1, widget.text.length)), style: widget.style);
 }
 
 /// "Reporter is typing…" with three bouncing dots (static with reduced motion).

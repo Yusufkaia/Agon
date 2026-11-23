@@ -30,10 +30,10 @@ CANDS = OUT / "candidates.json"
 
 QUERIES: dict[str, list[str]] = {
     # Sport tiles (AI Analiz, Trivia categories)
-    "sport-football": ["football match players ball stadium", "association football match action"],
+    "sport-football": ["footballer dribbling ball match", "soccer player shooting ball match", "Premier League match action", "football tackle ball match"],
     "sport-basketball": ["basketball game action arena", "basketball dunk game"],
-    "sport-tennis": ["tennis player hitting ball court", "tennis match action"],
-    "sport-volleyball": ["volleyball match spike net", "volleyball game action"],
+    "sport-tennis": ["Wimbledon Championships forehand", "Roland Garros match forehand", "US Open tennis match action"],
+    "sport-volleyball": ["volleyball spike", "volleyball attack block net", "volleyball match Olympics", "women's volleyball match"],
     "sport-formula1": ["Formula One car race track", "Formula 1 race cars"],
     # AI Analiz moves
     "move-free-kick": ["free kick football wall", "free kick taken football"],
@@ -67,7 +67,7 @@ QUERIES: dict[str, list[str]] = {
     "mystery-interview": ["football player interview microphone", "mixed zone interview footballer"],
 }
 
-PER_ID = 9
+PER_ID = 12
 THUMB = 320
 
 

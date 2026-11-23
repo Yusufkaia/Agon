@@ -62,6 +62,14 @@ class FirebaseReporterService implements ReporterService {
       revealedName: athlete?['name'] as String?,
       revealedSummary: athlete?['summary'] as String?,
       revealedImageId: athlete?['imageId'] as String?,
+      history: [
+        for (final e in (j['history'] as List? ?? const []))
+          if (e is Map) ('${e['q'] ?? ''}', '${e['a'] ?? ''}'),
+      ],
+      named: [
+        for (final e in (j['named'] as List? ?? const []))
+          if (e is Map) ('${e['name'] ?? ''}', '${e['result'] ?? 'wrong'}'),
+      ],
     );
   }
 

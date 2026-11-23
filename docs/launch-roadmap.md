@@ -73,7 +73,12 @@ Her hikaye: kaynakla doğrulanmış metin (kişi/mekân/dakika/skor) + 3–4 dal
 - [x] Soru sayaçlarının sunucuda tutulması; anonim cihaz kimliği (Firebase anonim giriş)
 - [x] Muhabirin 3 dilde cevap vermesi (kullanıcının dili)
 - [x] `ReporterService` Firebase implementasyonu (G3); sahte sporcu verisinin uygulamadan çıkarılması — 2026-11-23
+- [x] **G2 — 60 dünyaca ünlü sporcu** (branş başına 12, + Maldini): `server/tools/dossiers_g2.py` → `server/guess_athletes.json`;
+  olgular Wikipedia metninden yazıldı ve `server/tools/check_dossiers.py` ile sayılar kaynağa karşı denetlendi (61/61) — 2026-11-23
+- [x] Dosya açılınca sohbet geçmişi ve yazılan isimler sunucudan geri yüklenir — 2026-11-23
 - [~] Kötüye kullanım testi (küfür, harf, injection, çoklu soru, kapsam dışı) — her dilde ≥ 100 örnek (`server/tools/guess_lab.py`; ilk turlar 108 cevap, 0 sızıntı)
+
+### UI cilası U0–U5 — **tamamlandı 2026-11-23** ([ui-polish-plan.md](ui-polish-plan.md); göz kontrolü kullanıcıda)
 
 ### Faz 4 — Satın alma, kısıtlamalar, hesap, bildirim (≈ 1 hafta)
 - [ ] Agon Pro aboneliği (StoreKit 2 / RevenueCat): aylık + yıllık + deneme

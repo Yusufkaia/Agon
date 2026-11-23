@@ -13,13 +13,14 @@ class AgonImage extends StatelessWidget {
     super.key,
     required this.credit,
     this.fit = BoxFit.cover,
-    this.alignment = Alignment.center,
+    this.alignment,
     this.fadeDuration = const Duration(milliseconds: 380),
   });
 
   final ImageCredit credit;
   final BoxFit fit;
-  final Alignment alignment;
+  /// Defaults to the photo's own focus ([ImageCredit.focus]).
+  final Alignment? alignment;
   final Duration fadeDuration;
 
   /// Resolves the provider for a given logical width (shared with precache).
@@ -43,7 +44,7 @@ class AgonImage extends StatelessWidget {
       final preview = Image.memory(
         credit.preview,
         fit: fit,
-        alignment: alignment,
+        alignment: alignment ?? credit.focus,
         filterQuality: FilterQuality.medium,
         gaplessPlayback: true,
       );
@@ -56,7 +57,7 @@ class AgonImage extends StatelessWidget {
           Image(
             image: providerFor(credit, w, dpr),
             fit: fit,
-            alignment: alignment,
+            alignment: alignment ?? credit.focus,
             width: c.hasBoundedWidth ? c.maxWidth : null,
             height: c.hasBoundedHeight ? c.maxHeight : null,
             filterQuality: FilterQuality.medium,

@@ -210,7 +210,7 @@ class _ArenaScreenState extends ConsumerState<ArenaScreen> {
     final player = ref.watch(playerProvider);
     final l = context.l10n;
     final pad = Chrome.contentPadding(context, h: 0);
-    _listBottom = pad.bottom - 24;
+    _listBottom = pad.bottom - 8;
 
     final visible = Content.chapters
         .where((c) => c.sports.any(settings.arenaSports.contains))
@@ -228,6 +228,7 @@ class _ArenaScreenState extends ConsumerState<ArenaScreen> {
     }
 
     double? currentOffset;
+    var currentStartsSeason = false;
     int? lastSeason;
     for (var i = 0; i < visible.length; i++) {
       final c = visible[i];
@@ -250,7 +251,10 @@ class _ArenaScreenState extends ConsumerState<ArenaScreen> {
       final state = i < currentIdx || currentIdx == -1
           ? _ChapterState.done
           : (i == currentIdx ? _ChapterState.current : _ChapterState.locked);
-      if (state == _ChapterState.current) currentOffset = y;
+      if (state == _ChapterState.current) {
+        currentOffset = y;
+        currentStartsSeason = i == 0 || visible[i - 1].season != c.season;
+      }
       final set = c.sports.length == 1 ? FigureSet.forSport(c.sports.first) : FigureSet.trophy;
       if (state == _ChapterState.done && !settings.showCompletedChapters) {
         add(_CollapsedChapter(chapter: c), _collapsedH, set, c.color);
@@ -279,7 +283,8 @@ class _ArenaScreenState extends ConsumerState<ArenaScreen> {
     final scrollKey = '${settings.arenaSports.length}-$currentIdx-${settings.showCompletedChapters}';
     if (_scrolledFor != scrollKey && currentOffset != null) {
       _scrolledFor = scrollKey;
-      final target = math.max(0.0, currentOffset - 40);
+      // First chapter of a season: keep its season banner in view above the tab bar too.
+      final target = math.max(0.0, currentOffset - (currentStartsSeason ? _seasonH + 24 : 40));
       WidgetsBinding.instance.addPostFrameCallback((_) {
         if (!_scroll.hasClients) return;
         _scroll.animateTo(
@@ -311,10 +316,29 @@ class _ArenaScreenState extends ConsumerState<ArenaScreen> {
           ListView.builder(
             controller: _scroll,
             reverse: true,
-            padding: EdgeInsets.only(top: pad.top + 52, bottom: _listBottom),
+            padding: EdgeInsets.only(top: pad.top + 72, bottom: _listBottom),
             itemCount: items.length,
             itemBuilder: (_, i) => RepaintBoundary(
               child: SizedBox(height: items[i].$2, child: items[i].$1),
+            ),
+          ),
+          // Content dissolves before it reaches the status chips and the season row.
+          Positioned(
+            top: 0,
+            left: 0,
+            right: 0,
+            height: pad.top + 64,
+            child: IgnorePointer(
+              child: DecoratedBox(
+                decoration: BoxDecoration(
+                  gradient: LinearGradient(
+                    begin: Alignment.topCenter,
+                    end: Alignment.bottomCenter,
+                    colors: const [AppColors.background, Color(0xF00B0B0D), Color(0x000B0B0D)],
+                    stops: [0, (pad.top + 36) / (pad.top + 64), 1],
+                  ),
+                ),
+              ),
             ),
           ),
           Positioned(
@@ -323,41 +347,48 @@ class _ArenaScreenState extends ConsumerState<ArenaScreen> {
             right: 16,
             child: Row(
               children: [
-                Flexible(
-                  child: FrostedPill(
-                    padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 9),
-                    child: Text(
-                      '${l.seasonLabel(season)} · ${l.seasonProgress(doneCount, inSeason.length)}',
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                      style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 14),
+                // The season chip shrinks only when the row really runs out of space.
+                Expanded(
+                  child: Row(
+                    children: [
+                    Flexible(
+                      child: FrostedPill(
+                        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 9),
+                        child: Text(
+                          '${l.seasonLabel(season)} · ${l.seasonProgress(doneCount, inSeason.length)}',
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 14),
+                        ),
+                      ),
                     ),
+                    const SizedBox(width: 8),
+                    Semantics(
+                      label: '${l.keysLabel}: ${player.keys}',
+                      child: FrostedPill(
+                        key: FxTargets.keys,
+                        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 9),
+                        child: Row(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            const Icon(Icons.vpn_key_rounded, size: 17, color: AppColors.goldLight),
+                            const SizedBox(width: 5),
+                            IgniteOnIncrease(
+                              value: player.keys,
+                              color: AppColors.goldLight,
+                              child: RollingNumber(
+                                value: player.keys,
+                                style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 15),
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
+                    ),
+                    ],
                   ),
                 ),
                 const SizedBox(width: 8),
-                Semantics(
-                  label: '${l.keysLabel}: ${player.keys}',
-                  child: FrostedPill(
-                    key: FxTargets.keys,
-                    padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 9),
-                    child: Row(
-                      mainAxisSize: MainAxisSize.min,
-                      children: [
-                        const Icon(Icons.vpn_key_rounded, size: 17, color: AppColors.goldLight),
-                        const SizedBox(width: 5),
-                        IgniteOnIncrease(
-                          value: player.keys,
-                          color: AppColors.goldLight,
-                          child: RollingNumber(
-                            value: player.keys,
-                            style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 15),
-                          ),
-                        ),
-                      ],
-                    ),
-                  ),
-                ),
-                const Spacer(),
                 FrostedPill(
                   padding: const EdgeInsets.all(10),
                   borderRadius: 22,
@@ -625,15 +656,22 @@ class _BranchNode extends StatelessWidget {
             ],
           ),
           alignment: Alignment.center,
-          child: Icon(
-            switch (answer) {
-              true => Icons.check_rounded,
-              false => Icons.close_rounded,
-              null => Icons.question_mark_rounded,
-            },
-            size: 18,
-            color: ring,
-          ),
+          // Only the question you can answer now shows "?"; the rest are quiet dots.
+          child: answer == null && !available
+              ? Container(
+                  width: 6,
+                  height: 6,
+                  decoration: BoxDecoration(shape: BoxShape.circle, color: ring),
+                )
+              : Icon(
+                  switch (answer) {
+                    true => Icons.check_rounded,
+                    false => Icons.close_rounded,
+                    null => Icons.question_mark_rounded,
+                  },
+                  size: 18,
+                  color: ring,
+                ),
         ),
       ),
     );
@@ -1045,7 +1083,7 @@ class _PathPainter extends CustomPainter {
   @override
   void paint(Canvas canvas, Size size) {
     final paint = Paint()
-      ..color = color.withValues(alpha: 0.85)
+      ..color = color.withValues(alpha: 0.6)
       ..style = PaintingStyle.stroke
       ..strokeWidth = 3
       ..strokeCap = StrokeCap.round;
@@ -1056,14 +1094,15 @@ class _PathPainter extends CustomPainter {
       final midY = (a.dy + b.dy) / 2;
       path.cubicTo(a.dx, midY, b.dx, midY, b.dx, b.dy);
     }
-    _dash(canvas, path, paint, 9, 9);
+    _dash(canvas, path, paint, 14, 7); // calmer: longer dashes, fewer gaps
 
     final thin = Paint()
-      ..color = color.withValues(alpha: 0.55)
+      ..color = color.withValues(alpha: 0.28)
       ..style = PaintingStyle.stroke
-      ..strokeWidth = 1.6;
+      ..strokeWidth = 1.4;
+    // Spokes are plain hairlines: the stage path stays the one line to follow.
     for (final (a, b) in spokes) {
-      _dash(canvas, Path()..moveTo(a.dx, a.dy)..lineTo(b.dx, b.dy), thin, 4, 4);
+      canvas.drawLine(a, b, thin);
     }
   }
 

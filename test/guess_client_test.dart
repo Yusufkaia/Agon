@@ -126,6 +126,23 @@ void main() {
     expect(c.read(guessProvider).revealedName, 'X Y');
   });
 
+  test('a reopened case restores the chat and the typed names (not typed out again)', () async {
+    final (c, server) = await _setup();
+    server.gameCase = FirebaseReporterService.caseFromJson({
+      'caseNumber': 4, 'sport': 'tennis', 'expiresAt': '2030-01-01T00:00:00Z', 'questionsUsed': 1,
+      'history': [{'q': 'Avrupalı mı?', 'a': 'Evet. Kuzeyden.'}],
+      'named': [{'name': 'Andy M', 'result': 'close'}],
+    });
+    c.read(guessProvider);
+    await _settle();
+    final st = c.read(guessProvider);
+    expect([for (final m in st.messages) (m.role, m.text, m.restored)], [
+      (ChatRole.user, 'Avrupalı mı?', true),
+      (ChatRole.reporter, 'Evet. Kuzeyden.', true),
+    ]);
+    expect(st.guesses, [('Andy M', GuessResult.close)]);
+  });
+
   test('the app ships no hidden-athlete dossier', () {
     final names = [
       for (final a in (jsonDecode(File('server/guess_athletes.json').readAsStringSync())['athletes'] as List))
@@ -199,7 +216,9 @@ void main() {
     expect(find.textContaining('Dosya masamda'), findsNothing);
 
     await tester.pump(const Duration(seconds: 2)); // typing ends
-    await tester.pump(const Duration(seconds: 2)); // typewriter finishes
+    for (var i = 0; i < 4; i++) {
+      await tester.pump(const Duration(milliseconds: 600)); // typewriter finishes
+    }
     expect(find.text('Muhabir yazıyor…'), findsNothing);
     expect(find.textContaining('Dosya masamda'), findsWidgets);
 
@@ -208,7 +227,9 @@ void main() {
     await tester.pump(const Duration(milliseconds: 10));
     expect(server.asked, 1);
     expect(find.text('Muhabir yazıyor…'), findsOneWidget, reason: 'typing while the answer is on its way');
-    await tester.pump(const Duration(seconds: 3));
+    for (var i = 0; i < 6; i++) {
+      await tester.pump(const Duration(milliseconds: 600));
+    }
     expect(find.textContaining('Çimde'), findsWidgets);
 
   });

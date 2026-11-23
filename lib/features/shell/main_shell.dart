@@ -135,20 +135,24 @@ class _MainShellState extends ConsumerState<MainShell> with RouteAware {
         children: [
           // Each tab paints its own themed, scroll-driven background (D2).
           _FadeIndexedStack(index: _index, children: _tabs),
-          // Fade so scrolled content tucks under the status chips.
+          // Scrim so scrolled content dissolves before it reaches the status chips:
+          // solid behind the chips, then a short fade below them (no blur, D5).
           Positioned(
             top: 0,
             left: 0,
             right: 0,
-            height: top + Chrome.topBarHeight,
-            child: const IgnorePointer(
+            // Arena paints its own, deeper scrim under its season row.
+            height: top + Chrome.topBarHeight + (_index == 0 ? 0 : Chrome.topScrimExtra),
+            child: IgnorePointer(
               child: DecoratedBox(
                 decoration: BoxDecoration(
                   gradient: LinearGradient(
                     begin: Alignment.topCenter,
                     end: Alignment.bottomCenter,
-                    colors: [AppColors.background, Color(0xE60B0B0D), Color(0x000B0B0D)],
-                    stops: [0, 0.7, 1],
+                    colors: const [AppColors.background, Color(0xF20B0B0D), Color(0x000B0B0D)],
+                    stops: _index == 0
+                        ? const [0, 0.85, 1]
+                        : [0, (top + Chrome.topBarHeight - 6) / (top + Chrome.topBarHeight + Chrome.topScrimExtra), 1],
                   ),
                 ),
               ),

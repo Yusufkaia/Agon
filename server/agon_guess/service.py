@@ -20,6 +20,7 @@ MIN_GAP_S = 2.5  # client cooldown is 3 s
 MAX_PER_HOUR = 40
 MAX_GUESSES_PER_MIN = 20
 GUESS_ATTEMPTS = 3          # wrong names per case, then the case closes (lost)
+LOG_KEEP = 30               # question/answer lines kept so the chat survives a reopen
 FREE_CLOSE = 2              # "close" answers that don't use an attempt (more = probing)
 REJECT_STREAK = 3           # off-topic in a row → model paused for REJECT_PAUSE_S
 REJECT_PAUSE_S = 60
@@ -82,6 +83,9 @@ def _public(case: dict, is_pro: bool, lang: str = "en") -> dict:
         "lost": bool(case.get("lost")),
         "attemptsLeft": GUESS_ATTEMPTS - case.get("wrong", 0),
     }
+    # The chat so far (answered questions only; refusals are not replayed) and the typed names.
+    out["history"] = [{"q": e["q"], "a": e["a"]} for e in case.get("log", [])]
+    out["named"] = [{"name": e["name"], "result": e["result"]} for e in case.get("named", [])]
     if (case.get("solved") or case.get("lost")) and a:
         out["athlete"] = _reveal(a, lang, photo=bool(case.get("solved")))
     return out
@@ -138,6 +142,8 @@ def ask(uid: str, payload: dict, *, store: Store, is_pro: bool, now: datetime, g
     def answer(verdict: str, text: str, consumes: bool, dropped: bool, source: str) -> dict:
         if consumes:
             case["questions"] = case.get("questions", 0) + 1
+        if verdict != "rejected" and question:
+            case["log"] = (case.get("log", []) + [{"q": question, "a": text}])[-LOG_KEEP:]
         doc["case"] = case
         store.save(uid, doc)
         return {"verdict": verdict, "text": text, "consumesQuestion": consumes,
@@ -222,6 +228,9 @@ def submit(uid: str, payload: dict, *, store: Store, now: datetime) -> dict:
         raise GuessError("failed", "dossier missing")
 
     def done(result: str, **extra) -> dict:
+        if result != "invalid":
+            shown = "wrong" if result == "lost" else result
+            case["named"] = (case.get("named", []) + [{"name": name, "result": shown}])[-GUESS_ATTEMPTS - FREE_CLOSE:]
         doc["case"] = case
         store.save(uid, doc)
         return {"result": result, "correct": result == "correct",

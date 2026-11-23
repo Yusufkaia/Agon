@@ -21,6 +21,7 @@ enum ShopItem {
 class PlayerState {
   const PlayerState({
     this.username = 'AgonUser',
+    this.avatar = 0,
     this.streak = 0,
     this.longestStreak = 0,
     this.stars = 0,
@@ -44,6 +45,9 @@ class PlayerState {
   });
 
   final String username;
+
+  /// Index into the profile's ready-made avatars.
+  final int avatar;
   final int streak;
   final int longestStreak;
   final int stars;
@@ -88,6 +92,8 @@ class PlayerState {
   int get keys => keyWallet;
 
   PlayerState copyWith({
+    String? username,
+    int? avatar,
     int? streak,
     int? longestStreak,
     int? stars,
@@ -109,7 +115,8 @@ class PlayerState {
     String? lastStreakDay,
   }) {
     return PlayerState(
-      username: username,
+      username: username ?? this.username,
+      avatar: avatar ?? this.avatar,
       streak: streak ?? this.streak,
       longestStreak: longestStreak ?? this.longestStreak,
       stars: stars ?? this.stars,
@@ -140,6 +147,7 @@ class PlayerState {
   Map<String, Object?> toJson() => {
         'v': schemaVersion,
         'username': username,
+        'avatar': avatar,
         'streak': streak,
         'longestStreak': longestStreak,
         'stars': stars,
@@ -170,6 +178,7 @@ class PlayerState {
     final fav = {...?(j['favouriteSports'] as List?)?.map((e) => SportType.byName(e as String)).whereType<SportType>()};
     return PlayerState(
       username: j['username'] as String? ?? d.username,
+      avatar: n(j['avatar']),
       streak: n(j['streak']),
       longestStreak: n(j['longestStreak']),
       stars: n(j['stars']),
@@ -378,6 +387,17 @@ class PlayerController extends Notifier<PlayerState> {
 
   /// Placeholder until StoreKit / RevenueCat is wired.
   void setPro(bool value) => state = state.copyWith(isPro: value);
+
+  static const maxNameLength = 20;
+
+  /// Trimmed, at most [maxNameLength] characters; an empty name keeps the old one.
+  void setUsername(String name) {
+    final t = name.trim().replaceAll(RegExp(r'\s+'), ' ');
+    if (t.isEmpty) return;
+    state = state.copyWith(username: t.length > maxNameLength ? t.substring(0, maxNameLength) : t);
+  }
+
+  void setAvatar(int index) => state = state.copyWith(avatar: index);
 }
 
 final playerProvider =

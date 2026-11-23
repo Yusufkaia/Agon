@@ -13,8 +13,11 @@ enum ChatRole { user, reporter, system }
 enum SystemNote { onlyFirstQuestion, wrongGuess, reporterUnavailable, slowDown, alreadyAsked, dailyLimit }
 
 class ChatMessage {
-  const ChatMessage(this.role, this.text, {this.note});
+  const ChatMessage(this.role, this.text, {this.note, this.restored = false});
   final ChatRole role;
+
+  /// Loaded from the server when the page reopens: shown as-is, never typed out again.
+  final bool restored;
 
   /// User/reporter text, or the argument of a [note] (question, name).
   final String text;
@@ -120,6 +123,16 @@ class GuessController extends Notifier<GuessState> {
         revealedName: c.revealedName,
         revealedSummary: c.revealedSummary,
         revealedImageId: c.revealedImageId,
+        messages: [
+          for (final (q, a) in c.history) ...[
+            ChatMessage(ChatRole.user, q, restored: true),
+            ChatMessage(ChatRole.reporter, a, restored: true),
+          ],
+        ],
+        guesses: [
+          for (final (name, r) in c.named)
+            (name, r == 'close' ? GuessResult.close : GuessResult.wrong),
+        ],
       );
     } on Object {
       state = const GuessState(status: GuessStatus.unavailable);

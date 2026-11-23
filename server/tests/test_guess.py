@@ -130,7 +130,7 @@ def test_case_is_public_without_identity_and_stays_for_three_days():
     store = MemStore()
     c = opened(store)
     assert set(c) == {"caseNumber", "sport", "expiresAt", "questionsUsed", "maxQuestions", "solved", "lost",
-                      "attemptsLeft"}  # no identity
+                      "attemptsLeft", "history", "named"}  # no identity
     assert c["sport"] == "tennis" and c["maxQuestions"] == 10 and c["caseNumber"] == 1
     again = service.open_case("u1", {"sports": ["tennis"]}, store=store, is_pro=True, now=NOW + timedelta(days=2))
     assert again["caseNumber"] == 1
@@ -310,3 +310,18 @@ def test_a_solved_case_reopens_with_its_reveal():
     c = service.open_case("u1", {"sports": ["tennis"], "lang": "tr"}, store=store, is_pro=False, now=NOW)
     assert c["solved"] and c["caseNumber"] == 1
     assert c["athlete"] == {"name": hidden["name"], "summary": hidden["summary"]["tr"], "imageId": hidden.get("image")}
+
+
+def test_reopening_returns_the_chat_and_the_typed_names():
+    store = MemStore()
+    _case_with(store, "paolo-maldini")
+    g = gen({"verdict": "yes", "comment": "Kulübünde efsaneydi."})
+    service.ask("u1", {"question": "Ilk harfi ne?", "lang": "tr"}, store=store, is_pro=True, now=NOW, generate=g)
+    service.ask("u1", {"question": "Avrupalı mı?", "lang": "tr"}, store=store, is_pro=True,
+                now=NOW + timedelta(seconds=5), generate=g)
+    service.submit("u1", {"name": "Franco Baresi"}, store=store, now=NOW)
+    service.submit("u1", {"name": "123"}, store=store, now=NOW)  # not a name: not listed
+    c = service.open_case("u1", {"sports": ["tennis"]}, store=store, is_pro=True, now=NOW)
+    assert c["history"] == [{"q": "Avrupalı mı?", "a": "Evet. Kulübünde efsaneydi."}], "refusals are not replayed"
+    assert c["named"] == [{"name": "Franco Baresi", "result": "wrong"}]
+    assert "Maldini" not in json.dumps(c)

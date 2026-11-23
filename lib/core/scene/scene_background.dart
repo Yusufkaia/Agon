@@ -213,10 +213,11 @@ abstract final class SceneCache {
 
   static void _drawGlyphs(Canvas c, FigureSet set, double w, double h) {
     final r = math.Random(set.index * 7919 + 17);
-    const count = 13;
+    // Fewer, quieter figures: they set the mood without competing with content (U4).
+    const count = 8;
     for (var i = 0; i < count; i++) {
       final glyph = set.glyphs[i % set.glyphs.length];
-      final size = 30.0 + r.nextDouble() * (i % 4 == 0 ? 90 : 40);
+      final size = 28.0 + r.nextDouble() * (i % 4 == 0 ? 60 : 32);
       // Spread rows evenly, jitter columns; keep a margin so tiles stitch.
       final y = (i + 0.5) * h / count + (r.nextDouble() - 0.5) * 30;
       final x = r.nextDouble() * (w - size);

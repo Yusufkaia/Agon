@@ -1,4 +1,5 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:intl/intl.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/ios_ui.dart';
@@ -46,12 +47,13 @@ class AnalysisScreen extends ConsumerWidget {
               ),
               AnalysisChip(
                 icon: Icons.bolt_rounded,
+                color: AppColors.textSecondary,
                 text: l.analysisQuota(used.clamp(0, ent.analysesPerMonth), ent.analysesPerMonth),
               ),
             ],
           ),
           const SizedBox(height: 4),
-          Text(l.analysisSubtitle, style: AppText.caption),
+          Text(l.analysisSubtitle, maxLines: 2, overflow: TextOverflow.ellipsis, style: AppText.caption),
           const SizedBox(height: 18),
           Text(l.analysisChooseSport, style: AppText.section),
           const SizedBox(height: 10),
@@ -59,19 +61,35 @@ class AnalysisScreen extends ConsumerWidget {
             aspectRatio: 0.92,
             children: [for (final sport in AnalysisCatalog.sports) _SportTile(sport: sport)],
           ),
-          const SizedBox(height: 12),
-          const SizedBox(height: 8),
+          const SizedBox(height: 24),
           Text(l.analysisHistory, style: AppText.section),
           const SizedBox(height: 10),
           if (st.reports.isEmpty)
             Container(
-              padding: const EdgeInsets.all(16),
+              padding: const EdgeInsets.fromLTRB(16, 18, 16, 18),
               decoration: analysisCardDecoration(),
               child: Row(
                 children: [
-                  const Icon(Icons.videocam_outlined, color: AppColors.goldLight),
-                  const SizedBox(width: 12),
-                  Expanded(child: Text(l.analysisNoHistory, style: AppText.body)),
+                  Container(
+                    width: 48,
+                    height: 48,
+                    decoration: BoxDecoration(
+                      shape: BoxShape.circle,
+                      color: AppColors.gold.withValues(alpha: 0.14),
+                    ),
+                    child: const Icon(Icons.videocam_outlined, color: AppColors.goldLight),
+                  ),
+                  const SizedBox(width: 14),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(l.analysisNoHistoryTitle, style: AppText.cardTitle.copyWith(fontSize: 16)),
+                        const SizedBox(height: 2),
+                        Text(l.analysisNoHistory, style: AppText.caption),
+                      ],
+                    ),
+                  ),
                 ],
               ),
             )
@@ -124,12 +142,6 @@ class _SportTile extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.start,
             mainAxisAlignment: MainAxisAlignment.end,
             children: [
-              CircleAvatar(
-                radius: 15,
-                backgroundColor: sport.color,
-                child: Icon(sport.icon, size: 18, color: Colors.white),
-              ),
-              const SizedBox(height: 8),
               FittedBox(
                 fit: BoxFit.scaleDown,
                 alignment: Alignment.centerLeft,
@@ -168,10 +180,18 @@ class _HistoryRow extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text('${skill?.sport.emoji ?? ''} ${skill?.title ?? report.skillId}',
-                      style: AppText.cardTitle.copyWith(fontSize: 16)),
-                  Text('${d.day.toString().padLeft(2, '0')}.${d.month.toString().padLeft(2, '0')}.${d.year}',
-                      style: AppText.caption),
+                  Text(skill?.title ?? report.skillId,
+                      maxLines: 1, overflow: TextOverflow.ellipsis, style: AppText.cardTitle.copyWith(fontSize: 16)),
+                  const SizedBox(height: 2),
+                  Text(
+                    [
+                      if (skill != null) skill.sport.label(context.l10n),
+                      DateFormat.yMMMd(Localizations.localeOf(context).toString()).format(d),
+                    ].join(' · '),
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: AppText.caption,
+                  ),
                 ],
               ),
             ),
