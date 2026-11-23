@@ -21,7 +21,7 @@ Son güncelleme: 2026-11-18
 1. https://console.firebase.google.com → **Proje oluştur** (ör. `agon-app`). Google Analytics gerekmez.
 2. **Blaze (kullandıkça öde)** planına geç — Cloud Functions ve Vertex AI bunu ister.
    Hemen ardından Google Cloud Console → Faturalandırma → **Bütçe ve uyarı** kur (ör. aylık 20 $; %50/%90/%100 e-posta).
-3. Proje ayarları → **iOS uygulaması ekle**: paket kimliği `com.agon.agon`.
+3. Proje ayarları → **iOS uygulaması ekle**: paket kimliği `com.yusufkaya.agon`.
 
 ## 2. Bilgisayarda araçlar (bir kez)
 
@@ -72,15 +72,17 @@ firebase use --add
 ```
 
 ```bash
-firebase deploy --only functions,firestore:rules,storage
+FUNCTIONS_DISCOVERY_TIMEOUT=60 firebase deploy --only functions,firestore:rules,storage
 ```
+
+(`FUNCTIONS_DISCOVERY_TIMEOUT`: ilk yüklemede `google-genai` içe aktarımı 10 sn varsayılan süreyi aşabiliyor — "User code failed to load" hatası.)
 
 İlk deploy parametreleri sorar (cevaplar `server/.env.<proje>` dosyasına yazılır):
 
 | Parametre | Önerilen | Not |
 |---|---|---|
-| `GEMINI_MODEL` | güncel **Flash** modeli | Ücretsiz plandaki analizler. Vertex AI → Model Garden'da güncel adı kontrol et (kodda varsayılan `gemini-2.5-flash`) |
-| `GEMINI_MODEL_PRO` | güncel **Pro** modeli | Agon Pro analizleri (varsayılan `gemini-2.5-pro`) |
+| `GEMINI_MODEL` | güncel **Flash** modeli (2026-11-23: `gemini-3.8-flash`) | Ücretsiz plandaki analizler. Vertex AI → Model Garden'da güncel adı kontrol et (kodda varsayılan `gemini-2.5-flash`) |
+| `GEMINI_MODEL_PRO` | güncel **Pro** modeli (2026-11-23: `gemini-3.1-pro-preview`) | Agon Pro analizleri (varsayılan `gemini-2.5-pro`) |
 | `GEMINI_LOCATION` | `global` | Model o bölgede yoksa `europe-west4` vb. |
 | `GEMINI_VIDEO_FPS` | `5` | Hızlı hareketler için saniyede 5 kare; boş = model varsayılanı (1 fps) |
 | `DEV_UNLOCK_ALL` | `true` | Herkes Pro sayılır (uygulamadaki `devUnlockAll` gibi). Faz 4'te `false` |

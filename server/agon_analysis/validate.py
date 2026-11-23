@@ -7,7 +7,7 @@ from __future__ import annotations
 
 import re
 
-from . import skills
+from . import prompt, skills
 
 MIN_NOTE = 35
 MIN_HOOK = 30
@@ -33,6 +33,18 @@ def deviation(metric: dict, value: float) -> float:
     if value > metric["hi"]:
         return (value - metric["hi"]) / span
     return 0.0
+
+
+# Confidence the server allows (§ 6): the model alone tends to say 0.95 for anything.
+MAX_CONF_UNMEASURED = 0.75
+FILMING_PENALTY = 0.1
+MIN_CONF = 0.3
+
+
+def calibrated_confidence(model: float, *, measured: bool, filming_issues: list[str]) -> float:
+    c = model if measured else min(model, MAX_CONF_UNMEASURED)
+    c -= FILMING_PENALTY * len(filming_issues)
+    return max(MIN_CONF, min(1.0, c))
 
 
 def level_for(score: int) -> str:
@@ -142,6 +154,9 @@ def check(
         confidence = max(0.0, min(1.0, float(raw.get("confidence"))))
     except (TypeError, ValueError):
         confidence = 0.5
+    filming = raw.get("filming") if isinstance(raw.get("filming"), dict) else {}
+    filming_issues = [k for k in prompt.FILMING_KEYS if filming.get(k) is False]
+    confidence = calibrated_confidence(confidence, measured=bool(metrics), filming_issues=filming_issues)
 
     report = {
         "skill": skill["id"],
@@ -154,6 +169,8 @@ def check(
         "observations": observations,
         "metrics": metrics,
         "confidence": round(confidence, 2),
+        "subject": str(raw.get("subject") or "").strip()[:120],
+        "filming_issues": filming_issues,
         "sample": False,
         "measured": bool(metrics),
     }

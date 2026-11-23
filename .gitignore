@@ -55,3 +55,5 @@ lib/l10n/app_localizations*.dart
 # Local scratch (downloads, verification extracts)
 tool/cache/
 assets_src/
+firebase-debug.log
+.dev/

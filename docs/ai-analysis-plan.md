@@ -204,12 +204,26 @@ Alt barın üçüncü sekmesi `AiAnalysisScreen` olur (Swift tarafındaki Liquid
 | **A1** ✅ | Trivia'yı tamamla + Tahmin'i Trivia'ya taşı; alt bar: AI Analiz sekmesi | 2026-11-18: Gizemli Sporcu kartı, çalışan quiz araması, sekme değişti | — |
 | **A2** ✅ | AI Analiz arayüzü **örnek raporla**: 16 hareketlik katalog, çekim rehberi, video çek/seç, süre kontrolü, izin ekranı, aylık kota (ücretsiz/Pro), rapor ekranı, geçmiş, silme | 2026-11-18: uçtan uca çalışır; örnek raporlar cihazda, deterministik, TR/EN (DE şimdilik EN) | — |
 | **A3** ✅ | Cihazda ölçüm: Apple Vision vücut iskeleti (Swift kanalı `agon/pose`) → açılar ve kilit anlar; **16 hareketin hepsi** | 2026-11-18: sentetik iskelet testleri geçiyor; gerçek videoda cihaz testi kullanıcıda | — |
-| **A4** 🟡 | Sunucu + Gemini: yükleme, ön eleme, analiz, şema doğrulama, kota, silme | 2026-11-18: **kod hazır ve testli** (`server/`, 12 sunucu testi; istemci `FirebaseAnalysisService`). Kalan: kullanıcının Firebase projesini kurması ([firebase-setup.md](firebase-setup.md)) ve gerçek videoyla deneme | — |
-| **A5** | Kalite turu: hareket başına değerlendirme seti, prompt v2; diğer hareketlerin eklenmesi | § 6 ölçütleri tüm ilk sürüm hareketlerinde | 1 hafta |
+| **A4** ✅ | Sunucu + Gemini: yükleme, ön eleme, analiz, şema doğrulama, kota, silme | 2026-11-23: **canlıda** (`agon-app-bcc57`, `analyze_video` europe-west1; ücretsiz `gemini-3.8-flash`, Pro `gemini-3.1-pro-preview`). İlk gerçek raporlar simülatörde alındı; analiz başına token/süre Cloud Logging'de (`gemini_usage`) | — |
+| **A5** 🟡 | Kalite turu: hareket başına değerlendirme seti, prompt v2; diğer hareketlerin eklenmesi | 2026-11-23: **prompt v2** canlıda (puan ölçeği, sporcu tespiti, çekim kontrolü, hareket başına hata listesi `server/agon_analysis/faults.py`, ölçümsüz güven ≤ 0,75). Laboratuvar `server/tools/lab.py`: tutarlılık farkı 0–2 (hedef ≤ 5), yanlış hareket 2/2 reddedildi. Kalan: gerçek videolardan değerlendirme seti (hareket başına iyi/orta/kötü), gerçek iPhone'da ölçümlü deneme | 1 hafta |
 | **A6** | Rıza ekranı, gizlilik metni, App Privacy, Pro kotaları, maliyet izleme | App Review kontrol listesi tamam | 3–4 gün |
 
 Toplam ≈ 5–6 hafta. A1–A3 sunucusuz ilerler; A4 için Google Cloud/Firebase hesabı ve Gemini anahtarı gerekir
 (hesabı sen açarsın; anahtarı bana değil, sunucunun gizli değişkenlerine girersin).
+
+## 8b. Laboratuvar bulguları (2026-11-23, 2 yapay zekâ videosu)
+
+| Bulgu | Önlem (v2) |
+|---|---|
+| Ölçüm yokken model güveni 0,95 diyordu | Sunucu sınırı: ölçümsüz ≤ 0,75; her çekim sorunu −0,1; en az 0,3 |
+| Flash, serbest atışta bırakış anındaki sıçramayı kaçırdı (Pro yakalamıştı) | Hareket başına "yaygın hatalar" listesi prompt'a eklendi → Flash 3,8 sn'deki sıçramayı yakaladı, bırakış puanı 70 |
+| Kanca cümleleri övgüye kaydı ("kusursuz", "derslik") | Kanca önce geliştirilecek bir bulgu; abartı sözcükler yasak |
+| Kalabalık sahnede (baraj, kaleci) kimin analiz edildiği belirsizdi | `subject` alanı: model sporcuyu tarif eder; diğer kişiler normal |
+| Yanlış hareket (basket videosu → frikik) | `not_this_move` ile reddedildi; hak düşmez |
+| Maliyet (ölçüldü) | Flash ≈ 1,2 ¢ (1 Ocak 2027'den sonra ≈ 2,4 ¢), Pro ≈ 5 ¢; süre Flash 17–22 sn, Pro 41 sn |
+
+Açık konu: cihazdaki "kalabalık" reddi (karelerin yarısından çoğunda 2+ kişi) frikik/penaltı gibi barajlı ya da
+kalecili çekimleri reddeder. Gerçek iPhone denemesinde görülecek; gerekirse kural "sporcu en büyük kişi değilse" diye gevşetilir.
 
 ## 9. A0 kararları (2026-11-18, kullanıcı onayı)
 

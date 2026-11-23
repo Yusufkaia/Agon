@@ -8,13 +8,16 @@ from __future__ import annotations
 
 import json
 
-from . import skills
+from . import faults, skills
 
-PROMPT_VERSION = "v1"
+PROMPT_VERSION = "v2"
 
 LANGUAGE_NAMES = {"tr": "Turkish", "en": "English", "de": "German"}
 
 REJECT_REASONS = ["none", "no_person", "several_people", "not_this_move", "unsafe", "unclear"]
+
+# Filming checks the model reports; each failed one lowers confidence (validate.py).
+FILMING_KEYS = ("side_view", "whole_body", "static_camera", "single_shot", "key_moment_visible")
 
 SYSTEM_INSTRUCTION = """You are Agon's sports biomechanics coach. You watch ONE short video of an amateur
 performing ONE named move and write a technique report that makes the athlete think
@@ -37,13 +40,32 @@ Hard rules:
    length of the last step, rhythm of the run-up, landing. The single most surprising, specific finding
    becomes the "hook".
 8. Every fix gets a concrete drill: what to do, sets x reps or time, and what it should feel like.
-9. Score each phase 0-100 against the rubric (good >= 75, improve 55-74, miss < 55). The final score is
-   computed by the server from your phase scores; do not output a total.
-10. Set valid=false (and choose reject_reason) if: no person is visible (no_person), several people take part
-    (several_people), the move is clearly not the requested one (not_this_move), the content is unsafe or
-    inappropriate (unsafe), or the video is too dark/blurred to judge (unclear).
+9. Score each phase 0-100 on this scale (the final score is computed by the server; do not output a total):
+   95-100 textbook, professional level; 85-94 excellent club player, no visible fault in this phase;
+   75-84 good, one minor fault; 55-74 typical amateur, a clear fault that costs accuracy or power;
+   below 55 a major fault. Most amateurs land between 55 and 80. A phase you could not see clearly
+   (blocked view, out of frame, camera cut) is scored at most 70 and the note says why.
+10. First decide who the athlete is: the person who performs the requested move. Others in frame
+    (goalkeeper, defensive wall, teammates, defenders, people waiting) are normal; describe the athlete
+    in "subject" (clothing/colour/number/position) and analyse only that person.
+    Set valid=false (and choose reject_reason) if: no person performs a move (no_person), you cannot tell
+    which person is the athlete or several people perform the move at the same time (several_people), the
+    move or the sport is not the requested one (not_this_move) — e.g. a basketball shot sent as a football
+    free kick, or a pass sent as a serve —, the content is unsafe or inappropriate (unsafe), or the video
+    is too dark/blurred to judge (unclear). Never write a report for a different move than requested.
 11. This is coaching, not medical advice. Do not diagnose injuries.
 12. Write everything the athlete reads in the requested language, in the second person, warm but direct.
+13. Fill "filming" honestly: side_view (camera roughly perpendicular to the movement), whole_body (head to
+    feet visible at the key moment), static_camera (no pan/zoom/shake that matters), single_shot (no cuts or
+    replays), key_moment_visible (the contact/release itself is visible). Poor filming lowers confidence.
+14. confidence = how sure you are about the technique judgements. Without device measurements, never
+    above 0.75; with filming problems, lower. Do not state numbers (angles, cm, km/h) that were not measured.
+15. Go through common_faults_to_check one by one and look for each in the video. If you see one, it must
+    appear in the matching phase note (with its timestamp) and lower that phase score; the most consequential
+    one usually becomes a fix. Do not claim a fault you cannot see.
+16. The hook is the most surprising, specific finding — preferably something the athlete can improve and did
+    not know. Pure praise is allowed only when you found no fault at all. Avoid superlatives such as
+    "flawless", "perfect", "textbook" (kusursuz, mükemmel, derslik).
 """
 
 
@@ -92,8 +114,15 @@ def response_schema(skill: dict) -> dict:
                 },
             },
             "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+            "subject": text,
+            "filming": {
+                "type": "object",
+                "properties": {k: {"type": "boolean"} for k in FILMING_KEYS},
+                "required": list(FILMING_KEYS),
+            },
         },
-        "required": ["valid", "reject_reason", "hook", "profile_id", "phases", "fixes", "observations", "confidence"],
+        "required": ["valid", "reject_reason", "subject", "filming", "hook", "profile_id", "phases", "fixes",
+                     "observations", "confidence"],
     }
 
 
@@ -141,6 +170,7 @@ def user_prompt(
             for p in skill["profiles"]
         ],
         "filming_advice_given": [skills.tx(g, "en") for g in skill["guide"]],
+        "common_faults_to_check": faults.for_skill(skill["id"]),
     }
     if previous:
         ctx["previous_attempt"] = previous
@@ -149,6 +179,8 @@ def user_prompt(
         "Context (JSON):",
         json.dumps(ctx, ensure_ascii=False),
         "Return the report as JSON following the schema. Exactly one entry per phase id, in order.",
+        "measurements is empty when the device could not measure: then judge only what you can see, without numbers."
+        if not ctx["measurements"] else "Use the measurements as ground truth.",
         "If previous_attempt is given, mention concretely what changed since then in the hook or an observation.",
     ]
     if problems:

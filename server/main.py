@@ -7,6 +7,9 @@ or in the code). Setup: docs/firebase-setup.md.
 """
 from __future__ import annotations
 
+import json
+import time
+
 from firebase_admin import firestore, initialize_app, storage
 from firebase_functions import https_fn, options
 from firebase_functions.params import PROJECT_ID, StringParam
@@ -39,6 +42,21 @@ def _gemini() -> genai.Client:
     return _client
 
 
+def _log_usage(model: str, resp, seconds: float) -> None:
+    """One structured log line per Gemini call (Cloud Logging → cost per analysis, A5/A6)."""
+    u = getattr(resp, "usage_metadata", None)
+    print(json.dumps({
+        "severity": "INFO",
+        "message": "gemini_usage",
+        "model": model,
+        "seconds": round(seconds, 1),
+        "prompt_tokens": getattr(u, "prompt_token_count", None),
+        "output_tokens": getattr(u, "candidates_token_count", None),
+        "thinking_tokens": getattr(u, "thoughts_token_count", None),
+        "total_tokens": getattr(u, "total_token_count", None),
+    }), flush=True)
+
+
 def _generate_with(model: str):
     def generate(system: str, user: str, schema: dict, uri: str, mime: str) -> str:
         fps = GEMINI_VIDEO_FPS.value.strip()
@@ -46,6 +64,7 @@ def _generate_with(model: str):
             file_data=types.FileData(file_uri=uri, mime_type=mime),
             video_metadata=types.VideoMetadata(fps=float(fps)) if fps else None,
         )
+        started = time.monotonic()
         resp = _gemini().models.generate_content(
             model=model,
             contents=[types.Content(role="user", parts=[video, types.Part(text=user)])],
@@ -53,10 +72,12 @@ def _generate_with(model: str):
                 system_instruction=system,
                 response_mime_type="application/json",
                 response_json_schema=schema,
-                temperature=0.4,  # consistency: same clip → similar report (§ 6)
+                temperature=0.2,  # consistency: same clip → similar report (§ 6)
+                seed=7,
                 max_output_tokens=4096,
             ),
         )
+        _log_usage(model, resp, time.monotonic() - started)
         return resp.text or ""
 
     return generate

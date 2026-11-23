@@ -4,7 +4,14 @@
       "source": "server",
       "codebase": "agon",
       "runtime": "python313",
-      "ignore": ["venv", ".git", "tests", "__pycache__", "*.local", ".pytest_cache"]
+      "ignore": [
+        "venv",
+        ".git",
+        "tests",
+        "__pycache__",
+        "*.local",
+        ".pytest_cache"
+      ]
     }
   ],
   "firestore": {
@@ -12,5 +19,25 @@
   },
   "storage": {
     "rules": "storage.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "ios": {
+        "default": {
+          "projectId": "agon-app-bcc57",
+          "appId": "1:1040948981640:ios:dfeb53f0906b2e416a543d",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "agon-app-bcc57",
+          "configurations": {
+            "ios": "1:1040948981640:ios:dfeb53f0906b2e416a543d"
+          }
+        }
+      }
+    }
   }
 }

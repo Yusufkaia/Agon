@@ -162,3 +162,39 @@ def test_someone_elses_video_is_refused():
     assert err.code == "invalid" and calls == [] and deleted == []
     _, _, _, _, err = _run(payload={"duration": 45})
     assert err.code == "invalid"
+
+
+def test_schema_asks_for_subject_and_filming_checks():
+    schema = prompt.response_schema(FREE_KICK)
+    assert {"subject", "filming"} <= set(schema["required"])
+    assert schema["properties"]["filming"]["required"] == list(prompt.FILMING_KEYS)
+
+
+def test_confidence_is_capped_without_measurements_and_for_poor_filming():
+    raw = _good(confidence=0.95, filming={k: True for k in prompt.FILMING_KEYS})
+    report, _ = validate.check(raw, FREE_KICK, 4.0, {}, {})
+    assert report["confidence"] == validate.MAX_CONF_UNMEASURED
+    assert report["filming_issues"] == []
+
+    raw = _good(confidence=0.95, filming={**{k: True for k in prompt.FILMING_KEYS}, "single_shot": False, "side_view": False})
+    report, _ = validate.check(raw, FREE_KICK, 4.0, {"plant_knee": 140.0}, {})
+    assert report["confidence"] == 0.75  # measured: 0.95 − 2 × 0.1
+    assert report["filming_issues"] == ["side_view", "single_shot"]
+
+    raw = _good(confidence=0.4, filming={k: False for k in prompt.FILMING_KEYS})
+    report, _ = validate.check(raw, FREE_KICK, 4.0, {}, {})
+    assert report["confidence"] == validate.MIN_CONF
+
+
+def test_prompt_v2_keeps_score_scale_and_wrong_move_rule():
+    s = prompt.SYSTEM_INSTRUCTION
+    assert "Most amateurs land between 55 and 80" in s
+    assert "Never write a report for a different move" in s
+    assert prompt.PROMPT_VERSION == "v2"
+
+
+def test_every_skill_has_a_fault_checklist_in_the_prompt():
+    from agon_analysis import faults
+    assert set(faults.FAULTS) == set(skills.all_ids())
+    ctx = json.loads(prompt.user_prompt(skills.get("basketball.free_throw"), "tr", 5.0, {}, {}).split("\n")[2])
+    assert any("hop" in f for f in ctx["common_faults_to_check"])
