@@ -5,6 +5,7 @@ import 'package:cloud_functions/cloud_functions.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:firebase_storage/firebase_storage.dart';
 
+import '../../core/firebase_bootstrap.dart';
 import '../../data/analysis_models.dart';
 import '../../data/content.dart';
 import 'analysis_service.dart';
@@ -37,11 +38,14 @@ class FirebaseAnalysisService implements AnalysisService {
     // The server checks and coaches in one call; flip to "coach" after a moment.
     final coachTimer = Timer(const Duration(seconds: 4), () => onStep(AnalysisStep.coach));
     try {
-      final result = await FirebaseFunctions.instanceFor(region: region)
-          .httpsCallable('analyze_video', options: HttpsCallableOptions(timeout: const Duration(minutes: 3)))
-          .call<Map<String, dynamic>>(requestBody(req, path, measured?.metrics ?? const {}, measured?.phaseTimes ?? const {}));
+      final data = await FirebaseBootstrap.call(
+        'analyze_video',
+        requestBody(req, path, measured?.metrics ?? const {}, measured?.phaseTimes ?? const {}),
+        region: region,
+        timeout: const Duration(minutes: 3),
+      );
       onStep(AnalysisStep.coach);
-      return reportFromServer(result.data, now: DateTime.now(), videoPath: req.videoPath);
+      return reportFromServer(data, now: DateTime.now(), videoPath: req.videoPath);
     } on FirebaseFunctionsException catch (e) {
       throw mapError(e.code, e.details);
     } finally {

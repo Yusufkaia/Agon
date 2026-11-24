@@ -18,10 +18,7 @@ class FirebaseReporterService implements ReporterService {
     try {
       final auth = FirebaseAuth.instance;
       if (auth.currentUser == null) await auth.signInAnonymously();
-      final r = await FirebaseFunctions.instanceFor(region: region)
-          .httpsCallable(name, options: HttpsCallableOptions(timeout: const Duration(seconds: 30)))
-          .call<Map<String, dynamic>>(body);
-      return Map<String, dynamic>.from(r.data);
+      return await FirebaseBootstrap.call(name, body, region: region, timeout: const Duration(seconds: 30));
     } on FirebaseFunctionsException catch (e) {
       throw ReporterException(errorFor(e.code, e.details));
     } on ReporterException {
