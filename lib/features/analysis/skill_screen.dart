@@ -15,6 +15,7 @@ import '../../core/theme/app_colors.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/widgets/app_toast.dart';
 import '../../core/widgets/photo_tile.dart';
+import '../../core/widgets/layout.dart';
 import '../../data/analysis_models.dart';
 import '../../state/analysis_state.dart';
 import '../../state/entitlements.dart';
@@ -51,8 +52,10 @@ class _SkillScreenState extends ConsumerState<SkillScreen> {
         title: l.analysisQuotaTitle,
         message: ent.isPro
             ? l.analysisQuotaProBody(ent.analysesPerMonth)
-            : l.analysisQuotaBody(const Entitlements(isPro: false).analysesPerMonth,
-                const Entitlements(isPro: true).analysesPerMonth),
+            : l.analysisQuotaBody(
+                const Entitlements(isPro: false).analysesPerMonth,
+                const Entitlements(isPro: true).analysesPerMonth,
+              ),
         primaryLabel: ent.isPro ? l.close : l.analysisSeePro,
         secondaryLabel: ent.isPro ? null : l.close,
       );
@@ -141,123 +144,129 @@ class _SkillScreenState extends ConsumerState<SkillScreen> {
     // Plain background: this page is text-heavy, so no figures behind the title.
     return Scaffold(
       backgroundColor: AppColors.background,
-      body: Column(
-        children: [
-          Expanded(
-            child: ListView(
-              padding: EdgeInsets.fromLTRB(16, safe.top + 6, 16, 16),
-              children: [
-                AnalysisHeader(title: skill.title, subtitle: skill.sport.label(l)),
-                const SizedBox(height: 12),
-                SizedBox(
-                  height: 180,
-                  child: PhotoTile(
-                    imageId: skill.imageId,
-                    alignment: skill.imageFocus,
-                    fallback: [skill.sport.color, AppColors.surface],
-                    scrim: 0.35,
-                    child: const SizedBox.shrink(),
+      body: StatusBarScrim(
+        child: Column(
+          children: [
+            Expanded(
+              child: ListView(
+                padding: EdgeInsets.fromLTRB(16, safe.top + 6, 16, 16),
+                children: [
+                  AnalysisHeader(title: skill.title, subtitle: skill.sport.label(l)),
+                  const SizedBox(height: 12),
+                  SizedBox(
+                    height: 180,
+                    child: PhotoTile(
+                      imageId: skill.imageId,
+                      alignment: skill.imageFocus,
+                      fallback: [skill.sport.color, AppColors.surface],
+                      scrim: 0.35,
+                      child: const SizedBox.shrink(),
+                    ),
                   ),
-                ),
-                const SizedBox(height: 14),
-                _Card(
-                  icon: Icons.videocam_outlined,
-                  title: l.analysisGuideTitle,
-                  trailing: AnalysisChip(
-                    text: l.analysisLength(skill.minSeconds, skill.maxSeconds),
-                    icon: Icons.timer_outlined,
-                    color: AppColors.textSecondary,
-                  ),
-                  children: [
-                    for (var i = 0; i < skill.guide.length; i++)
-                      Padding(
-                        padding: EdgeInsets.only(bottom: i == skill.guide.length - 1 ? 0 : 7),
-                        child: Row(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Container(
-                              width: 20,
-                              height: 20,
-                              margin: const EdgeInsets.only(top: 1),
-                              alignment: Alignment.center,
-                              decoration: BoxDecoration(
-                                shape: BoxShape.circle,
-                                color: AppColors.gold.withValues(alpha: 0.18),
-                              ),
-                              child: Text('${i + 1}',
+                  const SizedBox(height: 14),
+                  _Card(
+                    icon: Icons.videocam_outlined,
+                    title: l.analysisGuideTitle,
+                    trailing: AnalysisChip(
+                      text: l.analysisLength(skill.minSeconds, skill.maxSeconds),
+                      icon: Icons.timer_outlined,
+                      color: AppColors.textSecondary,
+                    ),
+                    children: [
+                      for (var i = 0; i < skill.guide.length; i++)
+                        Padding(
+                          padding: EdgeInsets.only(bottom: i == skill.guide.length - 1 ? 0 : 7),
+                          child: Row(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Container(
+                                width: 20,
+                                height: 20,
+                                margin: const EdgeInsets.only(top: 1),
+                                alignment: Alignment.center,
+                                decoration: BoxDecoration(
+                                  shape: BoxShape.circle,
+                                  color: AppColors.gold.withValues(alpha: 0.18),
+                                ),
+                                child: Text(
+                                  '${i + 1}',
                                   style: const TextStyle(
-                                      fontSize: 11, fontWeight: FontWeight.w900, color: AppColors.goldLight)),
-                            ),
-                            const SizedBox(width: 10),
-                            Expanded(child: Text(skill.guide[i], style: AppText.body.copyWith(fontSize: 15))),
-                          ],
+                                    fontSize: 11,
+                                    fontWeight: FontWeight.w900,
+                                    color: AppColors.goldLight,
+                                  ),
+                                ),
+                              ),
+                              const SizedBox(width: 10),
+                              Expanded(child: Text(skill.guide[i], style: AppText.body.copyWith(fontSize: 15))),
+                            ],
+                          ),
+                        ),
+                    ],
+                  ),
+                  const SizedBox(height: 12),
+                  _Card(
+                    icon: Icons.accessibility_new_rounded,
+                    title: l.analysisPhasesTitle,
+                    children: [
+                      Wrap(
+                        spacing: 6,
+                        runSpacing: 6,
+                        children: [
+                          for (final p in skill.phases)
+                            AnalysisChip(text: '${p.title} · ${pct.format(p.weight)}', color: AppColors.textPrimary),
+                          for (final m in skill.metrics) AnalysisChip(text: m.title, icon: Icons.straighten_rounded),
+                        ],
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 14),
+                  Text(l.analysisNotMedical, textAlign: TextAlign.center, style: AppText.caption),
+                ],
+              ),
+            ),
+            // Always in reach: record / pick never fall below the fold.
+            Container(
+              padding: EdgeInsets.fromLTRB(16, 10, 16, safe.bottom + 10),
+              decoration: const BoxDecoration(
+                color: AppColors.background,
+                border: Border(top: BorderSide(color: AppColors.stroke, width: 0.6)),
+              ),
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Text(
+                    l.analysisQuota(ent.analysesPerMonth - left, ent.analysesPerMonth),
+                    style: const TextStyle(fontSize: 12, color: AppColors.textSecondary, fontWeight: FontWeight.w600),
+                  ),
+                  const SizedBox(height: 8),
+                  Row(
+                    children: [
+                      Expanded(
+                        child: _BigButton(
+                          icon: Icons.fiber_manual_record_rounded,
+                          label: l.analysisRecord,
+                          filled: true,
+                          busy: _busy,
+                          onTap: () => _start(ImageSource.camera),
                         ),
                       ),
-                  ],
-                ),
-                const SizedBox(height: 12),
-                _Card(
-                  icon: Icons.accessibility_new_rounded,
-                  title: l.analysisPhasesTitle,
-                  children: [
-                    Wrap(
-                      spacing: 6,
-                      runSpacing: 6,
-                      children: [
-                        for (final p in skill.phases)
-                          AnalysisChip(text: '${p.title} · ${pct.format(p.weight)}', color: AppColors.textPrimary),
-                        for (final m in skill.metrics)
-                          AnalysisChip(text: m.title, icon: Icons.straighten_rounded),
-                      ],
-                    ),
-                  ],
-                ),
-                const SizedBox(height: 14),
-                Text(l.analysisNotMedical, textAlign: TextAlign.center, style: AppText.caption),
-              ],
-            ),
-          ),
-          // Always in reach: record / pick never fall below the fold.
-          Container(
-            padding: EdgeInsets.fromLTRB(16, 10, 16, safe.bottom + 10),
-            decoration: const BoxDecoration(
-              color: AppColors.background,
-              border: Border(top: BorderSide(color: AppColors.stroke, width: 0.6)),
-            ),
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Text(
-                  l.analysisQuota(ent.analysesPerMonth - left, ent.analysesPerMonth),
-                  style: const TextStyle(fontSize: 12, color: AppColors.textSecondary, fontWeight: FontWeight.w600),
-                ),
-                const SizedBox(height: 8),
-                Row(
-                  children: [
-                    Expanded(
-                      child: _BigButton(
-                        icon: Icons.fiber_manual_record_rounded,
-                        label: l.analysisRecord,
-                        filled: true,
-                        busy: _busy,
-                        onTap: () => _start(ImageSource.camera),
+                      const SizedBox(width: 10),
+                      Expanded(
+                        child: _BigButton(
+                          icon: Icons.video_library_outlined,
+                          label: l.analysisPick,
+                          busy: _busy,
+                          onTap: () => _start(ImageSource.gallery),
+                        ),
                       ),
-                    ),
-                    const SizedBox(width: 10),
-                    Expanded(
-                      child: _BigButton(
-                        icon: Icons.video_library_outlined,
-                        label: l.analysisPick,
-                        busy: _busy,
-                        onTap: () => _start(ImageSource.gallery),
-                      ),
-                    ),
-                  ],
-                ),
-              ],
+                    ],
+                  ),
+                ],
+              ),
             ),
-          ),
-        ],
+          ],
+        ),
       ),
     );
   }
@@ -272,31 +281,31 @@ class AnalysisHeader extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Row(
-        children: [
-          Semantics(
-            button: true,
-            label: MaterialLocalizations.of(context).backButtonTooltip,
-            child: GestureDetector(
-              behavior: HitTestBehavior.opaque,
-              onTap: () => Navigator.of(context).maybePop(),
-              child: const Padding(
-                padding: EdgeInsets.fromLTRB(0, 8, 12, 8),
-                child: Icon(Icons.arrow_back_ios_new_rounded, size: 22, color: AppColors.goldLight),
-              ),
-            ),
+    children: [
+      Semantics(
+        button: true,
+        label: MaterialLocalizations.of(context).backButtonTooltip,
+        child: GestureDetector(
+          behavior: HitTestBehavior.opaque,
+          onTap: () => Navigator.of(context).maybePop(),
+          child: const Padding(
+            padding: EdgeInsets.fromLTRB(0, 8, 12, 8),
+            child: Icon(Icons.arrow_back_ios_new_rounded, size: 22, color: AppColors.goldLight),
           ),
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(title, maxLines: 1, overflow: TextOverflow.ellipsis, style: AppText.largeTitle.copyWith(fontSize: 28)),
-                if (subtitle != null) Text(subtitle!, style: AppText.caption),
-              ],
-            ),
-          ),
-          ?trailing,
-        ],
-      );
+        ),
+      ),
+      Expanded(
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(title, maxLines: 1, overflow: TextOverflow.ellipsis, style: AppText.largeTitle.copyWith(fontSize: 28)),
+            if (subtitle != null) Text(subtitle!, style: AppText.caption),
+          ],
+        ),
+      ),
+      ?trailing,
+    ],
+  );
 }
 
 class _Card extends StatelessWidget {
@@ -308,28 +317,34 @@ class _Card extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Container(
-        padding: const EdgeInsets.fromLTRB(14, 12, 14, 14),
-        decoration: analysisCardDecoration(),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
+    padding: const EdgeInsets.fromLTRB(14, 12, 14, 14),
+    decoration: analysisCardDecoration(),
+    child: Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Row(
           children: [
-            Row(
-              children: [
-                Icon(icon, color: AppColors.goldLight, size: 20),
-                const SizedBox(width: 8),
-                Expanded(child: Text(title, style: AppText.cardTitle.copyWith(fontSize: 16))),
-                ?trailing,
-              ],
-            ),
-            const SizedBox(height: 10),
-            ...children,
+            Icon(icon, color: AppColors.goldLight, size: 20),
+            const SizedBox(width: 8),
+            Expanded(child: Text(title, style: AppText.cardTitle.copyWith(fontSize: 16))),
+            ?trailing,
           ],
         ),
-      );
+        const SizedBox(height: 10),
+        ...children,
+      ],
+    ),
+  );
 }
 
 class _BigButton extends StatelessWidget {
-  const _BigButton({required this.icon, required this.label, required this.onTap, this.filled = false, this.busy = false});
+  const _BigButton({
+    required this.icon,
+    required this.label,
+    required this.onTap,
+    this.filled = false,
+    this.busy = false,
+  });
   final IconData icon;
   final String label;
   final VoidCallback onTap;
@@ -338,25 +353,25 @@ class _BigButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => SizedBox(
-        height: 52,
-        child: FilledButton.icon(
-          style: FilledButton.styleFrom(
-            backgroundColor: filled ? AppColors.proYellow : AppColors.surfaceHigh,
-            foregroundColor: filled ? Colors.black : AppColors.textPrimary,
-            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(18)),
-            padding: const EdgeInsets.symmetric(horizontal: 10),
-            textStyle: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800),
-          ),
-          onPressed: busy
-              ? null
-              : () {
-                  Haptics.light();
-                  onTap();
-                },
-          icon: Icon(icon, color: filled ? AppColors.danger : AppColors.goldLight),
-          label: FittedBox(fit: BoxFit.scaleDown, child: Text(label, maxLines: 1)),
-        ),
-      );
+    height: 52,
+    child: FilledButton.icon(
+      style: FilledButton.styleFrom(
+        backgroundColor: filled ? AppColors.proYellow : AppColors.surfaceHigh,
+        foregroundColor: filled ? Colors.black : AppColors.textPrimary,
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(18)),
+        padding: const EdgeInsets.symmetric(horizontal: 10),
+        textStyle: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800),
+      ),
+      onPressed: busy
+          ? null
+          : () {
+              Haptics.light();
+              onTap();
+            },
+      icon: Icon(icon, color: filled ? AppColors.danger : AppColors.goldLight),
+      label: FittedBox(fit: BoxFit.scaleDown, child: Text(label, maxLines: 1)),
+    ),
+  );
 }
 
 /// Runs the analysis with step-by-step progress, then shows the report.
@@ -448,11 +463,11 @@ class _AnalyzingScreenState extends ConsumerState<AnalyzingScreen> {
                             child: s.index < _step.index
                                 ? const Icon(Icons.check_circle_rounded, color: AppColors.success)
                                 : s == _step
-                                    ? const Padding(
-                                        padding: EdgeInsets.all(3),
-                                        child: CircularProgressIndicator(strokeWidth: 2.5, color: AppColors.goldLight),
-                                      )
-                                    : const Icon(Icons.radio_button_unchecked, color: AppColors.textMuted),
+                                ? const Padding(
+                                    padding: EdgeInsets.all(3),
+                                    child: CircularProgressIndicator(strokeWidth: 2.5, color: AppColors.goldLight),
+                                  )
+                                : const Icon(Icons.radio_button_unchecked, color: AppColors.textMuted),
                           ),
                           const SizedBox(width: 12),
                           Expanded(

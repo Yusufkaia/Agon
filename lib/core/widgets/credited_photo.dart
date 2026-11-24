@@ -38,37 +38,50 @@ class CreditedPhoto extends StatelessWidget {
           children: [
             AgonImage(credit: credit, fit: fit, alignment: alignment),
             Positioned(
+              left: 8,
               right: 8,
               bottom: 8,
-              child: Semantics(
-                button: true,
-                label: context.l10n.imageCredits,
-                child: GestureDetector(
-                  onTap: () => showCreditSheet(context, credit),
-                  child: Container(
-                    padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                    decoration: BoxDecoration(
-                      color: Colors.black54,
-                      borderRadius: BorderRadius.circular(10),
-                    ),
-                    child: Row(
-                      mainAxisSize: MainAxisSize.min,
-                      children: [
-                        const Icon(Icons.info_outline, size: 13, color: Colors.white70),
-                        const SizedBox(width: 4),
-                        ConstrainedBox(
-                          constraints: const BoxConstraints(maxWidth: 200),
-                          child: Text(
-                            '${credit.author} · ${credit.license}',
-                            maxLines: 1,
-                            overflow: TextOverflow.ellipsis,
-                            style: const TextStyle(fontSize: 11, color: Colors.white70),
+              child: LayoutBuilder(
+                builder: (context, box) {
+                  // Narrow photos show the license only; the sheet has the full credit.
+                  final label =
+                      box.maxWidth < 200 ? credit.license : '${credit.author} · ${credit.license}';
+                  return Align(
+                    alignment: Alignment.centerRight,
+                    child: Semantics(
+                      button: true,
+                      label: context.l10n.imageCredits,
+                      child: GestureDetector(
+                        onTap: () => showCreditSheet(context, credit),
+                        child: Container(
+                          padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                          decoration: BoxDecoration(
+                            color: Colors.black54,
+                            borderRadius: BorderRadius.circular(10),
+                          ),
+                          child: Row(
+                            mainAxisSize: MainAxisSize.min,
+                            children: [
+                              const Icon(Icons.info_outline, size: 13, color: Colors.white70),
+                              const SizedBox(width: 4),
+                              Flexible(
+                                child: ConstrainedBox(
+                                  constraints: const BoxConstraints(maxWidth: 200),
+                                  child: Text(
+                                    label,
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
+                                    style: const TextStyle(fontSize: 11, color: Colors.white70),
+                                  ),
+                                ),
+                              ),
+                            ],
                           ),
                         ),
-                      ],
+                      ),
                     ),
-                  ),
-                ),
+                  );
+                },
               ),
             ),
           ],

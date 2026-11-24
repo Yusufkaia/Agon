@@ -261,6 +261,9 @@ IMAGES = {
 # Where the subject sits in the photo (Flutter Alignment x, y in -1..1) so the card crop keeps it.
 FOCUS: dict[str, list[float]] = {
     "basketball.free_throw": [-0.75, 0.0],  # shooter stands at the left of the frame
+    # Portrait photos on the full-width last tile of their sport: keep the head in the wide crop.
+    "football.cross": [0.1, -1.0],
+    "tennis.backhand": [0.0, -0.92],
 }
 
 if __name__ == "__main__":

@@ -1,9 +1,12 @@
 import 'package:agon/data/analysis_models.dart';
 import 'package:agon/data/content.dart';
+import 'package:agon/core/widgets/credited_photo.dart';
 import 'package:agon/data/image_credits.dart';
+import 'package:agon/l10n/app_localizations.dart';
 import 'package:agon/features/analysis/sport_moves_screen.dart';
 import 'package:agon/main.dart';
 import 'package:agon/state/settings_state.dart';
+import 'package:flutter_localizations/flutter_localizations.dart' show GlobalWidgetsLocalizations;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
@@ -58,4 +61,42 @@ void main() {
       expect(tester.takeException(), isNull);
     });
   }
+
+  // The credit chip must stay inside a narrow photo (the solved-case card is ~170 pt wide).
+  for (final width in [170.0, 360.0]) {
+    testWidgets('credit chip fits a $width pt photo', (tester) async {
+      final src = ImageCredits.byId('mystery-interview')!;
+      final credit = ImageCredit(
+        id: src.id,
+        title: src.title,
+        author: 'Edwin Martinez from The Bronx, New York, United States of America',
+        license: 'CC BY 2.0',
+        licenseUrl: src.licenseUrl,
+        sourceUrl: src.sourceUrl,
+        width: src.width,
+        height: src.height,
+        variants: src.variants,
+        preview: src.preview,
+      );
+      await tester.pumpWidget(MaterialApp(
+        localizationsDelegates: const [
+          AppLocalizations.delegate,
+          GlobalMaterialLocalizations.delegate,
+          GlobalWidgetsLocalizations.delegate,
+        ],
+        home: Center(
+          child: SizedBox(width: width, child: CreditedPhoto(credit: credit, height: 210)),
+        ),
+      ));
+      await tester.pump();
+      expect(tester.takeException(), isNull);
+      final photo = tester.getRect(find.byType(CreditedPhoto));
+      final chip = tester.getRect(find.byIcon(Icons.info_outline).hitTestable());
+      final label = tester.getRect(find.descendant(of: find.byType(CreditedPhoto), matching: find.byType(Text)));
+      expect(photo.contains(chip.topLeft) && photo.contains(label.topLeft), isTrue);
+      expect(label.left, greaterThanOrEqualTo(photo.left + 8));
+      expect(label.right, lessThanOrEqualTo(photo.right - 8));
+    });
+  }
 }
+

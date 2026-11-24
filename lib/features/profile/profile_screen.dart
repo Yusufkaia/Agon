@@ -492,9 +492,21 @@ class _StatsGrid extends StatelessWidget {
                       FittedBox(
                         fit: BoxFit.scaleDown,
                         alignment: Alignment.centerLeft,
-                        child: Text(value, style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w800)),
+                        child: Row(
+                          crossAxisAlignment: CrossAxisAlignment.baseline,
+                          textBaseline: TextBaseline.alphabetic,
+                          children: [
+                            Text(value, style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w800)),
+                            // Secondary figure (e.g. best score) sits beside the value, not in the label.
+                            if (sub != null) ...[
+                              const SizedBox(width: 6),
+                              Text(sub,
+                                  style: TextStyle(fontSize: 12, fontWeight: FontWeight.w700, color: color)),
+                            ],
+                          ],
+                        ),
                       ),
-                      Text(sub == null ? label : '$label · $sub',
+                      Text(label,
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
                           style: const TextStyle(fontSize: 12, color: AppColors.textSecondary)),

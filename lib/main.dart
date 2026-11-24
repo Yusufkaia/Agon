@@ -11,6 +11,7 @@ import 'core/firebase_bootstrap.dart';
 import 'data/analysis_models.dart';
 import 'data/content.dart';
 import 'data/image_credits.dart';
+import 'features/analysis/analysis_videos.dart';
 import 'features/shell/main_shell.dart';
 import 'l10n/app_localizations.dart';
 import 'state/settings_state.dart';
@@ -23,6 +24,7 @@ Future<void> main() async {
   await ImageCredits.load();
   await Content.load();
   await AnalysisCatalog.load();
+  await AnalysisVideos.init();
   await FirebaseBootstrap.init();
   runApp(ProviderScope(
     overrides: [sharedPrefsProvider.overrideWithValue(prefs)],

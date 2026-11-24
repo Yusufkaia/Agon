@@ -4,6 +4,7 @@ import 'dart:io';
 import 'package:agon/data/analysis_models.dart';
 import 'package:agon/data/models.dart';
 import 'package:agon/features/analysis/analysis_service.dart';
+import 'package:agon/features/analysis/analysis_videos.dart';
 import 'package:agon/features/analysis/firebase_analysis_service.dart';
 import 'package:agon/features/analysis/pose/pose_metrics.dart';
 import 'package:agon/features/analysis/analysis_screen.dart';
@@ -363,5 +364,20 @@ void main() {
       await const SampleAnalysisService(stepDelay: Duration.zero).analyze(_req('tennis.serve'), steps.add);
       expect(steps, AnalysisStep.values);
     });
+  });
+
+  // iOS moves the app container on every update; stored absolute paths go stale.
+  test('a report video is found by name after the app container moves', () {
+    final now = Directory.systemTemp.createTempSync('agon_videos');
+    addTearDown(() => now.deleteSync(recursive: true));
+    File('${now.path}/1795.mp4').writeAsStringSync('x');
+    AnalysisVideos.directoryForTest = now.path;
+    addTearDown(() => AnalysisVideos.directoryForTest = null);
+
+    const stale = '/var/mobile/Containers/Data/Application/OLD-UUID/Documents/analysis/1795.mp4';
+    expect(AnalysisVideos.resolve(stale), '${now.path}/1795.mp4');
+    expect(AnalysisVideos.resolve('${now.path}/1795.mp4'), '${now.path}/1795.mp4');
+    expect(AnalysisVideos.resolve('/old/analysis/missing.mp4'), isNull);
+    expect(AnalysisVideos.resolve(null), isNull);
   });
 }

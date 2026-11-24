@@ -749,7 +749,11 @@
     }
    }
   ],
-  "image": "move-cross"
+  "image": "move-cross",
+  "image_focus": [
+   0.1,
+   -1.0
+  ]
  },
  {
   "id": "basketball.free_throw",
@@ -1808,7 +1812,11 @@
     }
    }
   ],
-  "image": "move-backhand"
+  "image": "move-backhand",
+  "image_focus": [
+   0.0,
+   -0.92
+  ]
  },
  {
   "id": "volleyball.serve",
