@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 import 'dart:math' as math;
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
 /// Joint order shared with ios/Runner/AppDelegate.swift (PoseExtractor.joints).
@@ -127,7 +128,8 @@ class VisionPoseSource implements PoseSource {
     try {
       final m = await _channel.invokeMethod<Map<Object?, Object?>>('analyzeVideo', {'path': videoPath, 'fps': 15});
       return m == null ? null : PoseTrack.fromMap(m);
-    } on PlatformException {
+    } on PlatformException catch (e) {
+      debugPrint('Pose failed: ${e.message}');
       return null;
     } on MissingPluginException {
       return null;

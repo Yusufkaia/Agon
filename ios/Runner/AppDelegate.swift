@@ -49,7 +49,12 @@ import Vision
         let fps = (args["fps"] as? NSNumber)?.doubleValue ?? 15
         Task.detached(priority: .userInitiated) {
           do {
+            #if targetEnvironment(simulator)
+            // Vision body pose cannot run in the Simulator; the Mac runs the same request.
+            let track = try await SimulatorPose.analyze(path: path, fps: fps)
+            #else
             let track = try await PoseExtractor.analyze(url: URL(fileURLWithPath: path), fps: fps)
+            #endif
             await MainActor.run { result(track) }
           } catch {
             await MainActor.run {
@@ -183,3 +188,39 @@ final class LiquidGlassPlatformView: NSObject, FlutterPlatformView {
 
   func view() -> UIView { container }
 }
+
+#if targetEnvironment(simulator)
+/// Simulator only. `VNDetectHumanBodyPoseRequest` fails in the iOS Simulator ("Unable to
+/// setup request": no compute device for the pose model), so the skeleton would be missing.
+/// The Simulator shares the Mac's file system, so the Mac helper (`python3 tool/sim_pose.py`)
+/// runs the identical Vision request on the same file and returns the same map. Real
+/// devices never compile this.
+enum SimulatorPose {
+  struct HelperMissing: LocalizedError {
+    var errorDescription: String? {
+      "Simulator pose helper is not running. Start it on the Mac: python3 tool/sim_pose.py"
+    }
+  }
+
+  static func analyze(path: String, fps: Double) async throws -> [String: Any] {
+    var c = URLComponents(string: "http://127.0.0.1:8765/pose")!
+    c.queryItems = [URLQueryItem(name: "path", value: path), URLQueryItem(name: "fps", value: String(fps))]
+    var request = URLRequest(url: c.url!)
+    request.timeoutInterval = 300
+    let data: Data, response: URLResponse
+    do {
+      (data, response) = try await URLSession.shared.data(for: request)
+    } catch {
+      NSLog("[agon/pose] %@", HelperMissing().errorDescription!)
+      throw HelperMissing()
+    }
+    guard (response as? HTTPURLResponse)?.statusCode == 200,
+          let track = try JSONSerialization.jsonObject(with: data) as? [String: Any] else {
+      let msg = String(data: data, encoding: .utf8) ?? "?"
+      NSLog("[agon/pose] helper failed: %@", msg)
+      throw NSError(domain: "agon.pose", code: 1, userInfo: [NSLocalizedDescriptionKey: msg])
+    }
+    return track
+  }
+}
+#endif
