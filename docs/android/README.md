@@ -26,7 +26,7 @@ Agon iOS için yazıldı. Bu klasör, uygulamanın **Android'de APK olarak** ça
 | A5 | İmzalama anahtarı ve derleme betikleri (`tool/android/`) | ✅ |
 | A6 | Android SDK kurulumu | ✅ |
 | A7 | İlk derleme, emülatör testi, düzeltmeler | ✅ (release çökmesi giderildi) |
-| A8 | APK, GitHub release, hocaya teslim | 🔶 APK hazır (138 MB), yayın bekliyor |
+| A8 | APK, GitHub release, hocaya teslim | ✅ [v1.0.0-android](https://github.com/Yusufkaia/Agon/releases/tag/v1.0.0-android) yayında · ⏳ hoca daveti (kullanıcı adı bekleniyor) |
 
 Ayrıntı ve tarihler: [RAPOR.md](RAPOR.md)
 

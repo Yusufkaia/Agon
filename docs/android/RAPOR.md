@@ -20,9 +20,16 @@ Her çalışma oturumundan sonra en üste yeni bir kayıt eklenir: ne yapıldı,
 - 101 sn, emülatörün yazılımla öykünen işlemcisinde ölçüldü. Kişinin olduğu karelerde süre ~1,5 sn/kare. Gerçek telefonda ML Kit donanım hızlandırma kullandığı için çok daha kısa sürmesi beklenir; ilk gerçek cihaz testinde ölçülecek.
 - Android'in yeni fotoğraf seçicisinde video seçildikten sonra **Done**'a basmak gerekiyor; hoca rehberine eklendi.
 
+**Yayın**
+- Commit `798729e` GitHub'a gönderildi. Commit'te token ya da şifre olmadığı kontrol edildi.
+- Release: [v1.0.0-android](https://github.com/Yusufkaia/Agon/releases/tag/v1.0.0-android) yayında.
+  - `Agon-v1.0.0-build1.apk` (145 MB) ve `.sha256`.
+  - SHA-256 doğrulandı, imza `CN=Agon`.
+
 **Sıradaki adımlar**
-1. GitHub release (`v1.0.0-android`) ve hocaya teslim ([03](03-yayin.md)).
+1. Hocanın GitHub kullanıcı adı gelince depoya davet ve [05-samsung-kurulum.md](05-samsung-kurulum.md) rehberinin gönderilmesi.
 2. Mümkünse gerçek bir Android telefonda [04](04-test-kontrol-listesi.md) ve iskelet süresi.
+3. Değerlendirmeden sonra App Check token'ının iptali ([03](03-yayin.md) § 6).
 
 ---
 
