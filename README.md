@@ -1,6 +1,6 @@
 # Agon: Sports Trivia & AI
 
-Agon, spor bilgisini oyunlaştıran ve kullanıcının kendi hareket videosunu yapay zekâyla analiz eden bir iOS uygulamasıdır. Flutter ile yazıldı; sunucu tarafı Firebase üzerinde Python ile çalışır.
+Agon, spor bilgisini oyunlaştıran ve kullanıcının kendi hareket videosunu yapay zekâyla analiz eden bir mobil uygulamadır. Ana hedef iOS; Android sürümü APK olarak dağıtılır ([`docs/android/`](docs/android)). Flutter ile yazıldı; sunucu tarafı Firebase üzerinde Python ile çalışır.
 
 Ekip: **Yusuf Arda** ve **Kerem**
 
@@ -66,6 +66,7 @@ Ayrıntılı teknik anlatım: [`docs/sunum/Teknik_Anlatim.pdf`](docs/sunum/Tekni
 |---|---|
 | Uygulama | Flutter 3.50, Dart, Riverpod, shared_preferences |
 | iOS'a özgü | Swift: Apple Vision (`VNDetectHumanBodyPoseRequest`), Liquid Glass alt menü |
+| Android'e özgü | Kotlin: Google ML Kit Pose Detection (aynı `agon/pose` kanalı) |
 | Sunucu | Firebase Cloud Functions (Python 3.13), Firestore, Storage, Auth (anonim), App Check |
 | Yapay zekâ | Gemini (Vertex AI, `google-genai`), JSON şemalı yanıt |
 | Rapor | `pdf` + `printing` (Noto Sans gömülü) |
@@ -84,6 +85,7 @@ Ayrıntılı teknik anlatım: [`docs/sunum/Teknik_Anlatim.pdf`](docs/sunum/Tekni
 | `lib/core/` | Tema, efektler, arka planlar, Firebase bağlantısı, ortak bileşenler |
 | `lib/l10n/` | Çeviri dosyaları (ARB) |
 | [`ios/Runner/AppDelegate.swift`](ios/Runner/AppDelegate.swift) | Apple Vision iskelet çıkarma ve platform kanalları |
+| `android/app/src/main/kotlin/` | Android platform kanalları ve ML Kit iskelet çıkarma |
 | [`server/main.py`](server/main.py) | Cloud Functions tanımları ve Gemini çağrısı |
 | `server/agon_analysis/` | AI Analiz: istem (`prompt.py`), rapor denetimi (`validate.py`), kota, hata kataloğu |
 | `server/agon_guess/` | Gizemli Sporcu: muhabir, isim sızıntısı koruması |
@@ -96,7 +98,7 @@ Ayrıntılı teknik anlatım: [`docs/sunum/Teknik_Anlatim.pdf`](docs/sunum/Tekni
 
 ## Çalıştırma
 
-Gereken araçlar: macOS, Xcode, Flutter 3.50. Uygulama yalnız iOS için yazıldı.
+Gereken araçlar: macOS, Xcode, Flutter 3.50. Android için ayrıca Android SDK gerekir; kurulum ve APK üretimi [`docs/android/`](docs/android) altında anlatılıyor.
 
 ```bash
 flutter pub get

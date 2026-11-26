@@ -26,6 +26,13 @@ abstract final class FirebaseBootstrap {
         providerApple: kDebugMode
             ? AppleDebugProvider(debugToken: _debugToken.isEmpty ? null : _debugToken)
             : const AppleAppAttestWithDeviceCheckFallbackProvider(),
+        // Android: Play Integrity only works for apps installed from Google Play. A
+        // side-loaded APK (course submission, docs/android/) carries a debug token from
+        // `--dart-define-from-file=.dev/android_app_check.json` (gitignored, revocable
+        // in the Firebase console); without one it falls back to Play Integrity.
+        providerAndroid: _debugToken.isNotEmpty
+            ? AndroidDebugProvider(debugToken: _debugToken)
+            : const AndroidPlayIntegrityProvider(),
       );
       _ready = true;
       // Attest early, so the first server call does not pay for it.

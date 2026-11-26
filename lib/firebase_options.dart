@@ -24,10 +24,7 @@ class DefaultFirebaseOptions {
     }
     switch (defaultTargetPlatform) {
       case TargetPlatform.android:
-        throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for android - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
-        );
+        return android;
       case TargetPlatform.iOS:
         return ios;
       case TargetPlatform.macOS:
@@ -51,6 +48,14 @@ class DefaultFirebaseOptions {
         );
     }
   }
+
+  static const FirebaseOptions android = FirebaseOptions(
+    apiKey: 'AIzaSyA-3sydv9XFz8WG5ecu_BtWbg4kgVrq700',
+    appId: '1:1040948981640:android:f1eccc6aae16eacc6a543d',
+    messagingSenderId: '1040948981640',
+    projectId: 'agon-app-bcc57',
+    storageBucket: 'agon-app-bcc57.firebasestorage.app',
+  );
 
   static const FirebaseOptions ios = FirebaseOptions(
     apiKey: 'AIzaSyDpW3_ZEghhs9wvTF2tTh5lYks5AJ4-uGM',

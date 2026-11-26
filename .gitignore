@@ -57,3 +57,6 @@ tool/cache/
 assets_src/
 firebase-debug.log
 .dev/
+
+# Release outputs (APKs go to GitHub Releases, not git)
+/dist/
